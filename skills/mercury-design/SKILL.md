@@ -400,8 +400,8 @@ The tonal ramps behind Mercury's colour roles (`color.<ramp>.50–950`; 500 is t
 | Border | `#dcdfe6` | `#37383b` |
 | Field border | `#868c99` | `#757577` |
 | Brand | `#2547d0` | `#8397e4` |
-| Primary button | `#2547d0` | `#2547d0` |
-| Button label | `#ffffff` | `#ffffff` |
+| Primary button | `#2547d0` | `#8397e4` |
+| Button label | `#ffffff` | `#111111` |
 | Secondary | `#0e7a83` | `#4a9ba2` |
 | Focus | `#2547d0` | `#5c75dc` |
 | Success | `#1d7a4c` | `#61a282` |
@@ -1123,8 +1123,8 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
 
 /* dark mode (derived from the light palette — review before use): add class="dark" or data-theme="dark", or follow the system setting */
 @custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
-.dark, [data-theme="dark"] { --color-brand: #8397e4; --color-primary: #2547d0; --color-primary-hover: #203db3; --color-primary-active: #1c369e; --color-on-primary: #ffffff; --color-secondary: #4a9ba2; --color-on-secondary: #111111; --color-page: #17181b; --color-surface: #252629; --color-band: #2e2f32; --color-ink: #fcfcfd; --color-ink-2: #e1e1e2; --color-muted: #9c9c9e; --color-line: #37383b; --color-line-strong: #757577; --color-focus: #5c75dc; --color-success: #61a282; --color-warning: #ad8c4d; --color-error: #d27b74; --color-state-hover: #2e2f32; --color-state-pressed: #3c3c3f; --color-state-selected: #353c53; --color-state-on-selected: #96a7e8; }
-@media (prefers-color-scheme: dark) { :root:not(.light):not([data-theme="light"]) { --color-brand: #8397e4; --color-primary: #2547d0; --color-primary-hover: #203db3; --color-primary-active: #1c369e; --color-on-primary: #ffffff; --color-secondary: #4a9ba2; --color-on-secondary: #111111; --color-page: #17181b; --color-surface: #252629; --color-band: #2e2f32; --color-ink: #fcfcfd; --color-ink-2: #e1e1e2; --color-muted: #9c9c9e; --color-line: #37383b; --color-line-strong: #757577; --color-focus: #5c75dc; --color-success: #61a282; --color-warning: #ad8c4d; --color-error: #d27b74; --color-state-hover: #2e2f32; --color-state-pressed: #3c3c3f; --color-state-selected: #353c53; --color-state-on-selected: #96a7e8; } }
+.dark, [data-theme="dark"] { --color-brand: #8397e4; --color-primary: #8397e4; --color-primary-hover: #7182c4; --color-primary-active: #7380b4; --color-on-primary: #111111; --color-secondary: #4a9ba2; --color-on-secondary: #111111; --color-page: #17181b; --color-surface: #252629; --color-band: #2e2f32; --color-ink: #fcfcfd; --color-ink-2: #e1e1e2; --color-muted: #9c9c9e; --color-line: #37383b; --color-line-strong: #757577; --color-focus: #5c75dc; --color-success: #61a282; --color-warning: #ad8c4d; --color-error: #d27b74; --color-state-hover: #2e2f32; --color-state-pressed: #3c3c3f; --color-state-selected: #353c53; --color-state-on-selected: #96a7e8; }
+@media (prefers-color-scheme: dark) { :root:not(.light):not([data-theme="light"]) { --color-brand: #8397e4; --color-primary: #8397e4; --color-primary-hover: #7182c4; --color-primary-active: #7380b4; --color-on-primary: #111111; --color-secondary: #4a9ba2; --color-on-secondary: #111111; --color-page: #17181b; --color-surface: #252629; --color-band: #2e2f32; --color-ink: #fcfcfd; --color-ink-2: #e1e1e2; --color-muted: #9c9c9e; --color-line: #37383b; --color-line-strong: #757577; --color-focus: #5c75dc; --color-success: #61a282; --color-warning: #ad8c4d; --color-error: #d27b74; --color-state-hover: #2e2f32; --color-state-pressed: #3c3c3f; --color-state-selected: #353c53; --color-state-on-selected: #96a7e8; } }
 
 /* reduced motion: movement off, status animation kept */
 @media (prefers-reduced-motion: reduce) {
@@ -3302,19 +3302,19 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
       "action": {
         "primary-bg": {
           "$type": "color",
-          "$value": "#2547d0"
+          "$value": "#8397e4"
         },
         "primary-hover": {
           "$type": "color",
-          "$value": "#203db3"
+          "$value": "#7182c4"
         },
         "primary-active": {
           "$type": "color",
-          "$value": "#1c369e"
+          "$value": "#7380b4"
         },
         "primary-label": {
           "$type": "color",
-          "$value": "#ffffff"
+          "$value": "#111111"
         },
         "outline-hover": {
           "$type": "color",
