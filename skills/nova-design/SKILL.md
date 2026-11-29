@@ -1,6 +1,6 @@
 ---
 name: nova-design
-core: "1.4"
+core: "1.6"
 dials: { density: default, shape: soft, depth: flat, contrast: standard }
 accent-scope: primary actions, links and selected states
 icons: lucide
@@ -126,7 +126,7 @@ body { font: 400 16px/22px var(--nova-font); letter-spacing: 0.02em; color: #0A0
 - Depth: Flat. Inputs carry a soft inner shadow (`inset 0 2px 2px -1px rgba(74,74,104,.1)`); small menus may use `0 1px 3px rgba(10,13,18,.1)`. Cards sit on the page without shadow.
 - Density: Default. Controls 52 / 44 / 32px (large / medium / small); inputs 48px.
 
-Everything else follows Celestial core v1.4.
+Everything else follows Celestial core v1.6.
 
 ---
 
