@@ -206,6 +206,52 @@ Two brand colours balance every Nova output. **Primary** `#3c4eee` — the prima
 
 **Button states** — every type has the same six states, each from its own colour: primary `#3c4eee` → hover `#303cbd` → active `#2a35a6`; secondary `#7ee3ff` → `#6cc3db` → `#60adc2`; outline fill → `#e7ebfc` → `#d8ddfb`; ghost → `#ecedef` → `#e2e4e5`. Focus-visible is a 2px `#3c4eee` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 
+## Text roles
+Use text by role, never by raw size: every role below is a token in `tokens.json` (`type.role.*`) and a Tailwind class (`text-<role>`). 14 of 15 roles carry Nova's own values; the rest are derived from its body size and type ratio.
+
+| Role | Use it for | Font | Size (mobile) | Line height | Weight | Tracking | Tokens |
+|---|---|---|---|---|---|---|---|
+| `display` | Hero and campaign headlines, one per page | Poppins | 64px (44px) | 1.063 | 500 | -0.04em | `size.1600` · `line-height.100` · `weight.medium` · `letter-spacing.tight` |
+| `heading-xl` | Page title (h1) | Poppins | 48px (33px) | 1.083 | 500 | -0.04em | `size.1500` · `line-height.200` · `weight.medium` · `letter-spacing.tight` |
+| `heading-lg` | Section heading (h2) | Poppins | 40px (27px) | 1.1 | 500 | -0.04em | `size.1300` · `line-height.300` · `weight.medium` · `letter-spacing.tight` |
+| `heading-md` | Sub-section and card-group heading (h3) | Poppins | 32px (26px) | 1.125 | 500 | -0.04em | `size.1100` · `line-height.400` · `weight.medium` · `letter-spacing.tight` |
+| `heading-sm` | Card title and small heading (h4) | Poppins | 24px | 1.25 | 500 | 0 | `size.800` · `line-height.600` · `weight.medium` · `letter-spacing.normal` |
+| `body-lg` | Lead paragraph and intro text | Poppins | 18px | 1.333 | 400 | 0 | `size.600` · `line-height.800` · `weight.regular` · `letter-spacing.normal` |
+| `body-md` | Default body text and form values | Poppins | 16px | 1.375 | 400 | 0 | `size.500` · `line-height.900` · `weight.regular` · `letter-spacing.normal` |
+| `body-sm` | Supporting body text, table cells, help text | Poppins | 14px | 1.286 | 400 | 0 | `size.300` · `line-height.700` · `weight.regular` · `letter-spacing.normal` |
+| `label` | Buttons, field labels, tabs and chips | Poppins | 14px | 1.286 | 600 | 0 | `size.300` · `line-height.700` · `weight.semibold` · `letter-spacing.normal` |
+| `caption` | Captions, meta and timestamps | Poppins | 12px | 1.333 | 400 | 0 | `size.200` · `line-height.800` · `weight.regular` · `letter-spacing.normal` |
+| `code` | Code, IDs and tabular figures | monospace | 15px | 1.5 | 400 | 0 | `size.400` · `line-height.1100` · `weight.regular` · `letter-spacing.normal` |
+| `heading-xs` | Smallest heading (h6) | Poppins | 20px | 1.2 | 500 | 0 | `size.700` · `line-height.500` · `weight.medium` · `letter-spacing.normal` |
+| `pre-title` | Eyebrow above a heading | Poppins | 12px | 1.5 | 600 | 0, uppercase | `size.200` · `line-height.1100` · `weight.semibold` · `letter-spacing.normal` |
+| `button-caps` | Uppercase button label | Poppins | 16px | 1.25 | 600 | 0, uppercase | `size.500` · `line-height.600` · `weight.semibold` · `letter-spacing.normal` |
+| `body-xs` | Tiny legal and meta text | Poppins | 10px | 1.4 | 400 | 0 | `size.100` · `line-height.1000` · `weight.regular` · `letter-spacing.normal` |
+
+Rules: one `heading-xl` per page and never skip a level; body text stays at `body-md` or larger for reading; text resizes to 200% without loss; mobile sizes apply below 640px.
+
+## Spacing roles
+Space by role, never by raw pixels: each role is a token in `tokens.json` (`space.*`) on the 4px scale and a Tailwind value (`p-inset-md`, `gap-stack-md`). Nova uses the **Default** density; the other densities are listed for compact tables and roomy marketing pages.
+
+| Role | Use it for | Default | Token | Compact · Default · Comfortable |
+|---|---|---|---|---|
+| `space.inset.xs` | Inside chips, tags and tight controls | 4px | `space.1` | 4 · 4 · 4px |
+| `space.inset.sm` | Inside buttons and inputs (vertical), list rows | 8px | `space.2` | 8 · 8 · 12px |
+| `space.inset.md` | Inside buttons and inputs (horizontal), small cards | 24px | `space.6` | 12 · 24 · 16px |
+| `space.inset.lg` | Inside cards and panels | 20px | `space.5` | 16 · 20 · 24px |
+| `space.inset.xl` | Inside dialogs, sheets and hero panels | 32px | `space.8` | 24 · 32 · 32px |
+| `space.stack.xs` | Label to its field, icon to its caption | 4px | `space.1` | 4 · 4 · 8px |
+| `space.stack.sm` | Between related lines and list items | 8px | `space.2` | 8 · 8 · 12px |
+| `space.stack.md` | Between form fields and paragraphs | 16px | `space.4` | 12 · 16 · 16px |
+| `space.stack.lg` | Between groups inside a section | 24px | `space.6` | 20 · 24 · 32px |
+| `space.stack.xl` | Between a heading block and its content | 40px | `space.10` | 32 · 40 · 48px |
+| `space.inline.xs` | Icon to its label | 4px | `space.1` | 4 · 4 · 4px |
+| `space.inline.sm` | Between chips, tags and inline actions | 8px | `space.2` | 8 · 8 · 8px |
+| `space.inline.md` | Between buttons in a group | 12px | `space.3` | 12 · 12 · 16px |
+| `space.inline.lg` | Between columns of a toolbar or header | 16px | `space.4` | 16 · 16 · 24px |
+| `space.section` | Between page sections | 80px | `space.20` | 64 · 80 · 96px |
+
+Rules: **inset** is padding inside a component, **stack** is vertical space between elements, **inline** is horizontal space between elements; use gap on the parent, not margins on children; related things sit closer than unrelated ones.
+
 ## Imagery
 No imagery rules came with the references, so these Celestial defaults apply until the brand's own are added:
 - **Photography:** real people and products in natural light, one clear subject, no stock clichés; crop to the card corner (8px).
@@ -737,7 +783,8 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
 @import "tailwindcss";
 
 /* Nova — Tailwind CSS v4 theme, generated by Celestial from the same tokens as tokens.json.
-   Use it as e.g. bg-primary text-on-primary rounded-control, bg-page text-ink, border-line. */
+   Use it as e.g. bg-primary text-on-primary rounded-control, bg-page text-ink, border-line,
+   text-heading-lg, text-body-sm, p-inset-md, gap-stack-md. */
 @theme {
   --color-brand: #3c4eee;
   --color-primary: #3c4eee;
@@ -777,10 +824,85 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --font-display: 'Poppins', system-ui, sans-serif;
   --font-sans: 'Poppins', system-ui, sans-serif;
   --font-mono: 'monospace', ui-monospace, monospace;
+  --text-display: 64px;
+  --text-display--line-height: 1.063;
+  --text-display--font-weight: 500;
+  --text-display--letter-spacing: -0.04em;
+  --text-heading-xl: 48px;
+  --text-heading-xl--line-height: 1.083;
+  --text-heading-xl--font-weight: 500;
+  --text-heading-xl--letter-spacing: -0.04em;
+  --text-heading-lg: 40px;
+  --text-heading-lg--line-height: 1.1;
+  --text-heading-lg--font-weight: 500;
+  --text-heading-lg--letter-spacing: -0.04em;
+  --text-heading-md: 32px;
+  --text-heading-md--line-height: 1.125;
+  --text-heading-md--font-weight: 500;
+  --text-heading-md--letter-spacing: -0.04em;
+  --text-heading-sm: 24px;
+  --text-heading-sm--line-height: 1.25;
+  --text-heading-sm--font-weight: 500;
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 1.333;
+  --text-body-lg--font-weight: 400;
+  --text-body-md: 16px;
+  --text-body-md--line-height: 1.375;
+  --text-body-md--font-weight: 400;
+  --text-body-sm: 14px;
+  --text-body-sm--line-height: 1.286;
+  --text-body-sm--font-weight: 400;
+  --text-label: 14px;
+  --text-label--line-height: 1.286;
+  --text-label--font-weight: 600;
+  --text-caption: 12px;
+  --text-caption--line-height: 1.333;
+  --text-caption--font-weight: 400;
+  --text-code: 15px;
+  --text-code--line-height: 1.5;
+  --text-code--font-weight: 400;
+  --text-heading-xs: 20px;
+  --text-heading-xs--line-height: 1.2;
+  --text-heading-xs--font-weight: 500;
+  --text-pre-title: 12px;
+  --text-pre-title--line-height: 1.5;
+  --text-pre-title--font-weight: 600;
+  --text-button-caps: 16px;
+  --text-button-caps--line-height: 1.25;
+  --text-button-caps--font-weight: 600;
+  --text-body-xs: 10px;
+  --text-body-xs--line-height: 1.4;
+  --text-body-xs--font-weight: 400;
+  --spacing: 4px;
+  --spacing-inset-xs: 4px;
+  --spacing-inset-sm: 8px;
+  --spacing-inset-md: 24px;
+  --spacing-inset-lg: 20px;
+  --spacing-inset-xl: 32px;
+  --spacing-stack-xs: 4px;
+  --spacing-stack-sm: 8px;
+  --spacing-stack-md: 16px;
+  --spacing-stack-lg: 24px;
+  --spacing-stack-xl: 40px;
+  --spacing-inline-xs: 4px;
+  --spacing-inline-sm: 8px;
+  --spacing-inline-md: 12px;
+  --spacing-inline-lg: 16px;
+  --spacing-section: 80px;
   --radius-control: 8px;
   --radius-card: 8px;
   --radius-box: 8px;
   --ease-brand: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* text roles on small screens */
+@media (max-width: 639px) {
+  :root {
+    --text-display: 44px; --text-display--line-height: 1.063;
+    --text-heading-xl: 33px; --text-heading-xl--line-height: 1.083;
+    --text-heading-lg: 27px; --text-heading-lg--line-height: 1.1;
+    --text-heading-md: 26px; --text-heading-md--line-height: 1.125;
+  }
 }
 ```
 
@@ -1074,6 +1196,956 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
     "long-form": {
       "$type": "dimension",
       "$value": "24px"
+    }
+  },
+  "type": {
+    "family": {
+      "display": {
+        "$type": "fontFamily",
+        "$value": [
+          "Poppins"
+        ]
+      },
+      "body": {
+        "$type": "fontFamily",
+        "$value": [
+          "Poppins"
+        ]
+      },
+      "mono": {
+        "$type": "fontFamily",
+        "$value": [
+          "monospace"
+        ]
+      }
+    },
+    "weight": {
+      "regular": {
+        "$type": "fontWeight",
+        "$value": 400
+      },
+      "medium": {
+        "$type": "fontWeight",
+        "$value": 500
+      },
+      "semibold": {
+        "$type": "fontWeight",
+        "$value": 600
+      }
+    },
+    "size": {
+      "100": {
+        "$type": "dimension",
+        "$value": "10px"
+      },
+      "200": {
+        "$type": "dimension",
+        "$value": "12px"
+      },
+      "300": {
+        "$type": "dimension",
+        "$value": "14px"
+      },
+      "400": {
+        "$type": "dimension",
+        "$value": "15px"
+      },
+      "500": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "600": {
+        "$type": "dimension",
+        "$value": "18px"
+      },
+      "700": {
+        "$type": "dimension",
+        "$value": "20px"
+      },
+      "800": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "900": {
+        "$type": "dimension",
+        "$value": "26px"
+      },
+      "1000": {
+        "$type": "dimension",
+        "$value": "27px"
+      },
+      "1100": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "1200": {
+        "$type": "dimension",
+        "$value": "33px"
+      },
+      "1300": {
+        "$type": "dimension",
+        "$value": "40px"
+      },
+      "1400": {
+        "$type": "dimension",
+        "$value": "44px"
+      },
+      "1500": {
+        "$type": "dimension",
+        "$value": "48px"
+      },
+      "1600": {
+        "$type": "dimension",
+        "$value": "64px"
+      }
+    },
+    "line-height": {
+      "100": {
+        "$type": "number",
+        "$value": 1.063
+      },
+      "200": {
+        "$type": "number",
+        "$value": 1.083
+      },
+      "300": {
+        "$type": "number",
+        "$value": 1.1
+      },
+      "400": {
+        "$type": "number",
+        "$value": 1.125
+      },
+      "500": {
+        "$type": "number",
+        "$value": 1.2
+      },
+      "600": {
+        "$type": "number",
+        "$value": 1.25
+      },
+      "700": {
+        "$type": "number",
+        "$value": 1.286
+      },
+      "800": {
+        "$type": "number",
+        "$value": 1.333
+      },
+      "900": {
+        "$type": "number",
+        "$value": 1.375
+      },
+      "1000": {
+        "$type": "number",
+        "$value": 1.4
+      },
+      "1100": {
+        "$type": "number",
+        "$value": 1.5
+      }
+    },
+    "letter-spacing": {
+      "normal": {
+        "$type": "dimension",
+        "$value": "0em"
+      },
+      "tight": {
+        "$type": "dimension",
+        "$value": "-0.04em"
+      }
+    },
+    "role": {
+      "display": {
+        "$type": "typography",
+        "$description": "Hero and campaign headlines, one per page",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "64px",
+          "fontWeight": 500,
+          "lineHeight": 1.063,
+          "letterSpacing": "-0.04em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.1600",
+              "fontWeight": "type.weight.medium",
+              "lineHeight": "type.line-height.100",
+              "letterSpacing": "type.letter-spacing.tight"
+            },
+            "mobile": {
+              "fontSize": "44px",
+              "lineHeight": 1.063,
+              "refs": {
+                "fontSize": "type.size.1400",
+                "lineHeight": "type.line-height.100"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "heading-xl": {
+        "$type": "typography",
+        "$description": "Page title (h1)",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "48px",
+          "fontWeight": 500,
+          "lineHeight": 1.083,
+          "letterSpacing": "-0.04em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.1500",
+              "fontWeight": "type.weight.medium",
+              "lineHeight": "type.line-height.200",
+              "letterSpacing": "type.letter-spacing.tight"
+            },
+            "mobile": {
+              "fontSize": "33px",
+              "lineHeight": 1.083,
+              "refs": {
+                "fontSize": "type.size.1200",
+                "lineHeight": "type.line-height.200"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "heading-lg": {
+        "$type": "typography",
+        "$description": "Section heading (h2)",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "40px",
+          "fontWeight": 500,
+          "lineHeight": 1.1,
+          "letterSpacing": "-0.04em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.1300",
+              "fontWeight": "type.weight.medium",
+              "lineHeight": "type.line-height.300",
+              "letterSpacing": "type.letter-spacing.tight"
+            },
+            "mobile": {
+              "fontSize": "27px",
+              "lineHeight": 1.1,
+              "refs": {
+                "fontSize": "type.size.1000",
+                "lineHeight": "type.line-height.300"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "heading-md": {
+        "$type": "typography",
+        "$description": "Sub-section and card-group heading (h3)",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "32px",
+          "fontWeight": 500,
+          "lineHeight": 1.125,
+          "letterSpacing": "-0.04em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.1100",
+              "fontWeight": "type.weight.medium",
+              "lineHeight": "type.line-height.400",
+              "letterSpacing": "type.letter-spacing.tight"
+            },
+            "mobile": {
+              "fontSize": "26px",
+              "lineHeight": 1.125,
+              "refs": {
+                "fontSize": "type.size.900",
+                "lineHeight": "type.line-height.400"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "heading-sm": {
+        "$type": "typography",
+        "$description": "Card title and small heading (h4)",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "24px",
+          "fontWeight": 500,
+          "lineHeight": 1.25,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.800",
+              "fontWeight": "type.weight.medium",
+              "lineHeight": "type.line-height.600",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "24px",
+              "lineHeight": 1.25,
+              "refs": {
+                "fontSize": "type.size.800",
+                "lineHeight": "type.line-height.600"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "body-lg": {
+        "$type": "typography",
+        "$description": "Lead paragraph and intro text",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "18px",
+          "fontWeight": 400,
+          "lineHeight": 1.333,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.600",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.800",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "18px",
+              "lineHeight": 1.333,
+              "refs": {
+                "fontSize": "type.size.600",
+                "lineHeight": "type.line-height.800"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "body-md": {
+        "$type": "typography",
+        "$description": "Default body text and form values",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "16px",
+          "fontWeight": 400,
+          "lineHeight": 1.375,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.500",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.900",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "16px",
+              "lineHeight": 1.375,
+              "refs": {
+                "fontSize": "type.size.500",
+                "lineHeight": "type.line-height.900"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "body-sm": {
+        "$type": "typography",
+        "$description": "Supporting body text, table cells, help text",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "lineHeight": 1.286,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.300",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.700",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "14px",
+              "lineHeight": 1.286,
+              "refs": {
+                "fontSize": "type.size.300",
+                "lineHeight": "type.line-height.700"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "label": {
+        "$type": "typography",
+        "$description": "Buttons, field labels, tabs and chips",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "14px",
+          "fontWeight": 600,
+          "lineHeight": 1.286,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.300",
+              "fontWeight": "type.weight.semibold",
+              "lineHeight": "type.line-height.700",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "14px",
+              "lineHeight": 1.286,
+              "refs": {
+                "fontSize": "type.size.300",
+                "lineHeight": "type.line-height.700"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "caption": {
+        "$type": "typography",
+        "$description": "Captions, meta and timestamps",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "lineHeight": 1.333,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.200",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.800",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "12px",
+              "lineHeight": 1.333,
+              "refs": {
+                "fontSize": "type.size.200",
+                "lineHeight": "type.line-height.800"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "code": {
+        "$type": "typography",
+        "$description": "Code, IDs and tabular figures",
+        "$value": {
+          "fontFamily": [
+            "monospace"
+          ],
+          "fontSize": "15px",
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.mono",
+              "fontSize": "type.size.400",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.1100",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "15px",
+              "lineHeight": 1.5,
+              "refs": {
+                "fontSize": "type.size.400",
+                "lineHeight": "type.line-height.1100"
+              }
+            },
+            "source": "derived"
+          }
+        }
+      },
+      "heading-xs": {
+        "$type": "typography",
+        "$description": "Smallest heading (h6)",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "20px",
+          "fontWeight": 500,
+          "lineHeight": 1.2,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.700",
+              "fontWeight": "type.weight.medium",
+              "lineHeight": "type.line-height.500",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "20px",
+              "lineHeight": 1.2,
+              "refs": {
+                "fontSize": "type.size.700",
+                "lineHeight": "type.line-height.500"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "pre-title": {
+        "$type": "typography",
+        "$description": "Eyebrow above a heading",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "12px",
+          "fontWeight": 600,
+          "lineHeight": 1.5,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.200",
+              "fontWeight": "type.weight.semibold",
+              "lineHeight": "type.line-height.1100",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "12px",
+              "lineHeight": 1.5,
+              "refs": {
+                "fontSize": "type.size.200",
+                "lineHeight": "type.line-height.1100"
+              }
+            },
+            "textTransform": "uppercase",
+            "source": "skill"
+          }
+        }
+      },
+      "button-caps": {
+        "$type": "typography",
+        "$description": "Uppercase button label",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "16px",
+          "fontWeight": 600,
+          "lineHeight": 1.25,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.500",
+              "fontWeight": "type.weight.semibold",
+              "lineHeight": "type.line-height.600",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "16px",
+              "lineHeight": 1.25,
+              "refs": {
+                "fontSize": "type.size.500",
+                "lineHeight": "type.line-height.600"
+              }
+            },
+            "textTransform": "uppercase",
+            "source": "skill"
+          }
+        }
+      },
+      "body-xs": {
+        "$type": "typography",
+        "$description": "Tiny legal and meta text",
+        "$value": {
+          "fontFamily": [
+            "Poppins"
+          ],
+          "fontSize": "10px",
+          "fontWeight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.100",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.1000",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "10px",
+              "lineHeight": 1.4,
+              "refs": {
+                "fontSize": "type.size.100",
+                "lineHeight": "type.line-height.1000"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      }
+    }
+  },
+  "space": {
+    "0": {
+      "$type": "dimension",
+      "$value": "0px"
+    },
+    "1": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "3": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "5": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "8": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "10": {
+      "$type": "dimension",
+      "$value": "40px"
+    },
+    "12": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "16": {
+      "$type": "dimension",
+      "$value": "64px"
+    },
+    "20": {
+      "$type": "dimension",
+      "$value": "80px"
+    },
+    "24": {
+      "$type": "dimension",
+      "$value": "96px"
+    },
+    "32": {
+      "$type": "dimension",
+      "$value": "128px"
+    },
+    "40": {
+      "$type": "dimension",
+      "$value": "160px"
+    },
+    "inset": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "Inside chips, tags and tight controls",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.1",
+            "density": {
+              "compact": "4px",
+              "default": "4px",
+              "comfortable": "4px"
+            }
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "8px",
+        "$description": "Inside buttons and inputs (vertical), list rows",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.2",
+            "density": {
+              "compact": "8px",
+              "default": "8px",
+              "comfortable": "12px"
+            }
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "24px",
+        "$description": "Inside buttons and inputs (horizontal), small cards",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.6",
+            "density": {
+              "compact": "12px",
+              "default": "24px",
+              "comfortable": "16px"
+            }
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "20px",
+        "$description": "Inside cards and panels",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.5",
+            "density": {
+              "compact": "16px",
+              "default": "20px",
+              "comfortable": "24px"
+            }
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "32px",
+        "$description": "Inside dialogs, sheets and hero panels",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.8",
+            "density": {
+              "compact": "24px",
+              "default": "32px",
+              "comfortable": "32px"
+            }
+          }
+        }
+      }
+    },
+    "stack": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "Label to its field, icon to its caption",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.1",
+            "density": {
+              "compact": "4px",
+              "default": "4px",
+              "comfortable": "8px"
+            }
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "8px",
+        "$description": "Between related lines and list items",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.2",
+            "density": {
+              "compact": "8px",
+              "default": "8px",
+              "comfortable": "12px"
+            }
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "16px",
+        "$description": "Between form fields and paragraphs",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.4",
+            "density": {
+              "compact": "12px",
+              "default": "16px",
+              "comfortable": "16px"
+            }
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "24px",
+        "$description": "Between groups inside a section",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.6",
+            "density": {
+              "compact": "20px",
+              "default": "24px",
+              "comfortable": "32px"
+            }
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "40px",
+        "$description": "Between a heading block and its content",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.10",
+            "density": {
+              "compact": "32px",
+              "default": "40px",
+              "comfortable": "48px"
+            }
+          }
+        }
+      }
+    },
+    "inline": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "Icon to its label",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.1",
+            "density": {
+              "compact": "4px",
+              "default": "4px",
+              "comfortable": "4px"
+            }
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "8px",
+        "$description": "Between chips, tags and inline actions",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.2",
+            "density": {
+              "compact": "8px",
+              "default": "8px",
+              "comfortable": "8px"
+            }
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "12px",
+        "$description": "Between buttons in a group",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.3",
+            "density": {
+              "compact": "12px",
+              "default": "12px",
+              "comfortable": "16px"
+            }
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "16px",
+        "$description": "Between columns of a toolbar or header",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.4",
+            "density": {
+              "compact": "16px",
+              "default": "16px",
+              "comfortable": "24px"
+            }
+          }
+        }
+      }
+    },
+    "section": {
+      "$type": "dimension",
+      "$value": "80px",
+      "$description": "Between page sections",
+      "$extensions": {
+        "celestial": {
+          "ref": "space.20",
+          "density": {
+            "compact": "64px",
+            "default": "80px",
+            "comfortable": "96px"
+          }
+        }
+      }
     }
   },
   "font": {

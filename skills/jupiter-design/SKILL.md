@@ -270,6 +270,48 @@ Two brand colours balance every Jupiter Admin Kit output. **Primary** `#507992` 
 
 **Button states** — every type has the same six states, each from its own colour: primary `#507992` → hover `#3e6077` → active `#375469`; secondary `#a8562f` → `#904a28` → `#804124`; outline fill → `#eef2f4` → `#e0e7eb`; ghost → `#f1f2f3` → `#e8eaea`. Focus-visible is a 2px `#507992` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 
+## Text roles
+Use text by role, never by raw size: every role below is a token in `tokens.json` (`type.role.*`) and a Tailwind class (`text-<role>`). 8 of 11 roles carry Jupiter Admin Kit's own values; the rest are derived from its body size and type ratio.
+
+| Role | Use it for | Font | Size (mobile) | Line height | Weight | Tracking | Tokens |
+|---|---|---|---|---|---|---|---|
+| `display` | Hero and campaign headlines, one per page | Public Sans | 72px (56px) | 1.02 | 600 | -0.02em | `size.1600` · `line-height.200` · `weight.semibold` · `letter-spacing.tight` |
+| `heading-xl` | Page title (h1) | Public Sans | 44px (30px) | 1.05 | 600 | -0.02em | `size.1400` · `line-height.300` · `weight.semibold` · `letter-spacing.tight` |
+| `heading-lg` | Section heading (h2) | Public Sans | 36px (32px) | 1.1 | 600 | -0.02em | `size.1300` · `line-height.400` · `weight.semibold` · `letter-spacing.tight` |
+| `heading-md` | Sub-section and card-group heading (h3) | Public Sans | 28px (22px) | 1.15 | 600 | -0.02em | `size.1000` · `line-height.500` · `weight.semibold` · `letter-spacing.tight` |
+| `heading-sm` | Card title and small heading (h4) | Public Sans | 20px (18px) | 1.3 | 600 | 0 | `size.800` · `line-height.700` · `weight.semibold` · `letter-spacing.normal` |
+| `body-lg` | Lead paragraph and intro text | Public Sans | 18px | 1.5 | 400 | 0 | `size.700` · `line-height.900` · `weight.regular` · `letter-spacing.normal` |
+| `body-md` | Default body text and form values | Public Sans | 16px (15px) | 1.5 | 400 | 0 | `size.600` · `line-height.900` · `weight.regular` · `letter-spacing.normal` |
+| `body-sm` | Supporting body text, table cells, help text | Public Sans | 14px (13px) | 1.45 | 400 | 0 | `size.400` · `line-height.800` · `weight.regular` · `letter-spacing.normal` |
+| `label` | Buttons, field labels, tabs and chips | Public Sans | 14px | 1.25 | 500 | 0 | `size.400` · `line-height.600` · `weight.medium` · `letter-spacing.normal` |
+| `caption` | Captions, meta and timestamps | JetBrains Mono | 12px (11px) | 1 | 400 | +0.06em, uppercase | `size.200` · `line-height.100` · `weight.regular` · `letter-spacing.wide` |
+| `code` | Code, IDs and tabular figures | JetBrains Mono | 15px | 1.5 | 400 | 0 | `size.500` · `line-height.900` · `weight.regular` · `letter-spacing.normal` |
+
+Rules: one `heading-xl` per page and never skip a level; body text stays at `body-md` or larger for reading; text resizes to 200% without loss; mobile sizes apply below 640px.
+
+## Spacing roles
+Space by role, never by raw pixels: each role is a token in `tokens.json` (`space.*`) on the 4px scale and a Tailwind value (`p-inset-md`, `gap-stack-md`). Jupiter Admin Kit uses the **Compact** density; the other densities are listed for compact tables and roomy marketing pages.
+
+| Role | Use it for | Compact | Token | Compact · Default · Comfortable |
+|---|---|---|---|---|
+| `space.inset.xs` | Inside chips, tags and tight controls | 4px | `space.1` | 4 · 4 · 4px |
+| `space.inset.sm` | Inside buttons and inputs (vertical), list rows | 8px | `space.2` | 8 · 8 · 12px |
+| `space.inset.md` | Inside buttons and inputs (horizontal), small cards | 12px | `space.3` | 12 · 16 · 16px |
+| `space.inset.lg` | Inside cards and panels | 16px | `space.4` | 16 · 20 · 24px |
+| `space.inset.xl` | Inside dialogs, sheets and hero panels | 24px | `space.6` | 24 · 32 · 32px |
+| `space.stack.xs` | Label to its field, icon to its caption | 4px | `space.1` | 4 · 4 · 8px |
+| `space.stack.sm` | Between related lines and list items | 8px | `space.2` | 8 · 8 · 12px |
+| `space.stack.md` | Between form fields and paragraphs | 12px | `space.3` | 12 · 16 · 16px |
+| `space.stack.lg` | Between groups inside a section | 20px | `space.5` | 20 · 24 · 32px |
+| `space.stack.xl` | Between a heading block and its content | 32px | `space.8` | 32 · 40 · 48px |
+| `space.inline.xs` | Icon to its label | 4px | `space.1` | 4 · 4 · 4px |
+| `space.inline.sm` | Between chips, tags and inline actions | 8px | `space.2` | 8 · 8 · 8px |
+| `space.inline.md` | Between buttons in a group | 12px | `space.3` | 12 · 12 · 16px |
+| `space.inline.lg` | Between columns of a toolbar or header | 16px | `space.4` | 16 · 16 · 24px |
+| `space.section` | Between page sections | 64px | `space.16` | 64 · 80 · 96px |
+
+Rules: **inset** is padding inside a component, **stack** is vertical space between elements, **inline** is horizontal space between elements; use gap on the parent, not margins on children; related things sit closer than unrelated ones.
+
 ## Imagery
 No imagery rules came with the references, so these Celestial defaults apply until the brand's own are added:
 - **Photography:** real people and products in natural light, one clear subject, no stock clichés; crop to the card corner (12px).
@@ -793,7 +835,8 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
 @import "tailwindcss";
 
 /* Jupiter Admin Kit — Tailwind CSS v4 theme, generated by Celestial from the same tokens as tokens.json.
-   Use it as e.g. bg-primary text-on-primary rounded-control, bg-page text-ink, border-line. */
+   Use it as e.g. bg-primary text-on-primary rounded-control, bg-page text-ink, border-line,
+   text-heading-lg, text-body-sm, p-inset-md, gap-stack-md. */
 @theme {
   --color-brand: #507992;
   --color-primary: #507992;
@@ -833,10 +876,78 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --font-display: 'Public Sans', system-ui, sans-serif;
   --font-sans: 'Public Sans', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --text-display: 72px;
+  --text-display--line-height: 1.02;
+  --text-display--font-weight: 600;
+  --text-display--letter-spacing: -0.02em;
+  --text-heading-xl: 44px;
+  --text-heading-xl--line-height: 1.05;
+  --text-heading-xl--font-weight: 600;
+  --text-heading-xl--letter-spacing: -0.02em;
+  --text-heading-lg: 36px;
+  --text-heading-lg--line-height: 1.1;
+  --text-heading-lg--font-weight: 600;
+  --text-heading-lg--letter-spacing: -0.02em;
+  --text-heading-md: 28px;
+  --text-heading-md--line-height: 1.15;
+  --text-heading-md--font-weight: 600;
+  --text-heading-md--letter-spacing: -0.02em;
+  --text-heading-sm: 20px;
+  --text-heading-sm--line-height: 1.3;
+  --text-heading-sm--font-weight: 600;
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 1.5;
+  --text-body-lg--font-weight: 400;
+  --text-body-md: 16px;
+  --text-body-md--line-height: 1.5;
+  --text-body-md--font-weight: 400;
+  --text-body-sm: 14px;
+  --text-body-sm--line-height: 1.45;
+  --text-body-sm--font-weight: 400;
+  --text-label: 14px;
+  --text-label--line-height: 1.25;
+  --text-label--font-weight: 500;
+  --text-caption: 12px;
+  --text-caption--line-height: 1;
+  --text-caption--font-weight: 400;
+  --text-caption--letter-spacing: 0.06em;
+  --text-code: 15px;
+  --text-code--line-height: 1.5;
+  --text-code--font-weight: 400;
+  --spacing: 4px;
+  --spacing-inset-xs: 4px;
+  --spacing-inset-sm: 8px;
+  --spacing-inset-md: 12px;
+  --spacing-inset-lg: 16px;
+  --spacing-inset-xl: 24px;
+  --spacing-stack-xs: 4px;
+  --spacing-stack-sm: 8px;
+  --spacing-stack-md: 12px;
+  --spacing-stack-lg: 20px;
+  --spacing-stack-xl: 32px;
+  --spacing-inline-xs: 4px;
+  --spacing-inline-sm: 8px;
+  --spacing-inline-md: 12px;
+  --spacing-inline-lg: 16px;
+  --spacing-section: 64px;
   --radius-control: 6px;
   --radius-card: 12px;
   --radius-box: 6px;
   --ease-brand: cubic-bezier(.2,.7,.2,1);
+}
+
+/* text roles on small screens */
+@media (max-width: 639px) {
+  :root {
+    --text-display: 56px; --text-display--line-height: 1.02;
+    --text-heading-xl: 30px; --text-heading-xl--line-height: 1.05;
+    --text-heading-lg: 32px; --text-heading-lg--line-height: 1.1;
+    --text-heading-md: 22px; --text-heading-md--line-height: 1.15;
+    --text-heading-sm: 18px; --text-heading-sm--line-height: 1.3;
+    --text-body-md: 15px; --text-body-md--line-height: 1.5;
+    --text-body-sm: 13px; --text-body-sm--line-height: 1.45;
+    --text-caption: 11px; --text-caption--line-height: 1;
+  }
 }
 ```
 
@@ -1130,6 +1241,819 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
     "long-form": {
       "$type": "dimension",
       "$value": "24px"
+    }
+  },
+  "type": {
+    "family": {
+      "display": {
+        "$type": "fontFamily",
+        "$value": [
+          "Public Sans"
+        ]
+      },
+      "body": {
+        "$type": "fontFamily",
+        "$value": [
+          "Public Sans"
+        ]
+      },
+      "mono": {
+        "$type": "fontFamily",
+        "$value": [
+          "JetBrains Mono"
+        ]
+      }
+    },
+    "weight": {
+      "regular": {
+        "$type": "fontWeight",
+        "$value": 400
+      },
+      "medium": {
+        "$type": "fontWeight",
+        "$value": 500
+      },
+      "semibold": {
+        "$type": "fontWeight",
+        "$value": 600
+      }
+    },
+    "size": {
+      "100": {
+        "$type": "dimension",
+        "$value": "11px"
+      },
+      "200": {
+        "$type": "dimension",
+        "$value": "12px"
+      },
+      "300": {
+        "$type": "dimension",
+        "$value": "13px"
+      },
+      "400": {
+        "$type": "dimension",
+        "$value": "14px"
+      },
+      "500": {
+        "$type": "dimension",
+        "$value": "15px"
+      },
+      "600": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "700": {
+        "$type": "dimension",
+        "$value": "18px"
+      },
+      "800": {
+        "$type": "dimension",
+        "$value": "20px"
+      },
+      "900": {
+        "$type": "dimension",
+        "$value": "22px"
+      },
+      "1000": {
+        "$type": "dimension",
+        "$value": "28px"
+      },
+      "1100": {
+        "$type": "dimension",
+        "$value": "30px"
+      },
+      "1200": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "1300": {
+        "$type": "dimension",
+        "$value": "36px"
+      },
+      "1400": {
+        "$type": "dimension",
+        "$value": "44px"
+      },
+      "1500": {
+        "$type": "dimension",
+        "$value": "56px"
+      },
+      "1600": {
+        "$type": "dimension",
+        "$value": "72px"
+      }
+    },
+    "line-height": {
+      "100": {
+        "$type": "number",
+        "$value": 1
+      },
+      "200": {
+        "$type": "number",
+        "$value": 1.02
+      },
+      "300": {
+        "$type": "number",
+        "$value": 1.05
+      },
+      "400": {
+        "$type": "number",
+        "$value": 1.1
+      },
+      "500": {
+        "$type": "number",
+        "$value": 1.15
+      },
+      "600": {
+        "$type": "number",
+        "$value": 1.25
+      },
+      "700": {
+        "$type": "number",
+        "$value": 1.3
+      },
+      "800": {
+        "$type": "number",
+        "$value": 1.45
+      },
+      "900": {
+        "$type": "number",
+        "$value": 1.5
+      }
+    },
+    "letter-spacing": {
+      "normal": {
+        "$type": "dimension",
+        "$value": "0em"
+      },
+      "tight": {
+        "$type": "dimension",
+        "$value": "-0.02em"
+      },
+      "wide": {
+        "$type": "dimension",
+        "$value": "0.06em"
+      }
+    },
+    "role": {
+      "display": {
+        "$type": "typography",
+        "$description": "Hero and campaign headlines, one per page",
+        "$value": {
+          "fontFamily": [
+            "Public Sans"
+          ],
+          "fontSize": "72px",
+          "fontWeight": 600,
+          "lineHeight": 1.02,
+          "letterSpacing": "-0.02em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.1600",
+              "fontWeight": "type.weight.semibold",
+              "lineHeight": "type.line-height.200",
+              "letterSpacing": "type.letter-spacing.tight"
+            },
+            "mobile": {
+              "fontSize": "56px",
+              "lineHeight": 1.02,
+              "refs": {
+                "fontSize": "type.size.1500",
+                "lineHeight": "type.line-height.200"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "heading-xl": {
+        "$type": "typography",
+        "$description": "Page title (h1)",
+        "$value": {
+          "fontFamily": [
+            "Public Sans"
+          ],
+          "fontSize": "44px",
+          "fontWeight": 600,
+          "lineHeight": 1.05,
+          "letterSpacing": "-0.02em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.1400",
+              "fontWeight": "type.weight.semibold",
+              "lineHeight": "type.line-height.300",
+              "letterSpacing": "type.letter-spacing.tight"
+            },
+            "mobile": {
+              "fontSize": "30px",
+              "lineHeight": 1.05,
+              "refs": {
+                "fontSize": "type.size.1100",
+                "lineHeight": "type.line-height.300"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "heading-lg": {
+        "$type": "typography",
+        "$description": "Section heading (h2)",
+        "$value": {
+          "fontFamily": [
+            "Public Sans"
+          ],
+          "fontSize": "36px",
+          "fontWeight": 600,
+          "lineHeight": 1.1,
+          "letterSpacing": "-0.02em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.1300",
+              "fontWeight": "type.weight.semibold",
+              "lineHeight": "type.line-height.400",
+              "letterSpacing": "type.letter-spacing.tight"
+            },
+            "mobile": {
+              "fontSize": "32px",
+              "lineHeight": 1.1,
+              "refs": {
+                "fontSize": "type.size.1200",
+                "lineHeight": "type.line-height.400"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "heading-md": {
+        "$type": "typography",
+        "$description": "Sub-section and card-group heading (h3)",
+        "$value": {
+          "fontFamily": [
+            "Public Sans"
+          ],
+          "fontSize": "28px",
+          "fontWeight": 600,
+          "lineHeight": 1.15,
+          "letterSpacing": "-0.02em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.1000",
+              "fontWeight": "type.weight.semibold",
+              "lineHeight": "type.line-height.500",
+              "letterSpacing": "type.letter-spacing.tight"
+            },
+            "mobile": {
+              "fontSize": "22px",
+              "lineHeight": 1.15,
+              "refs": {
+                "fontSize": "type.size.900",
+                "lineHeight": "type.line-height.500"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "heading-sm": {
+        "$type": "typography",
+        "$description": "Card title and small heading (h4)",
+        "$value": {
+          "fontFamily": [
+            "Public Sans"
+          ],
+          "fontSize": "20px",
+          "fontWeight": 600,
+          "lineHeight": 1.3,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.800",
+              "fontWeight": "type.weight.semibold",
+              "lineHeight": "type.line-height.700",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "18px",
+              "lineHeight": 1.3,
+              "refs": {
+                "fontSize": "type.size.700",
+                "lineHeight": "type.line-height.700"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "body-lg": {
+        "$type": "typography",
+        "$description": "Lead paragraph and intro text",
+        "$value": {
+          "fontFamily": [
+            "Public Sans"
+          ],
+          "fontSize": "18px",
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.700",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.900",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "18px",
+              "lineHeight": 1.5,
+              "refs": {
+                "fontSize": "type.size.700",
+                "lineHeight": "type.line-height.900"
+              }
+            },
+            "source": "derived"
+          }
+        }
+      },
+      "body-md": {
+        "$type": "typography",
+        "$description": "Default body text and form values",
+        "$value": {
+          "fontFamily": [
+            "Public Sans"
+          ],
+          "fontSize": "16px",
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.600",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.900",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "15px",
+              "lineHeight": 1.5,
+              "refs": {
+                "fontSize": "type.size.500",
+                "lineHeight": "type.line-height.900"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "body-sm": {
+        "$type": "typography",
+        "$description": "Supporting body text, table cells, help text",
+        "$value": {
+          "fontFamily": [
+            "Public Sans"
+          ],
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.400",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.800",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "13px",
+              "lineHeight": 1.45,
+              "refs": {
+                "fontSize": "type.size.300",
+                "lineHeight": "type.line-height.800"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "label": {
+        "$type": "typography",
+        "$description": "Buttons, field labels, tabs and chips",
+        "$value": {
+          "fontFamily": [
+            "Public Sans"
+          ],
+          "fontSize": "14px",
+          "fontWeight": 500,
+          "lineHeight": 1.25,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.400",
+              "fontWeight": "type.weight.medium",
+              "lineHeight": "type.line-height.600",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "14px",
+              "lineHeight": 1.25,
+              "refs": {
+                "fontSize": "type.size.400",
+                "lineHeight": "type.line-height.600"
+              }
+            },
+            "source": "derived"
+          }
+        }
+      },
+      "caption": {
+        "$type": "typography",
+        "$description": "Captions, meta and timestamps",
+        "$value": {
+          "fontFamily": [
+            "JetBrains Mono"
+          ],
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "lineHeight": 1,
+          "letterSpacing": "0.06em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.mono",
+              "fontSize": "type.size.200",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.100",
+              "letterSpacing": "type.letter-spacing.wide"
+            },
+            "mobile": {
+              "fontSize": "11px",
+              "lineHeight": 1,
+              "refs": {
+                "fontSize": "type.size.100",
+                "lineHeight": "type.line-height.100"
+              }
+            },
+            "textTransform": "uppercase",
+            "source": "skill"
+          }
+        }
+      },
+      "code": {
+        "$type": "typography",
+        "$description": "Code, IDs and tabular figures",
+        "$value": {
+          "fontFamily": [
+            "JetBrains Mono"
+          ],
+          "fontSize": "15px",
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.mono",
+              "fontSize": "type.size.500",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.900",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "15px",
+              "lineHeight": 1.5,
+              "refs": {
+                "fontSize": "type.size.500",
+                "lineHeight": "type.line-height.900"
+              }
+            },
+            "source": "derived"
+          }
+        }
+      }
+    }
+  },
+  "space": {
+    "0": {
+      "$type": "dimension",
+      "$value": "0px"
+    },
+    "1": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "3": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "5": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "8": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "10": {
+      "$type": "dimension",
+      "$value": "40px"
+    },
+    "12": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "16": {
+      "$type": "dimension",
+      "$value": "64px"
+    },
+    "20": {
+      "$type": "dimension",
+      "$value": "80px"
+    },
+    "24": {
+      "$type": "dimension",
+      "$value": "96px"
+    },
+    "32": {
+      "$type": "dimension",
+      "$value": "128px"
+    },
+    "40": {
+      "$type": "dimension",
+      "$value": "160px"
+    },
+    "inset": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "Inside chips, tags and tight controls",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.1",
+            "density": {
+              "compact": "4px",
+              "default": "4px",
+              "comfortable": "4px"
+            }
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "8px",
+        "$description": "Inside buttons and inputs (vertical), list rows",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.2",
+            "density": {
+              "compact": "8px",
+              "default": "8px",
+              "comfortable": "12px"
+            }
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "12px",
+        "$description": "Inside buttons and inputs (horizontal), small cards",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.3",
+            "density": {
+              "compact": "12px",
+              "default": "16px",
+              "comfortable": "16px"
+            }
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "16px",
+        "$description": "Inside cards and panels",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.4",
+            "density": {
+              "compact": "16px",
+              "default": "20px",
+              "comfortable": "24px"
+            }
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "24px",
+        "$description": "Inside dialogs, sheets and hero panels",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.6",
+            "density": {
+              "compact": "24px",
+              "default": "32px",
+              "comfortable": "32px"
+            }
+          }
+        }
+      }
+    },
+    "stack": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "Label to its field, icon to its caption",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.1",
+            "density": {
+              "compact": "4px",
+              "default": "4px",
+              "comfortable": "8px"
+            }
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "8px",
+        "$description": "Between related lines and list items",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.2",
+            "density": {
+              "compact": "8px",
+              "default": "8px",
+              "comfortable": "12px"
+            }
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "12px",
+        "$description": "Between form fields and paragraphs",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.3",
+            "density": {
+              "compact": "12px",
+              "default": "16px",
+              "comfortable": "16px"
+            }
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "20px",
+        "$description": "Between groups inside a section",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.5",
+            "density": {
+              "compact": "20px",
+              "default": "24px",
+              "comfortable": "32px"
+            }
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "32px",
+        "$description": "Between a heading block and its content",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.8",
+            "density": {
+              "compact": "32px",
+              "default": "40px",
+              "comfortable": "48px"
+            }
+          }
+        }
+      }
+    },
+    "inline": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "Icon to its label",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.1",
+            "density": {
+              "compact": "4px",
+              "default": "4px",
+              "comfortable": "4px"
+            }
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "8px",
+        "$description": "Between chips, tags and inline actions",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.2",
+            "density": {
+              "compact": "8px",
+              "default": "8px",
+              "comfortable": "8px"
+            }
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "12px",
+        "$description": "Between buttons in a group",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.3",
+            "density": {
+              "compact": "12px",
+              "default": "12px",
+              "comfortable": "16px"
+            }
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "16px",
+        "$description": "Between columns of a toolbar or header",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.4",
+            "density": {
+              "compact": "16px",
+              "default": "16px",
+              "comfortable": "24px"
+            }
+          }
+        }
+      }
+    },
+    "section": {
+      "$type": "dimension",
+      "$value": "64px",
+      "$description": "Between page sections",
+      "$extensions": {
+        "celestial": {
+          "ref": "space.16",
+          "density": {
+            "compact": "64px",
+            "default": "80px",
+            "comfortable": "96px"
+          }
+        }
+      }
     }
   },
   "font": {
