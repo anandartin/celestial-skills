@@ -1,8 +1,7 @@
 {
   "exclude": [
     "dclo7q70",
-    "nova-design",
     "hai"
   ],
-  "note": "Skill ids left out of the public repo: dclo7q70 is the Carbon-based design skill, nova-design is Nova, hai is the HAI experience practice skill (the owner's framework, kept on the site only). Remove an id to publish that skill."
+  "note": "Skill ids left out of the public repo: dclo7q70 is the Carbon-based design skill, hai is the HAI experience practice skill (the owner's framework, kept on the site only). Remove an id to publish that skill. Nova (nova-design) is published: its owner confirmed the design system and logo are theirs (29 November 2026)."
 }
