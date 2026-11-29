@@ -70,15 +70,15 @@
   "action": {
     "primary-bg": {
       "$type": "color",
-      "$value": "#cd693e"
+      "$value": "#c1440e"
     },
     "primary-hover": {
       "$type": "color",
-      "$value": "#b86b49"
+      "$value": "#a63a0c"
     },
     "primary-active": {
       "$type": "color",
-      "$value": "#ab6e53"
+      "$value": "#92330b"
     },
     "secondary-bg": {
       "$type": "color",
@@ -1721,6 +1721,52 @@
       "950": {
         "$type": "color",
         "$value": "#31190f"
+      }
+    },
+    "action": {
+      "50": {
+        "$type": "color",
+        "$value": "#faf0ec"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#f5e1d8"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#ebc3b2"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#df9e82"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#d07148"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#c1440e"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#a63a0c"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#87300a"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#682508"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#491a05"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#2e1003"
       }
     },
     "secondary": {
