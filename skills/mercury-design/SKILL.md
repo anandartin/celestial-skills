@@ -20,7 +20,7 @@ Original brand created for Celestial. Cobalt is for actions, links and agent sta
 ## Where these values come from
 - **No reference link recorded:** the values come from this skill's own brief or design source (see the introduction), not from a linked website.
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
-- **Celestial core v1.4:** spacing, grid, motion and the accessibility minimums.
+- **Celestial core v1.5:** spacing, grid, motion and the accessibility minimums.
 
 ## Brand Personality
 
@@ -346,6 +346,46 @@ Motion explains a change, never decorates (`motion.*`). With "reduce motion" on,
 
 Nothing flashes more than three times a second, and anything that moves for more than five seconds can be paused.
 
+## Layout roles
+Pages reflow at these breakpoints with no horizontal scrolling down to 320px (`breakpoint.*`, `layout.*`).
+
+| Breakpoint | From | Columns | Gutter | Margin |
+|---|---|---|---|---|
+| `breakpoint.mobile` | 0px | 4 | 16px | 16px |
+| `breakpoint.tablet` | 640px | 8 | 24px | 32px |
+| `breakpoint.desktop` | 1024px | 12 | 24px | 32px |
+| `breakpoint.wide` | 1440px | 12 | 32px | 32px |
+
+| Role | Value | Use it for |
+|---|---|---|
+| `layout.container` | 1200px | The widest the page content grows; centred, with the margin either side |
+| `layout.reading` | 68ch | The widest a column of running text grows |
+| `layout.columns` | 12 (desktop) | Columns in the page grid |
+| `layout.gutter` | 24px (desktop) | Space between grid columns |
+| `layout.margin` | 32px (desktop) | Space between the content and the screen edge |
+
+## Colour primitives and states
+The tonal ramps behind Mercury's colour roles (`color.<ramp>.50–950`; 500 is the brand's own value). Build with the roles above — `surface`, `ink`, `action`, `status` — and reach for a ramp step only for charts, illustrations and tints the roles don't cover.
+
+| Ramp | 50 | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 950 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `brand` | `#eef0fb` | `#dce2f7` | `#b9c4f0` | `#8e9fe7` | `#5973db` | `#2547d0` | `#203db3` | `#1a3292` | `#142670` | `#0e1b4f` | `#091132` |
+| `secondary` | `#ecf4f5` | `#d8eaeb` | `#b2d4d7` | `#82babf` | `#489aa1` | `#0e7a83` | `#0c6971` | `#0a555c` | `#084247` | `#052e32` | `#031d1f` |
+| `neutral` | `#f5f6f6` | `#ececed` | `#d9d9da` | `#c1c2c3` | `#a5a5a8` | `#88898c` | `#757678` | `#5f6062` | `#494a4c` | `#343435` | `#212122` |
+| `success` | `#edf4f1` | `#dbeae2` | `#b7d4c6` | `#89baa2` | `#539a77` | `#1d7a4c` | `#196941` | `#145535` | `#104229` | `#0b2e1d` | `#071d12` |
+| `warning` | `#f6f2eb` | `#ece5d6` | `#dacaad` | `#c2a97a` | `#a6823d` | `#8a5a00` | `#774d00` | `#613f00` | `#4b3100` | `#342200` | `#211600` |
+| `error` | `#f9eded` | `#f3dcda` | `#e7b9b5` | `#d88d87` | `#c6584f` | `#b42318` | `#9b1e15` | `#7e1911` | `#61130d` | `#440d09` | `#2b0806` |
+
+| State | Value | Use it for |
+|---|---|---|
+| `state.hover` | `#ededef` | Fill behind a hovered row, ghost button or menu item |
+| `state.pressed` | `#e4e4e6` | Fill behind a pressed row, ghost button or menu item |
+| `state.selected` | `#dde2f6` | Fill behind the selected row, tab, chip or tile |
+| `state.on-selected` | `#2547d0` | Text and icons on the selected fill |
+| `state.focus` | `#2547d0` | The focus ring |
+| `state.focus-soft` | `#ccd3f2` | A soft halo around focused fields |
+| `state.disabled-opacity` | 0.45 | Disabled controls: 45% opacity, never a new grey; disabled text is exempt from contrast |
+
 ## Imagery
 No imagery rules came with the references, so these Celestial defaults apply until the brand's own are added:
 - **Photography:** real people and products in natural light, one clear subject, no stock clichés; crop to the card corner (16px).
@@ -447,7 +487,7 @@ Load every family at once with `assets/fonts/fonts.css`. In decks and documents,
 The logo, its dark version and any supplied font files belong to their owners. Use them only to make Mercury work, as they are, and keep the font licences. The asset files sit beside this file in `assets/` (in the download and the public repository); a linked copy lists each one's web address under *Files with this skill*.
 
 
-## Components (core v1.4)
+## Components (core v1.5)
 Every component's anatomy and states are core: Mercury only supplies the token values. Control sizes for Mercury: SM 32px · MD 40px · LG 48px · XL 56px; anything under 44px keeps a 44px hit area on touch. Borders are drawn inside. Disabled is 0.45 opacity with `aria-disabled`.
 
 | Group | Component | Anatomy | Sizes | States | Keyboard and accessibility |
@@ -505,7 +545,7 @@ Every component's anatomy and states are core: Mercury only supplies the token v
 
 Commerce parts (product price, product media, size and colour selector, store rating) are compositions of these components and belong to a brand's own patterns.
 
-## Patterns (core v1.4)
+## Patterns (core v1.5)
 Compositions of core components for recurring jobs. Each uses only contract tokens, so it renders in Mercury and in any other brand. Mercury's own signature patterns follow at the end.
 
 ### Navigation
@@ -585,7 +625,7 @@ Compositions of core components for recurring jobs. Each uses only contract toke
 - **Agent card** — Summarise one agent at a glance Anatomy: Name and status badge → one-line job description → runs today and success rate → open button. Tokens: surface-card, status-success, elevation-raised.
 
 
-## Templates (core v1.4)
+## Templates (core v1.5)
 
 Ready-made compositions of the components and patterns above, drawn in Mercury's tokens. Build any page, screen, journey or document from the recipe that fits; swap the copy and data, keep the order, and take every value from the tokens. Every screen also needs its empty, loading and error states from *Patterns*. The starter code and documents sit beside this file in `templates/` (in the download and the public repository), and a linked copy lists each one's web address under *Files with this skill*.
 
@@ -749,7 +789,7 @@ Every WCAG 2.2 Level A and AA success criterion (55 of 55; 4.1.1 Parsing is obso
 
 
 ## Celestial core foundations (included)
-This brand sits on Celestial core v1.4. The shared rules are included here so this file works on its own.
+This brand sits on Celestial core v1.5. The shared rules are included here so this file works on its own.
 
 Shared by every Celestial design skill. Locked values live here once; a brand SKILL.md documents only its deltas and never restates core.
 
@@ -764,7 +804,7 @@ Base unit 4px. Scale: 0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 128, 160p
 | Desktop | 1024px | 12 | 24px | 32–40px |
 | Wide | 1440px | 12 | 32px | auto · max 1120 / 1200 / 1280px |
 
-What's new in v1.4 (additive — no v1.0 value changed): Component size ladder: SM / MD / LG / XL around the brand control height, plus selection, icon, avatar and overlay sizes; Opacity scale for scrims, tints and disabled states; Tonal step names 50–950 for colour ramps; Paragraph spacing; Borders drawn inside the element; Colour roles: info, link, visited link, scrim, inverse; States: selected, read-only, expanded, visited, dragging and drop target; Component specs for every core component, including date picker, rating, avatar, list, link and header; v1.2: AI interaction components for the HAI framework — AI label, mode indicator, decision card, activity and undo, standing rules, AI states and handover, receipt; v1.3: search, multiselect, tags, inline loading, toast notification, popover, progress indicator, side navigation, tree view, structured list, selectable tile and code snippet; checkbox ticks, indeterminate dashes and radio dots specified; v1.4: patterns for common actions, dialogs, disclosures, empty states, filtering, global header, loading, sign-in, notifications, disabled and read-only states, and the text toolbar.
+What's new in v1.5 (additive — no v1.0 value changed): Component size ladder: SM / MD / LG / XL around the brand control height, plus selection, icon, avatar and overlay sizes; Opacity scale for scrims, tints and disabled states; Tonal step names 50–950 for colour ramps; Paragraph spacing; Borders drawn inside the element; Colour roles: info, link, visited link, scrim, inverse; States: selected, read-only, expanded, visited, dragging and drop target; Component specs for every core component, including date picker, rating, avatar, list, link and header; v1.2: AI interaction components for the HAI framework — AI label, mode indicator, decision card, activity and undo, standing rules, AI states and handover, receipt; v1.3: search, multiselect, tags, inline loading, toast notification, popover, progress indicator, side navigation, tree view, structured list, selectable tile and code snippet; checkbox ticks, indeterminate dashes and radio dots specified; v1.4: patterns for common actions, dialogs, disclosures, empty states, filtering, global header, loading, sign-in, notifications, disabled and read-only states, and the text toolbar; v1.5: semantic foundation roles for every brand, resolved to primitives in tokens.json, Tailwind and SKILL.md — text roles (display to code, with mobile sizes), spacing roles (inset, stack, inline, section, by density), radius, border, elevation and motion roles (with reduced-motion fallbacks), layout roles and breakpoints, tonal ramps 50–950 and state colours.
 
 ### Ladders (brands pick a step, never invent a value)
 - Control height: 32 / 36 / 40 / 44px — inputs, buttons and selects share one height per size.
@@ -782,6 +822,17 @@ What's new in v1.4 (additive — no v1.0 value changed): Component size ladder: 
 - Tonal steps: every colour ramp is named 50–950 (50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950); 500 is the base tone.
 - Paragraph spacing: tight 4px · compact 8px · default 12px · reading 16px · long-form 24px. Body copy uses default; long reading uses reading.
 - Smallest text is 12px; body text is 16px on mobile.
+
+### Semantic roles (v1.5)
+Every brand names the same roles, so a design or an agent asks for the job, not the value. Each role resolves to a primitive; both are in the brand's `tokens.json`, its Tailwind theme and its SKILL.md.
+- Text: display, heading-xl, heading-lg, heading-md, heading-sm, body-lg, body-md, body-sm, label, caption, code — each with size, mobile size, line height, weight and tracking.
+- Spacing: inset (padding inside a component), stack (vertical gaps), inline (horizontal gaps) at xs–xl, and section; values follow the density dial (Compact / Default / Comfortable).
+- Radius: control, field, badge, box, surface, overlay, popover, nested, round. An inner corner is never larger than its parent.
+- Border: divider and surface (decorative); field, selected, error and focus (functional, 3:1).
+- Elevation: surface, card, raised, overlay, modal, toast — a shadow by the depth dial and a z-index each.
+- Motion: feedback, transition, enter, exit, loading — with what remains under reduced motion.
+- Layout: breakpoints mobile, tablet, desktop, wide; container, reading, columns, gutter, margin.
+- Colour: tonal ramps 50–950 behind the colour roles (500 is the brand's own value) and states (hover, pressed, selected, focus, disabled).
 
 ### Elevation
 - Level 0 · flat — page
@@ -984,6 +1035,51 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --border-width-selected: 2px;
   --border-width-error: 2px;
   --border-width-focus: 2px;
+  --color-brand-50: #eef0fb;
+  --color-brand-100: #dce2f7;
+  --color-brand-200: #b9c4f0;
+  --color-brand-300: #8e9fe7;
+  --color-brand-400: #5973db;
+  --color-brand-500: #2547d0;
+  --color-brand-600: #203db3;
+  --color-brand-700: #1a3292;
+  --color-brand-800: #142670;
+  --color-brand-900: #0e1b4f;
+  --color-brand-950: #091132;
+  --color-secondary-50: #ecf4f5;
+  --color-secondary-100: #d8eaeb;
+  --color-secondary-200: #b2d4d7;
+  --color-secondary-300: #82babf;
+  --color-secondary-400: #489aa1;
+  --color-secondary-500: #0e7a83;
+  --color-secondary-600: #0c6971;
+  --color-secondary-700: #0a555c;
+  --color-secondary-800: #084247;
+  --color-secondary-900: #052e32;
+  --color-secondary-950: #031d1f;
+  --color-neutral-50: #f5f6f6;
+  --color-neutral-100: #ececed;
+  --color-neutral-200: #d9d9da;
+  --color-neutral-300: #c1c2c3;
+  --color-neutral-400: #a5a5a8;
+  --color-neutral-500: #88898c;
+  --color-neutral-600: #757678;
+  --color-neutral-700: #5f6062;
+  --color-neutral-800: #494a4c;
+  --color-neutral-900: #343435;
+  --color-neutral-950: #212122;
+  --color-state-hover: #ededef;
+  --color-state-pressed: #e4e4e6;
+  --color-state-selected: #dde2f6;
+  --color-state-on-selected: #2547d0;
+  --color-state-focus: #2547d0;
+  --color-state-focus-soft: #ccd3f2;
+  --opacity-disabled: 0.45;
+  --breakpoint-tablet: 640px;
+  --breakpoint-desktop: 1024px;
+  --breakpoint-wide: 1440px;
+  --container-page: 1200px;
+  --container-reading: 68ch;
   --ease-brand: cubic-bezier(.3,.7,.2,1);
 }
 
@@ -1015,7 +1111,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
 {
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "Mercury",
-  "core": "1.4",
+  "core": "1.5",
   "dials": {
     "density": "Default",
     "shape": "Soft",
@@ -2579,6 +2675,396 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
             "timingFunction": "motion.easing.linear"
           },
           "reducedMotion": "kept, as it reports status"
+        }
+      }
+    }
+  },
+  "color": {
+    "brand": {
+      "50": {
+        "$type": "color",
+        "$value": "#eef0fb"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#dce2f7"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#b9c4f0"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#8e9fe7"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#5973db"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#2547d0"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#203db3"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#1a3292"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#142670"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#0e1b4f"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#091132"
+      }
+    },
+    "secondary": {
+      "50": {
+        "$type": "color",
+        "$value": "#ecf4f5"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#d8eaeb"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#b2d4d7"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#82babf"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#489aa1"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#0e7a83"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#0c6971"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#0a555c"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#084247"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#052e32"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#031d1f"
+      }
+    },
+    "neutral": {
+      "50": {
+        "$type": "color",
+        "$value": "#f5f6f6"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#ececed"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#d9d9da"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#c1c2c3"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#a5a5a8"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#88898c"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#757678"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#5f6062"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#494a4c"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#343435"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#212122"
+      }
+    },
+    "success": {
+      "50": {
+        "$type": "color",
+        "$value": "#edf4f1"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#dbeae2"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#b7d4c6"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#89baa2"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#539a77"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#1d7a4c"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#196941"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#145535"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#104229"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#0b2e1d"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#071d12"
+      }
+    },
+    "warning": {
+      "50": {
+        "$type": "color",
+        "$value": "#f6f2eb"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#ece5d6"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#dacaad"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#c2a97a"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#a6823d"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#8a5a00"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#774d00"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#613f00"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#4b3100"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#342200"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#211600"
+      }
+    },
+    "error": {
+      "50": {
+        "$type": "color",
+        "$value": "#f9eded"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#f3dcda"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#e7b9b5"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#d88d87"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#c6584f"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#b42318"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#9b1e15"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#7e1911"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#61130d"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#440d09"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#2b0806"
+      }
+    }
+  },
+  "state": {
+    "hover": {
+      "$type": "color",
+      "$value": "#ededef",
+      "$description": "Fill behind a hovered row, ghost button or menu item"
+    },
+    "pressed": {
+      "$type": "color",
+      "$value": "#e4e4e6",
+      "$description": "Fill behind a pressed row, ghost button or menu item"
+    },
+    "selected": {
+      "$type": "color",
+      "$value": "#dde2f6",
+      "$description": "Fill behind the selected row, tab, chip or tile"
+    },
+    "on-selected": {
+      "$type": "color",
+      "$value": "#2547d0",
+      "$description": "Text and icons on the selected fill"
+    },
+    "focus": {
+      "$type": "color",
+      "$value": "#2547d0",
+      "$description": "The focus ring"
+    },
+    "focus-soft": {
+      "$type": "color",
+      "$value": "#ccd3f2",
+      "$description": "A soft halo around focused fields"
+    },
+    "disabled-opacity": {
+      "$type": "number",
+      "$value": 0.45,
+      "$description": "Disabled controls: 45% opacity, never a new grey; disabled text is exempt from contrast"
+    }
+  },
+  "breakpoint": {
+    "mobile": {
+      "$type": "dimension",
+      "$value": "0px"
+    },
+    "tablet": {
+      "$type": "dimension",
+      "$value": "640px"
+    },
+    "desktop": {
+      "$type": "dimension",
+      "$value": "1024px"
+    },
+    "wide": {
+      "$type": "dimension",
+      "$value": "1440px"
+    }
+  },
+  "layout": {
+    "container": {
+      "$type": "dimension",
+      "$value": "1200px",
+      "$description": "The widest the page content grows; centred, with the margin either side"
+    },
+    "reading": {
+      "$type": "dimension",
+      "$value": "68ch",
+      "$description": "The widest a column of running text grows"
+    },
+    "columns": {
+      "$type": "number",
+      "$value": 12,
+      "$description": "Columns in the page grid",
+      "$extensions": {
+        "celestial": {
+          "breakpoints": {
+            "mobile": 4,
+            "tablet": 8,
+            "desktop": 12,
+            "wide": 12
+          }
+        }
+      }
+    },
+    "gutter": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "Space between grid columns",
+      "$extensions": {
+        "celestial": {
+          "breakpoints": {
+            "mobile": "16px",
+            "tablet": "24px",
+            "desktop": "24px",
+            "wide": "32px"
+          }
+        }
+      }
+    },
+    "margin": {
+      "$type": "dimension",
+      "$value": "32px",
+      "$description": "Space between the content and the screen edge",
+      "$extensions": {
+        "celestial": {
+          "breakpoints": {
+            "mobile": "16px",
+            "tablet": "32px",
+            "desktop": "32px",
+            "wide": "32px"
+          }
         }
       }
     }
