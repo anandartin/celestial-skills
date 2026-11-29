@@ -101,15 +101,15 @@ body { font: 400 16px/22px var(--nova-font); letter-spacing: 0.02em; color: #0A0
 
 | Style (Figma) | Size / line | Weight | Tracking |
 |---|---|---|---|
-| Heading 1 | 64 / 68 | 500 | −2px |
-| Heading 2 | 48 / 52 | 500 | −2px |
-| Heading 3 | 40 / 44 | 500 | −2px |
-| Heading 4 | 32 / 36 | 500 | −2px |
-| Heading 5 | 24 / 30 | 500 | −2px |
-| Heading 6 | 20 / 24 | 500 | −2px |
+| Heading 1 | 64 / 68 | 500 | −2% |
+| Heading 2 | 48 / 52 | 500 | −2% |
+| Heading 3 | 40 / 44 | 500 | −2% |
+| Heading 4 | 32 / 36 | 500 | −2% |
+| Heading 5 | 24 / 30 | 500 | −2% |
+| Heading 6 | 20 / 24 | 500 | −2% |
 | Subtitle | 24 / 30 (Work Sans) | 500 | 0 |
-| Body Large | 18 / 24 | 400 | +2px |
-| Body Medium | 16 / 22 | 400 | +2px |
+| Body Large | 18 / 24 | 400 | +2% |
+| Body Medium | 16 / 22 | 400 | +2% |
 | Body Medium Bold | 16 / 22 | 600 | 0 |
 | Body Small | 14 / 18 | 400 | +1px |
 | Body Smaller / Tiny | 12 / 16 · 10 / 14 | 400 | +1px |
@@ -211,21 +211,21 @@ Use text by role, never by raw size: every role below is a token in `tokens.json
 
 | Role | Use it for | Font | Size (mobile) | Line height | Weight | Tracking | Tokens |
 |---|---|---|---|---|---|---|---|
-| `display` | Hero and campaign headlines, one per page | Poppins | 64px (44px) | 1.063 | 500 | -0.04em | `size.1600` · `line-height.100` · `weight.medium` · `letter-spacing.tight` |
-| `heading-xl` | Page title (h1) | Poppins | 48px (33px) | 1.083 | 500 | -0.04em | `size.1500` · `line-height.200` · `weight.medium` · `letter-spacing.tight` |
-| `heading-lg` | Section heading (h2) | Poppins | 40px (27px) | 1.1 | 500 | -0.04em | `size.1300` · `line-height.300` · `weight.medium` · `letter-spacing.tight` |
-| `heading-md` | Sub-section and card-group heading (h3) | Poppins | 32px (26px) | 1.125 | 500 | -0.04em | `size.1100` · `line-height.400` · `weight.medium` · `letter-spacing.tight` |
-| `heading-sm` | Card title and small heading (h4) | Poppins | 24px | 1.25 | 500 | 0 | `size.800` · `line-height.600` · `weight.medium` · `letter-spacing.normal` |
-| `body-lg` | Lead paragraph and intro text | Poppins | 18px | 1.333 | 400 | 0 | `size.600` · `line-height.800` · `weight.regular` · `letter-spacing.normal` |
-| `body-md` | Default body text and form values | Poppins | 16px | 1.375 | 400 | 0 | `size.500` · `line-height.900` · `weight.regular` · `letter-spacing.normal` |
-| `body-sm` | Supporting body text, table cells, help text | Poppins | 14px | 1.286 | 400 | 0 | `size.300` · `line-height.700` · `weight.regular` · `letter-spacing.normal` |
+| `display` | Hero and campaign headlines, one per page | Poppins | 64px (44px) | 1.063 | 500 | -0.02em | `size.1600` · `line-height.100` · `weight.medium` · `letter-spacing.tight` |
+| `heading-xl` | Page title (h1) | Poppins | 48px (33px) | 1.083 | 500 | -0.02em | `size.1500` · `line-height.200` · `weight.medium` · `letter-spacing.tight` |
+| `heading-lg` | Section heading (h2) | Poppins | 40px (27px) | 1.1 | 500 | -0.02em | `size.1300` · `line-height.300` · `weight.medium` · `letter-spacing.tight` |
+| `heading-md` | Sub-section and card-group heading (h3) | Poppins | 32px (26px) | 1.125 | 500 | -0.02em | `size.1100` · `line-height.400` · `weight.medium` · `letter-spacing.tight` |
+| `heading-sm` | Card title and small heading (h4) | Poppins | 24px | 1.25 | 500 | -0.02em | `size.800` · `line-height.600` · `weight.medium` · `letter-spacing.tight` |
+| `body-lg` | Lead paragraph and intro text | Poppins | 18px | 1.333 | 400 | +0.02em | `size.600` · `line-height.800` · `weight.regular` · `letter-spacing.wide` |
+| `body-md` | Default body text and form values | Poppins | 16px | 1.375 | 400 | +0.02em | `size.500` · `line-height.900` · `weight.regular` · `letter-spacing.wide` |
+| `body-sm` | Supporting body text, table cells, help text | Poppins | 14px | 1.286 | 400 | +0.0714em | `size.300` · `line-height.700` · `weight.regular` · `letter-spacing.wider` |
 | `label` | Buttons, field labels, tabs and chips | Poppins | 14px | 1.286 | 600 | 0 | `size.300` · `line-height.700` · `weight.semibold` · `letter-spacing.normal` |
-| `caption` | Captions, meta and timestamps | Poppins | 12px | 1.333 | 400 | 0 | `size.200` · `line-height.800` · `weight.regular` · `letter-spacing.normal` |
+| `caption` | Captions, meta and timestamps | Poppins | 12px | 1.333 | 400 | +0.0833em | `size.200` · `line-height.800` · `weight.regular` · `letter-spacing.widest` |
 | `code` | Code, IDs and tabular figures | monospace | 15px | 1.5 | 400 | 0 | `size.400` · `line-height.1100` · `weight.regular` · `letter-spacing.normal` |
-| `heading-xs` | Smallest heading (h6) | Poppins | 20px | 1.2 | 500 | 0 | `size.700` · `line-height.500` · `weight.medium` · `letter-spacing.normal` |
+| `heading-xs` | Smallest heading (h6) | Poppins | 20px | 1.2 | 500 | -0.02em | `size.700` · `line-height.500` · `weight.medium` · `letter-spacing.tight` |
 | `pre-title` | Eyebrow above a heading | Poppins | 12px | 1.5 | 600 | 0, uppercase | `size.200` · `line-height.1100` · `weight.semibold` · `letter-spacing.normal` |
 | `button-caps` | Uppercase button label | Poppins | 16px | 1.25 | 600 | 0, uppercase | `size.500` · `line-height.600` · `weight.semibold` · `letter-spacing.normal` |
-| `body-xs` | Tiny legal and meta text | Poppins | 10px | 1.4 | 400 | 0 | `size.100` · `line-height.1000` · `weight.regular` · `letter-spacing.normal` |
+| `body-xs` | Tiny legal and meta text | Poppins | 10px | 1.4 | 400 | +0.1em | `size.100` · `line-height.1000` · `weight.regular` · `letter-spacing.wide-4` |
 
 Rules: one `heading-xl` per page and never skip a level; body text stays at `body-md` or larger for reading; text resizes to 200% without loss; mobile sizes apply below 640px.
 
@@ -934,43 +934,49 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --text-display: 64px;
   --text-display--line-height: 1.063;
   --text-display--font-weight: 500;
-  --text-display--letter-spacing: -0.04em;
+  --text-display--letter-spacing: -0.02em;
   --text-heading-xl: 48px;
   --text-heading-xl--line-height: 1.083;
   --text-heading-xl--font-weight: 500;
-  --text-heading-xl--letter-spacing: -0.04em;
+  --text-heading-xl--letter-spacing: -0.02em;
   --text-heading-lg: 40px;
   --text-heading-lg--line-height: 1.1;
   --text-heading-lg--font-weight: 500;
-  --text-heading-lg--letter-spacing: -0.04em;
+  --text-heading-lg--letter-spacing: -0.02em;
   --text-heading-md: 32px;
   --text-heading-md--line-height: 1.125;
   --text-heading-md--font-weight: 500;
-  --text-heading-md--letter-spacing: -0.04em;
+  --text-heading-md--letter-spacing: -0.02em;
   --text-heading-sm: 24px;
   --text-heading-sm--line-height: 1.25;
   --text-heading-sm--font-weight: 500;
+  --text-heading-sm--letter-spacing: -0.02em;
   --text-body-lg: 18px;
   --text-body-lg--line-height: 1.333;
   --text-body-lg--font-weight: 400;
+  --text-body-lg--letter-spacing: 0.02em;
   --text-body-md: 16px;
   --text-body-md--line-height: 1.375;
   --text-body-md--font-weight: 400;
+  --text-body-md--letter-spacing: 0.02em;
   --text-body-sm: 14px;
   --text-body-sm--line-height: 1.286;
   --text-body-sm--font-weight: 400;
+  --text-body-sm--letter-spacing: 0.0714em;
   --text-label: 14px;
   --text-label--line-height: 1.286;
   --text-label--font-weight: 600;
   --text-caption: 12px;
   --text-caption--line-height: 1.333;
   --text-caption--font-weight: 400;
+  --text-caption--letter-spacing: 0.0833em;
   --text-code: 15px;
   --text-code--line-height: 1.5;
   --text-code--font-weight: 400;
   --text-heading-xs: 20px;
   --text-heading-xs--line-height: 1.2;
   --text-heading-xs--font-weight: 500;
+  --text-heading-xs--letter-spacing: -0.02em;
   --text-pre-title: 12px;
   --text-pre-title--line-height: 1.5;
   --text-pre-title--font-weight: 600;
@@ -980,6 +986,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --text-body-xs: 10px;
   --text-body-xs--line-height: 1.4;
   --text-body-xs--font-weight: 400;
+  --text-body-xs--letter-spacing: 0.1em;
   --spacing: 4px;
   --spacing-inset-xs: 4px;
   --spacing-inset-sm: 8px;
@@ -1537,7 +1544,23 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
       },
       "tight": {
         "$type": "dimension",
-        "$value": "-0.04em"
+        "$value": "-0.02em"
+      },
+      "wide": {
+        "$type": "dimension",
+        "$value": "0.02em"
+      },
+      "wider": {
+        "$type": "dimension",
+        "$value": "0.0714em"
+      },
+      "widest": {
+        "$type": "dimension",
+        "$value": "0.0833em"
+      },
+      "wide-4": {
+        "$type": "dimension",
+        "$value": "0.1em"
       }
     },
     "role": {
@@ -1551,7 +1574,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
           "fontSize": "64px",
           "fontWeight": 500,
           "lineHeight": 1.063,
-          "letterSpacing": "-0.04em"
+          "letterSpacing": "-0.02em"
         },
         "$extensions": {
           "celestial": {
@@ -1584,7 +1607,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
           "fontSize": "48px",
           "fontWeight": 500,
           "lineHeight": 1.083,
-          "letterSpacing": "-0.04em"
+          "letterSpacing": "-0.02em"
         },
         "$extensions": {
           "celestial": {
@@ -1617,7 +1640,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
           "fontSize": "40px",
           "fontWeight": 500,
           "lineHeight": 1.1,
-          "letterSpacing": "-0.04em"
+          "letterSpacing": "-0.02em"
         },
         "$extensions": {
           "celestial": {
@@ -1650,7 +1673,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
           "fontSize": "32px",
           "fontWeight": 500,
           "lineHeight": 1.125,
-          "letterSpacing": "-0.04em"
+          "letterSpacing": "-0.02em"
         },
         "$extensions": {
           "celestial": {
@@ -1683,7 +1706,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
           "fontSize": "24px",
           "fontWeight": 500,
           "lineHeight": 1.25,
-          "letterSpacing": "0em"
+          "letterSpacing": "-0.02em"
         },
         "$extensions": {
           "celestial": {
@@ -1692,7 +1715,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
               "fontSize": "type.size.800",
               "fontWeight": "type.weight.medium",
               "lineHeight": "type.line-height.600",
-              "letterSpacing": "type.letter-spacing.normal"
+              "letterSpacing": "type.letter-spacing.tight"
             },
             "mobile": {
               "fontSize": "24px",
@@ -1716,7 +1739,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
           "fontSize": "18px",
           "fontWeight": 400,
           "lineHeight": 1.333,
-          "letterSpacing": "0em"
+          "letterSpacing": "0.02em"
         },
         "$extensions": {
           "celestial": {
@@ -1725,7 +1748,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
               "fontSize": "type.size.600",
               "fontWeight": "type.weight.regular",
               "lineHeight": "type.line-height.800",
-              "letterSpacing": "type.letter-spacing.normal"
+              "letterSpacing": "type.letter-spacing.wide"
             },
             "mobile": {
               "fontSize": "18px",
@@ -1749,7 +1772,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
           "fontSize": "16px",
           "fontWeight": 400,
           "lineHeight": 1.375,
-          "letterSpacing": "0em"
+          "letterSpacing": "0.02em"
         },
         "$extensions": {
           "celestial": {
@@ -1758,7 +1781,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
               "fontSize": "type.size.500",
               "fontWeight": "type.weight.regular",
               "lineHeight": "type.line-height.900",
-              "letterSpacing": "type.letter-spacing.normal"
+              "letterSpacing": "type.letter-spacing.wide"
             },
             "mobile": {
               "fontSize": "16px",
@@ -1782,7 +1805,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
           "fontSize": "14px",
           "fontWeight": 400,
           "lineHeight": 1.286,
-          "letterSpacing": "0em"
+          "letterSpacing": "0.0714em"
         },
         "$extensions": {
           "celestial": {
@@ -1791,7 +1814,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
               "fontSize": "type.size.300",
               "fontWeight": "type.weight.regular",
               "lineHeight": "type.line-height.700",
-              "letterSpacing": "type.letter-spacing.normal"
+              "letterSpacing": "type.letter-spacing.wider"
             },
             "mobile": {
               "fontSize": "14px",
@@ -1848,7 +1871,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
           "fontSize": "12px",
           "fontWeight": 400,
           "lineHeight": 1.333,
-          "letterSpacing": "0em"
+          "letterSpacing": "0.0833em"
         },
         "$extensions": {
           "celestial": {
@@ -1857,7 +1880,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
               "fontSize": "type.size.200",
               "fontWeight": "type.weight.regular",
               "lineHeight": "type.line-height.800",
-              "letterSpacing": "type.letter-spacing.normal"
+              "letterSpacing": "type.letter-spacing.widest"
             },
             "mobile": {
               "fontSize": "12px",
@@ -1914,7 +1937,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
           "fontSize": "20px",
           "fontWeight": 500,
           "lineHeight": 1.2,
-          "letterSpacing": "0em"
+          "letterSpacing": "-0.02em"
         },
         "$extensions": {
           "celestial": {
@@ -1923,7 +1946,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
               "fontSize": "type.size.700",
               "fontWeight": "type.weight.medium",
               "lineHeight": "type.line-height.500",
-              "letterSpacing": "type.letter-spacing.normal"
+              "letterSpacing": "type.letter-spacing.tight"
             },
             "mobile": {
               "fontSize": "20px",
@@ -2015,7 +2038,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
           "fontSize": "10px",
           "fontWeight": 400,
           "lineHeight": 1.4,
-          "letterSpacing": "0em"
+          "letterSpacing": "0.1em"
         },
         "$extensions": {
           "celestial": {
@@ -2024,7 +2047,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
               "fontSize": "type.size.100",
               "fontWeight": "type.weight.regular",
               "lineHeight": "type.line-height.1000",
-              "letterSpacing": "type.letter-spacing.normal"
+              "letterSpacing": "type.letter-spacing.wide-4"
             },
             "mobile": {
               "fontSize": "10px",
