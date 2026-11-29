@@ -12,43 +12,43 @@
   "surface": {
     "ground": {
       "$type": "color",
-      "$value": "#101416"
+      "$value": "#0f1418"
     },
     "raised": {
       "$type": "color",
-      "$value": "#191e21"
+      "$value": "#1c252b"
     },
     "card": {
       "$type": "color",
-      "$value": "#191e21"
+      "$value": "#161d22"
     },
     "muted": {
       "$type": "color",
-      "$value": "#21272c"
+      "$value": "#1c252b"
     }
   },
   "ink": {
     "primary": {
       "$type": "color",
-      "$value": "#e7eaeb"
+      "$value": "#e6edf1"
     },
     "body": {
       "$type": "color",
-      "$value": "#d2d7da"
+      "$value": "#cdd7dd"
     },
     "muted": {
       "$type": "color",
-      "$value": "#a0aab1"
+      "$value": "#98a8b3"
     }
   },
   "line": {
     "default": {
       "$type": "color",
-      "$value": "#2c343a"
+      "$value": "#29343c"
     },
     "input": {
       "$type": "color",
-      "$value": "#647581"
+      "$value": "#62747f"
     },
     "width": {
       "$type": "dimension",
@@ -61,62 +61,62 @@
   },
   "accent": {
     "$type": "color",
-    "$value": "#7ba0b7"
+    "$value": "#86abc2"
   },
   "secondary": {
     "$type": "color",
-    "$value": "#d28560"
+    "$value": "#d98a63"
   },
   "action": {
     "primary-bg": {
       "$type": "color",
-      "$value": "#7ba0b7"
+      "$value": "#507992"
     },
     "primary-hover": {
       "$type": "color",
-      "$value": "#6a8a9d"
+      "$value": "#4d7085"
     },
     "primary-active": {
       "$type": "color",
-      "$value": "#6d8696"
+      "$value": "#446375"
     },
     "secondary-bg": {
       "$type": "color",
-      "$value": "#d28560"
+      "$value": "#d98a63"
     },
     "secondary-hover": {
       "$type": "color",
-      "$value": "#b57253"
+      "$value": "#bb7755"
     },
     "secondary-active": {
       "$type": "color",
-      "$value": "#aa745b"
+      "$value": "#ae785d"
     },
     "outline-hover": {
       "$type": "color",
-      "$value": "#1b2226"
+      "$value": "#1b2329"
     },
     "ghost-hover": {
       "$type": "color",
-      "$value": "#26292b"
+      "$value": "#252a2e"
     },
     "focus-ring": {
       "$type": "color",
-      "$value": "#7ba0b7"
+      "$value": "#86abc2"
     }
   },
   "status": {
     "success": {
       "$type": "color",
-      "$value": "#5cd686"
+      "$value": "#5ac77f"
     },
     "warning": {
       "$type": "color",
-      "$value": "#e6b04c"
+      "$value": "#e2ad4e"
     },
     "error": {
       "$type": "color",
-      "$value": "#e9675d"
+      "$value": "#f0766b"
     },
     "info": {
       "$type": "color",
@@ -126,11 +126,11 @@
   "link": {
     "default": {
       "$type": "color",
-      "$value": "#7ba0b7"
+      "$value": "#86abc2"
     },
     "visited": {
       "$type": "color",
-      "$value": "#d28560"
+      "$value": "#d98a63"
     }
   },
   "overlay": {
@@ -142,11 +142,11 @@
   "inverse": {
     "surface": {
       "$type": "color",
-      "$value": "#e7eaeb"
+      "$value": "#e6edf1"
     },
     "ink": {
       "$type": "color",
-      "$value": "#101416"
+      "$value": "#0f1418"
     }
   },
   "size": {
@@ -1255,7 +1255,7 @@
       "$type": "border",
       "$description": "Decorative: rules between rows and sections",
       "$value": {
-        "color": "#2c343a",
+        "color": "#29343c",
         "width": "1px",
         "style": "solid"
       },
@@ -1271,7 +1271,7 @@
       "$type": "border",
       "$description": "Decorative: the edge of cards and panels",
       "$value": {
-        "color": "#2c343a",
+        "color": "#29343c",
         "width": "1px",
         "style": "solid"
       },
@@ -1287,7 +1287,7 @@
       "$type": "border",
       "$description": "Functional: inputs, checkboxes and radios (3:1 against the page)",
       "$value": {
-        "color": "#647581",
+        "color": "#62747f",
         "width": "1px",
         "style": "solid"
       },
@@ -1303,7 +1303,7 @@
       "$type": "border",
       "$description": "Functional: the selected item, tab or tile",
       "$value": {
-        "color": "#7ba0b7",
+        "color": "#86abc2",
         "width": "2px",
         "style": "solid"
       },
@@ -1319,7 +1319,7 @@
       "$type": "border",
       "$description": "Functional: a field with an error, always with a message",
       "$value": {
-        "color": "#e9675d",
+        "color": "#f0766b",
         "width": "2px",
         "style": "solid"
       },
@@ -1335,7 +1335,7 @@
       "$type": "border",
       "$description": "Functional: the focus ring, offset 2px, on every interactive element",
       "$value": {
-        "color": "#7ba0b7",
+        "color": "#86abc2",
         "width": "2px",
         "style": "solid"
       },
@@ -1565,99 +1565,145 @@
     "brand": {
       "50": {
         "$type": "color",
-        "$value": "#f4f7f9"
+        "$value": "#f5f8fa"
       },
       "100": {
         "$type": "color",
-        "$value": "#eaf0f3"
+        "$value": "#ecf2f5"
       },
       "200": {
         "$type": "color",
-        "$value": "#d5e1e8"
+        "$value": "#d8e4eb"
       },
       "300": {
         "$type": "color",
-        "$value": "#baceda"
+        "$value": "#c0d3df"
       },
       "400": {
         "$type": "color",
-        "$value": "#9bb7c8"
+        "$value": "#a3bfd1"
       },
       "500": {
         "$type": "color",
-        "$value": "#7ba0b7"
+        "$value": "#86abc2"
       },
       "600": {
         "$type": "color",
-        "$value": "#6a8a9d"
+        "$value": "#7393a7"
       },
       "700": {
         "$type": "color",
-        "$value": "#567080"
+        "$value": "#5e7888"
       },
       "800": {
         "$type": "color",
-        "$value": "#425663"
+        "$value": "#485c69"
       },
       "900": {
         "$type": "color",
-        "$value": "#2f3d46"
+        "$value": "#33414a"
       },
       "950": {
         "$type": "color",
-        "$value": "#1e262c"
+        "$value": "#20292f"
+      }
+    },
+    "action": {
+      "50": {
+        "$type": "color",
+        "$value": "#f1f4f6"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#e3eaee"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#c7d4dc"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#a4b9c6"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#7a99ac"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#507992"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#45687e"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#385566"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#2b414f"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#1e2e37"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#131d23"
       }
     },
     "secondary": {
       "50": {
         "$type": "color",
-        "$value": "#fbf5f2"
+        "$value": "#fcf6f3"
       },
       "100": {
         "$type": "color",
-        "$value": "#f8ebe6"
+        "$value": "#f9ece6"
       },
       "200": {
         "$type": "color",
-        "$value": "#f1d8cc"
+        "$value": "#f3dacd"
       },
       "300": {
         "$type": "color",
-        "$value": "#e8c0ac"
+        "$value": "#ebc2ae"
       },
       "400": {
         "$type": "color",
-        "$value": "#dda286"
+        "$value": "#e2a688"
       },
       "500": {
         "$type": "color",
-        "$value": "#d28560"
+        "$value": "#d98a63"
       },
       "600": {
         "$type": "color",
-        "$value": "#b57253"
+        "$value": "#bb7755"
       },
       "700": {
         "$type": "color",
-        "$value": "#935d43"
+        "$value": "#986145"
       },
       "800": {
         "$type": "color",
-        "$value": "#714834"
+        "$value": "#754b35"
       },
       "900": {
         "$type": "color",
-        "$value": "#503324"
+        "$value": "#523426"
       },
       "950": {
         "$type": "color",
-        "$value": "#322017"
+        "$value": "#342118"
       }
     },
     "neutral": {
       "50": {
         "$type": "color",
-        "$value": "#f5f5f5"
+        "$value": "#f4f5f5"
       },
       "100": {
         "$type": "color",
@@ -1665,209 +1711,209 @@
       },
       "200": {
         "$type": "color",
-        "$value": "#d5d6d7"
+        "$value": "#d5d7d8"
       },
       "300": {
         "$type": "color",
-        "$value": "#bbbcbd"
+        "$value": "#babdc0"
       },
       "400": {
         "$type": "color",
-        "$value": "#9b9e9f"
+        "$value": "#9b9fa2"
       },
       "500": {
         "$type": "color",
-        "$value": "#7c7f81"
+        "$value": "#7b8185"
       },
       "600": {
         "$type": "color",
-        "$value": "#6b6d6f"
+        "$value": "#6a6f72"
       },
       "700": {
         "$type": "color",
-        "$value": "#57595a"
+        "$value": "#565a5d"
       },
       "800": {
         "$type": "color",
-        "$value": "#434546"
+        "$value": "#424648"
       },
       "900": {
         "$type": "color",
-        "$value": "#2f3031"
+        "$value": "#2f3133"
       },
       "950": {
         "$type": "color",
-        "$value": "#1e1e1f"
+        "$value": "#1e1f20"
       }
     },
     "success": {
       "50": {
         "$type": "color",
-        "$value": "#f2fcf5"
+        "$value": "#f2fbf5"
       },
       "100": {
         "$type": "color",
-        "$value": "#e5f8ec"
+        "$value": "#e5f6eb"
       },
       "200": {
         "$type": "color",
-        "$value": "#cbf2d8"
+        "$value": "#caedd6"
       },
       "300": {
         "$type": "color",
-        "$value": "#aaeac0"
+        "$value": "#a9e2bc"
       },
       "400": {
         "$type": "color",
-        "$value": "#83e0a3"
+        "$value": "#82d49e"
       },
       "500": {
         "$type": "color",
-        "$value": "#5cd686"
+        "$value": "#5ac77f"
       },
       "600": {
         "$type": "color",
-        "$value": "#4fb873"
+        "$value": "#4dab6d"
       },
       "700": {
         "$type": "color",
-        "$value": "#40965e"
+        "$value": "#3f8b59"
       },
       "800": {
         "$type": "color",
-        "$value": "#327448"
+        "$value": "#316b45"
       },
       "900": {
         "$type": "color",
-        "$value": "#235133"
+        "$value": "#224c30"
       },
       "950": {
         "$type": "color",
-        "$value": "#163320"
+        "$value": "#16301e"
       }
     },
     "warning": {
       "50": {
         "$type": "color",
-        "$value": "#fdf9f1"
+        "$value": "#fdf8f1"
       },
       "100": {
         "$type": "color",
-        "$value": "#fbf2e2"
+        "$value": "#faf2e3"
       },
       "200": {
         "$type": "color",
-        "$value": "#f7e6c6"
+        "$value": "#f6e5c6"
       },
       "300": {
         "$type": "color",
-        "$value": "#f2d6a2"
+        "$value": "#f0d4a3"
       },
       "400": {
         "$type": "color",
-        "$value": "#ecc377"
+        "$value": "#e9c178"
       },
       "500": {
         "$type": "color",
-        "$value": "#e6b04c"
+        "$value": "#e2ad4e"
       },
       "600": {
         "$type": "color",
-        "$value": "#c69741"
+        "$value": "#c29543"
       },
       "700": {
         "$type": "color",
-        "$value": "#a17b35"
+        "$value": "#9e7937"
       },
       "800": {
         "$type": "color",
-        "$value": "#7c5f29"
+        "$value": "#7a5d2a"
       },
       "900": {
         "$type": "color",
-        "$value": "#57431d"
+        "$value": "#56421e"
       },
       "950": {
         "$type": "color",
-        "$value": "#372a12"
+        "$value": "#362a13"
       }
     },
     "error": {
       "50": {
         "$type": "color",
-        "$value": "#fdf3f2"
+        "$value": "#fef4f3"
       },
       "100": {
         "$type": "color",
-        "$value": "#fbe7e5"
+        "$value": "#fde9e7"
       },
       "200": {
         "$type": "color",
-        "$value": "#f8cecb"
+        "$value": "#fad3d0"
       },
       "300": {
         "$type": "color",
-        "$value": "#f4b0ab"
+        "$value": "#f7b8b2"
       },
       "400": {
         "$type": "color",
-        "$value": "#ee8b84"
+        "$value": "#f4978f"
       },
       "500": {
         "$type": "color",
-        "$value": "#e9675d"
+        "$value": "#f0766b"
       },
       "600": {
         "$type": "color",
-        "$value": "#c85950"
+        "$value": "#ce655c"
       },
       "700": {
         "$type": "color",
-        "$value": "#a34841"
+        "$value": "#a8534b"
       },
       "800": {
         "$type": "color",
-        "$value": "#7e3832"
+        "$value": "#82403a"
       },
       "900": {
         "$type": "color",
-        "$value": "#592723"
+        "$value": "#5b2d29"
       },
       "950": {
         "$type": "color",
-        "$value": "#381916"
+        "$value": "#3a1c1a"
       }
     }
   },
   "state": {
     "hover": {
       "$type": "color",
-      "$value": "#26292b",
+      "$value": "#252a2e",
       "$description": "Fill behind a hovered row, ghost button or menu item"
     },
     "pressed": {
       "$type": "color",
-      "$value": "#323638",
+      "$value": "#31373b",
       "$description": "Fill behind a pressed row, ghost button or menu item"
     },
     "selected": {
       "$type": "color",
-      "$value": "#2e3b43",
+      "$value": "#303e48",
       "$description": "Fill behind the selected row, tab, chip or tile"
     },
     "on-selected": {
       "$type": "color",
-      "$value": "#88aabe",
+      "$value": "#8cafc5",
       "$description": "Text and icons on the selected fill"
     },
     "focus": {
       "$type": "color",
-      "$value": "#7ba0b7",
+      "$value": "#86abc2",
       "$description": "The focus ring"
     },
     "focus-soft": {
       "$type": "color",
-      "$value": "#283339",
+      "$value": "#29353d",
       "$description": "A soft halo around focused fields"
     },
     "disabled-opacity": {
@@ -2040,7 +2086,7 @@
     },
     "card": {
       "$type": "shadow",
-      "$description": "Cards and tiles; separated by a 1px #2c343a border or a tone step",
+      "$description": "Cards and tiles; separated by a 1px #29343c border or a tone step",
       "$value": "none",
       "$extensions": {
         "celestial": {
@@ -2051,7 +2097,7 @@
     },
     "raised": {
       "$type": "shadow",
-      "$description": "Hovered or dragged cards, sticky headers; separated by a 1px #2c343a border or a tone step",
+      "$description": "Hovered or dragged cards, sticky headers; separated by a 1px #29343c border or a tone step",
       "$value": "none",
       "$extensions": {
         "celestial": {
