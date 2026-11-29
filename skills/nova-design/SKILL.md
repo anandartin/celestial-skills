@@ -348,6 +348,30 @@ The tonal ramps behind Nova's colour roles (`color.<ramp>.50–950`; 500 is the 
 | `state.focus-soft` | `#d0d6fa` | A soft halo around focused fields |
 | `state.disabled-opacity` | 0.45 | Disabled controls: 45% opacity, never a new grey; disabled text is exempt from contrast |
 
+## Dark mode
+**Derived — review before use.** Nova has no dark palette of its own yet, so this one is derived from its light colours as a starting point; it is not the brand's own. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
+
+| Role | Light | Dark |
+|---|---|---|
+| Page | `#fafcfe` | `#121211` |
+| Card surface | `#ffffff` | `#20201f` |
+| Section band | `#f5f5f5` | `#2a2a29` |
+| Ink | `#0a0908` | `#fcfdfe` |
+| Body text | `#4a4a68` | `#e0e1e2` |
+| Muted text | `#6a6b6a` | `#9a9a9a` |
+| Border | `#e6e6e9` | `#333332` |
+| Field border | `#181d21` | `#727271` |
+| Brand | `#3c4eee` | `#7e89f4` |
+| Primary button | `#3c4eee` | `#7e89f4` |
+| Button label | `#ffffff` | `#111111` |
+| Secondary | `#7ee3ff` | `#7ee3ff` |
+| Focus | `#3c4eee` | `#5969f1` |
+| Success | `#06824c` | `#389b70` |
+| Warning | `#a66100` | `#b88133` |
+| Error | `#cc3c1d` | `#d96d56` |
+
+Rules: follow the user's system setting unless they choose a mode, and remember the choice; on dark, lift with a lighter surface step, not a darker shadow; the same contrast minimums apply (text 4.5:1, UI parts and focus 3:1); use the dark-background logo, and never invert a photo or a full-colour logo.
+
 ## Imagery
 No imagery rules came with the references, so these Celestial defaults apply until the brand's own are added:
 - **Photography:** real people and products in natural light, one clear subject, no stock clichés; crop to the card corner (8px).
@@ -1089,6 +1113,11 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
     --text-heading-md: 26px; --text-heading-md--line-height: 1.125;
   }
 }
+
+/* dark mode (derived from the light palette — review before use): add class="dark" or data-theme="dark", or follow the system setting */
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+.dark, [data-theme="dark"] { --color-brand: #7e89f4; --color-primary: #7e89f4; --color-primary-hover: #6c76d2; --color-primary-active: #6f77c0; --color-on-primary: #111111; --color-secondary: #7ee3ff; --color-on-secondary: #111111; --color-page: #121211; --color-surface: #20201f; --color-band: #2a2a29; --color-ink: #fcfdfe; --color-ink-2: #e0e1e2; --color-muted: #9a9a9a; --color-line: #333332; --color-line-strong: #727271; --color-focus: #5969f1; --color-success: #389b70; --color-warning: #b88133; --color-error: #d96d56; --color-state-hover: #292a29; --color-state-pressed: #373837; --color-state-selected: #303351; --color-state-on-selected: #919bf6; }
+@media (prefers-color-scheme: dark) { :root:not(.light):not([data-theme="light"]) { --color-brand: #7e89f4; --color-primary: #7e89f4; --color-primary-hover: #6c76d2; --color-primary-active: #6f77c0; --color-on-primary: #111111; --color-secondary: #7ee3ff; --color-on-secondary: #111111; --color-page: #121211; --color-surface: #20201f; --color-band: #2a2a29; --color-ink: #fcfdfe; --color-ink-2: #e0e1e2; --color-muted: #9a9a9a; --color-line: #333332; --color-line-strong: #727271; --color-focus: #5969f1; --color-success: #389b70; --color-warning: #b88133; --color-error: #d96d56; --color-state-hover: #292a29; --color-state-pressed: #373837; --color-state-selected: #303351; --color-state-on-selected: #919bf6; } }
 
 /* reduced motion: movement off, status animation kept */
 @media (prefers-reduced-motion: reduce) {
@@ -3362,6 +3391,137 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
     "set": {
       "$type": "string",
       "$value": "lucide"
+    }
+  },
+  "modes": {
+    "dark": {
+      "source": {
+        "$type": "string",
+        "$value": "derived"
+      },
+      "surface": {
+        "ground": {
+          "$type": "color",
+          "$value": "#121211"
+        },
+        "card": {
+          "$type": "color",
+          "$value": "#20201f"
+        },
+        "muted": {
+          "$type": "color",
+          "$value": "#2a2a29"
+        }
+      },
+      "ink": {
+        "primary": {
+          "$type": "color",
+          "$value": "#fcfdfe"
+        },
+        "body": {
+          "$type": "color",
+          "$value": "#e0e1e2"
+        },
+        "muted": {
+          "$type": "color",
+          "$value": "#9a9a9a"
+        }
+      },
+      "line": {
+        "default": {
+          "$type": "color",
+          "$value": "#333332"
+        },
+        "input": {
+          "$type": "color",
+          "$value": "#727271"
+        }
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#7e89f4"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#7ee3ff"
+      },
+      "action": {
+        "primary-bg": {
+          "$type": "color",
+          "$value": "#7e89f4"
+        },
+        "primary-hover": {
+          "$type": "color",
+          "$value": "#6c76d2"
+        },
+        "primary-active": {
+          "$type": "color",
+          "$value": "#6f77c0"
+        },
+        "primary-label": {
+          "$type": "color",
+          "$value": "#111111"
+        },
+        "outline-hover": {
+          "$type": "color",
+          "$value": "#1d1e28"
+        },
+        "ghost-hover": {
+          "$type": "color",
+          "$value": "#292a29"
+        },
+        "focus-ring": {
+          "$type": "color",
+          "$value": "#5969f1"
+        }
+      },
+      "status": {
+        "success": {
+          "$type": "color",
+          "$value": "#389b70"
+        },
+        "warning": {
+          "$type": "color",
+          "$value": "#b88133"
+        },
+        "error": {
+          "$type": "color",
+          "$value": "#d96d56"
+        }
+      },
+      "link": {
+        "default": {
+          "$type": "color",
+          "$value": "#919bf6"
+        }
+      },
+      "state": {
+        "hover": {
+          "$type": "color",
+          "$value": "#292a29"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "#373837"
+        },
+        "selected": {
+          "$type": "color",
+          "$value": "#303351"
+        },
+        "on-selected": {
+          "$type": "color",
+          "$value": "#919bf6"
+        }
+      },
+      "elevation": {
+        "$type": "string",
+        "$value": "On dark, lift with a lighter surface step, not a darker shadow"
+      },
+      "$extensions": {
+        "celestial": {
+          "contrastFailures": 0
+        }
+      }
     }
   },
   "overrides": [

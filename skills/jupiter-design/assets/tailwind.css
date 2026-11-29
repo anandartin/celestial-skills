@@ -187,6 +187,11 @@
   }
 }
 
+/* dark mode (derived from the light palette — review before use): add class="dark" or data-theme="dark", or follow the system setting */
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+.dark, [data-theme="dark"] { --color-brand: #7394a8; --color-primary: #7394a8; --color-primary-hover: #738c9b; --color-primary-active: #748894; --color-on-primary: #111111; --color-secondary: #be8063; --color-on-secondary: #111111; --color-page: #0f161a; --color-surface: #1d2428; --color-band: #272d31; --color-ink: #ffffff; --color-ink-2: #e2e3e4; --color-muted: #9a9d9f; --color-line: #31373a; --color-line-strong: #707477; --color-focus: #598097; --color-success: #569b6e; --color-warning: #ad8c4d; --color-error: #ce7069; --color-state-hover: #272d31; --color-state-pressed: #353b3f; --color-state-selected: #2b3942; --color-state-on-selected: #8fa9b9; }
+@media (prefers-color-scheme: dark) { :root:not(.light):not([data-theme="light"]) { --color-brand: #7394a8; --color-primary: #7394a8; --color-primary-hover: #738c9b; --color-primary-active: #748894; --color-on-primary: #111111; --color-secondary: #be8063; --color-on-secondary: #111111; --color-page: #0f161a; --color-surface: #1d2428; --color-band: #272d31; --color-ink: #ffffff; --color-ink-2: #e2e3e4; --color-muted: #9a9d9f; --color-line: #31373a; --color-line-strong: #707477; --color-focus: #598097; --color-success: #569b6e; --color-warning: #ad8c4d; --color-error: #ce7069; --color-state-hover: #272d31; --color-state-pressed: #353b3f; --color-state-selected: #2b3942; --color-state-on-selected: #8fa9b9; } }
+
 /* reduced motion: movement off, status animation kept */
 @media (prefers-reduced-motion: reduce) {
   :root {

@@ -5,6 +5,7 @@ A Celestial design skill — how the brand looks, on web, in decks, documents an
 ## What's inside
 - `SKILL.md`
 - `tokens.json`
+- `tokens.dark.json`
 - `assets/logo.svg`
 - `assets/fonts/fonts.css`
 - `assets/tailwind.css`
