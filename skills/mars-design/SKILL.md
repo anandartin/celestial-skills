@@ -417,7 +417,7 @@ The tonal ramps behind Mars's colour roles (`color.<ramp>.50–950`; 500 is the 
 | `state.disabled-opacity` | 0.45 | Disabled controls: 45% opacity, never a new grey; disabled text is exempt from contrast |
 
 ## Dark mode
-**Derived — review before use.** Mars has no dark palette of its own yet, so this one is derived from its light colours as a starting point; it is not the brand's own. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
+**Derived — review before use.** Mars has no dark palette of its own yet, so this one is derived from its light colours as a starting point; it is not the brand's own. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `assets/tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
 
 | Role | Light | Dark |
 |---|---|---|
