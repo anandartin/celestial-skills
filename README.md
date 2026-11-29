@@ -1,14 +1,14 @@
-<p align="center"><img src=".github/assets/social-preview.png" alt="Celestial skills — 121 open skills for AI agents" width="100%"></p>
+<p align="center"><img src=".github/assets/social-preview.png" alt="Celestial skills — 122 open skills for AI agents" width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img alt="Licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-blue"></a>
-  <img alt="121 skills" src="https://img.shields.io/badge/skills-121-7c5cff">
+  <img alt="122 skills" src="https://img.shields.io/badge/skills-122-7c5cff">
   <a href="https://celestialskill.com"><img alt="Browse on celestialskill.com" src="https://img.shields.io/badge/browse-celestialskill.com-111"></a>
 </p>
 
 # Celestial skills
 
-**121 open skills that teach AI agents how your product should look, work and be built** — 3 design skills (how a brand looks), 55 experience skills (how a journey works) and 63 engineering skills (how it's built and shipped), all written on one shared core so they work together.
+**122 open skills that teach AI agents how your product should look, work and be built** — 4 design skills (how a brand looks), 55 experience skills (how a journey works) and 63 engineering skills (how it's built and shipped), all written on one shared core so they work together.
 
 Each folder in [`skills/`](skills/) is one skill: one complete `SKILL.md` your agent reads, with its files beside it. A design skill's `SKILL.md` covers the brand, colour and type, brand assets, icons, every component and pattern, templates, accessibility, the core foundations and the design tokens; beside it sit `tokens.json`, `assets/` (the logo or a placeholder, a dark logo when there is one, and `fonts/fonts.css` with each font's source and licence) and `templates/` (starter code for web, mobile web, iOS and Android, and document templates). Engineering skills add `AGENTS.md` and editor rules; practice skills add `references/`. The same files come with each skill's download and link on [celestialskill.com](https://celestialskill.com); licensed font files are published only there, never in this repository.
 
@@ -58,7 +58,7 @@ So the first draft follows your brand, covers the edge cases and passes your che
 
 Browse, preview and remix every skill — and see each one rendered in any design skill — at [celestialskill.com](https://celestialskill.com).
 
-## Design skills (3)
+## Design skills (4)
 
 How a brand looks.
 
@@ -67,6 +67,7 @@ How a brand looks.
 | [Jupiter Admin Kit](skills/jupiter-design/) | An admin kit of 36 ready templates across eight areas — operations, billing, CRM, inventory, support, analytics, team and account — in one calm shell: Public Sans at 14px, blue-grey hairlines, 6px corners, a blue-grey primary and its complement, terracotta, as the secondary brand colour. |
 | [Mars](skills/mars-design/) | Editorial serif headlines on dusty Mars-red neutrals, deep aubergine ink, Mars rust as the primary and wine as the secondary brand colour, and numbered mono labels. |
 | [Mercury](skills/mercury-design/) | A bright workspace for AI agents: Manrope at weight 500–700, graphite ink on cool white, soft-shadow cards with 16px corners, and one cobalt for actions and agent states. |
+| [Nova](skills/nova-design/) | HAI Automation Platform: Poppins on a near-white canvas, Nova Primary Blue actions, sky-blue secondary, soft 7–8px corners. |
 
 ## Experience skills (55)
 

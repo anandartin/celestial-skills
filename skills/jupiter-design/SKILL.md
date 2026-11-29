@@ -18,7 +18,7 @@ Original brand created for Celestial. Two brand colours balance each other: pola
 ---
 
 ## Where these values come from
-- **From the brief:** no references were supplied, so the values were chosen to fit the brief, not measured.
+- **No reference link recorded:** the values come from this skill's own brief or design source (see the introduction), not from a linked website.
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
 - **Celestial core v1.4:** spacing, grid, motion and the accessibility minimums.
 
