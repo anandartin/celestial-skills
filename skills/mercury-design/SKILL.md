@@ -290,6 +290,62 @@ Space by role, never by raw pixels: each role is a token in `tokens.json` (`spac
 
 Rules: **inset** is padding inside a component, **stack** is vertical space between elements, **inline** is horizontal space between elements; use gap on the parent, not margins on children; related things sit closer than unrelated ones.
 
+## Radius roles
+Pick a corner by what the element is (`radius.*` in `tokens.json`, `rounded-<role>` in Tailwind).
+
+| Role | Value | Use it for |
+|---|---|---|
+| `radius.control` | 8px | Buttons, toggles and other pressable controls |
+| `radius.field` | 8px | Inputs, selects and text areas |
+| `radius.badge` | 9999px | Badges, tags and chips |
+| `radius.box` | 8px | Alerts, toasts, tooltips and other small boxes of text |
+| `radius.surface` | 16px | Cards, panels and tiles |
+| `radius.overlay` | 16px | Dialogs, sheets and drawers |
+| `radius.popover` | 8px | Menus, popovers and dropdown lists |
+| `radius.nested` | 8px | An element inside a surface: the surface radius minus its padding step, never larger than its parent |
+| `radius.round` | 9999px | Avatars, pills and round icon buttons |
+
+Nested corners: an inner corner is its parent's radius minus the padding between them, and never larger than the parent.
+
+## Border roles
+Decorative borders separate; functional borders carry meaning and must reach 3:1 (`border.*`).
+
+| Role | Width | Style | Colour | Use it for |
+|---|---|---|---|---|
+| `border.divider` | 1px | solid | `#dcdfe6` | Decorative: rules between rows and sections |
+| `border.surface` | 1px | solid | `#dcdfe6` | Decorative: the edge of cards and panels |
+| `border.field` | 1px | solid | `#868c99` | Functional: inputs, checkboxes and radios (3:1 against the page) |
+| `border.selected` | 2px | solid | `#2547d0` | Functional: the selected item, tab or tile |
+| `border.error` | 2px | solid | `#b42318` | Functional: a field with an error, always with a message |
+| `border.focus` | 2px | solid | `#2547d0` | Functional: the focus ring, offset 2px, on every interactive element |
+
+## Elevation roles
+Depth shows hierarchy, never decoration. Mercury's depth is **Layered** (`elevationRoles.*`, with the z-index each level sits on).
+
+| Role | Shadow | z-index | Use it for |
+|---|---|---|---|
+| `elevation.surface` | none | 0 | The page and flat sections |
+| `elevation.card` | `0 1px 3px rgba(0,0,0,.08)` | 0 | Cards and tiles; separated by this shadow |
+| `elevation.raised` | `0 4px 12px rgba(0,0,0,.10)` | 100 | Hovered or dragged cards, sticky headers; separated by this shadow |
+| `elevation.overlay` | `0 8px 24px -6px rgba(0,0,0,.18)` | 200 | Menus, popovers and tooltips |
+| `elevation.modal` | `0 12px 32px -8px rgba(0,0,0,.22)` | 400 | Dialogs, sheets and drawers, above a scrim |
+| `elevation.toast` | `0 8px 24px -6px rgba(0,0,0,.18)` | 500 | Toasts and snackbars, above everything |
+
+A modal sits above a scrim; only one modal level is open at a time. On dark surfaces, lift with a lighter surface tone, not a darker shadow.
+
+## Motion roles
+Motion explains a change, never decorates (`motion.*`). With "reduce motion" on, movement is removed and only the listed fallback remains.
+
+| Role | Duration | Easing | Use it for | Reduced motion |
+|---|---|---|---|---|
+| `motion.feedback` | 120ms | `cubic-bezier(.3,.7,.2,1)` (standard) | Hover, press, toggle and focus changes | instant |
+| `motion.transition` | 200ms | `cubic-bezier(.3,.7,.2,1)` (standard) | Expanding, revealing, switching tabs and moving within a page | instant |
+| `motion.enter` | 320ms | `cubic-bezier(0, 0, 0.2, 1)` (enter) | Dialogs, drawers, toasts and pages arriving | a short fade, no movement |
+| `motion.exit` | 200ms | `cubic-bezier(0.4, 0, 1, 1)` (exit) | Dialogs, drawers and toasts leaving | instant |
+| `motion.loading` | 800ms | `cubic-bezier(0, 0, 1, 1)` (linear) | Spinners and progress that loop while work is under way | kept, as it reports status |
+
+Nothing flashes more than three times a second, and anything that moves for more than five seconds can be paused.
+
 ## Imagery
 No imagery rules came with the references, so these Celestial defaults apply until the brand's own are added:
 - **Photography:** real people and products in natural light, one clear subject, no stock clichés; crop to the card corner (16px).
@@ -902,6 +958,32 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --radius-control: 8px;
   --radius-card: 16px;
   --radius-box: 8px;
+  --radius-field: 8px;
+  --radius-badge: 9999px;
+  --radius-surface: 16px;
+  --radius-overlay: 16px;
+  --radius-popover: 8px;
+  --radius-nested: 8px;
+  --shadow-card: 0 1px 3px rgba(0,0,0,.08);
+  --shadow-raised: 0 4px 12px rgba(0,0,0,.10);
+  --shadow-overlay: 0 8px 24px -6px rgba(0,0,0,.18);
+  --shadow-modal: 0 12px 32px -8px rgba(0,0,0,.22);
+  --shadow-toast: 0 8px 24px -6px rgba(0,0,0,.18);
+  --ease-standard: cubic-bezier(.3,.7,.2,1);
+  --ease-enter: cubic-bezier(0, 0, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-linear: cubic-bezier(0, 0, 1, 1);
+  --duration-feedback: 120ms;
+  --duration-transition: 200ms;
+  --duration-enter: 320ms;
+  --duration-exit: 200ms;
+  --duration-loading: 800ms;
+  --border-width-divider: 1px;
+  --border-width-surface: 1px;
+  --border-width-field: 1px;
+  --border-width-selected: 2px;
+  --border-width-error: 2px;
+  --border-width-focus: 2px;
   --ease-brand: cubic-bezier(.3,.7,.2,1);
 }
 
@@ -916,6 +998,13 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
     --text-body-md: 15px; --text-body-md--line-height: 1.5;
     --text-body-sm: 13px; --text-body-sm--line-height: 1.45;
     --text-caption: 11px; --text-caption--line-height: 1;
+  }
+}
+
+/* reduced motion: movement off, status animation kept */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-feedback: 0ms; --duration-transition: 0ms; --duration-enter: 120ms; --duration-exit: 0ms;
   }
 }
 ```
@@ -2025,6 +2114,475 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
       }
     }
   },
+  "radius": {
+    "0": {
+      "$type": "dimension",
+      "$value": "0px"
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": "2px"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": "6px"
+    },
+    "8": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "12": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "14": {
+      "$type": "dimension",
+      "$value": "14px"
+    },
+    "16": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "24": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "full": {
+      "$type": "dimension",
+      "$value": "9999px"
+    },
+    "control": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "Buttons, toggles and other pressable controls",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.8"
+        }
+      }
+    },
+    "field": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "Inputs, selects and text areas",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.8"
+        }
+      }
+    },
+    "badge": {
+      "$type": "dimension",
+      "$value": "9999px",
+      "$description": "Badges, tags and chips",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.full"
+        }
+      }
+    },
+    "box": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "Alerts, toasts, tooltips and other small boxes of text",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.8"
+        }
+      }
+    },
+    "surface": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Cards, panels and tiles",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.16"
+        }
+      }
+    },
+    "overlay": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Dialogs, sheets and drawers",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.16"
+        }
+      }
+    },
+    "popover": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "Menus, popovers and dropdown lists",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.8"
+        }
+      }
+    },
+    "nested": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "An element inside a surface: the surface radius minus its padding step, never larger than its parent",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.8"
+        }
+      }
+    },
+    "round": {
+      "$type": "dimension",
+      "$value": "9999px",
+      "$description": "Avatars, pills and round icon buttons",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.full"
+        }
+      }
+    }
+  },
+  "border": {
+    "width": {
+      "1": {
+        "$type": "dimension",
+        "$value": "1px"
+      },
+      "2": {
+        "$type": "dimension",
+        "$value": "2px"
+      },
+      "0-5": {
+        "$type": "dimension",
+        "$value": "0.5px"
+      },
+      "1-5": {
+        "$type": "dimension",
+        "$value": "1.5px"
+      }
+    },
+    "divider": {
+      "$type": "border",
+      "$description": "Decorative: rules between rows and sections",
+      "$value": {
+        "color": "#dcdfe6",
+        "width": "1px",
+        "style": "solid"
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "width": "border.width.1"
+          }
+        }
+      }
+    },
+    "surface": {
+      "$type": "border",
+      "$description": "Decorative: the edge of cards and panels",
+      "$value": {
+        "color": "#dcdfe6",
+        "width": "1px",
+        "style": "solid"
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "width": "border.width.1"
+          }
+        }
+      }
+    },
+    "field": {
+      "$type": "border",
+      "$description": "Functional: inputs, checkboxes and radios (3:1 against the page)",
+      "$value": {
+        "color": "#868c99",
+        "width": "1px",
+        "style": "solid"
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "width": "border.width.1"
+          }
+        }
+      }
+    },
+    "selected": {
+      "$type": "border",
+      "$description": "Functional: the selected item, tab or tile",
+      "$value": {
+        "color": "#2547d0",
+        "width": "2px",
+        "style": "solid"
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "width": "border.width.2"
+          }
+        }
+      }
+    },
+    "error": {
+      "$type": "border",
+      "$description": "Functional: a field with an error, always with a message",
+      "$value": {
+        "color": "#b42318",
+        "width": "2px",
+        "style": "solid"
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "width": "border.width.2"
+          }
+        }
+      }
+    },
+    "focus": {
+      "$type": "border",
+      "$description": "Functional: the focus ring, offset 2px, on every interactive element",
+      "$value": {
+        "color": "#2547d0",
+        "width": "2px",
+        "style": "solid"
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "width": "border.width.2"
+          }
+        }
+      }
+    }
+  },
+  "shadow": {
+    "0": {
+      "$type": "shadow",
+      "$value": "none"
+    },
+    "1": {
+      "$type": "shadow",
+      "$value": "0 1px 3px rgba(0,0,0,.08)"
+    },
+    "2": {
+      "$type": "shadow",
+      "$value": "0 4px 12px rgba(0,0,0,.10)"
+    },
+    "3": {
+      "$type": "shadow",
+      "$value": "0 8px 24px -6px rgba(0,0,0,.18)"
+    },
+    "4": {
+      "$type": "shadow",
+      "$value": "0 12px 32px -8px rgba(0,0,0,.22)"
+    }
+  },
+  "z": {
+    "base": {
+      "$type": "number",
+      "$value": 0
+    },
+    "sticky": {
+      "$type": "number",
+      "$value": 100
+    },
+    "dropdown": {
+      "$type": "number",
+      "$value": 200
+    },
+    "overlay": {
+      "$type": "number",
+      "$value": 300
+    },
+    "modal": {
+      "$type": "number",
+      "$value": 400
+    },
+    "toast": {
+      "$type": "number",
+      "$value": 500
+    }
+  },
+  "motion": {
+    "duration": {
+      "micro": {
+        "$type": "duration",
+        "$value": "120ms"
+      },
+      "standard": {
+        "$type": "duration",
+        "$value": "200ms"
+      },
+      "enter": {
+        "$type": "duration",
+        "$value": "320ms"
+      },
+      "loading": {
+        "$type": "duration",
+        "$value": "800ms"
+      }
+    },
+    "easing": {
+      "standard": {
+        "$type": "cubicBezier",
+        "$value": [
+          0.3,
+          0.7,
+          0.2,
+          1
+        ]
+      },
+      "enter": {
+        "$type": "cubicBezier",
+        "$value": [
+          0,
+          0,
+          0.2,
+          1
+        ]
+      },
+      "exit": {
+        "$type": "cubicBezier",
+        "$value": [
+          0.4,
+          0,
+          1,
+          1
+        ]
+      },
+      "linear": {
+        "$type": "cubicBezier",
+        "$value": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    "feedback": {
+      "$type": "transition",
+      "$description": "Hover, press, toggle and focus changes",
+      "$value": {
+        "duration": "120ms",
+        "delay": "0ms",
+        "timingFunction": [
+          0.3,
+          0.7,
+          0.2,
+          1
+        ]
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "duration": "motion.duration.micro",
+            "timingFunction": "motion.easing.standard"
+          },
+          "reducedMotion": "instant"
+        }
+      }
+    },
+    "transition": {
+      "$type": "transition",
+      "$description": "Expanding, revealing, switching tabs and moving within a page",
+      "$value": {
+        "duration": "200ms",
+        "delay": "0ms",
+        "timingFunction": [
+          0.3,
+          0.7,
+          0.2,
+          1
+        ]
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "duration": "motion.duration.standard",
+            "timingFunction": "motion.easing.standard"
+          },
+          "reducedMotion": "instant"
+        }
+      }
+    },
+    "enter": {
+      "$type": "transition",
+      "$description": "Dialogs, drawers, toasts and pages arriving",
+      "$value": {
+        "duration": "320ms",
+        "delay": "0ms",
+        "timingFunction": [
+          0,
+          0,
+          0.2,
+          1
+        ]
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "duration": "motion.duration.enter",
+            "timingFunction": "motion.easing.enter"
+          },
+          "reducedMotion": "a short fade, no movement"
+        }
+      }
+    },
+    "exit": {
+      "$type": "transition",
+      "$description": "Dialogs, drawers and toasts leaving",
+      "$value": {
+        "duration": "200ms",
+        "delay": "0ms",
+        "timingFunction": [
+          0.4,
+          0,
+          1,
+          1
+        ]
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "duration": "motion.duration.standard",
+            "timingFunction": "motion.easing.exit"
+          },
+          "reducedMotion": "instant"
+        }
+      }
+    },
+    "loading": {
+      "$type": "transition",
+      "$description": "Spinners and progress that loop while work is under way",
+      "$value": {
+        "duration": "800ms",
+        "delay": "0ms",
+        "timingFunction": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "duration": "motion.duration.loading",
+            "timingFunction": "motion.easing.linear"
+          },
+          "reducedMotion": "kept, as it reports status"
+        }
+      }
+    }
+  },
   "font": {
     "display": {
       "$type": "fontFamily",
@@ -2093,13 +2651,79 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
     },
     "shadow": {
       "$type": "shadow",
-      "$value": "0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06)"
+      "$value": "0 1px 3px rgba(0,0,0,.08)"
     }
   },
   "elevation": {
     "mode": {
       "$type": "string",
       "$value": "Hairline + faint shadow"
+    },
+    "surface": {
+      "$type": "shadow",
+      "$description": "The page and flat sections",
+      "$value": "none",
+      "$extensions": {
+        "celestial": {
+          "ref": "shadow.0",
+          "zIndex": 0
+        }
+      }
+    },
+    "card": {
+      "$type": "shadow",
+      "$description": "Cards and tiles; separated by this shadow",
+      "$value": "0 1px 3px rgba(0,0,0,.08)",
+      "$extensions": {
+        "celestial": {
+          "ref": "shadow.1",
+          "zIndex": 0
+        }
+      }
+    },
+    "raised": {
+      "$type": "shadow",
+      "$description": "Hovered or dragged cards, sticky headers; separated by this shadow",
+      "$value": "0 4px 12px rgba(0,0,0,.10)",
+      "$extensions": {
+        "celestial": {
+          "ref": "shadow.2",
+          "zIndex": 100
+        }
+      }
+    },
+    "overlay": {
+      "$type": "shadow",
+      "$description": "Menus, popovers and tooltips",
+      "$value": "0 8px 24px -6px rgba(0,0,0,.18)",
+      "$extensions": {
+        "celestial": {
+          "ref": "shadow.3",
+          "zIndex": 200
+        }
+      }
+    },
+    "modal": {
+      "$type": "shadow",
+      "$description": "Dialogs, sheets and drawers, above a scrim",
+      "$value": "0 12px 32px -8px rgba(0,0,0,.22)",
+      "$extensions": {
+        "celestial": {
+          "ref": "shadow.4",
+          "zIndex": 400
+        }
+      }
+    },
+    "toast": {
+      "$type": "shadow",
+      "$description": "Toasts and snackbars, above everything",
+      "$value": "0 8px 24px -6px rgba(0,0,0,.18)",
+      "$extensions": {
+        "celestial": {
+          "ref": "shadow.3",
+          "zIndex": 500
+        }
+      }
     }
   },
   "icons": {

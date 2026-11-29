@@ -99,6 +99,32 @@
   --radius-control: 6px;
   --radius-card: 12px;
   --radius-box: 6px;
+  --radius-field: 6px;
+  --radius-badge: 9999px;
+  --radius-surface: 12px;
+  --radius-overlay: 12px;
+  --radius-popover: 6px;
+  --radius-nested: 4px;
+  --shadow-card: 0 0 #0000;
+  --shadow-raised: 0 0 #0000;
+  --shadow-overlay: 0 8px 24px -6px rgba(0,0,0,.18);
+  --shadow-modal: 0 12px 32px -8px rgba(0,0,0,.22);
+  --shadow-toast: 0 8px 24px -6px rgba(0,0,0,.18);
+  --ease-standard: cubic-bezier(.2,.7,.2,1);
+  --ease-enter: cubic-bezier(0, 0, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-linear: cubic-bezier(0, 0, 1, 1);
+  --duration-feedback: 120ms;
+  --duration-transition: 200ms;
+  --duration-enter: 320ms;
+  --duration-exit: 200ms;
+  --duration-loading: 800ms;
+  --border-width-divider: 1px;
+  --border-width-surface: 1px;
+  --border-width-field: 1px;
+  --border-width-selected: 2px;
+  --border-width-error: 2px;
+  --border-width-focus: 2px;
   --ease-brand: cubic-bezier(.2,.7,.2,1);
 }
 
@@ -113,5 +139,12 @@
     --text-body-md: 15px; --text-body-md--line-height: 1.5;
     --text-body-sm: 13px; --text-body-sm--line-height: 1.45;
     --text-caption: 11px; --text-caption--line-height: 1;
+  }
+}
+
+/* reduced motion: movement off, status animation kept */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-feedback: 0ms; --duration-transition: 0ms; --duration-enter: 120ms; --duration-exit: 0ms;
   }
 }
