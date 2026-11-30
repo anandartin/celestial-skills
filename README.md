@@ -58,6 +58,29 @@ So the first draft follows your brand, covers the edge cases and passes your che
 
 Browse, preview and remix every skill — and see each one rendered in any design skill — at [celestialskill.com](https://celestialskill.com).
 
+## Design skills at a glance
+
+Each picture is drawn from the skill's own tokens — the same values an agent reads — and follows your light or dark theme.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="skills/bootstrap-based-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/bootstrap-based-design/assets/preview-dark.png"><img src="skills/bootstrap-based-design/assets/preview.png" alt="Bootstrap-based — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/bootstrap-based-design/">Bootstrap-based</a></b></td>
+<td width="50%" valign="top"><a href="skills/jupiter-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/jupiter-design/assets/preview-dark.png"><img src="skills/jupiter-design/assets/preview.png" alt="Jupiter Admin Kit — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/jupiter-design/">Jupiter Admin Kit</a></b></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="skills/mars-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/mars-design/assets/preview-dark.png"><img src="skills/mars-design/assets/preview.png" alt="Mars — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/mars-design/">Mars</a></b></td>
+<td width="50%" valign="top"><a href="skills/material-based-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/material-based-design/assets/preview-dark.png"><img src="skills/material-based-design/assets/preview.png" alt="Material-based — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/material-based-design/">Material-based</a></b></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="skills/mercury-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/mercury-design/assets/preview-dark.png"><img src="skills/mercury-design/assets/preview.png" alt="Mercury — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/mercury-design/">Mercury</a></b></td>
+<td width="50%" valign="top"><a href="skills/nova-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/nova-design/assets/preview-dark.png"><img src="skills/nova-design/assets/preview.png" alt="Nova — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/nova-design/">Nova</a></b></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="skills/uswds-based-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/uswds-based-design/assets/preview-dark.png"><img src="skills/uswds-based-design/assets/preview.png" alt="USWDS-based — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/uswds-based-design/">USWDS-based</a></b></td>
+<td width="50%"></td>
+</tr>
+</table>
+
 ## Design skills (7)
 
 How a brand looks.

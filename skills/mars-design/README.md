@@ -2,6 +2,8 @@
 
 A Celestial design skill — how the brand looks, on web, in decks, documents and print.
 
+![Mars — drawn from its tokens](assets/preview.png)
+
 ## What's inside
 - `SKILL.md`
 - `references/components.md`
@@ -12,6 +14,8 @@ A Celestial design skill — how the brand looks, on web, in decks, documents an
 - `references/accessibility.md`
 - `references/tailwind.md`
 - `references/core.md`
+- `assets/preview.svg`
+- `assets/preview-dark.svg`
 - `tokens.json`
 - `assets/tokens.dark.json`
 - `assets/logo.svg`
