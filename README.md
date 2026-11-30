@@ -1,14 +1,14 @@
-<p align="center"><img src=".github/assets/social-preview.png" alt="Celestial skills — 123 open skills for AI agents" width="100%"></p>
+<p align="center"><img src=".github/assets/social-preview.png" alt="Celestial skills — 125 open skills for AI agents" width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img alt="Licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-blue"></a>
-  <img alt="123 skills" src="https://img.shields.io/badge/skills-123-7c5cff">
+  <img alt="125 skills" src="https://img.shields.io/badge/skills-125-7c5cff">
   <a href="https://celestialskill.com"><img alt="Browse on celestialskill.com" src="https://img.shields.io/badge/browse-celestialskill.com-111"></a>
 </p>
 
 # Celestial skills
 
-**123 open skills that teach AI agents how your product should look, work and be built** — 5 design skills (how a brand looks), 55 experience skills (how a journey works) and 63 engineering skills (how it's built and shipped), all written on one shared core so they work together.
+**125 open skills that teach AI agents how your product should look, work and be built** — 7 design skills (how a brand looks), 55 experience skills (how a journey works) and 63 engineering skills (how it's built and shipped), all written on one shared core so they work together.
 
 Each folder in [`skills/`](skills/) is one skill: a `SKILL.md` your agent reads first, with its files beside it. A design skill's `SKILL.md` holds what every task needs — the brand, colour and type, components, icons, the do and don't rules, dark mode and brand assets — and lists its `references/` files (components, patterns, templates, decks and documents, accessibility, foundations, Tailwind and the core foundations), so an agent opens only the detail a task needs; beside it sit `tokens.json`, `assets/` (the logo or a placeholder, a dark logo when there is one, and `fonts/fonts.css` with each font's source and licence) and `templates/` (starter code for web, mobile web, iOS and Android, and document templates). Engineering skills add `AGENTS.md` and editor rules; practice skills add `references/`. The same files come with each skill's download and link on [celestialskill.com](https://celestialskill.com); licensed font files are published only there, never in this repository.
 
@@ -58,14 +58,16 @@ So the first draft follows your brand, covers the edge cases and passes your che
 
 Browse, preview and remix every skill — and see each one rendered in any design skill — at [celestialskill.com](https://celestialskill.com).
 
-## Design skills (5)
+## Design skills (7)
 
 How a brand looks.
 
 | Skill | What it covers |
 |---|---|
+| [Bootstrap-based](skills/bootstrap-based-design/) | A familiar, neutral web UI language adapted from Bootstrap 5.3: one confident blue, gray neutrals, the system font, 6px corners and 38px controls — for admin screens, internal tools, documentation and quick product sites. |
 | [Jupiter Admin Kit](skills/jupiter-design/) | An admin kit of 36 ready templates across eight areas — operations, billing, CRM, inventory, support, analytics, team and account — in one calm shell: Public Sans at 14px, blue-grey hairlines, 6px corners, a blue-grey primary and its complement, terracotta, as the secondary brand colour. |
 | [Mars](skills/mars-design/) | Editorial serif headlines on dusty Mars-red neutrals, deep aubergine ink, Mars rust as the primary and wine as the secondary brand colour, and numbered mono labels. |
+| [Material-based](skills/material-based-design/) | An adaptable product UI language adapted from Material Design 3: baseline purple primary, tonal surfaces, Roboto type scale, pill buttons, 56px fields, 12px cards and state layers. |
 | [Mercury](skills/mercury-design/) | A bright workspace for AI agents: Manrope at weight 500–700, graphite ink on cool white, soft-shadow cards with 16px corners, and one cobalt for actions and agent states. |
 | [Nova](skills/nova-design/) | HAI Automation Platform: Poppins on a near-white canvas, Nova Primary Blue actions, sky-blue secondary, soft 7–8px corners. |
 | [USWDS-based](skills/uswds-based-design/) | A clear, plain public-service UI language adapted from the U.S. Web Design System 3.14: a strong blue primary, a red secondary, Source Sans at 17px, bold Merriweather headings, square fields and a bright focus ring — for forms, services and information sites. |

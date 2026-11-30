@@ -1,0 +1,360 @@
+---
+name: bootstrap-based-design
+core: "1.6"
+dials: { density: default, shape: soft, depth: hairline, contrast: standard }
+accent-scope: primary actions, links, active and selected states
+icons: lucide
+overrides:
+  - token: control-height
+    value: 38px
+    reason: Matches the reference: Bootstrap buttons and fields are 38px (16px text at 1.5 line height, 6px padding, 1px border)
+  - token: input-border
+    value: #6c757d
+    reason: Accessibility: Bootstrap's default field border #dee2e6 is 1.3:1 on white; gray-600 #6c757d reaches 3:1 (WCAG 1.4.11)
+  - token: link-color
+    value: #0a58ca
+    reason: Accessibility: Bootstrap's link blue #0d6efd is 4.27:1 on its #f8f9fa section background; its own link-hover blue #0a58ca reaches 4.5:1 everywhere
+  - token: focus-ring
+    value: 2px solid #0d6efd, 2px outside
+    reason: Accessibility: Bootstrap's default focus glow is the primary at 25% opacity (about 1.4:1); a solid primary ring reaches 3:1 (WCAG 2.4.13)
+description: "Design-system skill for Bootstrap-based (getbootstrap.com). Use whenever creating any UI, landing page, dashboard, app screen, document, deck, report, prototype, or graphic that should look like Bootstrap-based — A familiar, neutral web UI language adapted from Bootstrap 5.3: one confident blue, gray neutrals, the system font, 6px corners and 38px controls — for admin screens, internal tools, documentation and quick product sites. Fonts: system-ui, ui-monospace. Icons: Lucide. Triggers on 'Bootstrap-based style', 'Bootstrap-based look', or any request to design something for a Bootstrap-based-branded product. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+---
+
+# Bootstrap-based — Design System Skill
+
+> **Source and licence.** Based on the Bootstrap 5.3.9 (https://github.com/twbs/bootstrap), licensed under [MIT License](https://github.com/twbs/bootstrap/blob/main/LICENSE). Colour, type, spacing and component values read from Bootstrap 5.3.9 dist/css/bootstrap.css and mapped onto Celestial core tokens and ladders. Field borders and the focus ring are changed to meet WCAG 2.2 AA (see overrides). All wording is original. Bootstrap is a project of The Bootstrap Authors. This skill is not made or endorsed by the Bootstrap team.
+
+A neutral web interface language adapted from Bootstrap 5.3: a single confident blue (#0d6efd) for primary actions and links, a gray secondary (#6c757d), status colours for success, warning, danger and info, and gray neutrals on a white page. Text is set in the visitor's system font at 16px with 1.5 line height; headings are weight 500 from 40px down to 16px, with light display sizes for heroes.
+
+Shapes are quiet: 6px corners on buttons, fields, cards and menus, 1px hairlines, and shadows only on menus and dialogs. It suits admin screens, internal tools, documentation sites and simple product pages where familiarity matters more than a distinctive brand.
+
+Values are Bootstrap 5.3.9's, read from its published CSS. The field border and focus ring are deliberately stronger than Bootstrap's defaults so the skill meets WCAG 2.2 AA. Fonts are the visitor's system font stack. Bootstrap Icons (MIT) suit this skill; Lucide is the Celestial default and has the same line style.
+
+---
+
+## Where these values come from
+- **From the references:** exact colours, fonts, corner radii, sizes and the main button are taken from the website https://getbootstrap.com/ (Bootstrap 5.3.9, MIT License).
+- **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
+- **Celestial core v1.6:** spacing, grid, motion and the accessibility minimums.
+- **Off the core ladders:** 4 values (listed under `overrides` in the frontmatter, each with its reason).
+
+## Brand Personality
+
+| Trait | Expression |
+|---|---|
+| **Familiar** | Patterns people already know how to use: a blue primary, gray secondary, outlined fields and plain cards. |
+| **Neutral** | The system font and gray neutrals, so the product content leads. |
+| **Practical** | Dense enough for admin screens and tables, readable enough for documentation. |
+| **Plain-spoken** | Short sentence-case labels and direct help text. |
+
+Tone of voice: Plain and practical: sentence-case labels, verbs on buttons, one short sentence of help under a field, no exclamation marks.
+
+**Logo** — a placeholder — an initial tile on the accent (`#0d6efd`) — until the brand's own logo is added followed by the wordmark **Bootstrap-based** set in a bold grotesk (Inter 700, −0.03em tracking). Keep clear space equal to the mark's width; never stretch, outline or recolour the mark.
+
+Sample copy in the brand voice: eyebrow `Getting started` · headline "Ship the admin screen today" · body "Start from familiar parts — forms, tables, cards and alerts — and change only what your product needs." · CTA "Create project" · stat "38px standard control height".
+
+---
+
+## Color Tokens
+
+```css
+:root {
+  /* Palette */
+  --bootstrap-page-background: #ffffff;   /* page background */
+  --bootstrap-card-surface: #ffffff;   /* card surface — cards, inputs and menus (outlined, not filled) */
+  --bootstrap-section-band: #f8f9fa;   /* section band — tertiary background: alternating sections, table stripes */
+  --bootstrap-secondary-surface: #e9ecef;   /* secondary surface — wells, disabled fields, progress tracks */
+  --bootstrap-ink-text: #212529;   /* ink text — headings */
+  --bootstrap-body-text: #212529;   /* body text */
+  --bootstrap-muted-text: #595c5f;   /* muted text — secondary text, help text and captions (the body colour at 75%) */
+  --bootstrap-border: #dee2e6;   /* border — hairlines, card, table and divider borders */
+  --bootstrap-input-border: #6c757d;   /* input border — fields, selects, checkboxes and radios (3:1) */
+  --bootstrap-brand-accent: #0d6efd;   /* brand accent — primary buttons, active and selected fills, the logo tile */
+  --bootstrap-primary-button: #0d6efd;   /* primary button — the main action, with a white label */
+  --bootstrap-link: #0a58ca;   /* link — text links and selected text (Bootstrap's link-hover blue, 4.5:1 on every background) */
+  --bootstrap-primary-button-hover: #0b5ed7;   /* primary button hover */
+  --bootstrap-primary-button-pressed: #0a58ca;   /* primary button pressed — and link hover */
+  --bootstrap-secondary-brand-colour: #6c757d;   /* secondary brand colour — secondary buttons and quieter actions */
+  --bootstrap-focus-ring: #0d6efd;   /* focus ring — solid, 2px outside the control */
+  --bootstrap-success: #198754;   /* success — text, icons and success buttons */
+  --bootstrap-warning: #664d03;   /* warning — text and icons */
+  --bootstrap-warning-fill: #ffc107;   /* warning fill — warning badges and alert accents, always with dark text (graphics) */
+  --bootstrap-error: #dc3545;   /* error — text, icons, field borders and destructive buttons */
+  --bootstrap-info: #055160;   /* info — text and icons */
+
+  /* Semantic roles (derived from the palette above) */
+  --bootstrap-bg:        #ffffff;
+  --bootstrap-surface:   #ffffff;
+  --bootstrap-band:      #f8f9fa;
+  --bootstrap-ink:       #212529;
+  --bootstrap-ink-2:     #212529;
+  --bootstrap-muted:     #595c5f;
+  --bootstrap-line:      #dee2e6;
+  --bootstrap-accent:    #0d6efd;
+  --bootstrap-on-accent: #ffffff;
+  --bootstrap-secondary: #6c757d;
+  --bootstrap-button:    #0d6efd;
+  --bootstrap-on-button: #ffffff;
+  --bootstrap-ok:        #198754;
+  --bootstrap-warn:      #664d03;
+  --bootstrap-bad:       #dc3545;
+}
+```
+
+**Palette rules**
+
+- Page is `#ffffff`; cards and panels sit on `#ffffff`; use `#f8f9fa` for alternating bands and wells. Never drift the neutrals warmer or cooler than these.
+- Text is `#212529` for headings, `#212529` for body and `#595c5f` for captions and placeholders. Hairlines are `#dee2e6`.
+- The primary brand colour `#0d6efd` fills the primary action; it appears only in these roles: primary actions, links, active and selected states. One primary action per screen; the secondary `#6c757d` balances it.
+- Status colours (`#198754` success, `#664d03` warning, `#dc3545` danger) mean state, never decoration.
+- Flat with 1px hairlines. Only menus, popovers and dialogs lift, with a soft 0 8px 16px shadow at 15%.
+
+---
+
+## Typography
+
+| Role | Font | Weight | Notes |
+|---|---|---|---|
+| **Display / H1–H3** | system-ui | 500 | letter-spacing -.01em, line-height 1.05–1.1 |
+| **Body / UI / H4–H6** | system-ui | 400 (500 for emphasis) | 15–16px, line-height 1.5 |
+| **Labels / eyebrows / code** | ui-monospace | 400–500 | 11–12px, +0.06em tracking, uppercase eyebrows |
+
+```css
+--font-display: 'system-ui', system-ui, sans-serif;
+--font-body:    'system-ui', system-ui, sans-serif;
+--font-mono:    'ui-monospace', ui-monospace, monospace;
+```
+
+Load from Google Fonts: `https://fonts.googleapis.com/css2?family=system-ui&family=ui-monospace&display=swap`
+
+### Type scale
+
+| Token | Size | Line-height | Letter-spacing |
+|---|---|---|---|
+| display | 56–72px | 1.02 | -.01em |
+| h1 | 44px | 1.05 | -.01em |
+| h2 | 32–36px | 1.1 | -.01em |
+| h3 | 22–28px | 1.15 | -.01em |
+| title | 18–20px | 1.3 | 0 |
+| body | 15–16px | 1.5 | 0 |
+| small | 13–14px | 1.45 | 0 |
+| label | 11–12px | 1 | +0.06em, uppercase |
+
+---
+
+## Shape and density — dials on the core ladders
+
+Everything structural follows **Celestial core v1.6** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Bootstrap-based sits on each ladder.
+
+| Dial | Bootstrap-based | Sets |
+|---|---|---|
+| Density | Default | control height 38px, padding step, base font size, table row height |
+| Shape | Soft | control radius 6px, card radius 6px, chip radius |
+| Depth | Hairline | elevation mode: Hairline only, border width 1px |
+| Contrast | Standard | ink steps, display weight 500, accent intensity |
+
+```css
+--control-height: {core.control.38};
+--radius-control: {core.radius.6};
+--radius-card:    {core.radius.6};
+--rule-style:     solid 1px;
+```
+
+- Accent scope: **primary actions, links, active and selected states** — the accent appears in this role and nowhere else.
+- 6px corners on buttons, fields, cards, menus and badges; 4px on small controls, 8px on large ones; full pills only for pill badges. Max content width 1200px.
+- One filled blue primary per view, gray secondary and outlined buttons beside it. Fields are white with a gray border and 6px corners; cards are white with a hairline border and no shadow.
+
+**Overrides** (off-ladder values, each with a reason):
+- `control-height` = 38px — Matches the reference: Bootstrap buttons and fields are 38px (16px text at 1.5 line height, 6px padding, 1px border)
+- `input-border` = #6c757d — Accessibility: Bootstrap's default field border #dee2e6 is 1.3:1 on white; gray-600 #6c757d reaches 3:1 (WCAG 1.4.11)
+- `link-color` = #0a58ca — Accessibility: Bootstrap's link blue #0d6efd is 4.27:1 on its #f8f9fa section background; its own link-hover blue #0a58ca reaches 4.5:1 everywhere
+- `focus-ring` = 2px solid #0d6efd, 2px outside — Accessibility: Bootstrap's default focus glow is the primary at 25% opacity (about 1.4:1); a solid primary ring reaches 3:1 (WCAG 2.4.13)
+
+---
+
+## Marketing page layout
+
+Layout family: **feature landing — hero, feature grid, stats, pricing, FAQ**.
+
+1. **Nav** on the band colour — mark + wordmark, four links, a ghost log-in and a filled CTA.
+2. **Hero, centred** — a badge, a balanced display headline, a lead, a filled and a secondary CTA, a mono trust line.
+3. **Features** — eyebrow, H2, intro, then four cards with numbered icon tiles.
+4. **How it works** — three numbered steps beside an inset UI card; **Testimonial**; **Stats band** on the band colour; **Logo wall**.
+5. **Feature spotlight** with tabs and three cards; **Everything included** six-item list; single-plan **pricing** card with a billing-cycle segmented control.
+6. **FAQ** — category chips and an accordion; **CTA** card; **Footer** — four columns on the band colour.
+
+---
+
+## Components
+
+*As the reference shows it — In Bootstrap: a 38px button with 6px corners, a 16px regular-weight label and 12px side padding; small and large sizes step to 4px and 8px corners.*
+
+**Primary button** — bg `#0d6efd`, text `#ffffff`, height 38px, padding 0 16px, radius 6px, 14px system-ui 500; hover `#0b5ed7`; focus-visible 2px `#0d6efd` ring; disabled at 45% opacity.
+
+**States** (core anatomy, brand values) — hover `#0b5ed7` (label 5.8:1), active `#0a58ca` + 1px nudge, focus-visible 2px `#0d6efd` ring offset 2px (4.5:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (`#6c757d`) hovers to `#5d656c` and presses to `#52595f`; outline hovers to `#f0f1f2` and presses to `#e5e6e8` with its border in `#212529`; dark hovers to `#4d5154`; ghost hovers to `#f2f2f2` and presses to `#e9e9ea`. Focus, disabled and loading are the same for every type. Fields: hover border `#212529`, focus border + 3px soft ring in the focus colour, error `#dc3545` border plus icon and written fix, success `#198754`, disabled on `#f8f9fa`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
+
+**Secondary button** — bg `#6c757d`, text `#ffffff`, same geometry. **Outline** — transparent, 1px `#6c757d` border, text `#212529`; hover bg `#f8f9fa`. **Ghost** — no border, hover bg `#f8f9fa`.
+
+*As the reference shows it — In Bootstrap: a white 38px field with 6px corners and 12px side padding; this skill draws its border in gray #6c757d so it reaches 3:1.*
+
+**Input** — height 38px, bg `#ffffff`, 1px `#6c757d`, radius 6px, placeholder `#595c5f`; focus border `#0d6efd` + 3px soft ring; error border `#dc3545`; helper text 12px `#595c5f` below, never in a tooltip.
+
+**Select / menu** — same shell as input with a trailing chevron; menu on `#ffffff` with 3px corners and the overlay shadow; selected row on `#f8f9fa` with a check.
+
+**Checkbox / radio / toggle** — 16px box with 4px corners (radio round), filled `#0d6efd` when on; toggle 36×20 pill, knob white, on = `#0d6efd`.
+
+**Chip / badge** — 28px chip and 24px badge, radius 6px, soft tint of the semantic colour with its text colour; a dot before the label for live states.
+
+*As the reference shows it — In Bootstrap: a white card with a 1px hairline border, 6px corners, 16px padding and no shadow.*
+
+**Card** — bg `#ffffff`, 1px `#dee2e6`, radius 6px, padding 16px, shadow `none`; a heading, body copy, and at most one action.
+
+**Table** — header row 12px uppercase mono in `#595c5f`, rows separated by `#dee2e6`, numerals tabular, status as badges, row actions in a trailing ⋯ menu.
+
+**Alert** — 1px border and soft tint of its semantic colour, 18px icon, bold first sentence, dismiss × at the end; lives in the flow, unlike a toast (dark `#212529` pill, bottom-centre, one undo action).
+
+**Modal / drawer** — `#ffffff`, radius 6px, overlay shadow, 24px padding; destructive confirm uses a `#dc3545` filled button; both close on Escape or a click outside.
+
+**Navigation** — breadcrumbs with chevron separators and the current page in `#212529`; tabs with a 2px `#0d6efd` underline; pagination as 30px square buttons with the current page filled `#212529`.
+
+**App shell** — 52px top bar on `#ffffff` with a pill search, primary action and avatar; a 40px icon rail and a 200px sidebar with 12.5px items, the active item tinted `#ddebff`; the body scrolls beneath a sticky chrome.
+
+---
+
+## Icons — Lucide
+
+Use **[Lucide](https://lucide.dev/)** (Lucide contributors). ISC — free for commercial use, no attribution required. Style: 24-unit grid, 2px round-capped stroke; the shadcn/ui default set.
+
+- **Size:** 14px in small buttons, 16px in base buttons, inputs and nav, 18px in large buttons and alerts, 24px in feature lists. Icons take `currentColor`, never the accent on their own.
+- **Placement:** a leading icon names the action, a trailing arrow or chevron says where it goes; icon buttons are square with one glyph and no label.
+- **Core set:** search, plus, minus, check, close, arrow-right, chevron-down/left/right, bell, gear, user, users, chat, mail, calendar, clock, home, folder, file, download, upload, edit, trash, filter, star, heart, lock, globe, info, warning.
+
+```html
+npm i lucide-react
+import { LayoutDashboard } from "lucide-react"
+<LayoutDashboard size={16} />
+```
+
+---
+
+## Best for
+
+Admin and internal tools, dashboards with tables and forms, documentation sites and quick product or marketing pages.
+
+---
+
+## Do / Don't
+
+| Do | Don't |
+|---|---|
+| Use one filled primary button per view; put secondary and cancel actions in gray or outlined buttons beside it. | Do not use Bootstrap's pale default field border; fields must reach 3:1. |
+| Write labels and headings in sentence case, and start button labels with a verb. | Do not remove the focus ring or replace it with a faint glow. |
+| Put a visible label above every field and one short line of help below it when needed. | Do not put white text on the warning or info fills. |
+| Show errors next to the field in the error colour with an icon and a sentence that says how to fix it. | Do not use more than one primary button in a group of actions. |
+| Use the warning fill only behind dark text; use the dark warning colour for warning text and icons. | Do not use colour alone to mean success, warning or error; add an icon or text. |
+| Keep corners at 6px, with 4px on small controls and 8px on large ones. | Do not use the Bootstrap logo or name in a product's own branding. |
+| Lift only menus, popovers and dialogs; keep cards flat with a hairline border. |  |
+
+**Do** — keep the primary for the one main action and the secondary for balance; set headings in system-ui at weight 500 with -.01em tracking; use 6px controls and 6px panels everywhere; separate surfaces with tone and hairlines; let status colours mean state.
+
+**Don't** — introduce a third brand colour or a second display face; mix corner radii; add drop shadows or glows; use colour for decoration; centre what the layout family sets left (or vice versa).
+
+---
+
+## Quick-start CSS
+
+```css
+:root{--bg:#ffffff;--surface:#ffffff;--band:#f8f9fa;--ink:#212529;--ink-2:#212529;--muted:#595c5f;--line:#dee2e6;--line-strong:#6c757d;--accent:#0d6efd;--on-accent:#ffffff;--button:#0d6efd;--on-button:#ffffff;
+--display:'system-ui', system-ui, sans-serif;--body:'system-ui', system-ui, sans-serif;--mono:'ui-monospace', ui-monospace, monospace;--r:6px;--rc:6px;}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:-.01em;line-height:1.1;margin:0}
+h1{font-size:clamp(36px,5vw,64px)} h2{font-size:clamp(28px,3.4vw,40px)} h3{font-size:22px}
+p{color:var(--ink-2);margin:0}
+.eyebrow{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:var(--r);background:var(--button);color:var(--on-button);font:500 14px/1 var(--body);border:1px solid transparent;text-decoration:none;cursor:pointer}
+.btn.secondary{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--rc);padding:16px;box-shadow:none}
+.input{height:40px;border:1px solid var(--line-strong);border-radius:var(--r);background:var(--surface);padding:0 12px;font:inherit;color:var(--ink)}
+.input:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px #ddebff}
+.badge{display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:var(--r);font-size:12px;font-weight:500;background:#ddebff;color:#0b5ed7}
+.logo{display:inline-flex;align-items:center;gap:8px;font:700 19px/1 var(--body);letter-spacing:-.03em}
+```
+
+When building for Bootstrap-based: start from this CSS, keep every surface on these tokens, and let the primary carry the eye, with the secondary for balance.
+
+## Brand colours
+Two brand colours balance every Bootstrap-based output. **Primary** `#0d6efd` — the primary action, outline buttons (border `#6c757d`, label `#212529`), the logo and the key figure. **Secondary** `#6c757d` — the secondary button (`#6c757d` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#6c757d` where it is text. Never give the two equal weight side by side.
+
+**Button states** — every type has the same six states, each from its own colour: primary `#0d6efd` → hover `#0b5ed7` → active `#0a58ca`; secondary `#6c757d` → `#5d656c` → `#52595f`; outline fill → `#f0f1f2` → `#e5e6e8`; ghost → `#f2f2f2` → `#e9e9ea`. Focus-visible is a 2px `#0d6efd` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
+
+## Dark mode
+Bootstrap-based's dark palette comes from its references. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `assets/tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
+
+| Role | Light | Dark |
+|---|---|---|
+| Page | `#ffffff` | `#212529` |
+| Card surface | `#ffffff` | `#2b3035` |
+| Section band | `#f8f9fa` | `#303438` |
+| Ink | `#212529` | `#dee2e6` |
+| Body text | `#212529` | `#dee2e6` |
+| Muted text | `#595c5f` | `#afb3b7` |
+| Border | `#dee2e6` | `#495057` |
+| Field border | `#6c757d` | `#adb5bd` |
+| Brand | `#0d6efd` | `#6ea8fe` |
+| Primary button | `#0d6efd` | `#0d6efd` |
+| Button label | `#ffffff` | `#ffffff` |
+| Secondary | `#6c757d` | `#a7acb1` |
+| Focus | `#0d6efd` | `#6ea8fe` |
+| Success | `#198754` | `#75b798` |
+| Warning | `#664d03` | `#ffda6a` |
+| Error | `#dc3545` | `#ea868f` |
+
+Rules: follow the user's system setting unless they choose a mode, and remember the choice; on dark, lift with a lighter surface step, not a darker shadow; the same contrast minimums apply (text 4.5:1, UI parts and focus 3:1); use the dark-background logo, and never invert a photo or a full-colour logo.
+
+## Imagery
+- **Photography:** plain product screenshots and simple, well-lit photos; no heavy filters.
+- **Illustration:** sparing, flat and in the primary blue with gray.
+- **Icons:** 16px line icons in the text colour, beside labels and in buttons.
+- **Text over images:** only on a dark overlay that keeps text at 4.5:1.
+
+## Agent prompt guide
+How an AI agent should build anything with Bootstrap-based:
+1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them.
+2. **Actions.** One primary action per view: `#0d6efd` with a `#ffffff` label, 6px corners, 38px tall. Next most important: the secondary button (`#6c757d` fill, `#ffffff` label). Everything else: outline or ghost.
+3. **Type.** Headings in system-ui at weight 500; body in system-ui at 16px; labels in Sentence case.
+4. **Surfaces.** Page `#ffffff`, cards `#ffffff` with 6px corners, hairlines `#dee2e6`, field borders `#6c757d`.
+5. **Brand colour scope.** `#0d6efd` is for primary actions, links, active and selected states; success `#198754`, warning `#664d03` and error `#dc3545` mean state only, always with words or an icon.
+6. **States.** Hover `#0b5ed7`, pressed `#0a58ca`, focus a 2px `#0d6efd` ring, disabled at 45%.
+7. **Check before you finish.** Text at 4.5:1, every control reachable and labelled, targets at least 24px (44px on touch), nothing shown by colour alone, and empty, loading and error states drawn.
+
+**Example prompts**
+- “Build the account settings page in the Bootstrap-based style: a page header, two cards of form fields and one primary Save button.”
+- “Make a 16:9 title slide and a two-column content slide in Bootstrap-based.”
+- “Write a launch email in Bootstrap-based's voice with one call to action.”
+
+## Brand assets
+### Logo
+**Placeholder.** No logo was supplied, so this skill uses an initial tile on the accent and the brand name in the display face. Don’t invent a symbol; replace the placeholder with the brand’s logo files (including its dark-background version) when you have them. The placeholder is `assets/logo-placeholder.svg`.
+
+### Fonts
+| Family | Used for | Weights | Source and licence |
+|---|---|---|---|
+| system-ui | Display, Body | 400, 500, 600 | The system font stack; nothing to install. |
+| ui-monospace | Mono | 400 | The system font stack; nothing to install. |
+
+Load every family at once with `assets/fonts/fonts.css`. In decks and documents, install the same families (or embed them) before you start; if a family is missing, use the closest system face and say so.
+
+### Using these assets
+The logo, its dark version and any supplied font files belong to their owners. Use them only to make Bootstrap-based work, as they are, and keep the font licences. The asset files sit beside this file in `assets/` (in the download and the public repository); a linked copy lists each one's web address under *Files with this skill*.
+
+## Reference files
+This file holds what every Bootstrap-based task needs. The detail is in files beside it — open one when a task calls for it:
+- [`references/components.md`](references/components.md) — building or reviewing a component: anatomy, sizes, variants, every state, and this skill's own custom components
+- [`references/patterns.md`](references/patterns.md) — common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications and sign-in
+- [`references/templates.md`](references/templates.md) — a whole page, app screen, journey or starter project: the composition to follow and the starter files
+- [`references/outputs.md`](references/outputs.md) — decks, documents, PDFs, emails, social posts, charts and print
+- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours
+- [`references/accessibility.md`](references/accessibility.md) — checking or writing for accessibility: the WCAG 2.2 AA requirements this skill must meet
+- [`references/tailwind.md`](references/tailwind.md) — working in Tailwind: the theme, how the roles map to utilities, and dark mode
+- [`references/core.md`](references/core.md) — anything structural the sections above do not settle: the shared ladders, grid, breakpoints, motion and token contract
+- [`tokens.json`](tokens.json) — every token as W3C design tokens; [`assets/tokens.dark.json`](assets/tokens.dark.json) for dark mode and [`assets/tailwind.css`](assets/tailwind.css) as a Tailwind v4 theme

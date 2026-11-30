@@ -1,0 +1,9 @@
+Bootstrap-based — a Celestial skill (https://celestialskill.com)
+
+Based on the Bootstrap 5.3.9
+https://github.com/twbs/bootstrap
+Licensed under MIT License (https://github.com/twbs/bootstrap/blob/main/LICENSE).
+
+Changes: Colour, type, spacing and component values read from Bootstrap 5.3.9 dist/css/bootstrap.css and mapped onto Celestial core tokens and ladders. Field borders and the focus ring are changed to meet WCAG 2.2 AA (see overrides). All wording is original.
+
+Bootstrap is a project of The Bootstrap Authors. This skill is not made or endorsed by the Bootstrap team.

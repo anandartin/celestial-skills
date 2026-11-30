@@ -1,0 +1,9 @@
+Material-based — a Celestial skill (https://celestialskill.com)
+
+Based on the Material Design 3 (Material Web tokens)
+https://github.com/material-components/material-web
+Licensed under Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+Changes: Baseline light tokens from Material Web 2.5.0 (tokens v0_192) mapped onto Celestial core v1.4 tokens and ladders, with original wording.
+
+Material Design and Google are trademarks of Google LLC. This skill is not made or endorsed by Google.
