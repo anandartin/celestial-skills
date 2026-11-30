@@ -1,0 +1,364 @@
+---
+name: uswds-based-design
+core: "1.6"
+dials: { density: comfortable, shape: soft, depth: hairline, contrast: bold }
+accent-scope: primary actions, links and selected states
+icons: lucide
+overrides:
+  - token: radius-field
+    value: 0px
+    reason: Matches the reference: USWDS fields are square while buttons have 4px corners
+  - token: card-border
+    value: 2px
+    reason: Matches the reference: USWDS cards use a 2px light border
+  - token: focus-ring
+    value: 4px solid #0076d6, no offset
+    reason: Accessibility: the USWDS focus outline is 4px with no offset in #2491ff, which is 2.81:1 on the #f0f0f0 band; blue-50v #0076d6 from the USWDS palette reaches 3:1 on every background
+  - token: muted-text
+    value: #565c65
+    reason: Accessibility: the USWDS hint colour #71767a is 4.03:1 on the #f0f0f0 band; base-dark #565c65 reaches 4.5:1 on every background
+description: "Design-system skill for USWDS-based (designsystem.digital.gov). Use whenever creating any UI, landing page, dashboard, app screen, document, deck, report, prototype, or graphic that should look like USWDS-based — A clear, plain public-service UI language adapted from the U.S. Web Design System 3.14: a strong blue primary, a red secondary, Source Sans at 17px, bold Merriweather headings, square fields and a bright focus ring — for forms, services and information sites. Fonts: Merriweather, Source Sans 3, Roboto Mono. Icons: Lucide. Triggers on 'USWDS-based style', 'USWDS-based look', or any request to design something for a USWDS-based-branded product. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+---
+
+# USWDS-based — Design System Skill
+
+> **Source and licence.** Based on the U.S. Web Design System (USWDS) 3.14.0 (https://github.com/uswds/uswds), licensed under [CC0 1.0 for GSA's modifications; Source Sans, Merriweather and Public Sans under the SIL Open Font License 1.1](https://github.com/uswds/uswds/blob/develop/LICENSE.md). Colour, type, spacing and component values read from USWDS 3.14.0 dist/css/uswds.css and mapped onto Celestial core tokens and ladders; muted text uses base-dark and the focus outline blue-50v so both pass on the base-lightest band. All wording is original. USWDS is maintained by the U.S. General Services Administration. This skill is not made or endorsed by GSA or the U.S. government, and a product built with it must not suggest that it is.
+
+A public-service interface language adapted from the U.S. Web Design System: a strong blue primary (#005ea2) for actions and links, a red secondary (#d83933) used sparingly, near-black ink (#1b1b1b) on white, and a gray-5 band (#f0f0f0) for alerts and alternating sections. Body text is Source Sans at 17px with 1.5 line height; headings are bold Merriweather from 39px down.
+
+Controls are 40px tall. Buttons have 4px corners and bold labels; fields are square with a dark gray border; cards have 8px corners and a 2px light border. Focus is a 4px blue outline with no offset. It suits forms, step-by-step services, eligibility checkers and information sites that must work for everyone.
+
+Values are USWDS 3.14.0's, read from its compiled CSS. USWDS ships its own builds of Source Sans Pro, Merriweather and Public Sans under the OFL; this skill loads Source Sans 3 (the current Google Fonts release of Source Sans), Merriweather and Roboto Mono from Google Fonts. Muted text is base-dark rather than the hint colour, and the focus outline is blue-50v rather than #2491ff, so both read on the gray band. USWDS has no dark mode; the dark palette here is generated from the light one.
+
+---
+
+## Where these values come from
+- **From the references:** exact colours, fonts, corner radii, sizes and the main button are taken from the website https://designsystem.digital.gov/ (U.S. Web Design System (USWDS) 3.14.0, CC0 1.0 for GSA's modifications; Source Sans, Merriweather and Public Sans under the SIL Open Font License 1.1).
+- **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
+- **Celestial core v1.6:** spacing, grid, motion and the accessibility minimums.
+- **Off the core ladders:** 4 values (listed under `overrides` in the frontmatter, each with its reason).
+
+## Brand Personality
+
+| Trait | Expression |
+|---|---|
+| **Clear** | Plain words, one idea per screen and large, readable type. |
+| **Trustworthy** | A steady blue, bold serif headings and nothing decorative. |
+| **Inclusive** | Big targets, strong contrast and a focus ring nobody can miss. |
+| **Practical** | Forms and step-by-step services come first; everything else supports them. |
+
+Tone of voice: Plain language: short sentences, everyday words, the reader addressed as "you", instructions before explanations, no jargon and no exclamation marks.
+
+**Logo** — a placeholder — an initial tile on the accent (`#005ea2`) — until the brand's own logo is added followed by the wordmark **USWDS-based** set in the display face (Merriweather). Keep clear space equal to the mark's width; never stretch, outline or recolour the mark.
+
+Sample copy in the brand voice: eyebrow `Apply online` · headline "Check if you can apply" · body "Answer five short questions. It takes about 3 minutes and you can stop at any time." · CTA "Start now" · stat "3 min average time to finish".
+
+---
+
+## Color Tokens
+
+```css
+:root {
+  /* Palette */
+  --uswds-page-background: #ffffff;   /* page background */
+  --uswds-card-surface: #ffffff;   /* card surface — cards, fields and menus */
+  --uswds-section-band: #f0f0f0;   /* section band — base-lightest: alternating sections, alerts and wells */
+  --uswds-ink-text: #1b1b1b;   /* ink text — headings */
+  --uswds-body-text: #1b1b1b;   /* body text */
+  --uswds-muted-text: #565c65;   /* muted text — base-dark: hints, captions and secondary text */
+  --uswds-border: #dfe1e2;   /* border — base-lighter: hairlines, card borders and dividers */
+  --uswds-input-border: #565c65;   /* input border — base-dark: fields, selects, checkboxes and radios (3:1) */
+  --uswds-brand-accent: #005ea2;   /* brand accent — primary: primary buttons, links and selected states */
+  --uswds-primary-button-hover: #1a4480;   /* primary button hover — primary-dark */
+  --uswds-primary-button-pressed: #162e51;   /* primary button pressed — primary-darker */
+  --uswds-primary-tint: #d9e8f6;   /* primary tint — primary-lighter: selected rows and highlighted panels (fill only) */
+  --uswds-secondary-brand-colour: #d83933;   /* secondary brand colour — secondary: the red secondary button fill with a white label, chart series and highlight shapes (graphics; never text) */
+  --uswds-secondary-button-hover: #b50909;   /* secondary button hover — secondary-dark */
+  --uswds-visited-link: #54278f;   /* visited link */
+  --uswds-focus-ring: #0076d6;   /* focus ring — 4px outline, no offset */
+  --uswds-success: #216e1f;   /* success — success-darker: text and icons */
+  --uswds-success-accent: #00a91c;   /* success accent — the success border on alerts and fields (graphics) */
+  --uswds-warning: #936f38;   /* warning — warning-darker: text and icons */
+  --uswds-warning-accent: #ffbe2e;   /* warning accent — the warning border on alerts (graphics) */
+  --uswds-error: #b50909;   /* error — error-dark: error messages, text and icons */
+  --uswds-error-accent: #d54309;   /* error accent — the error border on alerts (graphics) */
+  --uswds-info: #2e6276;   /* info — info-darker: text and icons */
+  --uswds-info-accent: #00bde3;   /* info accent — the info border on alerts (graphics) */
+
+  /* Semantic roles (derived from the palette above) */
+  --uswds-bg:        #ffffff;
+  --uswds-surface:   #ffffff;
+  --uswds-band:      #f0f0f0;
+  --uswds-ink:       #1b1b1b;
+  --uswds-ink-2:     #1b1b1b;
+  --uswds-muted:     #565c65;
+  --uswds-line:      #dfe1e2;
+  --uswds-accent:    #005ea2;
+  --uswds-on-accent: #ffffff;
+  --uswds-secondary: #d83933;
+  --uswds-button:    #005ea2;
+  --uswds-on-button: #ffffff;
+  --uswds-ok:        #216e1f;
+  --uswds-warn:      #936f38;
+  --uswds-bad:       #b50909;
+}
+```
+
+**Palette rules**
+
+- Page is `#ffffff`; cards and panels sit on `#ffffff`; use `#f0f0f0` for alternating bands and wells. Never drift the neutrals warmer or cooler than these.
+- Text is `#1b1b1b` for headings, `#1b1b1b` for body and `#565c65` for captions and placeholders. Hairlines are `#dfe1e2`.
+- The primary brand colour `#005ea2` fills the primary action; it appears only in these roles: primary actions, links and selected states. One primary action per screen; the secondary `#d83933` balances it.
+- Status colours (`#216e1f` success, `#936f38` warning, `#b50909` danger) mean state, never decoration.
+- Flat: no shadows. Cards use a 2px light border; alerts use a thick left border in their status colour on the gray band.
+
+---
+
+## Typography
+
+| Role | Font | Weight | Notes |
+|---|---|---|---|
+| **Display / H1–H3** | Merriweather | 700 | letter-spacing -.02em, line-height 1.05–1.1 |
+| **Body / UI / H4–H6** | Source Sans 3 | 400 (500 for emphasis) | 15–16px, line-height 1.5 |
+| **Labels / eyebrows / code** | Roboto Mono | 400–500 | 11–12px, +0.06em tracking, uppercase eyebrows |
+
+```css
+--font-display: 'Merriweather', system-ui, sans-serif;
+--font-body:    'Source Sans 3', system-ui, sans-serif;
+--font-mono:    'Roboto Mono', ui-monospace, monospace;
+```
+
+Load from Google Fonts: `https://fonts.googleapis.com/css2?family=Merriweather&family=Source+Sans+3&family=Roboto+Mono&display=swap`
+
+### Type scale
+
+| Token | Size | Line-height | Letter-spacing |
+|---|---|---|---|
+| display | 56–72px | 1.02 | -.02em |
+| h1 | 44px | 1.05 | -.02em |
+| h2 | 32–36px | 1.1 | -.02em |
+| h3 | 22–28px | 1.15 | -.02em |
+| title | 18–20px | 1.3 | 0 |
+| body | 15–16px | 1.5 | 0 |
+| small | 13–14px | 1.45 | 0 |
+| label | 11–12px | 1 | +0.06em, uppercase |
+
+---
+
+## Shape and density — dials on the core ladders
+
+Everything structural follows **Celestial core v1.6** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where USWDS-based sits on each ladder.
+
+| Dial | USWDS-based | Sets |
+|---|---|---|
+| Density | Comfortable | control height 40px, padding step, base font size, table row height |
+| Shape | Soft | control radius 4px, card radius 8px, chip radius |
+| Depth | Hairline | elevation mode: Hairline only, border width 1px |
+| Contrast | Bold | ink steps, display weight 700, accent intensity |
+
+```css
+--control-height: {core.control.40};
+--radius-control: {core.radius.4};
+--radius-card:    {core.radius.8};
+--rule-style:     solid 1px;
+```
+
+- Accent scope: **primary actions, links and selected states** — the accent appears in this role and nowhere else.
+- 4px corners on buttons, square fields, 8px cards with a 2px border, 2px corners on tags. Max content width 1200px.
+- One bold blue primary button per page; outline buttons for other actions and the red secondary only when a second strong action is needed. Fields are square, white, with a dark gray border and the label and hint above.
+
+**Overrides** (off-ladder values, each with a reason):
+- `radius-field` = 0px — Matches the reference: USWDS fields are square while buttons have 4px corners
+- `card-border` = 2px — Matches the reference: USWDS cards use a 2px light border
+- `focus-ring` = 4px solid #0076d6, no offset — Accessibility: the USWDS focus outline is 4px with no offset in #2491ff, which is 2.81:1 on the #f0f0f0 band; blue-50v #0076d6 from the USWDS palette reaches 3:1 on every background
+- `muted-text` = #565c65 — Accessibility: the USWDS hint colour #71767a is 4.03:1 on the #f0f0f0 band; base-dark #565c65 reaches 4.5:1 on every background
+
+---
+
+## Marketing page layout
+
+Layout family: **feature landing — hero, feature grid, stats, pricing, FAQ**.
+
+1. **Nav** on the band colour — mark + wordmark, four links, a ghost log-in and a filled CTA.
+2. **Hero, centred** — a badge, a balanced display headline, a lead, a filled and a secondary CTA, a mono trust line.
+3. **Features** — eyebrow, H2, intro, then four cards with numbered icon tiles.
+4. **How it works** — three numbered steps beside an inset UI card; **Testimonial**; **Stats band** on the band colour; **Logo wall**.
+5. **Feature spotlight** with tabs and three cards; **Everything included** six-item list; single-plan **pricing** card with a billing-cycle segmented control.
+6. **FAQ** — category chips and an accordion; **CTA** card; **Footer** — four columns on the band colour.
+
+---
+
+## Components
+
+*As the reference shows it — In USWDS: a 40px blue button with 4px corners, a bold 17px label and 20px side padding; hover and press step to darker blues.*
+
+**Primary button** — bg `#005ea2`, text `#ffffff`, height 40px, padding 0 16px, radius 4px, 14px Source Sans 3 500; hover `#1a4480`; focus-visible 2px `#0076d6` ring; disabled at 45% opacity.
+
+**States** (core anatomy, brand values) — hover `#1a4480` (label 9.6:1), active `#162e51` + 1px nudge, focus-visible 2px `#0076d6` ring offset 2px (4.6:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (`#d83933`) hovers to `#ba312c` and presses to `#a42b27`; outline hovers to `#e6eff6` and presses to `#d1e2ee` with its border in `#005ea2`; dark hovers to `#494949`; ghost hovers to `#f1f1f1` and presses to `#e8e8e8`. Focus, disabled and loading are the same for every type. Fields: hover border `#1b1b1b`, focus border + 3px soft ring in the focus colour, error `#b50909` border plus icon and written fix, success `#216e1f`, disabled on `#f0f0f0`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
+
+**Secondary button** — outline: transparent, 1px `#005ea2` border, text `#005ea2`, same geometry. **Accent button** — bg `#d83933`, text `#ffffff`. **Outline** — transparent, 1px `#005ea2` border, text `#d83933`; hover bg `#f0f0f0`. **Ghost** — no border, hover bg `#f0f0f0`.
+
+*As the reference shows it — In USWDS: a square white 40px field with a 1px dark gray border, the label and hint above it; errors add a 4px dark red border.*
+
+**Input** — height 40px, bg `#ffffff`, 1px `#565c65`, radius 4px, placeholder `#565c65`; focus border `#005ea2` + 3px soft ring; error border `#b50909`; helper text 12px `#565c65` below, never in a tooltip.
+
+**Select / menu** — same shell as input with a trailing chevron; menu on `#ffffff` with 4px corners and the overlay shadow; selected row on `#f0f0f0` with a check.
+
+**Checkbox / radio / toggle** — 16px box with 4px corners (radio round), filled `#005ea2` when on; toggle 36×20 pill, knob white, on = `#005ea2`.
+
+**Chip / badge** — 28px chip and 24px badge, radius 4px, soft tint of the semantic colour with its text colour; a dot before the label for live states.
+
+*As the reference shows it — In USWDS: a white card with 8px corners, a 2px light gray border and no shadow, with a bold serif heading.*
+
+**Card** — bg `#ffffff`, 1px `#dfe1e2`, radius 8px, padding 24px, shadow `none`; a heading, body copy, and at most one action.
+
+**Table** — header row 12px uppercase mono in `#565c65`, rows separated by `#dfe1e2`, numerals tabular, status as badges, row actions in a trailing ⋯ menu.
+
+**Alert** — 1px border and soft tint of its semantic colour, 18px icon, bold first sentence, dismiss × at the end; lives in the flow, unlike a toast (dark `#1b1b1b` pill, bottom-centre, one undo action).
+
+**Modal / drawer** — `#ffffff`, radius 8px, overlay shadow, 24px padding; destructive confirm uses a `#b50909` filled button; both close on Escape or a click outside.
+
+**Navigation** — breadcrumbs with chevron separators and the current page in `#1b1b1b`; tabs with a 2px `#005ea2` underline; pagination as 30px square buttons with the current page filled `#1b1b1b`.
+
+**App shell** — 52px top bar on `#ffffff` with a pill search, primary action and avatar; a 40px icon rail and a 200px sidebar with 12.5px items, the active item tinted `#dbe8f2`; the body scrolls beneath a sticky chrome.
+
+---
+
+## Icons — Lucide
+
+Use **[Lucide](https://lucide.dev/)** (Lucide contributors). ISC — free for commercial use, no attribution required. Style: 24-unit grid, 2px round-capped stroke; the shadcn/ui default set.
+
+- **Size:** 14px in small buttons, 16px in base buttons, inputs and nav, 18px in large buttons and alerts, 24px in feature lists. Icons take `currentColor`, never the accent on their own.
+- **Placement:** a leading icon names the action, a trailing arrow or chevron says where it goes; icon buttons are square with one glyph and no label.
+- **Core set:** search, plus, minus, check, close, arrow-right, chevron-down/left/right, bell, gear, user, users, chat, mail, calendar, clock, home, folder, file, download, upload, edit, trash, filter, star, heart, lock, globe, info, warning.
+
+```html
+npm i lucide-react
+import { LayoutDashboard } from "lucide-react"
+<LayoutDashboard size={16} />
+```
+
+---
+
+## Best for
+
+Application forms, step-by-step services, eligibility checkers, account areas and information sites.
+
+---
+
+## Do / Don't
+
+| Do | Don't |
+|---|---|
+| Ask one question per page in forms, with a clear label and a hint above the field when it helps. | Do not use a U.S. flag banner, government seals, the .gov banner or any wording that suggests the site is run by the U.S. government unless it is. |
+| Use one blue primary button per page; use outline buttons for other actions. | Do not use the red secondary button next to the blue primary as an equal choice. |
+| Write in plain language: short sentences, everyday words, and instructions before explanations. | Do not round field corners or remove field borders. |
+| Show errors above the field with a bold message that says how to fix it, and a summary at the top of the page. | Do not use the bright status accents for text; they are below 4.5:1. |
+| Keep the 4px blue focus outline on every control and link. | Do not use colour alone to show an error, a status or a required field. |
+| Use the red secondary only as a button fill or a shape; set red text in error-dark #b50909. | Do not hide the label inside the field as placeholder text. |
+| Use the status colours' darker shades for text and the brighter accents only for borders and icons. |  |
+
+**Do** — keep the primary for the one main action and the secondary for balance; set headings in Merriweather at weight 700 with -.02em tracking; use 4px controls and 8px panels everywhere; separate surfaces with tone and hairlines; let status colours mean state.
+
+**Don't** — introduce a third brand colour or a second display face; mix corner radii; add drop shadows or glows; use colour for decoration; centre what the layout family sets left (or vice versa).
+
+---
+
+## Quick-start CSS
+
+```css
+:root{--bg:#ffffff;--surface:#ffffff;--band:#f0f0f0;--ink:#1b1b1b;--ink-2:#1b1b1b;--muted:#565c65;--line:#dfe1e2;--line-strong:#565c65;--accent:#005ea2;--on-accent:#ffffff;--button:#005ea2;--on-button:#ffffff;
+--display:'Merriweather', system-ui, sans-serif;--body:'Source Sans 3', system-ui, sans-serif;--mono:'Roboto Mono', ui-monospace, monospace;--r:4px;--rc:8px;}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(36px,5vw,64px)} h2{font-size:clamp(28px,3.4vw,40px)} h3{font-size:22px}
+p{color:var(--ink-2);margin:0}
+.eyebrow{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:var(--r);background:var(--button);color:var(--on-button);font:500 14px/1 var(--body);border:1px solid transparent;text-decoration:none;cursor:pointer}
+.btn.secondary{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--rc);padding:24px;box-shadow:none}
+.input{height:40px;border:1px solid var(--line-strong);border-radius:var(--r);background:var(--surface);padding:0 12px;font:inherit;color:var(--ink)}
+.input:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px #dbe8f2}
+.badge{display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:var(--r);font-size:12px;font-weight:500;background:#dbe8f2;color:#005ea2}
+.logo{display:inline-flex;align-items:center;gap:8px;font:700 19px/1 var(--display)}
+```
+
+When building for USWDS-based: start from this CSS, keep every surface on these tokens, and let the primary carry the eye, with the secondary for balance.
+
+## Brand colours
+Two brand colours balance every USWDS-based output. **Primary** `#005ea2` — the primary action, outline buttons (border `#005ea2`, label `#005ea2`, which is also the secondary button), the logo and the key figure. **Secondary** `#d83933` — accent buttons (`#d83933` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#d83933` where it is text. Never give the two equal weight side by side.
+
+**Button states** — every type has the same six states, each from its own colour: primary `#005ea2` → hover `#1a4480` → active `#162e51`; accent `#d83933` → `#ba312c` → `#a42b27`; outline fill → `#e6eff6` → `#d1e2ee`; ghost → `#f1f1f1` → `#e8e8e8`. Focus-visible is a 2px `#0076d6` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
+
+## Dark mode
+USWDS-based's dark palette is built from its light colours to dark-mode practice: a dark grey page in the brand's neutral (never pure black), lighter surfaces for depth, off-white text, and brand and status colours at a lighter, slightly less saturated tone that reaches the contrast minimums. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `assets/tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
+
+| Role | Light | Dark |
+|---|---|---|
+| Page | `#ffffff` | `#121314` |
+| Card surface | `#ffffff` | `#1c1e1f` |
+| Section band | `#f0f0f0` | `#242729` |
+| Ink | `#1b1b1b` | `#e8eaeb` |
+| Body text | `#1b1b1b` | `#d4d7d9` |
+| Muted text | `#565c65` | `#a3a9ae` |
+| Border | `#dfe1e2` | `#303336` |
+| Field border | `#565c65` | `#6d7379` |
+| Brand | `#005ea2` | `#49a6e9` |
+| Primary button | `#005ea2` | `#49a6e9` |
+| Button label | `#ffffff` | `#111111` |
+| Secondary | `#d83933` | `#e26965` |
+| Focus | `#0076d6` | `#49a1e9` |
+| Success | `#216e1f` | `#63d260` |
+| Warning | `#936f38` | `#c7a36b` |
+| Error | `#b50909` | `#ee6363` |
+
+Rules: follow the user's system setting unless they choose a mode, and remember the choice; on dark, lift with a lighter surface step, not a darker shadow; the same contrast minimums apply (text 4.5:1, UI parts and focus 3:1); use the dark-background logo, and never invert a photo or a full-colour logo.
+
+## Imagery
+- **Photography:** real people and places, plainly lit; always with alt text that says what matters in the image.
+- **Illustration:** rare and simple; never decoration that pushes content down.
+- **Icons:** line icons in the text colour, beside a text label, never alone for an action.
+- **Text over images:** avoid; if needed, on a dark overlay that keeps text at 4.5:1.
+
+## Agent prompt guide
+How an AI agent should build anything with USWDS-based:
+1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them.
+2. **Actions.** One primary action per view: `#005ea2` with a `#ffffff` label, 4px corners, 40px tall. Next most important: an outline button (`#005ea2` border, `#005ea2` label). Everything else: outline or ghost.
+3. **Type.** Headings in Merriweather at weight 700; body in Source Sans 3 at 17px; labels in Sentence case.
+4. **Surfaces.** Page `#ffffff`, cards `#ffffff` with 8px corners, hairlines `#dfe1e2`, field borders `#565c65`.
+5. **Brand colour scope.** `#005ea2` is for primary actions, links and selected states; success `#216e1f`, warning `#936f38` and error `#b50909` mean state only, always with words or an icon.
+6. **States.** Hover `#1a4480`, pressed `#162e51`, focus a 2px `#0076d6` ring, disabled at 45%.
+7. **Check before you finish.** Text at 4.5:1, every control reachable and labelled, targets at least 24px (44px on touch), nothing shown by colour alone, and empty, loading and error states drawn.
+
+**Example prompts**
+- “Build the account settings page in the USWDS-based style: a page header, two cards of form fields and one primary Save button.”
+- “Make a 16:9 title slide and a two-column content slide in USWDS-based.”
+- “Write a launch email in USWDS-based's voice with one call to action.”
+
+## Brand assets
+### Logo
+**Placeholder.** No logo was supplied, so this skill uses an initial tile on the accent and the brand name in the display face. Don’t invent a symbol; replace the placeholder with the brand’s logo files (including its dark-background version) when you have them. The placeholder is `assets/logo-placeholder.svg`.
+
+### Fonts
+| Family | Used for | Weights | Source and licence |
+|---|---|---|---|
+| Merriweather | Display | 700 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Merriweather |
+| Source Sans 3 | Body | 400, 500, 600 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Source+Sans+3 |
+| Roboto Mono | Mono | 400 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Roboto+Mono |
+
+Load every family at once with `assets/fonts/fonts.css`. In decks and documents, install the same families (or embed them) before you start; if a family is missing, use the closest system face and say so.
+
+### Using these assets
+The logo, its dark version and any supplied font files belong to their owners. Use them only to make USWDS-based work, as they are, and keep the font licences. The asset files sit beside this file in `assets/` (in the download and the public repository); a linked copy lists each one's web address under *Files with this skill*.
+
+## Reference files
+This file holds what every USWDS-based task needs. The detail is in files beside it — open one when a task calls for it:
+- [`references/components.md`](references/components.md) — building or reviewing a component: anatomy, sizes, variants, every state, and this skill's own custom components
+- [`references/patterns.md`](references/patterns.md) — common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications and sign-in
+- [`references/templates.md`](references/templates.md) — a whole page, app screen, journey or starter project: the composition to follow and the starter files
+- [`references/outputs.md`](references/outputs.md) — decks, documents, PDFs, emails, social posts, charts and print
+- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours
+- [`references/accessibility.md`](references/accessibility.md) — checking or writing for accessibility: the WCAG 2.2 AA requirements this skill must meet
+- [`references/tailwind.md`](references/tailwind.md) — working in Tailwind: the theme, how the roles map to utilities, and dark mode
+- [`references/core.md`](references/core.md) — anything structural the sections above do not settle: the shared ladders, grid, breakpoints, motion and token contract
+- [`tokens.json`](tokens.json) — every token as W3C design tokens; [`assets/tokens.dark.json`](assets/tokens.dark.json) for dark mode and [`assets/tailwind.css`](assets/tailwind.css) as a Tailwind v4 theme

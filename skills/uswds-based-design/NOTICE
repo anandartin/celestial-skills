@@ -1,0 +1,9 @@
+USWDS-based — a Celestial skill (https://celestialskill.com)
+
+Based on the U.S. Web Design System (USWDS) 3.14.0
+https://github.com/uswds/uswds
+Licensed under CC0 1.0 for GSA's modifications; Source Sans, Merriweather and Public Sans under the SIL Open Font License 1.1 (https://github.com/uswds/uswds/blob/develop/LICENSE.md).
+
+Changes: Colour, type, spacing and component values read from USWDS 3.14.0 dist/css/uswds.css and mapped onto Celestial core tokens and ladders; muted text uses base-dark and the focus outline blue-50v so both pass on the base-lightest band. All wording is original.
+
+USWDS is maintained by the U.S. General Services Administration. This skill is not made or endorsed by GSA or the U.S. government, and a product built with it must not suggest that it is.
