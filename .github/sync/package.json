@@ -1,5 +1,8 @@
 {
   "private": true,
   "type": "module",
-  "dependencies": { "jsdom": "25.0.1" }
+  "dependencies": {
+    "jsdom": "25.0.1",
+    "puppeteer-core": "24.10.0"
+  }
 }

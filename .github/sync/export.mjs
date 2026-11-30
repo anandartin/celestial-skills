@@ -14,6 +14,7 @@ import { JSDOM, VirtualConsole } from 'jsdom';
 import { readFile, writeFile, mkdir, rm, rename, readdir, stat } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { createHash } from 'node:crypto';
+import { existsSync } from 'node:fs';
 
 const API = (process.env.CELESTIAL_API || 'https://celestialskill.com').replace(/\/$/, '');
 const [out, ...rest] = process.argv.slice(2);
@@ -67,6 +68,43 @@ for (const g of groups) for (const s of g.items) {
   s._slug = slugify(s.slug || s.name);
 }
 
+// ── preview pictures: each design skill ships assets/preview.svg and preview-dark.svg, drawn from its tokens by the site.
+// GitHub shows an SVG without its web fonts, so they are drawn again as PNGs in headless Chrome with the skill's own
+// fonts.css loaded. A picture whose SVG has not changed keeps its PNG (no churn every six hours); with no Chrome, the
+// README falls back to the SVGs.
+const CHROME = [process.env.CHROME_PATH, '/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium-browser', '/usr/bin/chromium',
+  '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'].find((p) => p && existsSync(p));
+const pngs = new Map();   // slug → { light, dark } file names inside assets/
+{
+  const design = (groups.find((g) => g.kind === 'design') || { items: [] }).items.filter((s) => s._slug);
+  let browser = null;
+  if (CHROME && design.length) {
+    try { const { default: puppeteer } = await import('puppeteer-core'); browser = await puppeteer.launch({ executablePath: CHROME, headless: true, args: ['--no-sandbox', '--disable-dev-shm-usage', '--font-render-hinting=none'] }); }
+    catch (e) { console.warn(`! previews as SVG only: could not start Chrome (${e.message})`); }
+  } else if (design.length) console.warn('! previews as SVG only: no Chrome found (set CHROME_PATH)');
+  for (const s of design) {
+    const dir = join(stage, s._slug, 'assets'); const got = {};
+    for (const [mode, svgName, pngName] of [['light', 'preview.svg', 'preview.png'], ['dark', 'preview-dark.svg', 'preview-dark.png']]) {
+      const svg = await readFile(join(dir, svgName), 'utf8').catch(() => null); if (!svg) continue;
+      const old = join(out, 'skills', s._slug, 'assets');
+      if ((await readFile(join(old, svgName), 'utf8').catch(() => null)) === svg && existsSync(join(old, pngName))) { await writeFile(join(dir, pngName), await readFile(join(old, pngName))); got[mode] = pngName; continue; }
+      if (!browser) continue;
+      try {
+        const fonts = await readFile(join(dir, 'fonts', 'fonts.css'), 'utf8').catch(() => '');
+        const tab = await browser.newPage(); await tab.setViewport({ width: 1200, height: 780, deviceScaleFactor: 1 });
+        await tab.setContent(`<!doctype html><meta charset="utf-8"><style>${fonts}\nhtml,body{margin:0;background:transparent}svg{display:block}</style>${svg}`, { waitUntil: 'networkidle0', timeout: 20000 });
+        await tab.evaluate(() => document.fonts.ready);
+        const shot = await tab.screenshot({ type: 'png', clip: { x: 0, y: 0, width: 1200, height: 780 } }); await tab.close();
+        await writeFile(join(dir, pngName), shot); got[mode] = pngName; files++;
+      } catch (e) { console.warn(`! ${s._slug} ${mode} preview stays SVG: ${e.message}`); }
+    }
+    pngs.set(s._slug, got);
+    // the skill's own README shows the drawn picture when there is one
+    if (got.light) { const rp = join(stage, s._slug, 'README.md'); const t = await readFile(rp, 'utf8'); await writeFile(rp, t.replace('](assets/preview.svg)', '](assets/preview.png)')); }
+  }
+  if (browser) await browser.close();
+}
+
 // ── validate the whole export before it replaces anything ──
 const problems = [];
 if (skipped.length) problems.push(...skipped.map((x) => `could not build ${x}`));
@@ -99,6 +137,16 @@ await rm(join(out, 'skills'), { recursive: true, force: true });
 await rename(stage, join(out, 'skills'));
 console.log(`✓ validated ${expected.length} skills`);
 
+// design skills at a glance: two to a row, each in the reader's light or dark theme
+const gallery = () => {
+  const ds = (groups.find((g) => g.kind === 'design') || { items: [] }).items.filter((s) => s._slug && existsSync(join(out, 'skills', s._slug, 'assets', 'preview.svg')));
+  if (!ds.length) return '';
+  const pic = (s) => { const g = pngs.get(s._slug) || {}, a = `skills/${s._slug}/assets/`, light = a + (g.light || 'preview.svg'), dark = a + (g.dark || (existsSync(join(out, 'skills', s._slug, 'assets', 'preview-dark.svg')) ? 'preview-dark.svg' : '')) ;
+    const alt = `${s.name} — colours, type, buttons, a field, a card and status colours drawn from its tokens`.replace(/"/g, '&quot;');
+    return `<td width="50%" valign="top"><a href="skills/${s._slug}/"><picture>${dark !== a ? `<source media="(prefers-color-scheme: dark)" srcset="${dark}">` : ''}<img src="${light}" alt="${alt}" width="100%"></picture></a><br><b><a href="skills/${s._slug}/">${s.name}</a></b></td>`; };
+  const rows = []; for (let i = 0; i < ds.length; i += 2) rows.push(`<tr>\n${ds.slice(i, i + 2).map(pic).join('\n')}${ds.length - i === 1 ? '\n<td width="50%"></td>' : ''}\n</tr>`);
+  return `## Design skills at a glance\n\nEach picture is drawn from the skill's own tokens — the same values an agent reads — and follows your light or dark theme.\n\n<table>\n${rows.join('\n')}\n</table>\n\n`;
+};
 const row = (s, kind) => `| [${s.name}](skills/${s._slug}/) | ${String(s.tagline || '').replace(/\|/g, '/').replace(/\s+/g, ' ').trim()} |`;
 const total = groups.reduce((n, g) => n + g.items.filter((s) => s._slug).length, 0);
 const n = (k) => (groups.find((g) => g.kind === k) || { items: [] }).items.filter((s) => s._slug).length;
@@ -162,7 +210,7 @@ So the first draft follows your brand, covers the edge cases and passes your che
 
 Browse, preview and remix every skill — and see each one rendered in any design skill — at [celestialskill.com](https://celestialskill.com).
 
-${groups.map((g) => `## ${g.title} (${g.items.filter((s) => s._slug).length})
+${gallery()}${groups.map((g) => `## ${g.title} (${g.items.filter((s) => s._slug).length})
 
 ${g.blurb}.
 
