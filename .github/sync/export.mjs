@@ -117,6 +117,8 @@ for (const { s, kind, dir } of expected) {
   if (!/^name:\s*\S/m.test(fm)) problems.push(`${s._slug}: frontmatter has no name`);
   if (!/^description:\s*\S/m.test(fm)) problems.push(`${s._slug}: frontmatter has no description`);
   if (!(await exists(join(dir, 'README.md')))) problems.push(`${s._slug}: README.md missing`);
+  // the site's skill validator (the Agent Skills validator's rules plus links, JSON and fonts), when the deployed page has it
+  if (typeof w.skillValidator === 'function') { const v = w.skillValidator(s, kind); if (!v.ok) problems.push(...v.problems.map((p) => `${s._slug}: ${p}`)); }
   if (kind === 'design') {
     const tok = await readFile(join(dir, 'tokens.json'), 'utf8').catch(() => null);
     if (tok === null) problems.push(`${s._slug}: tokens.json missing`);
