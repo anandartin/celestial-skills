@@ -1,12 +1,12 @@
 ---
 name: nova-design
-description: "Design-system skill for Nova, the HAI Automation Platform: Poppins everywhere (headings 500 with −2px tracking, body 400 tracked open), a near-white #FAFCFE canvas with white cards, Nova Primary Blue #3C4EEE for primary actions and links, Secondary Sky Blue #7EE3FF for secondary actions, #0A0908 ink, #E6E6E9 hairlines, 7px buttons, 8px inputs and cards, Lucide-style line icons, and a white asterisk-star wordmark on black. Use for any Nova-branded product UI, marketing page, doc, deck or graphic. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+description: "Design-system skill for Nova, the HAI Automation Platform: Poppins everywhere (headings 500 with −2% tracking, body 400 tracked open), a near-white #FAFCFE canvas with white cards, Nova Primary Blue #3C4EEE for primary actions and links, Secondary Sky Blue #7EE3FF for secondary actions, #0A0908 ink, #E6E6E9 hairlines, 7px buttons, 8px inputs and cards, Lucide-style line icons, and a white asterisk-star wordmark on black. Use for any Nova-branded product UI, marketing page, doc, deck or graphic. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
 metadata:
   core: "1.6"
   dials: "{ density: default, shape: soft, depth: flat, contrast: standard }"
   accent-scope: "primary actions, links and selected states"
   icons: "lucide"
-  overrides: "{ token: radius-control, value: 7px, reason: \"Nova buttons use a 7px corner — between the 6px and 8px core steps — and inputs use 8px; keep both\" }; { token: letter-spacing-body, value: \"0.02em–0.07em\", reason: \"Nova body and small text are tracked open (+1–2px), headings tracked tight (−2px)\" }"
+  overrides: "radius-control = 7px — Nova buttons use a 7px corner between the 6px and 8px core steps; inputs and cards use 8px; letter-spacing-body = 0.02em–0.07em — Body and small text are tracked open (+1–2px), headings tight (−2%, −0.02em); control-height = 48px inputs, 52px large buttons — From the Nova design file: touch-first forms use 48px fields and 52px large buttons; 32 / 44px stay on the ladder; control-sm = 32px — Nova small buttons and icon buttons are 32px, below the 36px core step; they keep a 44px hit area; disabled-opacity = 0.4 — Nova disables controls at 40% opacity, a step lighter than the core 45%"
 ---
 
 # Nova — Design System Skill
@@ -21,13 +21,13 @@ Everything in this skill is read from the Nova Figma design system (Logo, Color 
 - **No reference link recorded:** the values come from this skill's own brief or design source (see the introduction), not from a linked website.
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
 - **Celestial core v1.6:** spacing, grid, motion and the accessibility minimums.
-- **Off the core ladders:** 3 values (listed under `overrides` in the frontmatter, each with its reason).
+- **Off the core ladders:** 5 values (listed under `overrides` in the frontmatter, each with its reason).
 
 ## Brand Personality
 
 | Trait | Expression |
 |---|---|
-| **Precise** | Poppins Medium headings tracked −2px, tight 1.1 line height, a strict type ladder from 64px to 10px. |
+| **Precise** | Poppins Medium headings tracked −2% (−0.02em), tight 1.1 line height, a strict type ladder from 64px to 10px. |
 | **Calm** | Near-white `#FAFCFE` canvas, white cards, generous whitespace, grey hairlines instead of shadows. |
 | **Energetic** | One electric blue `#3C4EEE` for primary actions, a sky blue `#7EE3FF` for secondary actions and highlights. |
 | **Clear** | One primary action per view, arrow-right on forward actions, labels above every field, helper text below. |
@@ -56,7 +56,7 @@ Sample copy: headline "Automate the work, keep the judgement." · body "Nova run
   /* Ink */
   --nova-primary-black:       #0A0908;  /* body text, headings */
   --nova-medium-dark-grey:    #66666E;  /* secondary text */
-  --nova-medium-grey:         #6B6B71;  /* placeholder and helper text (large text only) */
+  --nova-medium-grey:         #6B6B71;  /* placeholder and helper text — 5.3:1 on white, readable at every size */
   --nova-text-body:           #4A4A68;  /* long-form body copy */
 
   /* Brand */
@@ -173,7 +173,7 @@ Product-led: a near-white canvas, white cards on a `#F5F5F5` band for grouped co
 ## Do / Don't
 
 - Do use `#3C4EEE` for one primary action per view. Don't put white text on sky blue.
-- Do track headings −2px and body +1–2px. Don't set body copy in Work Sans except the bold and subtitle styles.
+- Do track headings −2% (−0.02em) and body +1–2px. Don't set body copy in Work Sans except the bold and subtitle styles.
 - Do keep 7px corners on buttons and 8px on fields and cards. Don't use pills except for toggles.
 - Do use labels above fields. Don't use a grey lighter than `#6B6B71` for anything that must be read.
 - Do keep the wordmark one colour. Don't separate or recolour the star.
@@ -201,9 +201,9 @@ Product-led: a near-white canvas, white cards on a `#F5F5F5` band for grouped co
 Use the Lucide set (Lucide contributors, ISC — free for commercial use, no attribution required; 24-unit grid, 2px round-capped stroke; the shadcn/ui default set): https://lucide.dev/. Draw icons in `currentColor` so they take the text or action colour, at 16px in dense controls, 20px in buttons and fields and 24px on their own. An icon that does something has a text label or an accessible name; a decorative icon is hidden from screen readers. Keep to this one set; never mix sets in the same view.
 
 ## Brand colours
-Two brand colours balance every Nova output. **Primary** `#3c4eee` — the primary action, outline buttons (border `#3c4eee`, label `#394ae2`), the logo and the key figure. **Secondary** `#7ee3ff` — the secondary button (`#7ee3ff` fill, `#111111` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#3f7280` where it is text. Never give the two equal weight side by side.
+Two brand colours balance every Nova output. **Primary** `#3c4eee` — the primary action, outline buttons (border `#3c4eee`, label `#232c8c`), the logo and the key figure. **Secondary** `#7ee3ff` — the secondary button (`#7ee3ff` fill, `#232c8c` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#3f7280` where it is text. Never give the two equal weight side by side.
 
-**Button states** — every type has the same six states, each from its own colour: primary `#3c4eee` → hover `#303cbd` → active `#2a35a6`; secondary `#7ee3ff` → `#6cc3db` → `#60adc2`; outline fill → `#e7ebfc` → `#d8ddfb`; ghost → `#ecedef` → `#e2e4e5`. Focus-visible is a 2px `#3c4eee` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
+**Button states** — every type has the same six states, each from its own colour: primary `#3c4eee` → hover `#303cbd` → active `#232c8c`; secondary `#7ee3ff` → `#6cc3db` → `#60adc2`; outline fill → `#e7ebfc` → `#d8ddfb`; ghost → `#ecedef` → `#e2e4e5`. Focus-visible is a 2px `#3c4eee` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 
 ## Dark mode
 Nova's dark palette was designed for this skill and checked against the same contrast rules as the light one. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `assets/tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
@@ -215,7 +215,7 @@ Nova's dark palette was designed for this skill and checked against the same con
 | Section band | `#f5f5f5` | `#1e222b` |
 | Ink | `#0a0908` | `#f2f4f8` |
 | Body text | `#4a4a68` | `#d5d8e2` |
-| Muted text | `#6a6b6a` | `#a2a6b4` |
+| Muted text | `#66666e` | `#a2a6b4` |
 | Border | `#e6e6e9` | `#2a2e3a` |
 | Field border | `#181d21` | `#6c7182` |
 | Brand | `#3c4eee` | `#8793ff` |
@@ -239,11 +239,11 @@ No imagery rules came with the references, so these Celestial defaults apply unt
 ## Agent prompt guide
 How an AI agent should build anything with Nova:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them.
-2. **Actions.** One primary action per view: `#3c4eee` with a `#ffffff` label, 8px corners, 44px tall. Next most important: the secondary button (`#7ee3ff` fill, `#111111` label). Everything else: outline or ghost.
+2. **Actions.** One primary action per view: `#3c4eee` with a `#ffffff` label, 7px corners, 44px tall. Next most important: the secondary button (`#7ee3ff` fill, `#232c8c` label). Everything else: outline or ghost.
 3. **Type.** Headings in Poppins at weight 500; body in Poppins at 16px; labels in Sentence case.
 4. **Surfaces.** Page `#fafcfe`, cards `#ffffff` with 8px corners, hairlines `#e6e6e9`, field borders `#181d21`.
 5. **Brand colour scope.** `#3c4eee` is for primary actions, links and selected states; success `#06824c`, warning `#a66100` and error `#cc3c1d` mean state only, always with words or an icon.
-6. **States.** Hover `#303cbd`, pressed `#2a35a6`, focus a 2px `#3c4eee` ring, disabled at 45%.
+6. **States.** Hover `#303cbd`, pressed `#232c8c`, focus a 2px `#3c4eee` ring, disabled at 40%.
 7. **Check before you finish.** Text at 4.5:1, every control reachable and labelled, targets at least 24px (44px on touch), nothing shown by colour alone, and empty, loading and error states drawn.
 
 **Example prompts**
@@ -274,6 +274,7 @@ Use this mark as-is: don't redraw, recolour (except to one solid colour on dark 
 |---|---|---|---|
 | Poppins | Display, Body | 400, 500, 600, 700 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Poppins |
 | monospace | Mono | 400 | The system font stack; nothing to install. |
+| Work Sans | Alternate | 500, 600, 700 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Work+Sans |
 
 Load every family at once with `assets/fonts/fonts.css`. In decks and documents, install the same families (or embed them) before you start; if a family is missing, use the closest system face and say so.
 

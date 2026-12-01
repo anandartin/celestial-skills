@@ -6,7 +6,7 @@ metadata:
   dials: "{ density: comfortable, shape: soft, depth: hairline, contrast: bold }"
   accent-scope: "primary actions, links and selected states"
   icons: "lucide"
-  overrides: "token: radius-field; value: 0px; reason: Matches the reference: USWDS fields are square while buttons have 4px corners; token: card-border; value: 2px; reason: Matches the reference: USWDS cards use a 2px light border; token: focus-ring; value: 4px solid #0076d6, no offset; reason: Accessibility: the USWDS focus outline is 4px with no offset in #2491ff, which is 2.81:1 on the #f0f0f0 band; blue-50v #0076d6 from the USWDS palette reaches 3:1 on every background; token: muted-text; value: #565c65; reason: Accessibility: the USWDS hint colour #71767a is 4.03:1 on the #f0f0f0 band; base-dark #565c65 reaches 4.5:1 on every background"
+  overrides: "radius-field = 0px — Matches the reference: USWDS fields are square while buttons have 4px corners; card-border = 2px — Matches the reference: USWDS cards use a 2px light border; focus-ring = 4px solid #0076d6, no offset — Accessibility: the USWDS focus outline is 4px with no offset in #2491ff, which is 2.81:1 on the #f0f0f0 band; blue-50v #0076d6 from the USWDS palette reaches 3:1 on every background; muted-text = #565c65 — Accessibility: the USWDS hint colour #71767a is 4.03:1 on the #f0f0f0 band; base-dark #565c65 reaches 4.5:1 on every background"
 ---
 
 # USWDS-based — Design System Skill

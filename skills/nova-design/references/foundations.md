@@ -142,4 +142,4 @@ The tonal ramps behind Nova's colour roles (`color.<ramp>.50–950`; 500 is the 
 | `state.on-selected` | `#3c4eee` | Text and icons on the selected fill |
 | `state.focus` | `#3c4eee` | The focus ring |
 | `state.focus-soft` | `#d0d6fa` | A soft halo around focused fields |
-| `state.disabled-opacity` | 0.45 | Disabled controls: 45% opacity, never a new grey; disabled text is exempt from contrast |
+| `state.disabled-opacity` | 0.4 | Disabled controls: 40% opacity, never a new grey; disabled text is exempt from contrast |

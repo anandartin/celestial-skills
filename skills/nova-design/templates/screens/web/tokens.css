@@ -5,12 +5,14 @@
   --nova-section-band-nova-light-grey: #f5f5f5;
   --nova-ink-text-nova-primary-black: #0a0908;
   --nova-secondary-brand-colour-sky-blue-fill-only-secondary-buttons-: #7ee3ff;
-  --nova-secondary-text-nova-medium-dark-grey: #66666e;
+  --nova-muted-text-secondary-text-nova-medium-dark-grey: #66666e;
   --nova-placeholder-and-helper-nova-medium-grey: #6b6b71;
   --nova-border-hairline-nova-medium-light-grey: #e6e6e9;
   --nova-brand-accent-primary-actions-and-links-nova-primary-blue: #3c4eee;
   --nova-button-hover-nova-primary-blue-200: #303cbd;
-  --nova-pressed-and-label-on-sky-blue-nova-primary-blue-400: #232c8c;
+  --nova-primary-button-pressed-nova-primary-blue-400: #232c8c;
+  --nova-secondary-button-label-on-sky-blue-nova-primary-blue-400: #232c8c;
+  --nova-outline-button-label-nova-primary-blue-400: #232c8c;
   --nova-secondary-light-green-highlight: #8fffb1;
   --nova-dark-surface-and-input-border-nova-dark-grey: #181d21;
   --nova-chip-blue: #d9e8ff;
@@ -25,7 +27,7 @@
   --band: #f5f5f5;
   --ink: #0a0908;
   --ink-2: #4a4a68;
-  --muted: #6a6b6a;
+  --muted: #66666e;
   --line: #e6e6e9;
   --accent: #3c4eee;
   --on-accent: #ffffff;

@@ -14,7 +14,7 @@ Nova applies to every output. When asked for a deck, a document, a report, an em
 | Band | `#f5f5f5` | Section bands, divider slides, table headers |
 | Ink | `#0a0908` | Headlines and body text |
 | Ink 2 | `#4a4a68` | Secondary text |
-| Muted | `#6a6b6a` | Captions, footers, axis labels |
+| Muted | `#66666e` | Captions, footers, axis labels |
 | Line | `#e6e6e9` | Rules, borders, chart gridlines |
 | Accent | `#3c4eee` | One highlight per slide or page (primary actions, links and selected states) |
 | On accent | `#ffffff` | Text on the accent |
@@ -40,13 +40,13 @@ Every Nova output carries the logo — never just the name typed out. Use the SV
 
 ### Presentations (PowerPoint, Keynote, Google Slides)
 - 16:9, 13.333 × 7.5 in (1920 × 1080). Margins 0.6 in; a 12-column grid.
-- **Theme** (set it on the master so every slide inherits it): dark 1 = `#0a0908`, light 1 = `#fafcfe`, dark 2 = `#4a4a68`, light 2 = `#f5f5f5`, accent 1–6 = `#3c4eee`, `#2b369e`, `#929cf5`, `#4a4a68`, `#6a6b6a`, `#cbd1fa`; heading font = Poppins, body font = Poppins.
+- **Theme** (set it on the master so every slide inherits it): dark 1 = `#0a0908`, light 1 = `#fafcfe`, dark 2 = `#4a4a68`, light 2 = `#f5f5f5`, accent 1–6 = `#3c4eee`, `#2b369e`, `#929cf5`, `#4a4a68`, `#66666e`, `#cbd1fa`; heading font = Poppins, body font = Poppins.
 - **Title slide**: background `#fafcfe`; headline in Poppins 54–64 pt, ink; one-line subtitle in Poppins 20 pt, muted; the logo at the top left with clear space equal to its own height.
 - **Section divider**: full-bleed `#f5f5f5` (or `#0a0908` with `#ffffff` text); section number in monospace.
 - **Content slide**: title in Poppins 32–40 pt; body Poppins 18–24 pt, max six bullets; one accent highlight at most.
 - **Shapes and cards**: fill `#ffffff`, 1 pt `#e6e6e9` border, corner radius 8px (about 0.08 in).
-- **Charts**: series in the accent order above; gridlines `#e6e6e9`; labels `#6a6b6a`; no 3-D, no gradients.
-- **Footer**: monospace 10 pt in `#6a6b6a`: Nova · title · page number.
+- **Charts**: series in the accent order above; gridlines `#e6e6e9`; labels `#66666e`; no 3-D, no gradients.
+- **Footer**: monospace 10 pt in `#66666e`: Nova · title · page number.
 - When generating .pptx with code (e.g. python-pptx), write these colours and fonts into the theme and master first, then add slides from the master.
 
 ### Documents and PDF reports (Word, Google Docs, PDF)
@@ -58,4 +58,4 @@ Every Nova output carries the logo — never just the name typed out. Use the SV
 ### Email, social and diagrams
 - Email: 600 px column on `#fafcfe`; one primary button in `#3c4eee` with `#ffffff` text, 8px corners.
 - Social: square 1080 × 1080 or 1200 × 628; headline in Poppins; accent used once; logo bottom-left.
-- Diagrams: nodes `#ffffff` with `#e6e6e9` borders and 8px corners; connectors `#6a6b6a`; the one emphasised node in `#3c4eee`.
+- Diagrams: nodes `#ffffff` with `#e6e6e9` borders and 8px corners; connectors `#66666e`; the one emphasised node in `#3c4eee`.

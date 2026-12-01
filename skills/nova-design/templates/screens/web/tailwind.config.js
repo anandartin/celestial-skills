@@ -4,7 +4,7 @@ module.exports = {
     extend: {
       colors: {
         bg: '#fafcfe', surface: '#ffffff', band: '#f5f5f5',
-        ink: { DEFAULT: '#0a0908', 2: '#4a4a68', muted: '#6a6b6a' },
+        ink: { DEFAULT: '#0a0908', 2: '#4a4a68', muted: '#66666e' },
         line: '#e6e6e9',
         accent: { DEFAULT: '#3c4eee', text: '#3c4eee', on: '#ffffff' },
         ok: '#06824c', warn: '#a66100', bad: '#cc3c1d',

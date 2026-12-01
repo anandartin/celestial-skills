@@ -8,12 +8,14 @@ extension Color {
     static let sectionBandNovaLightGrey = Color(red: 0.961, green: 0.961, blue: 0.961)   // #f5f5f5
     static let inkTextNovaPrimaryBlack = Color(red: 0.039, green: 0.035, blue: 0.031)   // #0a0908
     static let secondaryBrandColourSkyBlueFillOnlySecondaryButtons- = Color(red: 0.494, green: 0.890, blue: 1.000)   // #7ee3ff
-    static let secondaryTextNovaMediumDarkGrey = Color(red: 0.400, green: 0.400, blue: 0.431)   // #66666e
+    static let mutedTextSecondaryTextNovaMediumDarkGrey = Color(red: 0.400, green: 0.400, blue: 0.431)   // #66666e
     static let placeholderAndHelperNovaMediumGrey = Color(red: 0.420, green: 0.420, blue: 0.443)   // #6b6b71
     static let borderHairlineNovaMediumLightGrey = Color(red: 0.902, green: 0.902, blue: 0.914)   // #e6e6e9
     static let brandAccentPrimaryActionsAndLinksNovaPrimaryBlue = Color(red: 0.235, green: 0.306, blue: 0.933)   // #3c4eee
     static let buttonHoverNovaPrimaryBlue-200 = Color(red: 0.188, green: 0.235, blue: 0.741)   // #303cbd
-    static let pressedAndLabelOnSkyBlueNovaPrimaryBlue-400 = Color(red: 0.137, green: 0.173, blue: 0.549)   // #232c8c
+    static let primaryButtonPressedNovaPrimaryBlue-400 = Color(red: 0.137, green: 0.173, blue: 0.549)   // #232c8c
+    static let secondaryButtonLabelOnSkyBlueNovaPrimaryBlue-400 = Color(red: 0.137, green: 0.173, blue: 0.549)   // #232c8c
+    static let outlineButtonLabelNovaPrimaryBlue-400 = Color(red: 0.137, green: 0.173, blue: 0.549)   // #232c8c
     static let secondaryLightGreenHighlight = Color(red: 0.561, green: 1.000, blue: 0.694)   // #8fffb1
     static let darkSurfaceAndInputBorderNovaDarkGrey = Color(red: 0.094, green: 0.114, blue: 0.129)   // #181d21
     static let chipBlue = Color(red: 0.851, green: 0.910, blue: 1.000)   // #d9e8ff
@@ -28,7 +30,7 @@ extension Color {
     static let brandBand       = Color(red: 0.961, green: 0.961, blue: 0.961)
     static let brandInk        = Color(red: 0.039, green: 0.035, blue: 0.031)
     static let brandInk2       = Color(red: 0.290, green: 0.290, blue: 0.408)
-    static let brandMuted      = Color(red: 0.416, green: 0.420, blue: 0.416)
+    static let brandMuted      = Color(red: 0.400, green: 0.400, blue: 0.431)
     static let brandLine       = Color(red: 0.902, green: 0.902, blue: 0.914)
     static let brandAccent     = Color(red: 0.235, green: 0.306, blue: 0.933)
     static let brandOnAccent   = Color(red: 1.000, green: 1.000, blue: 1.000)

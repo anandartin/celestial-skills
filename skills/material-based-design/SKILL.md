@@ -6,7 +6,7 @@ metadata:
   dials: "density: Comfortable; shape: Round; depth: Layered; contrast: Standard"
   accent-scope: "primary actions, selection, links and the active indicator"
   icons: "lucide"
-  overrides: "{ token: control-height-field, value: \"56px\", reason: \"Matches the reference: Material text fields are 56px (16px top + 24px line + 16px bottom)\" }; { token: radius-field, value: \"4px\", reason: \"Matches the reference: text fields use the extra-small corner while buttons are full pills\" }; { token: focus-ring-width, value: \"3px, 2px outside\", reason: \"Matches the reference: the Material focus ring is 3px in the secondary colour, offset 2px\" }; { token: state-layers, value: \"hover 8%, focus 12%, pressed 12%, dragged 16%\", reason: \"Matches the reference: interaction is shown with on-colour state layers, not darker fills\" }"
+  overrides: "control-height-field = 56px — Matches the reference: Material text fields are 56px (16px top + 24px line + 16px bottom); radius-field = 4px — Matches the reference: text fields use the extra-small corner while buttons are full pills; focus-ring-width = 3px, 2px outside — Matches the reference: the Material focus ring is 3px in the secondary colour, offset 2px; state-layers = hover 8%, focus 12%, pressed 12%, dragged 16% — Matches the reference: interaction is shown with on-colour state layers, not darker fills; radius-overlay = 28px — Matches the reference: dialogs and sheets use the extra-large 28px corner"
 ---
 
 # Material-based design skill

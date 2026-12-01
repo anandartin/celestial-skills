@@ -152,7 +152,7 @@
   "size": {
     "control-sm": {
       "$type": "dimension",
-      "$value": "36px"
+      "$value": "32px"
     },
     "control-md": {
       "$type": "dimension",
@@ -2079,8 +2079,8 @@
     },
     "disabled-opacity": {
       "$type": "number",
-      "$value": 0.45,
-      "$description": "Disabled controls: 45% opacity, never a new grey; disabled text is exempt from contrast"
+      "$value": 0.4,
+      "$description": "Disabled controls: 40% opacity, never a new grey; disabled text is exempt from contrast"
     }
   },
   "breakpoint": {
@@ -2653,12 +2653,22 @@
     {
       "token": "letter-spacing-body",
       "value": "0.02em–0.07em",
-      "reason": "Body and small text are tracked open (+1–2px), headings tight (−2px)"
+      "reason": "Body and small text are tracked open (+1–2px), headings tight (−2%, −0.02em)"
     },
     {
       "token": "control-height",
       "value": "48px inputs, 52px large buttons",
       "reason": "From the Nova design file: touch-first forms use 48px fields and 52px large buttons; 32 / 44px stay on the ladder"
+    },
+    {
+      "token": "control-sm",
+      "value": "32px",
+      "reason": "Nova small buttons and icon buttons are 32px, below the 36px core step; they keep a 44px hit area"
+    },
+    {
+      "token": "disabled-opacity",
+      "value": "0.4",
+      "reason": "Nova disables controls at 40% opacity, a step lighter than the core 45%"
     }
   ]
 }

@@ -29,16 +29,19 @@ Every WCAG 2.2 Level A and AA success criterion (55 of 55; 4.1.1 Parsing is obso
 | ink text | `#0a0908` on `#fafcfe` | 19.35:1 | 4.5:1 | Pass |
 | ink text | `#0a0908` on `#ffffff` | 19.90:1 | 4.5:1 | Pass |
 | ink text | `#0a0908` on `#f5f5f5` | 18.25:1 | 4.5:1 | Pass |
-| secondary text | `#66666e` on `#fafcfe` | 5.53:1 | 4.5:1 | Pass |
-| secondary text | `#66666e` on `#ffffff` | 5.69:1 | 4.5:1 | Pass |
-| secondary text | `#66666e` on `#f5f5f5` | 5.22:1 | 4.5:1 | Pass |
+| muted text | `#66666e` on `#fafcfe` | 5.53:1 | 4.5:1 | Pass |
+| muted text | `#66666e` on `#ffffff` | 5.69:1 | 4.5:1 | Pass |
+| muted text | `#66666e` on `#f5f5f5` | 5.22:1 | 4.5:1 | Pass |
 | placeholder and helper | `#6b6b71` on `#fafcfe` | 5.15:1 | 4.5:1 | Pass |
 | placeholder and helper | `#6b6b71` on `#ffffff` | 5.29:1 | 4.5:1 | Pass |
 | placeholder and helper | `#6b6b71` on `#f5f5f5` | 4.86:1 | 4.5:1 | Pass |
 | brand accent | `#3c4eee` on `#fafcfe` | 5.81:1 | 4.5:1 | Pass |
 | brand accent | `#3c4eee` on `#ffffff` | 5.97:1 | 4.5:1 | Pass |
 | brand accent | `#3c4eee` on `#f5f5f5` | 5.48:1 | 4.5:1 | Pass |
-| pressed and label on sky blue · on secondary brand colour | `#232c8c` on `#7ee3ff` | 7.91:1 | 4.5:1 | Pass |
+| secondary button label · on secondary brand colour | `#232c8c` on `#7ee3ff` | 7.91:1 | 4.5:1 | Pass |
+| outline button label | `#232c8c` on `#fafcfe` | 11.28:1 | 4.5:1 | Pass |
+| outline button label | `#232c8c` on `#ffffff` | 11.60:1 | 4.5:1 | Pass |
+| outline button label | `#232c8c` on `#f5f5f5` | 10.64:1 | 4.5:1 | Pass |
 | dark surface and input border · field border | `#181d21` on `#fafcfe` | 16.51:1 | 3:1 | Pass |
 | success · as an icon | `#06824c` on `#fafcfe` | 4.74:1 | 3:1 | Pass |
 | success · as text | `#06824c` on `#fafcfe` | 4.74:1 | 4.5:1 | Pass |
@@ -49,13 +52,10 @@ Every WCAG 2.2 Level A and AA success criterion (55 of 55; 4.1.1 Parsing is obso
 | body text | `#4a4a68` on `#fafcfe` | 8.27:1 | 4.5:1 | Pass |
 | body text | `#4a4a68` on `#ffffff` | 8.50:1 | 4.5:1 | Pass |
 | body text | `#4a4a68` on `#f5f5f5` | 7.80:1 | 4.5:1 | Pass |
-| SKILL.md: pressed; label on sky-blue and outline buttons | `#232c8c` on `#fafcfe` | 11.28:1 | 4.5:1 | Pass |
-| SKILL.md: pressed; label on sky-blue and outline buttons | `#232c8c` on `#ffffff` | 11.60:1 | 4.5:1 | Pass |
-| SKILL.md: pressed; label on sky-blue and outline buttons | `#232c8c` on `#f5f5f5` | 10.64:1 | 4.5:1 | Pass |
 | Primary button label | `#ffffff` on `#3c4eee` | 5.97:1 | 4.5:1 | Pass |
 | Primary button label · hover | `#ffffff` on `#303cbd` | 8.38:1 | 4.5:1 | Pass |
 | Focus ring | `#3c4eee` on `#fafcfe` | 5.81:1 | 3:1 | Pass |
 | Name on the accent lockup (large text) | `#ffffff` on `#3c4eee` | 5.97:1 | 3:1 | Pass |
-| Muted text | `#6a6b6a` on `#fafcfe` | 5.20:1 | 4.5:1 | Pass |
+| Muted text | `#66666e` on `#fafcfe` | 5.53:1 | 4.5:1 | Pass |
 | Control height | 44px | — | ≥ 24px (WCAG 2.5.8); hit area padded to 44px on touch (core) | Pass — Pad the hit area to 44 × 44px on touch screens. |
 | Smallest component text | 14px | — | ≥ 12px | Pass |

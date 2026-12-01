@@ -42,7 +42,6 @@ Tone of voice: plain, declarative, first-person plural ("Mars reads the whole th
 :root {
   /* Ink */
   --mars-ink:          #241721;   /* headings, primary buttons */
-  --mars-ink-90:       #451804;   /* secondary borders */
   --mars-ink-80:       #451804;   /* secondary text */
   --mars-ink-60:       #735650;   /* tertiary text */
   --mars-ink-50:       #8d6e67;   /* neutral borders */
@@ -71,8 +70,8 @@ Tone of voice: plain, declarative, first-person plural ("Mars reads the whole th
   --mars-focus:        #c1440e;   /* focus ring */
 
   /* Dark surfaces (rare — video/feature panels) */
-  --mars-deep wine:       #40152a;   /* dark media panel */
-  --mars-deep wine-deep:  #241721;
+  --mars-deep-wine:       #40152a;   /* dark media panel */
+  --mars-deep-wine-dark:  #241721;
 
   /* Semantic */
   --mars-error:        #a81b28;
@@ -85,9 +84,9 @@ Tone of voice: plain, declarative, first-person plural ("Mars reads the whole th
 **Palette rules**
 
 - Default page is white or dust; alternate long sections with `dune` / `sand` panels to create rhythm. Never use cool greys.
-- Text is black at reduced **opacity**, not grey hex: primary `#000`, secondary `rgba(0,0,0,.8)`, tertiary `rgba(0,0,0,.6)`, hints `rgba(0,0,0,.4)`.
+- Text uses the ink tokens, never black at an opacity: headings `#241721` (aubergine ink), body `#451804` (14.3:1), tertiary and hints `#735650` (6.2:1). Nothing that must be read is lighter than `#735650`.
 - Two brand colours balance each other. **Rust** `#c1440e` is the primary: the primary button, the logo and the number inside a stat. **Wine** `#741630` is the secondary: the second data series, secondary badges, quote marks and links in long text. Use roughly four parts rust to one part wine, and never put the two side by side as equal fills.
-- Rust is used sparingly: Use it on the *number* inside a stat ("<span class=mars>81%</span> resolved without a hand-off"), on a thin 2px progress line, on an 8×8px square bullet — and nowhere else. No rust backgrounds, and never more than one rust button on a screen.
+- Rust is used sparingly: Use it on the *number* inside a stat ("<span class=mars>81%</span> resolved without a hand-off"), on a thin 2px progress line, on an 8×8px square bullet — beyond the primary button, the logo disc and the focus ring, nowhere else. No rust backgrounds, and never more than one rust button on a screen.
 - Borders and dividers are solid 1px hairlines in `#dccac7`; never dashed.
 - The primary button is **Mars rust** `#c1440e` with a white label, deepening to `#9a3409` on hover — one per screen.
 
@@ -131,7 +130,7 @@ Mars's display face is **IBM Plex Serif**; the sans is **Inter** and the mono is
 - Headlines are **light serif with negative tracking** (≈ −2.5% to −4% of font size). Never bold, never all-caps.
 - Steps carry a small mono number above the heading (`03 / MEASURE`), never a large serif index.
 - Eyebrows and metadata use mono uppercase with a number and a slash, no brackets: `01 / SUPPORT`, `CASE / NORTHWIND`. Footnotes use a superscript number.
-- Body paragraphs are short (1–2 sentences), 18px on desktop, `rgba(0,0,0,.8)`. Inline links are underlined, same colour.
+- Body paragraphs are short (1–2 sentences), 18px on desktop, `#451804`. Inline links are underlined, same colour.
 
 ---
 
@@ -144,7 +143,7 @@ Everything structural follows **Celestial core v1.6** (`references/core.md`): th
 | Density | Comfortable | control height **40px**, generous padding step, 18px body on desktop, 52px table rows |
 | Shape | Sharp | control radius **4px**, card radius **12px**, chips full |
 | Depth | Flat | elevation renders as background steps (white → dust → dune → sand), no shadows; 1px borders |
-| Contrast | Quiet | black at reduced opacity for text steps, display weight 300, accent on numbers only |
+| Contrast | Quiet | aubergine ink with warm brown text steps, display weight 300, accent on numbers only |
 
 ```css
 --control-height: {core.control.40};
@@ -153,7 +152,7 @@ Everything structural follows **Celestial core v1.6** (`references/core.md`): th
 --rule-style:     solid 1px;
 ```
 
-- Accent scope: **stat numbers** — rust appears on the number inside a stat, a 2px progress line and 8px square markers, nowhere else.
+- Accent scope: **stat numbers** — rust appears on the number inside a stat, a 2px progress line and 8px square markers — beyond the primary button, the logo disc and the focus ring, nowhere else.
 - Max content width 1280px; sections separated by solid hairlines and dune bands. Sticky top nav 56px.
 - Figures are the signature: one large rust number per panel, labelled in mono (see Signature patterns).
 
@@ -181,7 +180,7 @@ Rhythm: 64px between sections; left-aligned and ragged-right; dust page with san
 
 **Primary button** — `bg #c1440e`, `color #fff`, 1px solid #c1440e, radius 4px, height 40px, padding 0 14px, 14–16px sans. Hover: `bg #9a3409`. Active: `#9a3409` at 85%. Disabled: 45% opacity.
 
-**Secondary button** — transparent, 1px solid `#111`, text `#111`, same geometry. Hover: border/text `rgba(17,17,17,.75)`. Active bg `rgba(17,17,17,.02)`.
+**Secondary button** — wine `#741630` fill, white label (11.1:1), same geometry. Hover `#641329`, active `#581124` + 1px nudge. Wine is the secondary brand colour: one secondary button beside the rust primary, never two of them.
 
 **Text link / nav item** — 16px sans, no underline in nav; hover bg `rgba(0,0,0,.08)` with 6px radius. Arrow links end in `→`.
 
@@ -227,7 +226,7 @@ Anatomy and states are locked by Celestial core v1.6; this brand supplies only t
 |---|---|---|---|
 | Hover | fill `#9a3409` | fill one neutral step darker, border to body ink | border to body ink |
 | Active | one further step + 1px nudge | one further neutral step | — |
-| Focus-visible | 2px `#c1440e` ring, 2px offset (6.5:1 on the page) — never removed | same ring | border + 3px soft ring in the focus colour |
+| Focus-visible | 2px `#c1440e` ring, 2px offset (4.8:1 on the page) — never removed | same ring | border + 3px soft ring in the focus colour |
 | Disabled | 45% opacity, `aria-disabled="true"`, no pointer events | same | muted fill, legible text |
 | Loading | spinner + label kept, `aria-busy="true"` | same | — |
 | Error / success | — | — | status border + icon + written message (never colour alone) |
@@ -240,7 +239,7 @@ Labels stay at 4.5:1 or better on every fill, focus rings at 3:1 or better again
 
 **Do** — Lead with one big light serif line; let whitespace do the work; put every key metric in rust; number mono labels with a slash; alternate dust and dune sections; keep corners near-square on controls; write original copy in the Mars voice.
 
-**Don't** — Use bold or uppercase headlines; add gradients, glows, or drop shadows; use rust as a background or on more than one button per screen; add any other hue; use dashed rules or bracketed labels; use cool greys or pure `#f5f5f5`; over-round buttons (>6px); use more than one accent colour per screen; reuse headlines, taglines or customer names from any real company's website.
+**Don't** — Use bold or uppercase headlines; add gradients, glows, or drop shadows; use rust as a background or on more than one button per screen; add any hue beyond rust and its secondary, wine; use dashed rules or bracketed labels; use cool greys or pure `#f5f5f5`; over-round buttons (>6px); use more than one accent colour per screen; reuse headlines, taglines or customer names from any real company's website.
 
 ---
 
@@ -255,10 +254,10 @@ body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 var(--s
 h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1;margin:0}
 h1{font-size:clamp(48px,8vw,100px);letter-spacing:-.04em;line-height:.9}
 h2{font-size:clamp(40px,6vw,80px);letter-spacing:-.03em}
-.eyebrow{font:400 12px/1 var(--mono);letter-spacing:.6px;text-transform:uppercase;color:rgba(0,0,0,.6)}
+.eyebrow{font:400 12px/1 var(--mono);letter-spacing:.6px;text-transform:uppercase;color:#735650}
 .btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:4px;font:400 14px/1.1 var(--sans);border:1px solid var(--rust);background:var(--rust);color:#fff;text-decoration:none;transition:background .15s}
 .btn:hover{background:var(--hover);border-color:var(--hover)}
-.btn.secondary{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.secondary{background:#741630;color:#fff;border-color:#741630}.btn.secondary:hover{background:#641329}
 .rule{border:0;border-top:1px solid #dccac7;margin:0}
 .stat{font-family:var(--serif);font-weight:300;font-size:28px;letter-spacing:-1px}
 .stat b{font-weight:300;color:var(--rust)}

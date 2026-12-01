@@ -6,7 +6,7 @@ metadata:
   dials: "{ density: default, shape: soft, depth: hairline, contrast: standard }"
   accent-scope: "primary actions, links, active and selected states"
   icons: "lucide"
-  overrides: "token: control-height; value: 38px; reason: Matches the reference: Bootstrap buttons and fields are 38px (16px text at 1.5 line height, 6px padding, 1px border); token: input-border; value: #6c757d; reason: Accessibility: Bootstrap's default field border #dee2e6 is 1.3:1 on white; gray-600 #6c757d reaches 3:1 (WCAG 1.4.11); token: link-color; value: #0a58ca; reason: Accessibility: Bootstrap's link blue #0d6efd is 4.27:1 on its #f8f9fa section background; its own link-hover blue #0a58ca reaches 4.5:1 everywhere; token: focus-ring; value: 2px solid #0d6efd, 2px outside; reason: Accessibility: Bootstrap's default focus glow is the primary at 25% opacity (about 1.4:1); a solid primary ring reaches 3:1 (WCAG 2.4.13)"
+  overrides: "control-height = 38px — Matches the reference: Bootstrap buttons and fields are 38px (16px text at 1.5 line height, 6px padding, 1px border); input-border = #6c757d — Accessibility: Bootstrap's default field border #dee2e6 is 1.3:1 on white; gray-600 #6c757d reaches 3:1 (WCAG 1.4.11); link-color = #0a58ca — Accessibility: Bootstrap's link blue #0d6efd is 4.27:1 on its #f8f9fa section background; its own link-hover blue #0a58ca reaches 4.5:1 everywhere; focus-ring = 2px solid #0d6efd, 2px outside — Accessibility: Bootstrap's default focus glow is the primary at 25% opacity (about 1.4:1); a solid primary ring reaches 3:1 (WCAG 2.4.13)"
 ---
 
 # Bootstrap-based — Design System Skill
