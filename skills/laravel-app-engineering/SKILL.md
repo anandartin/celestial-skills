@@ -1,10 +1,11 @@
 ---
 name: laravel-app-engineering
 description: "Engineering skill: Laravel app — how to build and ship a web app with Laravel, PHP, CSS variables from the design skill + Tailwind CSS, Pest. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: web-app
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "web-app"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Laravel app

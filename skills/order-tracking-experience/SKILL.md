@@ -1,12 +1,13 @@
 ---
 name: order-tracking-experience
-type: experience
-journey: customer
-persona: Customer (72), waiting for a medical supplies parcel
-domain: Retail logistics
-technology: Responsive web tracking page plus SMS and email
-core: "1.6"
 description: "Experience skill: Following an order from dispatch to delivery, including delays — the best-practice customer journey for a customer (72), waiting for a medical supplies parcel in Retail logistics on Responsive web tracking page plus SMS and email. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Customer (72), waiting for a medical supplies parcel"
+  domain: "Retail logistics"
+  technology: "Responsive web tracking page plus SMS and email"
+  core: "1.6"
 ---
 
 # Following an order from dispatch to delivery, including delays

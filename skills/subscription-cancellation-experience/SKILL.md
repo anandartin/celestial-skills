@@ -1,12 +1,13 @@
 ---
 name: subscription-cancellation-experience
-type: experience
-journey: customer
-persona: Subscriber (58), cutting household costs
-domain: Subscriptions
-technology: Web and mobile app
-core: "1.6"
 description: "Experience skill: Cancelling a subscription in as few steps as signing up — the best-practice customer journey for a subscriber (58), cutting household costs in Subscriptions on Web and mobile app. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Subscriber (58), cutting household costs"
+  domain: "Subscriptions"
+  technology: "Web and mobile app"
+  core: "1.6"
 ---
 
 # Cancelling a subscription in as few steps as signing up

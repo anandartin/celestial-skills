@@ -1,10 +1,11 @@
 ---
 name: end-to-end-testing-engineering
 description: "Engineering practice: End-to-end testing — Test whole user journeys through the real interface with stable selectors, event-based waits and isolated data, so the suite catches breakage without flaking. Use in any language or framework whenever this practice applies, and when reviewing work that should follow it."
-type: engineering
-stack: practice
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "practice"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # End-to-end testing

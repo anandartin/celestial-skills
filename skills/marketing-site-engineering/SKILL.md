@@ -1,10 +1,11 @@
 ---
 name: marketing-site-engineering
 description: "Engineering skill: Server-rendered marketing site — how to build and ship a marketing site with Astro, TypeScript, CSS with custom properties, Vitest. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: marketing-site
-core: "1.1"
-checked: 2026-10-25
+metadata:
+  type: "engineering"
+  stack: "marketing-site"
+  core: "1.1"
+  checked: "2026-10-25"
 ---
 
 # Server-rendered marketing site

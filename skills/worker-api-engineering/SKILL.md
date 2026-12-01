@@ -1,10 +1,11 @@
 ---
 name: worker-api-engineering
 description: "Engineering skill: Edge Worker API — how to build and ship a api / service with Cloudflare Workers, JavaScript (ES modules) or TypeScript, Vitest with the Workers pool. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: api
-core: "1.1"
-checked: 2026-10-25
+metadata:
+  type: "engineering"
+  stack: "api"
+  core: "1.1"
+  checked: "2026-10-25"
 ---
 
 # Edge Worker API

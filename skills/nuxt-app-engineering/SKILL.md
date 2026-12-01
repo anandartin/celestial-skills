@@ -1,10 +1,11 @@
 ---
 name: nuxt-app-engineering
 description: "Engineering skill: Nuxt web app — how to build and ship a web app with Nuxt on Vue 3, TypeScript, Tailwind CSS, Vitest + @nuxt/test-utils. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: web-app
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "web-app"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Nuxt web app

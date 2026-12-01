@@ -1,12 +1,13 @@
 ---
 name: travel-disruption-rebooking-experience
-type: experience
-journey: customer
-persona: Care worker (52), travelling to a family funeral
-domain: Passenger transport
-technology: Native mobile app and SMS
-core: "1.6"
 description: "Experience skill: Rebooking after a cancelled train or flight — the best-practice customer journey for a care worker (52), travelling to a family funeral in Passenger transport on Native mobile app and SMS. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Care worker (52), travelling to a family funeral"
+  domain: "Passenger transport"
+  technology: "Native mobile app and SMS"
+  core: "1.6"
 ---
 
 # Rebooking after a cancelled train or flight

@@ -1,10 +1,11 @@
 ---
 name: swiftui-ios-app-engineering
 description: "Engineering skill: SwiftUI iOS app — how to build and ship a ios app with SwiftUI, Swift, Color and Font extensions + asset catalogue, Swift Testing. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: mobile-ios
-core: "1.1"
-checked: 2026-10-25
+metadata:
+  type: "engineering"
+  stack: "mobile-ios"
+  core: "1.1"
+  checked: "2026-10-25"
 ---
 
 # SwiftUI iOS app

@@ -1,12 +1,13 @@
 ---
 name: ai-drafting-assistant-experience
-type: experience
-journey: user
-persona: Customer success manager (52)
-domain: Workplace software · generative AI
-technology: Web app (side panel in an editor)
-core: "1.6"
 description: "Experience skill: Drafting content with an AI assistant and reviewing it before sending — the best-practice user journey for a customer success manager (52) in Workplace software · generative AI on Web app (side panel in an editor). Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "user"
+  persona: "Customer success manager (52)"
+  domain: "Workplace software · generative AI"
+  technology: "Web app (side panel in an editor)"
+  core: "1.6"
 ---
 
 # Drafting content with an AI assistant and reviewing it before sending

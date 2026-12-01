@@ -1,12 +1,13 @@
 ---
 name: mobile-checkout-experience
-type: experience
-journey: customer
-persona: Returning shopper
-domain: Retail ecommerce
-technology: Mobile web (390–430px)
-core: "1.6"
 description: "Experience skill: Mobile checkout for a returning shopper — the best-practice customer journey for a returning shopper in Retail ecommerce on Mobile web (390–430px). Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Returning shopper"
+  domain: "Retail ecommerce"
+  technology: "Mobile web (390–430px)"
+  core: "1.6"
 ---
 
 # Mobile checkout for a returning shopper

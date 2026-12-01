@@ -1,12 +1,13 @@
 ---
 name: telehealth-visit-experience
-type: experience
-journey: customer
-persona: Patient (34), hard of hearing
-domain: Healthcare · telehealth
-technology: Mobile and desktop web (no install), with native app optional
-core: "1.6"
 description: "Experience skill: Joining a video consultation as a patient — the best-practice customer journey for a patient (34), hard of hearing in Healthcare · telehealth on Mobile and desktop web (no install), with native app optional. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Patient (34), hard of hearing"
+  domain: "Healthcare · telehealth"
+  technology: "Mobile and desktop web (no install), with native app optional"
+  core: "1.6"
 ---
 
 # Joining a video consultation as a patient

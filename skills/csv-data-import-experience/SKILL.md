@@ -1,12 +1,13 @@
 ---
 name: csv-data-import-experience
-type: experience
-journey: user
-persona: Operations coordinator (36)
-domain: Data operations · import
-technology: Desktop web app
-core: "1.6"
 description: "Experience skill: Importing a spreadsheet of records with column mapping — the best-practice user journey for a operations coordinator (36) in Data operations · import on Desktop web app. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "user"
+  persona: "Operations coordinator (36)"
+  domain: "Data operations · import"
+  technology: "Desktop web app"
+  core: "1.6"
 ---
 
 # Importing a spreadsheet of records with column mapping

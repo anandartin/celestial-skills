@@ -1,12 +1,13 @@
 ---
 name: purchase-order-approval-experience
-type: experience
-journey: workflow
-persona: Lab manager (47); budget holder Grace; procurement officer Yusuf
-domain: Finance · procurement
-technology: Web app with email and mobile approval
-core: "1.6"
 description: "Experience skill: Requesting a purchase with budget checks and approvals — the best-practice workflow for a lab manager (47); budget holder grace; procurement officer yusuf in Finance · procurement on Web app with email and mobile approval. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "workflow"
+  persona: "Lab manager (47); budget holder Grace; procurement officer Yusuf"
+  domain: "Finance · procurement"
+  technology: "Web app with email and mobile approval"
+  core: "1.6"
 ---
 
 # Requesting a purchase with budget checks and approvals

@@ -1,12 +1,13 @@
 ---
 name: loan-application-experience
-type: experience
-journey: customer
-persona: Delivery driver (41), self-employed
-domain: Consumer credit
-technology: Responsive web, desktop and mobile
-core: "1.6"
 description: "Experience skill: Applying for a personal loan with an eligibility check first — the best-practice customer journey for a delivery driver (41), self-employed in Consumer credit on Responsive web, desktop and mobile. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Delivery driver (41), self-employed"
+  domain: "Consumer credit"
+  technology: "Responsive web, desktop and mobile"
+  core: "1.6"
 ---
 
 # Applying for a personal loan with an eligibility check first

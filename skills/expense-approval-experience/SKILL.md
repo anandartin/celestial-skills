@@ -1,12 +1,13 @@
 ---
 name: expense-approval-experience
-type: experience
-journey: workflow
-persona: Field engineer (33); manager Omar; finance officer Lin
-domain: Finance · expenses
-technology: Mobile app for claimants and approvers; web for finance
-core: "1.6"
 description: "Experience skill: Submitting an expense with a receipt for approval and payout — the best-practice workflow for a field engineer (33); manager omar; finance officer lin in Finance · expenses on Mobile app for claimants and approvers; web for finance. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "workflow"
+  persona: "Field engineer (33); manager Omar; finance officer Lin"
+  domain: "Finance · expenses"
+  technology: "Mobile app for claimants and approvers; web for finance"
+  core: "1.6"
 ---
 
 # Submitting an expense with a receipt for approval and payout

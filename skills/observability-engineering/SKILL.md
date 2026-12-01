@@ -1,10 +1,11 @@
 ---
 name: observability-engineering
 description: "Engineering practice: Observability — Structured logs, metrics and traces tied to user-facing objectives, with alerts that page only when users are affected. Use in any language or framework whenever this practice applies, and when reviewing work that should follow it."
-type: engineering
-stack: practice
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "practice"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Observability

@@ -1,10 +1,11 @@
 ---
 name: go-http-service-engineering
 description: "Engineering skill: Go HTTP service — how to build and ship a api / service with net/http + chi, Go, go test. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: api
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "api"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Go HTTP service

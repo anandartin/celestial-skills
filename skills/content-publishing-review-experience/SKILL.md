@@ -1,12 +1,13 @@
 ---
 name: content-publishing-review-experience
-type: experience
-journey: workflow
-persona: Content writer (38); editor Marcus; legal reviewer Aisha; brand reviewer Ben
-domain: Marketing · editorial governance
-technology: Web app (content management)
-core: "1.6"
 description: "Experience skill: Drafting, reviewing and scheduling a publication — the best-practice workflow for a content writer (38); editor marcus; legal reviewer aisha; brand reviewer ben in Marketing · editorial governance on Web app (content management). Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "workflow"
+  persona: "Content writer (38); editor Marcus; legal reviewer Aisha; brand reviewer Ben"
+  domain: "Marketing · editorial governance"
+  technology: "Web app (content management)"
+  core: "1.6"
 ---
 
 # Drafting, reviewing and scheduling a publication

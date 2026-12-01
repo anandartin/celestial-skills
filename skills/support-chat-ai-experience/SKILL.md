@@ -1,12 +1,13 @@
 ---
 name: support-chat-ai-experience
-type: experience
-journey: customer
-persona: Customer (23), student, autistic
-domain: Customer support · conversational AI
-technology: Web and in-app chat widget
-core: "1.6"
 description: "Experience skill: Getting help from an AI support assistant with handoff to a person — the best-practice customer journey for a customer (23), student, autistic in Customer support · conversational AI on Web and in-app chat widget. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Customer (23), student, autistic"
+  domain: "Customer support · conversational AI"
+  technology: "Web and in-app chat widget"
+  core: "1.6"
 ---
 
 # Getting help from an AI support assistant with handoff to a person

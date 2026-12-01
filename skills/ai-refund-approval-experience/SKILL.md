@@ -1,12 +1,13 @@
 ---
 name: ai-refund-approval-experience
-type: experience
-journey: workflow
-persona: Support lead
-domain: Customer support
-technology: AI agent + web console
-core: "1.6"
 description: "Experience skill: Refund approval with an AI agent — the best-practice workflow for a support lead in Customer support on AI agent + web console. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "workflow"
+  persona: "Support lead"
+  domain: "Customer support"
+  technology: "AI agent + web console"
+  core: "1.6"
 ---
 
 # Refund approval with an AI agent

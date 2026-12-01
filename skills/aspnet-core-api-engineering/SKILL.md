@@ -1,10 +1,11 @@
 ---
 name: aspnet-core-api-engineering
 description: "Engineering skill: ASP.NET Core Web API — how to build and ship a api / service with ASP.NET Core, C#, xUnit. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: api
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "api"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # ASP.NET Core Web API

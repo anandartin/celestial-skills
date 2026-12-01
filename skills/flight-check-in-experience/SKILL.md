@@ -1,12 +1,13 @@
 ---
 name: flight-check-in-experience
-type: experience
-journey: customer
-persona: Mother (35) flying with a toddler and her father
-domain: Air travel
-technology: Native mobile app with mobile web fallback
-core: "1.6"
 description: "Experience skill: Checking in for a flight on a phone — the best-practice customer journey for a mother (35) flying with a toddler and her father in Air travel on Native mobile app with mobile web fallback. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Mother (35) flying with a toddler and her father"
+  domain: "Air travel"
+  technology: "Native mobile app with mobile web fallback"
+  core: "1.6"
 ---
 
 # Checking in for a flight on a phone

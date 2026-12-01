@@ -1,12 +1,13 @@
 ---
 name: product-search-and-filter-experience
-type: experience
-journey: customer
-persona: Shopper (34), buying a replacement kettle
-domain: Retail e-commerce
-technology: Responsive web, mobile first
-core: "1.6"
 description: "Experience skill: Finding a product in a large catalogue with search and filters — the best-practice customer journey for a shopper (34), buying a replacement kettle in Retail e-commerce on Responsive web, mobile first. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Shopper (34), buying a replacement kettle"
+  domain: "Retail e-commerce"
+  technology: "Responsive web, mobile first"
+  core: "1.6"
 ---
 
 # Finding a product in a large catalogue with search and filters

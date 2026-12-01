@@ -1,12 +1,13 @@
 ---
 name: bank-account-opening-experience
-type: experience
-journey: customer
-persona: New customer (24), first full-time job
-domain: Retail banking
-technology: Mobile web and native app (iOS / Android)
-core: "1.6"
 description: "Experience skill: Opening a current account online for a new customer — the best-practice customer journey for a new customer (24), first full-time job in Retail banking on Mobile web and native app (iOS / Android). Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "New customer (24), first full-time job"
+  domain: "Retail banking"
+  technology: "Mobile web and native app (iOS / Android)"
+  core: "1.6"
 ---
 
 # Opening a current account online for a new customer

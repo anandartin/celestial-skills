@@ -1,12 +1,13 @@
 ---
 name: admin-onboarding-experience
-type: experience
-journey: user
-persona: Operations admin
-domain: B2B SaaS
-technology: Web app (desktop first)
-core: "1.6"
 description: "Experience skill: First-run onboarding for an operations admin — the best-practice user journey for a operations admin in B2B SaaS on Web app (desktop first). Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "user"
+  persona: "Operations admin"
+  domain: "B2B SaaS"
+  technology: "Web app (desktop first)"
+  core: "1.6"
 ---
 
 # First-run onboarding for an operations admin

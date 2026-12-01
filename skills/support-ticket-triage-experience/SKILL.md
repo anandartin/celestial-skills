@@ -1,12 +1,13 @@
 ---
 name: support-ticket-triage-experience
-type: experience
-journey: workflow
-persona: Support agent (31); team lead Hana; specialist team on call
-domain: Customer support · operations
-technology: Web app (agent workspace)
-core: "1.6"
 description: "Experience skill: Triaging support tickets with AI suggestions and agent review — the best-practice workflow for a support agent (31); team lead hana; specialist team on call in Customer support · operations on Web app (agent workspace). Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "workflow"
+  persona: "Support agent (31); team lead Hana; specialist team on call"
+  domain: "Customer support · operations"
+  technology: "Web app (agent workspace)"
+  core: "1.6"
 ---
 
 # Triaging support tickets with AI suggestions and agent review

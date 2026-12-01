@@ -1,12 +1,13 @@
 ---
 name: comments-and-mentions-experience
-type: experience
-journey: user
-persona: Design lead (36), reviews three teams' work
-domain: Workplace software · collaboration
-technology: Web app with mobile notifications
-core: "1.6"
 description: "Experience skill: Reviewing work together with comments and mentions — the best-practice user journey for a design lead (36), reviews three teams' work in Workplace software · collaboration on Web app with mobile notifications. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "user"
+  persona: "Design lead (36), reviews three teams' work"
+  domain: "Workplace software · collaboration"
+  technology: "Web app with mobile notifications"
+  core: "1.6"
 ---
 
 # Reviewing work together with comments and mentions

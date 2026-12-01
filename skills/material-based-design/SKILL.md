@@ -1,19 +1,12 @@
 ---
 name: material-based-design
-core: "1.6"
-dials:
-  density: Comfortable
-  shape: Round
-  depth: Layered
-  contrast: Standard
-accent-scope: primary actions, selection, links and the active indicator
-icons: lucide
-overrides:
-  - { token: control-height-field, value: "56px", reason: "Matches the reference: Material text fields are 56px (16px top + 24px line + 16px bottom)" }
-  - { token: radius-field, value: "4px", reason: "Matches the reference: text fields use the extra-small corner while buttons are full pills" }
-  - { token: focus-ring-width, value: "3px, 2px outside", reason: "Matches the reference: the Material focus ring is 3px in the secondary colour, offset 2px" }
-  - { token: state-layers, value: "hover 8%, focus 12%, pressed 12%, dragged 16%", reason: "Matches the reference: interaction is shown with on-colour state layers, not darker fills" }
 description: "Use when designing or building product UI in the style of Material Design 3 — baseline purple primary, tonal surfaces, Roboto type scale, pill buttons, 56px text fields, 12px cards and state layers. Adapted from the open-source Material Web token set. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  core: "1.6"
+  dials: "density: Comfortable; shape: Round; depth: Layered; contrast: Standard"
+  accent-scope: "primary actions, selection, links and the active indicator"
+  icons: "lucide"
+  overrides: "{ token: control-height-field, value: \"56px\", reason: \"Matches the reference: Material text fields are 56px (16px top + 24px line + 16px bottom)\" }; { token: radius-field, value: \"4px\", reason: \"Matches the reference: text fields use the extra-small corner while buttons are full pills\" }; { token: focus-ring-width, value: \"3px, 2px outside\", reason: \"Matches the reference: the Material focus ring is 3px in the secondary colour, offset 2px\" }; { token: state-layers, value: \"hover 8%, focus 12%, pressed 12%, dragged 16%\", reason: \"Matches the reference: interaction is shown with on-colour state layers, not darker fills\" }"
 ---
 
 # Material-based design skill
@@ -324,7 +317,7 @@ How an AI agent should build anything with Material-based:
 ### Fonts
 | Family | Used for | Weights | Source and licence |
 |---|---|---|---|
-| Roboto | Display, Body | 400, 500, 600 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Roboto |
+| Roboto | Display, Body | 400, 500, 600, 700 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Roboto |
 | Roboto Mono | Mono | 400 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Roboto+Mono |
 
 Load every family at once with `assets/fonts/fonts.css`. In decks and documents, install the same families (or embed them) before you start; if a family is missing, use the closest system face and say so.

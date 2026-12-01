@@ -1,12 +1,13 @@
 ---
 name: integration-connect-experience
-type: experience
-journey: user
-persona: Software engineer (31), connects tools for his team; keyboard-only user
-domain: Integrations and delegated access
-technology: B2B web app with redirect to the other tool's authorisation page
-core: "1.6"
 description: "Experience skill: Connecting a third-party tool through an authorisation screen — the best-practice user journey for a software engineer (31), connects tools for his team; keyboard-only user in Integrations and delegated access on B2B web app with redirect to the other tool's authorisation page. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "user"
+  persona: "Software engineer (31), connects tools for his team; keyboard-only user"
+  domain: "Integrations and delegated access"
+  technology: "B2B web app with redirect to the other tool's authorisation page"
+  core: "1.6"
 ---
 
 # Connecting a third-party tool through an authorisation screen

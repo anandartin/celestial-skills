@@ -1,12 +1,13 @@
 ---
 name: hotel-booking-experience
-type: experience
-journey: customer
-persona: Software tester (29), blind, travelling for a conference
-domain: Travel accommodation
-technology: Responsive web and mobile app
-core: "1.6"
 description: "Experience skill: Searching, comparing and booking a hotel stay — the best-practice customer journey for a software tester (29), blind, travelling for a conference in Travel accommodation on Responsive web and mobile app. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Software tester (29), blind, travelling for a conference"
+  domain: "Travel accommodation"
+  technology: "Responsive web and mobile app"
+  core: "1.6"
 ---
 
 # Searching, comparing and booking a hotel stay

@@ -1,10 +1,11 @@
 ---
 name: sveltekit-app-engineering
 description: "Engineering skill: SvelteKit web app — how to build and ship a web app with SvelteKit on Svelte 5, TypeScript, Component-scoped CSS reading CSS variables, Vitest. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: web-app
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "web-app"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # SvelteKit web app

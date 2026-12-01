@@ -42,6 +42,7 @@
   --radius-card: 16px; /* panels */
   --shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06);
 }
+*, *::before, *::after { box-sizing:border-box; }   /* widths include padding: a full-width button stays inside a 390px screen */
 body { margin:0; background:var(--bg); color:var(--ink); font:400 15px/1.55 var(--font-body); -webkit-font-smoothing:antialiased; }
 h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:-.02em; line-height:1.1; margin:0; }
 p { color:var(--ink-2); margin:0; }

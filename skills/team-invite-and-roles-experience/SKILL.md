@@ -1,12 +1,13 @@
 ---
 name: team-invite-and-roles-experience
-type: experience
-journey: user
-persona: Operations lead (45), admin for a 40-person team
-domain: Workspace administration
-technology: B2B web app, desktop first
-core: "1.6"
 description: "Experience skill: Inviting colleagues to a workspace and assigning roles — the best-practice user journey for a operations lead (45), admin for a 40-person team in Workspace administration on B2B web app, desktop first. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "user"
+  persona: "Operations lead (45), admin for a 40-person team"
+  domain: "Workspace administration"
+  technology: "B2B web app, desktop first"
+  core: "1.6"
 ---
 
 # Inviting colleagues to a workspace and assigning roles

@@ -1,12 +1,13 @@
 ---
 name: leave-request-experience
-type: experience
-journey: workflow
-persona: Warehouse supervisor (58); manager Clare; HR administrator Tess
-domain: HR · time off
-technology: Mobile app and shared kiosk; web for managers and HR
-core: "1.6"
 description: "Experience skill: Requesting time off with balances, team cover and approval — the best-practice workflow for a warehouse supervisor (58); manager clare; hr administrator tess in HR · time off on Mobile app and shared kiosk; web for managers and HR. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "workflow"
+  persona: "Warehouse supervisor (58); manager Clare; HR administrator Tess"
+  domain: "HR · time off"
+  technology: "Mobile app and shared kiosk; web for managers and HR"
+  core: "1.6"
 ---
 
 # Requesting time off with balances, team cover and approval

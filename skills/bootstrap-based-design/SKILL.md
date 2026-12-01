@@ -1,23 +1,12 @@
 ---
 name: bootstrap-based-design
-core: "1.6"
-dials: { density: default, shape: soft, depth: hairline, contrast: standard }
-accent-scope: primary actions, links, active and selected states
-icons: lucide
-overrides:
-  - token: control-height
-    value: 38px
-    reason: Matches the reference: Bootstrap buttons and fields are 38px (16px text at 1.5 line height, 6px padding, 1px border)
-  - token: input-border
-    value: #6c757d
-    reason: Accessibility: Bootstrap's default field border #dee2e6 is 1.3:1 on white; gray-600 #6c757d reaches 3:1 (WCAG 1.4.11)
-  - token: link-color
-    value: #0a58ca
-    reason: Accessibility: Bootstrap's link blue #0d6efd is 4.27:1 on its #f8f9fa section background; its own link-hover blue #0a58ca reaches 4.5:1 everywhere
-  - token: focus-ring
-    value: 2px solid #0d6efd, 2px outside
-    reason: Accessibility: Bootstrap's default focus glow is the primary at 25% opacity (about 1.4:1); a solid primary ring reaches 3:1 (WCAG 2.4.13)
 description: "Design-system skill for Bootstrap-based (getbootstrap.com). Use whenever creating any UI, landing page, dashboard, app screen, document, deck, report, prototype, or graphic that should look like Bootstrap-based — A familiar, neutral web UI language adapted from Bootstrap 5.3: one confident blue, gray neutrals, the system font, 6px corners and 38px controls — for admin screens, internal tools, documentation and quick product sites. Fonts: system-ui, ui-monospace. Icons: Lucide. Triggers on 'Bootstrap-based style', 'Bootstrap-based look', or any request to design something for a Bootstrap-based-branded product. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  core: "1.6"
+  dials: "{ density: default, shape: soft, depth: hairline, contrast: standard }"
+  accent-scope: "primary actions, links, active and selected states"
+  icons: "lucide"
+  overrides: "token: control-height; value: 38px; reason: Matches the reference: Bootstrap buttons and fields are 38px (16px text at 1.5 line height, 6px padding, 1px border); token: input-border; value: #6c757d; reason: Accessibility: Bootstrap's default field border #dee2e6 is 1.3:1 on white; gray-600 #6c757d reaches 3:1 (WCAG 1.4.11); token: link-color; value: #0a58ca; reason: Accessibility: Bootstrap's link blue #0d6efd is 4.27:1 on its #f8f9fa section background; its own link-hover blue #0a58ca reaches 4.5:1 everywhere; token: focus-ring; value: 2px solid #0d6efd, 2px outside; reason: Accessibility: Bootstrap's default focus glow is the primary at 25% opacity (about 1.4:1); a solid primary ring reaches 3:1 (WCAG 2.4.13)"
 ---
 
 # Bootstrap-based — Design System Skill
@@ -124,8 +113,6 @@ Sample copy in the brand voice: eyebrow `Getting started` · headline "Ship the 
 --font-body:    'system-ui', system-ui, sans-serif;
 --font-mono:    'ui-monospace', ui-monospace, monospace;
 ```
-
-Load from Google Fonts: `https://fonts.googleapis.com/css2?family=system-ui&family=ui-monospace&display=swap`
 
 ### Type scale
 
@@ -339,7 +326,7 @@ How an AI agent should build anything with Bootstrap-based:
 ### Fonts
 | Family | Used for | Weights | Source and licence |
 |---|---|---|---|
-| system-ui | Display, Body | 400, 500, 600 | The system font stack; nothing to install. |
+| system-ui | Display, Body | 400, 500, 600, 700 | The system font stack; nothing to install. |
 | ui-monospace | Mono | 400 | The system font stack; nothing to install. |
 
 Load every family at once with `assets/fonts/fonts.css`. In decks and documents, install the same families (or embed them) before you start; if a family is missing, use the closest system face and say so.

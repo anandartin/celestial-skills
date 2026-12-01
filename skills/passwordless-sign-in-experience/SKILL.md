@@ -1,12 +1,13 @@
 ---
 name: passwordless-sign-in-experience
-type: experience
-journey: customer
-persona: Retired teacher (72), signs in on a tablet and a laptop
-domain: Authentication
-technology: Web app on desktop, tablet and phone
-core: "1.6"
 description: "Experience skill: Signing in with a passkey or one-time link, with a fallback — the best-practice customer journey for a retired teacher (72), signs in on a tablet and a laptop in Authentication on Web app on desktop, tablet and phone. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Retired teacher (72), signs in on a tablet and a laptop"
+  domain: "Authentication"
+  technology: "Web app on desktop, tablet and phone"
+  core: "1.6"
 ---
 
 # Signing in with a passkey or one-time link, with a fallback

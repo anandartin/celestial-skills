@@ -1,11 +1,12 @@
 ---
 name: mars-design
-core: "1.6"
-dials: { density: comfortable, shape: sharp, depth: flat, contrast: quiet }
-accent-scope: primary action and stat numbers
-icons: phosphor
-overrides: []
 description: "Design-system skill for Mars, an original AI customer-agent brand: IBM Plex Serif 300 headlines on warm paper neutrals, Mars rust as the primary and wine as the secondary brand colour, aubergine ink, 4px buttons, numbered mono eyebrows, solid hairlines, Phosphor icons. Use for any Mars-branded UI, page, doc, deck or graphic. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  core: "1.6"
+  dials: "{ density: comfortable, shape: sharp, depth: flat, contrast: quiet }"
+  accent-scope: "primary action and stat numbers"
+  icons: "phosphor"
+  overrides: "[]"
 ---
 
 # Mars — Design System Skill
@@ -332,8 +333,8 @@ Use this mark as-is: don't redraw, recolour (except to one solid colour on dark 
 ### Fonts
 | Family | Used for | Weights | Source and licence |
 |---|---|---|---|
-| IBM Plex Serif | Display | 300 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/IBM+Plex+Serif |
-| Inter | Body | 400, 500, 600 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Inter |
+| IBM Plex Serif | Display | 300, 400 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/IBM+Plex+Serif |
+| Inter | Body | 400, 500, 600, 700 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Inter |
 | Geist Mono | Mono | 400 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Geist+Mono |
 
 Load every family at once with `assets/fonts/fonts.css`. In decks and documents, install the same families (or embed them) before you start; if a family is missing, use the closest system face and say so.

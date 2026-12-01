@@ -1,12 +1,13 @@
 ---
 name: file-sharing-and-permissions-experience
-type: experience
-journey: user
-persona: Project coordinator (29) at a small charity
-domain: Workplace software · documents and access control
-technology: Web app and mobile app
-core: "1.6"
 description: "Experience skill: Uploading a file and sharing it with the right access — the best-practice user journey for a project coordinator (29) at a small charity in Workplace software · documents and access control on Web app and mobile app. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "user"
+  persona: "Project coordinator (29) at a small charity"
+  domain: "Workplace software · documents and access control"
+  technology: "Web app and mobile app"
+  core: "1.6"
 ---
 
 # Uploading a file and sharing it with the right access

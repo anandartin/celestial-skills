@@ -1,12 +1,13 @@
 ---
 name: notification-preferences-experience
-type: experience
-journey: customer
-persona: Delivery driver (40), shift worker on a basic phone plan
-domain: Communications and consent
-technology: Mobile app with matching web settings
-core: "1.6"
 description: "Experience skill: Choosing which alerts arrive where, with quiet hours — the best-practice customer journey for a delivery driver (40), shift worker on a basic phone plan in Communications and consent on Mobile app with matching web settings. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Delivery driver (40), shift worker on a basic phone plan"
+  domain: "Communications and consent"
+  technology: "Mobile app with matching web settings"
+  core: "1.6"
 ---
 
 # Choosing which alerts arrive where, with quiet hours

@@ -1,10 +1,11 @@
 ---
 name: terraform-infrastructure-engineering
 description: "Engineering skill: Terraform infrastructure — how to build and ship a library with Terraform, HCL, terraform test. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: library
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "library"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Terraform infrastructure

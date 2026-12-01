@@ -1,12 +1,13 @@
 ---
 name: password-reset-experience
-type: experience
-journey: customer
-persona: Warehouse supervisor (54), resets on a work break
-domain: Account recovery
-technology: Responsive web, often reached from the sign-in screen
-core: "1.6"
 description: "Experience skill: Resetting a forgotten password safely — the best-practice customer journey for a warehouse supervisor (54), resets on a work break in Account recovery on Responsive web, often reached from the sign-in screen. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Warehouse supervisor (54), resets on a work break"
+  domain: "Account recovery"
+  technology: "Responsive web, often reached from the sign-in screen"
+  core: "1.6"
 ---
 
 # Resetting a forgotten password safely

@@ -1,10 +1,11 @@
 ---
 name: flutter-app-engineering
 description: "Engineering skill: Flutter app — how to build and ship a cross-platform app with Flutter, Dart, ThemeData + a generated ThemeExtension for design tokens, flutter_test. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: cross-platform
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "cross-platform"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Flutter app

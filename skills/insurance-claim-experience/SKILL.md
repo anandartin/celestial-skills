@@ -1,12 +1,13 @@
 ---
 name: insurance-claim-experience
-type: experience
-journey: customer
-persona: Wheelchair user (33), home contents claim
-domain: Insurance claims
-technology: Mobile web and native app
-core: "1.6"
 description: "Experience skill: Making an insurance claim after an incident — the best-practice customer journey for a wheelchair user (33), home contents claim in Insurance claims on Mobile web and native app. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Wheelchair user (33), home contents claim"
+  domain: "Insurance claims"
+  technology: "Mobile web and native app"
+  core: "1.6"
 ---
 
 # Making an insurance claim after an incident

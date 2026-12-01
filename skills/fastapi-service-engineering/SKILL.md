@@ -1,10 +1,11 @@
 ---
 name: fastapi-service-engineering
 description: "Engineering skill: FastAPI service — how to build and ship a api / service with FastAPI, Python, pytest + pytest-asyncio. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: api
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "api"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # FastAPI service

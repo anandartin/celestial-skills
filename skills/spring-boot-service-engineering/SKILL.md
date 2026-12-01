@@ -1,10 +1,11 @@
 ---
 name: spring-boot-service-engineering
 description: "Engineering skill: Spring Boot service — how to build and ship a api / service with Spring Boot, Java, JUnit 5 + AssertJ. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: api
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "api"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Spring Boot service

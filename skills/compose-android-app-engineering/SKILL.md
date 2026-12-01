@@ -1,10 +1,11 @@
 ---
 name: compose-android-app-engineering
 description: "Engineering skill: Jetpack Compose Android app — how to build and ship a android app with Jetpack Compose, Kotlin, MaterialTheme with custom schemes, JUnit + Turbine. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: mobile-android
-core: "1.1"
-checked: 2026-10-25
+metadata:
+  type: "engineering"
+  stack: "mobile-android"
+  core: "1.1"
+  checked: "2026-10-25"
 ---
 
 # Jetpack Compose Android app

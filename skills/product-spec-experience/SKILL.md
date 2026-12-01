@@ -1,8 +1,9 @@
 ---
 name: product-spec-experience
-type: experience
-journey: practice
 description: "Experience practice skill: Product spec — turn chosen Celestial experience skills (journeys), one design skill and one engineering skill into a single product spec, PRODUCT.md, in the user's own repository: purpose, users and roles (including AI agents), journey index and build order, release scope, data model, integrations, targets, measures, risks and the HAI agent-and-system matrix. Use when someone wants to build a whole product or solution from Celestial skills, asks for a PRD, product brief or requirements document, or combines several journeys. Hands over to the spec-driven-development engineering skill for the technical spec."
+metadata:
+  type: "experience"
+  journey: "practice"
 ---
 
 # Product spec

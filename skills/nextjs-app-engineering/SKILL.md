@@ -1,10 +1,11 @@
 ---
 name: nextjs-app-engineering
 description: "Engineering skill: Next.js full-stack app — how to build and ship a web app with Next.js (App Router) on React, TypeScript, Tailwind CSS, Vitest. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: web-app
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "web-app"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Next.js full-stack app

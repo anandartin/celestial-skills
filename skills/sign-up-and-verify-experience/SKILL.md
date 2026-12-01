@@ -1,12 +1,13 @@
 ---
 name: sign-up-and-verify-experience
-type: experience
-journey: customer
-persona: Student (22), signing up on a phone
-domain: Consumer accounts and consent
-technology: Responsive web app (mobile first)
-core: "1.6"
 description: "Experience skill: Creating an account and verifying email on a consumer web app — the best-practice customer journey for a student (22), signing up on a phone in Consumer accounts and consent on Responsive web app (mobile first). Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Student (22), signing up on a phone"
+  domain: "Consumer accounts and consent"
+  technology: "Responsive web app (mobile first)"
+  core: "1.6"
 ---
 
 # Creating an account and verifying email on a consumer web app

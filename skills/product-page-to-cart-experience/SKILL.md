@@ -1,12 +1,13 @@
 ---
 name: product-page-to-cart-experience
-type: experience
-journey: customer
-persona: Shopper (41), buying walking boots
-domain: Retail e-commerce
-technology: Responsive web
-core: "1.6"
 description: "Experience skill: Comparing options on a product page and adding to basket — the best-practice customer journey for a shopper (41), buying walking boots in Retail e-commerce on Responsive web. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Shopper (41), buying walking boots"
+  domain: "Retail e-commerce"
+  technology: "Responsive web"
+  core: "1.6"
 ---
 
 # Comparing options on a product page and adding to basket

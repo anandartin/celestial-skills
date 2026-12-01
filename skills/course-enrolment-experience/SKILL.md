@@ -1,12 +1,13 @@
 ---
 name: course-enrolment-experience
-type: experience
-journey: customer
-persona: Learner (38), nurse upskilling
-domain: Education · online learning
-technology: Responsive web and tablet app
-core: "1.6"
 description: "Experience skill: Choosing and enrolling in an online course — the best-practice customer journey for a learner (38), nurse upskilling in Education · online learning on Responsive web and tablet app. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Learner (38), nurse upskilling"
+  domain: "Education · online learning"
+  technology: "Responsive web and tablet app"
+  core: "1.6"
 ---
 
 # Choosing and enrolling in an online course

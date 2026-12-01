@@ -1,13 +1,12 @@
 ---
 name: nova-design
-core: "1.6"
-dials: { density: default, shape: soft, depth: flat, contrast: standard }
-accent-scope: primary actions, links and selected states
-icons: lucide
-overrides:
-  - { token: radius-control, value: 7px, reason: "Nova buttons use a 7px corner — between the 6px and 8px core steps — and inputs use 8px; keep both" }
-  - { token: letter-spacing-body, value: "0.02em–0.07em", reason: "Nova body and small text are tracked open (+1–2px), headings tracked tight (−2px)" }
 description: "Design-system skill for Nova, the HAI Automation Platform: Poppins everywhere (headings 500 with −2px tracking, body 400 tracked open), a near-white #FAFCFE canvas with white cards, Nova Primary Blue #3C4EEE for primary actions and links, Secondary Sky Blue #7EE3FF for secondary actions, #0A0908 ink, #E6E6E9 hairlines, 7px buttons, 8px inputs and cards, Lucide-style line icons, and a white asterisk-star wordmark on black. Use for any Nova-branded product UI, marketing page, doc, deck or graphic. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  core: "1.6"
+  dials: "{ density: default, shape: soft, depth: flat, contrast: standard }"
+  accent-scope: "primary actions, links and selected states"
+  icons: "lucide"
+  overrides: "{ token: radius-control, value: 7px, reason: \"Nova buttons use a 7px corner — between the 6px and 8px core steps — and inputs use 8px; keep both\" }; { token: letter-spacing-body, value: \"0.02em–0.07em\", reason: \"Nova body and small text are tracked open (+1–2px), headings tracked tight (−2px)\" }"
 ---
 
 # Nova — Design System Skill
@@ -273,7 +272,7 @@ Use this mark as-is: don't redraw, recolour (except to one solid colour on dark 
 ### Fonts
 | Family | Used for | Weights | Source and licence |
 |---|---|---|---|
-| Poppins | Display, Body | 400, 500, 600 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Poppins |
+| Poppins | Display, Body | 400, 500, 600, 700 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Poppins |
 | monospace | Mono | 400 | The system font stack; nothing to install. |
 
 Load every family at once with `assets/fonts/fonts.css`. In decks and documents, install the same families (or embed them) before you start; if a family is missing, use the closest system face and say so.

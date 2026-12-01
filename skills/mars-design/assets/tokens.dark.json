@@ -2265,5 +2265,276 @@
     "$type": "string",
     "$value": "dark"
   },
+  "palette": {
+    "page-background": {
+      "$type": "color",
+      "$value": "#18111a",
+      "$description": "page background — aubergine night"
+    },
+    "card-surface": {
+      "$type": "color",
+      "$value": "#221824",
+      "$description": "card surface — cards, inputs and menus"
+    },
+    "section-band": {
+      "$type": "color",
+      "$value": "#2c2030",
+      "$description": "section band — a step lighter than the page"
+    },
+    "ink-text": {
+      "$type": "color",
+      "$value": "#f1e9e6",
+      "$description": "ink text — headings, in dust-paper white"
+    },
+    "body-text": {
+      "$type": "color",
+      "$value": "#ddd0cc",
+      "$description": "body text"
+    },
+    "muted-text": {
+      "$type": "color",
+      "$value": "#b39c98",
+      "$description": "muted text — captions and numbered labels"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "#3b2b38",
+      "$description": "border — solid hairlines"
+    },
+    "input-border": {
+      "$type": "color",
+      "$value": "#8e727b",
+      "$description": "input border — fields, checkboxes and radios (3:1)"
+    },
+    "brand-accent": {
+      "$type": "color",
+      "$value": "#ee8052",
+      "$description": "brand accent — links, stat highlights and selected states (rust, lifted)"
+    },
+    "primary-button": {
+      "$type": "color",
+      "$value": "#c1440e",
+      "$description": "primary button — Mars rust, unchanged, with a white label"
+    },
+    "primary-button-hover": {
+      "$type": "color",
+      "$value": "#d4551f",
+      "$description": "primary button hover"
+    },
+    "secondary-brand-colour": {
+      "$type": "color",
+      "$value": "#e0718f",
+      "$description": "secondary brand colour — wine, lifted: data series 2 and secondary highlights"
+    },
+    "secondary-tint": {
+      "$type": "color",
+      "$value": "#3a1f2c",
+      "$description": "secondary tint — fill only"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "#7fbf80",
+      "$description": "success"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "#e3a750",
+      "$description": "warning"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "#ef6b74",
+      "$description": "error"
+    },
+    "focus-ring": {
+      "$type": "color",
+      "$value": "#ee8052",
+      "$description": "focus ring"
+    }
+  },
+  "theme": {
+    "bg": {
+      "$type": "color",
+      "$value": "#18111a"
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "#221824"
+    },
+    "band": {
+      "$type": "color",
+      "$value": "#2c2030"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#f1e9e6"
+    },
+    "ink2": {
+      "$type": "color",
+      "$value": "#ddd0cc"
+    },
+    "muted": {
+      "$type": "color",
+      "$value": "#b39c98"
+    },
+    "line": {
+      "$type": "color",
+      "$value": "#3b2b38"
+    },
+    "line-strong": {
+      "$type": "color",
+      "$value": "#8e727b"
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "#ee8052"
+    },
+    "on-accent": {
+      "$type": "color",
+      "$value": "#111111"
+    },
+    "accent-text": {
+      "$type": "color",
+      "$value": "#f08d63"
+    },
+    "btn": {
+      "$type": "color",
+      "$value": "#c1440e"
+    },
+    "on-btn": {
+      "$type": "color",
+      "$value": "#ffffff"
+    },
+    "on-bad": {
+      "$type": "color",
+      "$value": "#111111"
+    },
+    "accent-soft": {
+      "$type": "color",
+      "$value": "#54302a"
+    },
+    "on-ink": {
+      "$type": "color",
+      "$value": "#111111"
+    },
+    "ok": {
+      "$type": "color",
+      "$value": "#7fbf80"
+    },
+    "warn": {
+      "$type": "color",
+      "$value": "#e3a750"
+    },
+    "bad": {
+      "$type": "color",
+      "$value": "#ef6b74"
+    },
+    "ok-text": {
+      "$type": "color",
+      "$value": "#7fbf80"
+    },
+    "warn-text": {
+      "$type": "color",
+      "$value": "#e3a750"
+    },
+    "bad-text": {
+      "$type": "color",
+      "$value": "#ef6b74"
+    },
+    "sec-hex": {
+      "$type": "color",
+      "$value": "#ee8052"
+    },
+    "btn-hover": {
+      "$type": "color",
+      "$value": "#bf4d1c"
+    },
+    "btn-active": {
+      "$type": "color",
+      "$value": "#a84419"
+    },
+    "focus": {
+      "$type": "color",
+      "$value": "#ee8052"
+    },
+    "focus-soft": {
+      "$type": "color",
+      "$value": "#472926"
+    },
+    "ink-hover": {
+      "$type": "color",
+      "$value": "#c1bab8"
+    },
+    "hover-fill": {
+      "$type": "color",
+      "$value": "#2e272e"
+    },
+    "press-fill": {
+      "$type": "color",
+      "$value": "#3b343b"
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "#e0718f"
+    },
+    "on-secondary": {
+      "$type": "color",
+      "$value": "#111111"
+    },
+    "secondary-text": {
+      "$type": "color",
+      "$value": "#e0718f"
+    },
+    "alt-hover": {
+      "$type": "color",
+      "$value": "#c1617b"
+    },
+    "alt-active": {
+      "$type": "color",
+      "$value": "#b3677c"
+    },
+    "out-hover": {
+      "$type": "color",
+      "$value": "#2d1c20"
+    },
+    "out-active": {
+      "$type": "color",
+      "$value": "#3f2524"
+    },
+    "out-color": {
+      "$type": "color",
+      "$value": "#ee8052"
+    },
+    "out-text": {
+      "$type": "color",
+      "$value": "#ee8052"
+    }
+  },
+  "deck": {
+    "accent-1": {
+      "$type": "color",
+      "$value": "#ee8052"
+    },
+    "accent-2": {
+      "$type": "color",
+      "$value": "#efa586"
+    },
+    "accent-3": {
+      "$type": "color",
+      "$value": "#8e4e39"
+    },
+    "accent-4": {
+      "$type": "color",
+      "$value": "#ddd0cc"
+    },
+    "accent-5": {
+      "$type": "color",
+      "$value": "#b39c98"
+    },
+    "accent-6": {
+      "$type": "color",
+      "$value": "#4e2d28"
+    }
+  },
   "overrides": []
 }

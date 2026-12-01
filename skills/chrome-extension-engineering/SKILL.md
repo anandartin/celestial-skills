@@ -1,10 +1,11 @@
 ---
 name: chrome-extension-engineering
 description: "Engineering skill: Browser extension (Manifest V3) — how to build and ship a web app with WebExtension APIs on Manifest V3, with Preact for popup and options UI, TypeScript, CSS variables; content-script UI inside a shadow root, Vitest. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: web-app
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "web-app"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Browser extension (Manifest V3)

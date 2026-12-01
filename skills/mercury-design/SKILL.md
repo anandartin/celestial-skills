@@ -1,10 +1,11 @@
 ---
 name: mercury-design
-core: "1.6"
-dials: { density: default, shape: soft, depth: layered, contrast: standard }
-accent-scope: actions, links and agent states
-icons: lucide
 description: "Design-system skill for Mercury. Use whenever creating any UI, landing page, dashboard, app screen, document, deck, report, prototype, or graphic that should look like Mercury — A bright workspace for AI agents: Manrope at weight 500–700, graphite ink on cool white, soft-shadow cards with 16px corners, and one cobalt for actions and agent states. Fonts: Manrope, DM Mono. Icons: Lucide. Triggers on 'Mercury style', 'Mercury look', or any request to design something for a Mercury-branded product. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  core: "1.6"
+  dials: "{ density: default, shape: soft, depth: layered, contrast: standard }"
+  accent-scope: "actions, links and agent states"
+  icons: "lucide"
 ---
 
 # Mercury — Design System Skill

@@ -1,12 +1,13 @@
 ---
 name: bill-payment-experience
-type: experience
-journey: customer
-persona: Nurse (38) on rotating shifts
-domain: Bill payments
-technology: Mobile app and responsive web
-core: "1.6"
 description: "Experience skill: Setting up and paying a recurring bill — the best-practice customer journey for a nurse (38) on rotating shifts in Bill payments on Mobile app and responsive web. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Nurse (38) on rotating shifts"
+  domain: "Bill payments"
+  technology: "Mobile app and responsive web"
+  core: "1.6"
 ---
 
 # Setting up and paying a recurring bill

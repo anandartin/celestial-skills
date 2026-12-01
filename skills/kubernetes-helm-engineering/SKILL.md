@@ -1,10 +1,11 @@
 ---
 name: kubernetes-helm-engineering
 description: "Engineering skill: Kubernetes with Helm — how to build and ship a library with Helm, YAML + Go templates, helm lint + helm template. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: library
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "library"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Kubernetes with Helm

@@ -1,12 +1,13 @@
 ---
 name: account-deletion-and-export-experience
-type: experience
-journey: customer
-persona: Night-shift nurse (61), leaving a service she no longer uses
-domain: Privacy rights
-technology: Web app settings and account area
-core: "1.6"
 description: "Experience skill: Downloading your data and closing your account — the best-practice customer journey for a night-shift nurse (61), leaving a service she no longer uses in Privacy rights on Web app settings and account area. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Night-shift nurse (61), leaving a service she no longer uses"
+  domain: "Privacy rights"
+  technology: "Web app settings and account area"
+  core: "1.6"
 ---
 
 # Downloading your data and closing your account

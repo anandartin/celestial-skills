@@ -1,12 +1,13 @@
 ---
 name: workspace-setup-experience
-type: experience
-journey: user
-persona: Small-business owner (34), setting up a tool for her bakery's staff
-domain: B2B onboarding
-technology: B2B web app, desktop and tablet
-core: "1.6"
 description: "Experience skill: Setting up a new business workspace to first value — the best-practice user journey for a small-business owner (34), setting up a tool for her bakery's staff in B2B onboarding on B2B web app, desktop and tablet. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "user"
+  persona: "Small-business owner (34), setting up a tool for her bakery's staff"
+  domain: "B2B onboarding"
+  technology: "B2B web app, desktop and tablet"
+  core: "1.6"
 ---
 
 # Setting up a new business workspace to first value

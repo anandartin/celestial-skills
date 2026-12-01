@@ -1,12 +1,13 @@
 ---
 name: rental-application-experience
-type: experience
-journey: customer
-persona: Prospective tenant (26), relocating for work
-domain: Housing · lettings
-technology: Responsive web
-core: "1.6"
 description: "Experience skill: Applying to rent a home with fair, published criteria — the best-practice customer journey for a prospective tenant (26), relocating for work in Housing · lettings on Responsive web. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Prospective tenant (26), relocating for work"
+  domain: "Housing · lettings"
+  technology: "Responsive web"
+  core: "1.6"
 ---
 
 # Applying to rent a home with fair, published criteria

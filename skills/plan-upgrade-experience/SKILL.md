@@ -1,12 +1,13 @@
 ---
 name: plan-upgrade-experience
-type: experience
-journey: customer
-persona: Owner of a two-person bakery (47), on a booking software plan
-domain: Subscriptions and billing
-technology: Web app, tablet and desktop
-core: "1.6"
 description: "Experience skill: Upgrading or downgrading a subscription plan with prorated pricing — the best-practice customer journey for a owner of a two-person bakery (47), on a booking software plan in Subscriptions and billing on Web app, tablet and desktop. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Owner of a two-person bakery (47), on a booking software plan"
+  domain: "Subscriptions and billing"
+  technology: "Web app, tablet and desktop"
+  core: "1.6"
 ---
 
 # Upgrading or downgrading a subscription plan with prorated pricing

@@ -1,10 +1,11 @@
 ---
 name: django-app-engineering
 description: "Engineering skill: Django web app — how to build and ship a web app with Django, Python, CSS variables from the design skill + plain CSS per component, pytest + pytest-django. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: web-app
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "web-app"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Django web app

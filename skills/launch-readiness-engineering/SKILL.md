@@ -1,10 +1,11 @@
 ---
 name: launch-readiness-engineering
 description: "Engineering practice: Launch readiness — Run a fixed set of checks before a production launch, from a tested rollback to named owners and a watch window, so launches are boring and problems are caught while they are small. Use in any language or framework whenever this practice applies, and when reviewing work that should follow it."
-type: engineering
-stack: practice
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "practice"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Launch readiness

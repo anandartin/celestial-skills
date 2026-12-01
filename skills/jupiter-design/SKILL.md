@@ -1,10 +1,11 @@
 ---
 name: jupiter-design
-core: "1.6"
-dials: { density: compact, shape: soft, depth: hairline, contrast: standard }
-accent-scope: primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights
-icons: lucide
 description: "Design-system skill for Jupiter Admin Kit. Use whenever creating any UI, landing page, dashboard, app screen, document, deck, report, prototype, or graphic that should look like Jupiter Admin Kit — An admin kit of 36 ready templates across eight areas — operations, billing, CRM, inventory, support, analytics, team and account — in one calm shell: Public Sans at 14px, blue-grey hairlines, 6px corners, a blue-grey primary and its complement, terracotta, as the secondary brand colour. Fonts: Public Sans, JetBrains Mono. Icons: Lucide. Triggers on 'Jupiter Admin Kit style', 'Jupiter Admin Kit look', or any request to design something for a Jupiter Admin Kit-branded product. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  core: "1.6"
+  dials: "{ density: compact, shape: soft, depth: hairline, contrast: standard }"
+  accent-scope: "primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights"
+  icons: "lucide"
 ---
 
 # Jupiter Admin Kit — Design System Skill
@@ -327,7 +328,7 @@ Use this mark as-is: don't redraw, recolour (except to one solid colour on dark 
 ### Fonts
 | Family | Used for | Weights | Source and licence |
 |---|---|---|---|
-| Public Sans | Display, Body | 400, 500, 600 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Public+Sans |
+| Public Sans | Display, Body | 400, 500, 600, 700 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Public+Sans |
 | JetBrains Mono | Mono | 400 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/JetBrains+Mono |
 
 Load every family at once with `assets/fonts/fonts.css`. In decks and documents, install the same families (or embed them) before you start; if a family is missing, use the closest system face and say so.

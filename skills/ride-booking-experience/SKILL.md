@@ -1,12 +1,13 @@
 ---
 name: ride-booking-experience
-type: experience
-journey: customer
-persona: Student (20), deaf, getting home late
-domain: Ride-hailing
-technology: Native mobile app (iOS / Android)
-core: "1.6"
 description: "Experience skill: Booking a ride and sharing the trip — the best-practice customer journey for a student (20), deaf, getting home late in Ride-hailing on Native mobile app (iOS / Android). Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Student (20), deaf, getting home late"
+  domain: "Ride-hailing"
+  technology: "Native mobile app (iOS / Android)"
+  core: "1.6"
 ---
 
 # Booking a ride and sharing the trip

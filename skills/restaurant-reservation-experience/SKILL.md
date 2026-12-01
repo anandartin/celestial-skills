@@ -1,12 +1,13 @@
 ---
 name: restaurant-reservation-experience
-type: experience
-journey: customer
-persona: Retired engineer (68), uses a walking frame
-domain: Hospitality
-technology: Responsive web and tablet
-core: "1.6"
 description: "Experience skill: Reserving a restaurant table with access needs and deposits — the best-practice customer journey for a retired engineer (68), uses a walking frame in Hospitality on Responsive web and tablet. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Retired engineer (68), uses a walking frame"
+  domain: "Hospitality"
+  technology: "Responsive web and tablet"
+  core: "1.6"
 ---
 
 # Reserving a restaurant table with access needs and deposits

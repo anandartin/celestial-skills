@@ -1,10 +1,11 @@
 ---
 name: tauri-desktop-app-engineering
 description: "Engineering skill: Tauri desktop app — how to build and ship a cross-platform app with Tauri with a React UI, Rust, Plain CSS modules reading CSS variables, cargo test. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: cross-platform
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "cross-platform"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Tauri desktop app

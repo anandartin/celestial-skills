@@ -1,12 +1,13 @@
 ---
 name: send-money-experience
-type: experience
-journey: customer
-persona: Retired teacher (72), pays a tradesperson
-domain: Payments
-technology: Native mobile app with tablet layout
-core: "1.6"
 description: "Experience skill: Paying someone new from a banking app — the best-practice customer journey for a retired teacher (72), pays a tradesperson in Payments on Native mobile app with tablet layout. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Retired teacher (72), pays a tradesperson"
+  domain: "Payments"
+  technology: "Native mobile app with tablet layout"
+  core: "1.6"
 ---
 
 # Paying someone new from a banking app

@@ -2311,6 +2311,282 @@
     "$type": "string",
     "$value": "dark"
   },
+  "palette": {
+    "page-background": {
+      "$type": "color",
+      "$value": "#0d0f14",
+      "$description": "page background — Nova night"
+    },
+    "card-surface": {
+      "$type": "color",
+      "$value": "#161920",
+      "$description": "card surface — cards, inputs and menus"
+    },
+    "section-band": {
+      "$type": "color",
+      "$value": "#1e222b",
+      "$description": "section band"
+    },
+    "ink-text": {
+      "$type": "color",
+      "$value": "#f2f4f8",
+      "$description": "ink text — headings"
+    },
+    "body-text": {
+      "$type": "color",
+      "$value": "#d5d8e2",
+      "$description": "body text — long-form copy"
+    },
+    "muted-text": {
+      "$type": "color",
+      "$value": "#a2a6b4",
+      "$description": "muted text — secondary text, placeholder and helper"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "#2a2e3a",
+      "$description": "border — hairlines"
+    },
+    "input-border": {
+      "$type": "color",
+      "$value": "#6c7182",
+      "$description": "input border — fields, checkboxes and radios (3:1)"
+    },
+    "brand-accent": {
+      "$type": "color",
+      "$value": "#8793ff",
+      "$description": "brand accent — links and selected states (Primary Blue, lifted)"
+    },
+    "primary-button": {
+      "$type": "color",
+      "$value": "#4f60f5",
+      "$description": "primary button — Primary Blue, brightened, with a white label"
+    },
+    "primary-button-hover": {
+      "$type": "color",
+      "$value": "#5968de",
+      "$description": "primary button hover — one step deeper, white label 4.7:1"
+    },
+    "secondary-brand-colour": {
+      "$type": "color",
+      "$value": "#7ee3ff",
+      "$description": "secondary brand colour — sky blue, unchanged: secondary buttons and highlights with dark labels"
+    },
+    "secondary-light-green-highlight": {
+      "$type": "color",
+      "$value": "#8fffb1",
+      "$description": "secondary light green highlight"
+    },
+    "chip-blue": {
+      "$type": "color",
+      "$value": "#1d2a57",
+      "$description": "chip blue — fill only"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "#45c98b",
+      "$description": "success"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "#e8a94a",
+      "$description": "warning"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "#f27a5e",
+      "$description": "error"
+    },
+    "focus-ring": {
+      "$type": "color",
+      "$value": "#8793ff",
+      "$description": "focus ring"
+    }
+  },
+  "theme": {
+    "bg": {
+      "$type": "color",
+      "$value": "#0d0f14"
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "#161920"
+    },
+    "band": {
+      "$type": "color",
+      "$value": "#1e222b"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#f2f4f8"
+    },
+    "ink2": {
+      "$type": "color",
+      "$value": "#d5d8e2"
+    },
+    "muted": {
+      "$type": "color",
+      "$value": "#a2a6b4"
+    },
+    "line": {
+      "$type": "color",
+      "$value": "#2a2e3a"
+    },
+    "line-strong": {
+      "$type": "color",
+      "$value": "#6c7182"
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "#8793ff"
+    },
+    "on-accent": {
+      "$type": "color",
+      "$value": "#111111"
+    },
+    "accent-text": {
+      "$type": "color",
+      "$value": "#8d98ff"
+    },
+    "btn": {
+      "$type": "color",
+      "$value": "#4f60f5"
+    },
+    "on-btn": {
+      "$type": "color",
+      "$value": "#ffffff"
+    },
+    "on-bad": {
+      "$type": "color",
+      "$value": "#111111"
+    },
+    "accent-soft": {
+      "$type": "color",
+      "$value": "#2f3456"
+    },
+    "on-ink": {
+      "$type": "color",
+      "$value": "#111111"
+    },
+    "ok": {
+      "$type": "color",
+      "$value": "#45c98b"
+    },
+    "warn": {
+      "$type": "color",
+      "$value": "#e8a94a"
+    },
+    "bad": {
+      "$type": "color",
+      "$value": "#f27a5e"
+    },
+    "ok-text": {
+      "$type": "color",
+      "$value": "#45c98b"
+    },
+    "warn-text": {
+      "$type": "color",
+      "$value": "#e8a94a"
+    },
+    "bad-text": {
+      "$type": "color",
+      "$value": "#f27a5e"
+    },
+    "sec-hex": {
+      "$type": "color",
+      "$value": "#8793ff"
+    },
+    "btn-hover": {
+      "$type": "color",
+      "$value": "#5968de"
+    },
+    "btn-active": {
+      "$type": "color",
+      "$value": "#4e5cc3"
+    },
+    "focus": {
+      "$type": "color",
+      "$value": "#8793ff"
+    },
+    "focus-soft": {
+      "$type": "color",
+      "$value": "#282c48"
+    },
+    "ink-hover": {
+      "$type": "color",
+      "$value": "#c2c3c6"
+    },
+    "hover-fill": {
+      "$type": "color",
+      "$value": "#24262b"
+    },
+    "press-fill": {
+      "$type": "color",
+      "$value": "#323438"
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "#7ee3ff"
+    },
+    "on-secondary": {
+      "$type": "color",
+      "$value": "#111111"
+    },
+    "secondary-text": {
+      "$type": "color",
+      "$value": "#7ee3ff"
+    },
+    "alt-hover": {
+      "$type": "color",
+      "$value": "#6cc3db"
+    },
+    "alt-active": {
+      "$type": "color",
+      "$value": "#60adc2"
+    },
+    "out-hover": {
+      "$type": "color",
+      "$value": "#191c2c"
+    },
+    "out-active": {
+      "$type": "color",
+      "$value": "#23273e"
+    },
+    "out-color": {
+      "$type": "color",
+      "$value": "#8793ff"
+    },
+    "out-text": {
+      "$type": "color",
+      "$value": "#8793ff"
+    }
+  },
+  "deck": {
+    "accent-1": {
+      "$type": "color",
+      "$value": "#8793ff"
+    },
+    "accent-2": {
+      "$type": "color",
+      "$value": "#acb5fd"
+    },
+    "accent-3": {
+      "$type": "color",
+      "$value": "#505895"
+    },
+    "accent-4": {
+      "$type": "color",
+      "$value": "#d5d8e2"
+    },
+    "accent-5": {
+      "$type": "color",
+      "$value": "#a2a6b4"
+    },
+    "accent-6": {
+      "$type": "color",
+      "$value": "#2c304f"
+    }
+  },
   "overrides": [
     {
       "token": "radius-control",

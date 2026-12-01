@@ -1,23 +1,12 @@
 ---
 name: uswds-based-design
-core: "1.6"
-dials: { density: comfortable, shape: soft, depth: hairline, contrast: bold }
-accent-scope: primary actions, links and selected states
-icons: lucide
-overrides:
-  - token: radius-field
-    value: 0px
-    reason: Matches the reference: USWDS fields are square while buttons have 4px corners
-  - token: card-border
-    value: 2px
-    reason: Matches the reference: USWDS cards use a 2px light border
-  - token: focus-ring
-    value: 4px solid #0076d6, no offset
-    reason: Accessibility: the USWDS focus outline is 4px with no offset in #2491ff, which is 2.81:1 on the #f0f0f0 band; blue-50v #0076d6 from the USWDS palette reaches 3:1 on every background
-  - token: muted-text
-    value: #565c65
-    reason: Accessibility: the USWDS hint colour #71767a is 4.03:1 on the #f0f0f0 band; base-dark #565c65 reaches 4.5:1 on every background
 description: "Design-system skill for USWDS-based (designsystem.digital.gov). Use whenever creating any UI, landing page, dashboard, app screen, document, deck, report, prototype, or graphic that should look like USWDS-based — A clear, plain public-service UI language adapted from the U.S. Web Design System 3.14: a strong blue primary, a red secondary, Source Sans at 17px, bold Merriweather headings, square fields and a bright focus ring — for forms, services and information sites. Fonts: Merriweather, Source Sans 3, Roboto Mono. Icons: Lucide. Triggers on 'USWDS-based style', 'USWDS-based look', or any request to design something for a USWDS-based-branded product. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  core: "1.6"
+  dials: "{ density: comfortable, shape: soft, depth: hairline, contrast: bold }"
+  accent-scope: "primary actions, links and selected states"
+  icons: "lucide"
+  overrides: "token: radius-field; value: 0px; reason: Matches the reference: USWDS fields are square while buttons have 4px corners; token: card-border; value: 2px; reason: Matches the reference: USWDS cards use a 2px light border; token: focus-ring; value: 4px solid #0076d6, no offset; reason: Accessibility: the USWDS focus outline is 4px with no offset in #2491ff, which is 2.81:1 on the #f0f0f0 band; blue-50v #0076d6 from the USWDS palette reaches 3:1 on every background; token: muted-text; value: #565c65; reason: Accessibility: the USWDS hint colour #71767a is 4.03:1 on the #f0f0f0 band; base-dark #565c65 reaches 4.5:1 on every background"
 ---
 
 # USWDS-based — Design System Skill
@@ -128,7 +117,7 @@ Sample copy in the brand voice: eyebrow `Apply online` · headline "Check if you
 --font-mono:    'Roboto Mono', ui-monospace, monospace;
 ```
 
-Load from Google Fonts: `https://fonts.googleapis.com/css2?family=Merriweather&family=Source+Sans+3&family=Roboto+Mono&display=swap`
+Load from Google Fonts: `https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@400;500;600;700&family=Roboto+Mono:wght@400&display=swap`
 
 ### Type scale
 
@@ -342,8 +331,8 @@ How an AI agent should build anything with USWDS-based:
 ### Fonts
 | Family | Used for | Weights | Source and licence |
 |---|---|---|---|
-| Merriweather | Display | 700 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Merriweather |
-| Source Sans 3 | Body | 400, 500, 600 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Source+Sans+3 |
+| Merriweather | Display | 400, 700 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Merriweather |
+| Source Sans 3 | Body | 400, 500, 600, 700 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Source+Sans+3 |
 | Roboto Mono | Mono | 400 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Roboto+Mono |
 
 Load every family at once with `assets/fonts/fonts.css`. In decks and documents, install the same families (or embed them) before you start; if a family is missing, use the closest system face and say so.

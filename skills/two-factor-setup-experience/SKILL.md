@@ -1,12 +1,13 @@
 ---
 name: two-factor-setup-experience
-type: experience
-journey: customer
-persona: Freelance translator (38), blind, uses a screen reader
-domain: Account security
-technology: Web app settings, desktop and mobile
-core: "1.6"
 description: "Experience skill: Turning on two-step verification and saving recovery codes — the best-practice customer journey for a freelance translator (38), blind, uses a screen reader in Account security on Web app settings, desktop and mobile. Use when designing, building, reviewing or writing copy for any step of this journey. Brand-agnostic: pair with any Celestial design skill for the look. Also use it for decks, research readouts, specs and documents about this journey. Outputs: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
+metadata:
+  type: "experience"
+  journey: "customer"
+  persona: "Freelance translator (38), blind, uses a screen reader"
+  domain: "Account security"
+  technology: "Web app settings, desktop and mobile"
+  core: "1.6"
 ---
 
 # Turning on two-step verification and saving recovery codes

@@ -2280,6 +2280,278 @@
     "$type": "string",
     "$value": "dark"
   },
+  "palette": {
+    "brand-accent": {
+      "$type": "color",
+      "$value": "#d0bcff",
+      "$description": "brand accent — primary: filled buttons, links, selected states, progress and the active indicator"
+    },
+    "page-background": {
+      "$type": "color",
+      "$value": "#141218",
+      "$description": "page background — surface"
+    },
+    "card-surface": {
+      "$type": "color",
+      "$value": "#1d1b20",
+      "$description": "card surface — surface container low: elevated cards, menus"
+    },
+    "section-band": {
+      "$type": "color",
+      "$value": "#211f26",
+      "$description": "section band — surface container: navigation bars, sheets, rails"
+    },
+    "ink-text": {
+      "$type": "color",
+      "$value": "#e6e0e9",
+      "$description": "ink text — on surface: headings and body"
+    },
+    "muted-text": {
+      "$type": "color",
+      "$value": "#cac4d0",
+      "$description": "muted text — on surface variant: supporting text, labels, icons"
+    },
+    "input-border": {
+      "$type": "color",
+      "$value": "#938f99",
+      "$description": "input border — outline: text fields, outlined buttons, checkboxes and radios (3:1)"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "#49454f",
+      "$description": "border — outline variant: dividers and outlined cards"
+    },
+    "secondary-brand-colour": {
+      "$type": "color",
+      "$value": "#ccc2dc",
+      "$description": "secondary brand colour — secondary: second data series, quieter accents; also the focus ring"
+    },
+    "focus-ring": {
+      "$type": "color",
+      "$value": "#ccc2dc",
+      "$description": "focus ring — secondary, 3px, 2px outside the element"
+    },
+    "tertiary": {
+      "$type": "color",
+      "$value": "#efb8c8",
+      "$description": "tertiary — contrasting accents for charts, badges and highlights (graphics)"
+    },
+    "primary-container-tint": {
+      "$type": "color",
+      "$value": "#4f378b",
+      "$description": "primary container tint — fill for the FAB, selected chips and highlighted cards (content #eaddff on it)"
+    },
+    "secondary-container-tint": {
+      "$type": "color",
+      "$value": "#4a4458",
+      "$description": "secondary container tint — fill for tonal buttons and the navigation indicator (content #e8def8 on it)"
+    },
+    "tertiary-container-tint": {
+      "$type": "color",
+      "$value": "#633b48",
+      "$description": "tertiary container tint — fill for contrasting chips and callouts (content #ffd8e4 on it)"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "#f2b8b5",
+      "$description": "error — error text, icons and field outlines"
+    },
+    "error-container-tint": {
+      "$type": "color",
+      "$value": "#8c1d18",
+      "$description": "error container tint — fill for error banners (content #f9dedc on it)"
+    },
+    "surface-container-highest": {
+      "$type": "color",
+      "$value": "#36343b",
+      "$description": "surface container highest — fill for filled fields, inactive tracks and the time input"
+    },
+    "surface-container-high": {
+      "$type": "color",
+      "$value": "#2b2930",
+      "$description": "surface container high — fill for dialogs, the search bar and pickers"
+    }
+  },
+  "theme": {
+    "bg": {
+      "$type": "color",
+      "$value": "#141218"
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "#1d1b20"
+    },
+    "band": {
+      "$type": "color",
+      "$value": "#211f26"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#e6e0e9"
+    },
+    "ink2": {
+      "$type": "color",
+      "$value": "#aba6ae"
+    },
+    "muted": {
+      "$type": "color",
+      "$value": "#cac4d0"
+    },
+    "line": {
+      "$type": "color",
+      "$value": "#49454f"
+    },
+    "line-strong": {
+      "$type": "color",
+      "$value": "#938f99"
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "#d0bcff"
+    },
+    "on-accent": {
+      "$type": "color",
+      "$value": "#111111"
+    },
+    "accent-text": {
+      "$type": "color",
+      "$value": "#d0bcff"
+    },
+    "btn": {
+      "$type": "color",
+      "$value": "#d0bcff"
+    },
+    "on-btn": {
+      "$type": "color",
+      "$value": "#111111"
+    },
+    "on-bad": {
+      "$type": "color",
+      "$value": "#111111"
+    },
+    "accent-soft": {
+      "$type": "color",
+      "$value": "#494259"
+    },
+    "on-ink": {
+      "$type": "color",
+      "$value": "#111111"
+    },
+    "ok": {
+      "$type": "color",
+      "$value": "#5fcf8a"
+    },
+    "warn": {
+      "$type": "color",
+      "$value": "#f0b35a"
+    },
+    "bad": {
+      "$type": "color",
+      "$value": "#f2b8b5"
+    },
+    "ok-text": {
+      "$type": "color",
+      "$value": "#5fcf8a"
+    },
+    "warn-text": {
+      "$type": "color",
+      "$value": "#f0b35a"
+    },
+    "bad-text": {
+      "$type": "color",
+      "$value": "#f2b8b5"
+    },
+    "btn-hover": {
+      "$type": "color",
+      "$value": "#b3a2db"
+    },
+    "btn-active": {
+      "$type": "color",
+      "$value": "#9e8fc1"
+    },
+    "focus": {
+      "$type": "color",
+      "$value": "#ccc2dc"
+    },
+    "focus-soft": {
+      "$type": "color",
+      "$value": "#3c3943"
+    },
+    "ink-hover": {
+      "$type": "color",
+      "$value": "#b8b3ba"
+    },
+    "hover-fill": {
+      "$type": "color",
+      "$value": "#29272d"
+    },
+    "press-fill": {
+      "$type": "color",
+      "$value": "#363339"
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "#ccc2dc"
+    },
+    "on-secondary": {
+      "$type": "color",
+      "$value": "#111111"
+    },
+    "secondary-text": {
+      "$type": "color",
+      "$value": "#ccc2dc"
+    },
+    "alt-hover": {
+      "$type": "color",
+      "$value": "#afa7bd"
+    },
+    "alt-active": {
+      "$type": "color",
+      "$value": "#9b93a7"
+    },
+    "out-hover": {
+      "$type": "color",
+      "$value": "#211f25"
+    },
+    "out-active": {
+      "$type": "color",
+      "$value": "#2b292f"
+    },
+    "out-color": {
+      "$type": "color",
+      "$value": "#938f99"
+    },
+    "out-text": {
+      "$type": "color",
+      "$value": "#e6e0e9"
+    }
+  },
+  "deck": {
+    "accent-1": {
+      "$type": "color",
+      "$value": "#d0bcff"
+    },
+    "accent-2": {
+      "$type": "color",
+      "$value": "#d8c9f7"
+    },
+    "accent-3": {
+      "$type": "color",
+      "$value": "#7b7097"
+    },
+    "accent-4": {
+      "$type": "color",
+      "$value": "#aba6ae"
+    },
+    "accent-5": {
+      "$type": "color",
+      "$value": "#cac4d0"
+    },
+    "accent-6": {
+      "$type": "color",
+      "$value": "#433d52"
+    }
+  },
   "overrides": [
     {
       "token": "control-height-field",

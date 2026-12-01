@@ -1,10 +1,11 @@
 ---
 name: rust-cli-tool-engineering
 description: "Engineering skill: Rust CLI tool — how to build and ship a library with clap, Rust, cargo test. Use when writing, reviewing, testing or releasing code in this stack, and when turning a Celestial design or experience skill into code."
-type: engineering
-stack: library
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "library"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Rust CLI tool

@@ -1,10 +1,11 @@
 ---
 name: accessibility-audit-engineering
 description: "Engineering practice: Accessibility audit — Combine automated scans with hands-on keyboard and screen-reader passes, so a UI meets WCAG 2.2 AA for the people who actually use assistive technology. Use in any language or framework whenever this practice applies, and when reviewing work that should follow it."
-type: engineering
-stack: practice
-core: "1.1"
-checked: 2026-10-26
+metadata:
+  type: "engineering"
+  stack: "practice"
+  core: "1.1"
+  checked: "2026-10-26"
 ---
 
 # Accessibility audit
