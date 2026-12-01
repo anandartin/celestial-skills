@@ -146,7 +146,7 @@ Everything structural follows **Celestial core v1.6** (`references/core.md`): th
 
 - Accent scope: **primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights** — the accent appears in this role and nowhere else.
 - 6px controls, 12px cards, 1px blue-grey hairlines; no shadow on cards, a soft shadow on menus and sheets only Max content width 1280px.
-- A 36px blue-grey primary button with 6px corners and white label; outline and quiet variants for secondary actions. Inputs are 36px with a 1px #8796a1 border that turns blue-grey with a 3px soft ring on focus. Tables are 40px rows with a muted header, tabular figures and a filter bar above.
+- A 36px blue-grey primary button with 6px corners and white label; a terracotta secondary button for the second action, with outline and quiet variants for lesser ones. Inputs are 36px with a 1px #8796a1 border that turns blue-grey with a 3px soft ring on focus. Tables are 40px rows with a muted header, tabular figures and a filter bar above.
 
 
 ---
@@ -155,8 +155,8 @@ Everything structural follows **Celestial core v1.6** (`references/core.md`): th
 
 Layout family: **product-led — hero, product frame, section cards**.
 
-1. **Nav** — mark + lowercase wordmark left; a filled pill button and a bordered icon button right. No links, no border.
-2. **Hero, left-aligned** — two-line H1 at weight 400 ending in a full stop, a short muted lead, then a filled and a hairline button.
+1. **Nav** — the mark and the wordmark **Jupiter Admin Kit** left; one filled 6px button and a bordered icon button right. No links, no border.
+2. **Hero, left-aligned** — two-line H1 at weight 400 ending in a full stop, a short muted lead, then the primary and the secondary button.
 3. **Product frame** — full-width card on a blurred greyscale backdrop; the app screenshot inset with a hairline border: sidebar, node-graph canvas, chat panel.
 4. **Logo wall** — "Trusted by technical teams at" in muted text, monochrome logos.
 5. **Section card** — a media well holding the centred prompt pill, then a 22px title ending in a full stop and muted copy.
@@ -256,7 +256,7 @@ h1{font-size:clamp(36px,5vw,64px)} h2{font-size:clamp(28px,3.4vw,40px)} h3{font-
 p{color:var(--ink-2);margin:0}
 .eyebrow{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:var(--r);background:var(--button);color:var(--on-button);font:500 14px/1 var(--body);border:1px solid transparent;text-decoration:none;cursor:pointer}
-.btn.secondary{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.btn.secondary{background:#a8562f;color:#fff;border-color:#a8562f}.btn.secondary:hover{background:#904a28}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--rc);padding:16px;box-shadow:none}
 .input{height:40px;border:1px solid var(--line-strong);border-radius:var(--r);background:var(--surface);padding:0 12px;font:inherit;color:var(--ink)}
 .input:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px #e7ecf0}

@@ -12,7 +12,7 @@ Material-based's default landing layout is **Product-led**; the other two suit o
 **Material-based's hero** — centred: the eyebrow, a display headline, one sentence and the two buttons; on the section band (`#f3edf7`). The starter web and mobile templates draw exactly this.
 
 **Product-led (default)**
-1. A minimal top bar (lowercase lockup, one ink button, a menu button on phones)
+1. A minimal top bar (the logo and wordmark as the brand writes its name, one ink button, a menu button on phones)
 2. Hero: a headline and lead, centred, with two buttons
 3. A large product frame on a photo: the app shell with its side navigation and working screen (the dashboard of the first app area where the brand has them)
 4. A row of customer names
