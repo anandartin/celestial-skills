@@ -230,6 +230,8 @@ Requests, fixes and new skills are welcome — see [CONTRIBUTING.md](CONTRIBUTIN
 `);
 
 await writeFile(join(out, '.github', 'sync', 'site-version'), siteVersion + '\n');
+// the skill-validator rules the deployed site enforces, for anthropic_check.py to compare with Anthropic's current validator
+if (process.env.SITE_RULES && typeof w.skillRules === 'function') await writeFile(process.env.SITE_RULES, JSON.stringify(w.skillRules()));
 console.log(`${total} skills · ${files} files → ${out}`);
 console.log(`  site version ${siteVersion}`);
 groups.forEach((g) => console.log(`  ${g.title}: ${g.items.filter((s) => s._slug).length}`));

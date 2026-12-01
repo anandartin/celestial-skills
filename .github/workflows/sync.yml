@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 # several publishes in a row collapse into one run
 concurrency:
@@ -36,8 +37,20 @@ jobs:
         working-directory: .github/sync
         run: npm install --no-audit --no-fund
 
+      # Anthropic's own validator, fetched fresh every run: when Anthropic changes it, the next sync uses the new rules
+      - name: Fetch Anthropic's skill validator
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/scripts/quick_validate.py -o "$RUNNER_TEMP/quick_validate.py"
+          python3 -m pip install --quiet pyyaml
+
       - name: Export the public library
+        env:
+          SITE_RULES: ${{ runner.temp }}/site-rules.json
         run: node .github/sync/export.mjs .
+
+      # every skill must pass Anthropic's validator, and the site's copy of its rules must be current; otherwise nothing is committed
+      - name: Check every skill with Anthropic's skill validator
+        run: python3 .github/sync/anthropic_check.py "$RUNNER_TEMP/quick_validate.py" "$RUNNER_TEMP/site-rules.json" skills
 
       - name: Commit changes
         run: |
@@ -53,3 +66,13 @@ jobs:
           # if another run pushed first, replay this export on top of it rather than failing
           git pull --rebase -X theirs origin main || { git rebase --abort; git fetch origin main; git reset --hard origin/main; node .github/sync/export.mjs .; git add -A; git commit -m "Sync skills from celestialskill.com" -m "Re-exported after a concurrent sync" || exit 0; }
           git push
+
+      - name: Report a stopped sync
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Skills sync stopped: a skill fails Anthropic's skill validator, or its rules changed"
+          if [ -z "$(gh issue list --state open --search "$title in:title" --json number -q '.[0].number')" ]; then
+            gh issue create --title "$title" --body "The sync run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} stopped and published nothing. Open the run's 'Check every skill' step: it lists each skill that fails, or each rule in Anthropic's validator (github.com/anthropics/skills, skill-creator/scripts/quick_validate.py) that no longer matches the site's SKILL_RULES. Update SKILL_RULES in the site's public/index.html, deploy, and run the sync again."
+          fi
