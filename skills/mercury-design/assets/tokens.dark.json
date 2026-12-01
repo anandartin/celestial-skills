@@ -82,15 +82,15 @@
     },
     "secondary-bg": {
       "$type": "color",
-      "$value": "#3fc6cf"
+      "$value": "#7d95f5"
     },
     "secondary-hover": {
       "$type": "color",
-      "$value": "#36aab2"
+      "$value": "#1a1e2b"
     },
     "secondary-active": {
       "$type": "color",
-      "$value": "#30969d"
+      "$value": "#23293d"
     },
     "outline-hover": {
       "$type": "color",

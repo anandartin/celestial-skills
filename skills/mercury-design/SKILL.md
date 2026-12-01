@@ -152,8 +152,8 @@ Everything structural follows **Celestial core v1.6** (`references/core.md`): th
 
 Layout family: **product-led — hero, product frame, section cards**.
 
-1. **Nav** — mark + lowercase wordmark left; a filled pill button and a bordered icon button right. No links, no border.
-2. **Hero, left-aligned** — two-line H1 at weight 400 ending in a full stop, a short muted lead, then a filled and a hairline button.
+1. **Nav** — the mark and the wordmark **Mercury** left; one filled 8px button and a bordered icon button right. No links, no border.
+2. **Hero, left-aligned** — two-line H1 at weight 400 ending in a full stop, a short muted lead, then the primary and the secondary (outline) button.
 3. **Product frame** — full-width card on a blurred greyscale backdrop; the app screenshot inset with a hairline border: sidebar, node-graph canvas, chat panel.
 4. **Logo wall** — "Trusted by technical teams at" in muted text, monochrome logos.
 5. **Section card** — a media well holding the centred prompt pill, then a 22px title ending in a full stop and muted copy.
@@ -169,7 +169,7 @@ Layout family: **product-led — hero, product frame, section cards**.
 
 **States** (core anatomy, brand values) — hover `#1b37a6` (label 9.8:1), active `#183092` + 1px nudge, focus-visible 2px `#2547d0` ring offset 2px (7.0:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (`#0e7a83`) hovers to `#0c6971` and presses to `#0b5d64`; outline hovers to `#e6e9f8` and presses to `#d4dbf4` with its border in `#2547d0`; dark hovers to `#434549`; ghost hovers to `#ededef` and presses to `#e4e4e6`. Focus, disabled and loading are the same for every type. Fields: hover border `#33373f`, focus border + 3px soft ring in the focus colour, error `#b42318` border plus icon and written fix, success `#1d7a4c`, disabled on `#f1f2f5`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
 
-**Secondary button** — bg `#0e7a83`, text `#ffffff`, same geometry. **Outline** — transparent, 1px `#2547d0` border, text `#0e7a83`; hover bg `#f1f2f5`. **Ghost** — no border, hover bg `#f1f2f5`.
+**Secondary button** — the outline: white, 1px `#2547d0` border, `#2547d0` label (5.3:1), same geometry; hover `#e6e9f8`, active `#d4dbf4`. Teal `#0e7a83` is the secondary brand colour for data and highlights, never a button fill. **Ghost** — no border, hover bg `#f1f2f5`.
 
 **Input** — height 40px, bg `#ffffff`, 1px `#868c99`, radius 8px, placeholder `#5c6270`; focus border `#2547d0` + 3px soft ring; error border `#b42318`; helper text 12px `#5c6270` below, never in a tooltip.
 
@@ -245,9 +245,9 @@ p{color:var(--ink-2);margin:0}
 When building for Mercury: start from this CSS, keep every surface on these tokens, and let the primary carry the eye, with the secondary for balance.
 
 ## Brand colours
-Two brand colours balance every Mercury output. **Primary** `#2547d0` — the primary action, outline buttons (border `#2547d0`, label `#2547d0`), the logo and the key figure. **Secondary** `#0e7a83` — the secondary button (`#0e7a83` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#0e7a83` where it is text. Never give the two equal weight side by side.
+Two brand colours balance every Mercury output. **Primary** `#2547d0` — the primary action, outline buttons (border `#2547d0`, label `#2547d0`, which is also the secondary button), the logo and the key figure. **Secondary** `#0e7a83` — accent buttons (`#0e7a83` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#0e7a83` where it is text. Never give the two equal weight side by side.
 
-**Button states** — every type has the same six states, each from its own colour: primary `#2547d0` → hover `#1b37a6` → active `#183092`; secondary `#0e7a83` → `#0c6971` → `#0b5d64`; outline fill → `#e6e9f8` → `#d4dbf4`; ghost → `#ededef` → `#e4e4e6`. Focus-visible is a 2px `#2547d0` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
+**Button states** — every type has the same six states, each from its own colour: primary `#2547d0` → hover `#1b37a6` → active `#183092`; accent `#0e7a83` → `#0c6971` → `#0b5d64`; outline fill → `#e6e9f8` → `#d4dbf4`; ghost → `#ededef` → `#e4e4e6`. Focus-visible is a 2px `#2547d0` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 
 ## Dark mode
 Mercury's dark palette was designed for this skill and checked against the same contrast rules as the light one. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `assets/tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
@@ -283,7 +283,7 @@ No imagery rules came with the references, so these Celestial defaults apply unt
 ## Agent prompt guide
 How an AI agent should build anything with Mercury:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them.
-2. **Actions.** One primary action per view: `#2547d0` with a `#ffffff` label, 8px corners, 40px tall. Next most important: the secondary button (`#0e7a83` fill, `#ffffff` label). Everything else: outline or ghost.
+2. **Actions.** One primary action per view: `#2547d0` with a `#ffffff` label, 8px corners, 40px tall. Next most important: an outline button (`#2547d0` border, `#2547d0` label). Everything else: outline or ghost.
 3. **Type.** Headings in Manrope at weight 700; body in Manrope at 16px; labels in Sentence case.
 4. **Surfaces.** Page `#fbfbfc`, cards `#ffffff` with 16px corners, hairlines `#dcdfe6`, field borders `#868c99`.
 5. **Brand colour scope.** `#2547d0` is for actions, links and agent states; success `#1d7a4c`, warning `#8a5a00` and error `#b42318` mean state only, always with words or an icon.
