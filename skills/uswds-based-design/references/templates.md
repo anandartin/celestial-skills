@@ -9,6 +9,8 @@ Ready-made compositions of the components and patterns (`references/components.m
 ### Marketing pages
 USWDS-based's default landing layout is **Feature landing**; the other two suit other briefs. Sections run top to bottom in this order.
 
+**USWDS-based's hero** — centred: the eyebrow, a display headline, one sentence and the two buttons; on the section band (`#f0f0f0`). The starter web and mobile templates draw exactly this.
+
 **Feature landing (default)**
 1. Top bar on the band surface (logo, four links, sign-in and the primary button)
 2. Hero: an announcement badge, one headline, a lead paragraph, the primary and a secondary button, a trust line

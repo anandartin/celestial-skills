@@ -9,6 +9,8 @@ Ready-made compositions of the components and patterns (`references/components.m
 ### Marketing pages
 Jupiter Admin Kit's default landing layout is **Product-led**; the other two suit other briefs. Sections run top to bottom in this order.
 
+**Jupiter Admin Kit's hero** — centred: the eyebrow, a display headline, one sentence and the two buttons; on the section band (`#f3f6f8`). The starter web and mobile templates draw exactly this.
+
 **Product-led (default)**
 1. A minimal top bar (lowercase lockup, one ink button, a menu button on phones)
 2. Hero: a headline and lead, centred, with two buttons

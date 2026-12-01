@@ -20,21 +20,29 @@
     nav.open .links { display:flex; }
     .burger { display:inline-grid; }
   }
-  .hero { background:var(--band); padding:72px 0; text-align:center; }
-  .hero h1 { font-size:clamp(36px,5vw,64px); max-width:16ch; margin:16px auto; }
-  .hero p { font-size:18px; max-width:52ch; margin:0 auto 24px; }
+  .hero { position:relative; overflow:hidden; padding:72px 0; background:var(--bg); }
+  .hero .wrap { position:relative; }
+  .hero h1 { font-size:clamp(36px,5vw,64px); max-width:16ch; margin:16px 0; }
+  .hero p { font-size:18px; max-width:52ch; margin:0 0 24px; }
+  .hero .eyebrow { color:var(--muted); }
+  .hero-c { text-align:center; }
+  .hero-split { display:grid; grid-template-columns:1.25fr 1fr; gap:48px; align-items:center; text-align:left; }
+  .hero-fig { background:var(--band); border-radius:var(--radius-card,12px); padding:40px; }
+  .hero-fig b { display:block; font:300 clamp(64px,9vw,120px)/1 var(--font-display); letter-spacing:-.04em; color:var(--accent-text); }
+  .hero-fig span { display:block; margin-top:12px; font:400 12px/1.4 var(--font-mono); letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+  .hero-mark { display:flex; justify-content:center; margin-bottom:8px; }
+  .hero-rays { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+  @media (max-width:800px) { .hero-split { grid-template-columns:1fr; gap:32px; } }
   .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; padding:48px 0; }
   @media (max-width:800px) { .grid { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
   <div class="wrap"><nav><span class="d-logo" style="display:inline-flex;align-items:center;gap:9px;font:600 17px/1 var(--font-display);letter-spacing:-.01em;color:inherit;vertical-align:middle"><svg class="d-mark"  viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" style="display:block;flex:none"><circle cx="12" cy="12" r="12" fill="#c1440e"/></svg><span>Mars</span></span><div class="links"><a href="#">Product</a><a href="#">Pricing</a><a href="#">Customers</a><a href="#">Docs</a></div><div class="act"><a class="btn" href="#">Try Mars</a><button class="burger" aria-label="Open menu" aria-expanded="false" onclick="var n=this.closest('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button></div></nav></div>
-  <section class="hero"><div class="wrap">
-    <span class="eyebrow">01 / SUPPORT</span>
-    <h1>Support that answers, not deflects.</h1>
-    <p>Mars reads the whole thread, checks the account and replies with the specific answer — four in five conversations close without a hand-off.</p>
-    <a class="btn" href="#">Try Mars</a> <a class="btn secondary" href="#">Learn more</a>
-  </div></section>
+  <section class="hero"><div class="wrap hero-split"><div><span class="eyebrow">01 / SUPPORT</span>
+      <h1>Support that answers, not deflects.</h1>
+      <p>Mars reads the whole thread, checks the account and replies with the specific answer — four in five conversations close without a hand-off.</p>
+      <a class="btn" href="#">Try Mars</a> <a class="btn secondary" href="#">Learn more</a></div><div class="hero-fig"><b>81%</b><span>resolved without a hand-off</span></div></div></section>
   <div class="wrap"><div class="grid">
     <div class="card"><h3>Feature one</h3><p>Describe the benefit in one plain sentence.</p></div>
     <div class="card"><h3>Feature two</h3><p>Describe the benefit in one plain sentence.</p></div>

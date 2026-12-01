@@ -9,6 +9,8 @@ Ready-made compositions of the components and patterns (`references/components.m
 ### Marketing pages
 Mercury's default landing layout is **Product-led**; the other two suit other briefs. Sections run top to bottom in this order.
 
+**Mercury's hero** — centred: the eyebrow, a display headline, one sentence and the two buttons; on the section band (`#f1f2f5`). The starter web and mobile templates draw exactly this.
+
 **Product-led (default)**
 1. A minimal top bar (lowercase lockup, one ink button, a menu button on phones)
 2. Hero: a headline and lead, centred, with two buttons

@@ -9,6 +9,8 @@ Ready-made compositions of the components and patterns (`references/components.m
 ### Marketing pages
 Mars's default landing layout is **Editorial**; the other two suit other briefs. Sections run top to bottom in this order.
 
+**Mars's hero** — two columns, left-aligned: the eyebrow, a display headline, one sentence and the two buttons on the left; on the right a band panel holding one large figure in the accent (`81%`) with a mono label (“resolved without a hand-off”); on the page colour. The starter web and mobile templates draw exactly this.
+
 **Editorial (default)**
 1. A slim top bar (logo, links, sign-in, ink button)
 2. Hero: a large display headline and lede on the left, one big result figure with a mono label on the right
