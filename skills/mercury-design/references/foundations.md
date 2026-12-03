@@ -51,7 +51,7 @@ Pick a corner by what the element is (`radius.*` in `tokens.json`, `rounded-<rol
 |---|---|---|
 | `radius.control` | 8px | Buttons, toggles and other pressable controls |
 | `radius.field` | 8px | Inputs, selects and text areas |
-| `radius.badge` | 9999px | Badges, tags and chips |
+| `radius.badge` | 8px | Badges, tags and chips |
 | `radius.box` | 8px | Alerts, toasts, tooltips and other small boxes of text |
 | `radius.surface` | 16px | Cards, panels and tiles |
 | `radius.overlay` | 16px | Dialogs, sheets and drawers |
@@ -79,7 +79,7 @@ Depth shows hierarchy, never decoration. Mercury's depth is **Layered** (`elevat
 | Role | Shadow | z-index | Use it for |
 |---|---|---|---|
 | `elevation.surface` | none | 0 | The page and flat sections |
-| `elevation.card` | `0 1px 3px rgba(0,0,0,.08)` | 0 | Cards and tiles; separated by this shadow |
+| `elevation.card` | `0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06)` | 0 | Cards and tiles; separated by this shadow |
 | `elevation.raised` | `0 4px 12px rgba(0,0,0,.10)` | 100 | Hovered or dragged cards, sticky headers; separated by this shadow |
 | `elevation.overlay` | `0 8px 24px -6px rgba(0,0,0,.18)` | 200 | Menus, popovers and tooltips |
 | `elevation.modal` | `0 12px 32px -8px rgba(0,0,0,.22)` | 400 | Dialogs, sheets and drawers, above a scrim |
