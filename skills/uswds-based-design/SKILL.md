@@ -6,7 +6,7 @@ metadata:
   dials: "{ density: comfortable, shape: soft, depth: hairline, contrast: bold }"
   accent-scope: "primary actions, links and selected states"
   icons: "lucide"
-  overrides: "radius-field = 0px — Matches the reference: USWDS fields are square while buttons have 4px corners; card-border = 2px — Matches the reference: USWDS cards use a 2px light border; focus-ring = 4px solid #0076d6, no offset — Accessibility: the USWDS focus outline is 4px with no offset in #2491ff, which is 2.81:1 on the #f0f0f0 band; blue-50v #0076d6 from the USWDS palette reaches 3:1 on every background; muted-text = #565c65 — Accessibility: the USWDS hint colour #71767a is 4.03:1 on the #f0f0f0 band; base-dark #565c65 reaches 4.5:1 on every background"
+  overrides: "radius-field = 0px — Matches the reference: USWDS fields are square while buttons have 4px corners; card-border = 2px — Matches the reference: USWDS cards use a 2px light border; focus-ring = 4px solid #0076d6, no offset — Accessibility: the USWDS focus outline is 4px with no offset in #2491ff, which is 2.81:1 on the #f0f0f0 band; blue-50v #0076d6 from the USWDS palette reaches 3:1 on every background; muted-text = #565c65 — Accessibility: the USWDS hint colour #71767a is 4.03:1 on the #f0f0f0 band; base-dark #565c65 reaches 4.5:1 on every background; border-error = 4px — Matches the reference: a USWDS field in error takes a 4px dark red border, so the error never relies on colour alone"
 ---
 
 # USWDS-based — Design System Skill
@@ -25,7 +25,7 @@ Values are USWDS 3.14.0's, read from its compiled CSS. USWDS ships its own build
 - **From the references:** exact colours, fonts, corner radii, sizes and the main button are taken from the website https://designsystem.digital.gov/ (U.S. Web Design System (USWDS) 3.14.0, CC0 1.0 for GSA's modifications; Source Sans, Merriweather and Public Sans under the SIL Open Font License 1.1).
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
 - **Celestial core v1.6:** spacing, grid, motion and the accessibility minimums.
-- **Off the core ladders:** 4 values (listed under `overrides` in the frontmatter, each with its reason).
+- **Off the core ladders:** 5 values (listed under `overrides` in the frontmatter, each with its reason).
 
 ## Brand Personality
 
@@ -161,6 +161,7 @@ Everything structural follows **Celestial core v1.6** (`references/core.md`): th
 - `card-border` = 2px — Matches the reference: USWDS cards use a 2px light border
 - `focus-ring` = 4px solid #0076d6, no offset — Accessibility: the USWDS focus outline is 4px with no offset in #2491ff, which is 2.81:1 on the #f0f0f0 band; blue-50v #0076d6 from the USWDS palette reaches 3:1 on every background
 - `muted-text` = #565c65 — Accessibility: the USWDS hint colour #71767a is 4.03:1 on the #f0f0f0 band; base-dark #565c65 reaches 4.5:1 on every background
+- `border-error` = 4px — Matches the reference: a USWDS field in error takes a 4px dark red border, so the error never relies on colour alone
 
 ---
 
