@@ -108,7 +108,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --radius-card: 12px;
   --radius-box: 6px;
   --radius-field: 6px;
-  --radius-badge: 9999px;
+  --radius-badge: 6px;
   --radius-surface: 12px;
   --radius-overlay: 12px;
   --radius-popover: 6px;

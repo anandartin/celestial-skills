@@ -51,7 +51,7 @@ Pick a corner by what the element is (`radius.*` in `tokens.json`, `rounded-<rol
 |---|---|---|
 | `radius.control` | 6px | Buttons, toggles and other pressable controls |
 | `radius.field` | 6px | Inputs, selects and text areas |
-| `radius.badge` | 9999px | Badges, tags and chips |
+| `radius.badge` | 6px | Badges, tags and chips |
 | `radius.box` | 6px | Alerts, toasts, tooltips and other small boxes of text |
 | `radius.surface` | 12px | Cards, panels and tiles |
 | `radius.overlay` | 12px | Dialogs, sheets and drawers |
