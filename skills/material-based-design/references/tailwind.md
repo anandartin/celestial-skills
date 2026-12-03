@@ -54,6 +54,8 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --color-content-on-primary-container: #21005d;
   --color-content-on-secondary-container: #1d192b;
   --color-content-on-tertiary-container: #31111d;
+  --color-outline-button-label: #6750a4;
+  --color-text-button-label: #6750a4;
   --font-display: 'Roboto', system-ui, sans-serif;
   --font-sans: 'Roboto', system-ui, sans-serif;
   --font-mono: 'Roboto Mono', ui-monospace, monospace;

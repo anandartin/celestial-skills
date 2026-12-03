@@ -27,6 +27,8 @@ extension Color {
     static let contentOnPrimaryContainerFabIconsAndLabels = Color(red: 0.129, green: 0.000, blue: 0.365)   // #21005d
     static let contentOnSecondaryContainerTonalButtonsChipsAndIndic = Color(red: 0.114, green: 0.098, blue: 0.169)   // #1d192b
     static let contentOnTertiaryContainerContrastingChips = Color(red: 0.192, green: 0.067, blue: 0.114)   // #31111d
+    static let outlineButtonLabelPrimaryOnThe-79747eOutline = Color(red: 0.404, green: 0.314, blue: 0.643)   // #6750a4
+    static let textButtonLabelPrimaryNoContainer = Color(red: 0.404, green: 0.314, blue: 0.643)   // #6750a4
 
     // Semantic roles
     static let brandBackground = Color(red: 0.996, green: 0.969, blue: 1.000)

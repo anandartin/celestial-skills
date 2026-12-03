@@ -45,6 +45,12 @@ Every WCAG 2.2 Level A and AA success criterion (55 of 55; 4.1.1 Parsing is obso
 | error · as an icon | `#b3261e` on `#fef7ff` | 6.21:1 | 3:1 | Pass |
 | error · as text | `#b3261e` on `#fef7ff` | 6.21:1 | 4.5:1 | Pass |
 | link on dark | `#d0bcff` on `#322f35` | 7.73:1 | 4.5:1 | Pass |
+| outline button label | `#6750a4` on `#fef7ff` | 6.12:1 | 4.5:1 | Pass |
+| outline button label | `#6750a4` on `#f7f2fa` | 5.84:1 | 4.5:1 | Pass |
+| outline button label | `#6750a4` on `#f3edf7` | 5.60:1 | 4.5:1 | Pass |
+| text button label | `#6750a4` on `#fef7ff` | 6.12:1 | 4.5:1 | Pass |
+| text button label | `#6750a4` on `#f7f2fa` | 5.84:1 | 4.5:1 | Pass |
+| text button label | `#6750a4` on `#f3edf7` | 5.60:1 | 4.5:1 | Pass |
 | Primary button label | `#ffffff` on `#6750a4` | 6.44:1 | 4.5:1 | Pass |
 | Primary button label · hover | `#ffffff` on `#59458d` | 7.89:1 | 4.5:1 | Pass |
 | Focus ring | `#625b71` on `#fef7ff` | 6.13:1 | 3:1 | Pass |

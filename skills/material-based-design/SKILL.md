@@ -260,7 +260,7 @@ h1 { font: 400 32px/40px Roboto, sans-serif; letter-spacing: 0; }
 ```
 
 ## Brand colours
-Two brand colours balance every Material-based output. **Primary** `#6750a4` — the primary action, outline buttons (border `#79747e`, label `#1d1b20`), the logo and the key figure. **Secondary** `#625b71` — the secondary button (`#625b71` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#625b71` where it is text. Never give the two equal weight side by side.
+Two brand colours balance every Material-based output. **Primary** `#6750a4` — the primary action, outline buttons (border `#79747e`, label `#6750a4`), the logo and the key figure. **Secondary** `#625b71` — the secondary button (`#625b71` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#625b71` where it is text. Never give the two equal weight side by side.
 
 **Button states** — every type has the same six states, each from its own colour: primary `#6750a4` → hover `#59458d` → active `#4e3d7c`; secondary `#625b71` → `#544e61` → `#4a4556`; outline fill → `#f1eaf2` → `#e6dfe8`; ghost → `#f1eaf2` → `#e8e1e9`. Focus-visible is a 2px `#625b71` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 

@@ -27,6 +27,8 @@ val ContentOnDarkSurfaceSnackbarAndTooltipTypeInverseOn = Color(0xFFF5EFF7)
 val ContentOnPrimaryContainerFabIconsAndLabels = Color(0xFF21005D)
 val ContentOnSecondaryContainerTonalButtonsChipsAndIndic = Color(0xFF1D192B)
 val ContentOnTertiaryContainerContrastingChips = Color(0xFF31111D)
+val OutlineButtonLabelPrimaryOnThe79747eOutline = Color(0xFF6750A4)
+val TextButtonLabelPrimaryNoContainer = Color(0xFF6750A4)
 
 // Semantic roles
 val BrandBackground = Color(0xFFFEF7FF)
