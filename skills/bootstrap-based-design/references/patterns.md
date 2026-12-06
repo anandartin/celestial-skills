@@ -3,7 +3,7 @@
 Part of the Bootstrap-based design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications and sign-in. Every value here comes from the same tokens as `tokens.json`.
 
 ## Patterns (core v1.6)
-Compositions of core components for recurring jobs. Each uses only contract tokens, so it renders in Bootstrap-based and in any other brand.
+Compositions of core components for recurring jobs. Each uses only contract tokens, so it renders in Bootstrap-based and in any other brand. Bootstrap-based's own signature patterns follow at the end.
 
 ### Navigation
 - **App shell:** side navigation with the logo on top and 4–7 destinations (icon and label), one marked current (`aria-current="page"`); content on the right under a page title.
@@ -74,3 +74,9 @@ Compositions of core components for recurring jobs. Each uses only contract toke
 - A prompt that invites a job, a streamed answer that cites its sources, and 2–3 suggestions to continue.
 - Anything irreversible stops at an **approval step** — what will happen, why, and the data it touches — with Approve, Edit and Reject. Never act first.
 - Long runs show progress; the person's prompt stays editable.
+
+### Bootstrap-based signature patterns
+- **Navbar that collapses** — Give one bar for getting around that works at every width Anatomy: Brand mark and name → nav links (the current one in ink, the rest muted) → a search field and outline button on the right; below the large breakpoint the links fold behind a toggler and open as a stacked list. Tokens: surface-band, line, ink, ink-muted, accent, input-border.
+- **Card group with header and footer** — Compare a few options side by side with one clear choice Anatomy: Three equal cards: a header strip → title in 20px medium → a sentence → one button → a muted footer; the recommended card takes the primary border and header. Tokens: surface-card, surface-band, line, accent, radius-card.
+- **List group with counts** — List destinations with how many items each holds Anatomy: Rows divided by hairlines → label → a pill badge with the count on the right; the active row fills with the primary and its badge turns white. Tokens: line, accent, error, warning fill, secondary.
+- **Input group with feedback** — Show the format a value needs and whether it is right Anatomy: Label above → grey add-ons joined to the field (a prefix, a suffix or a button) → the field border and the line under it turn green when valid and red when not. Tokens: surface-secondary, input-border, success, error, accent.
