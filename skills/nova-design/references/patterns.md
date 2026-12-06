@@ -76,7 +76,7 @@ Compositions of core components for recurring jobs. Each uses only contract toke
 - Long runs show progress; the person's prompt stays editable.
 
 ### Nova signature patterns
-- **Automation card** — Present an automation or capability Anatomy: 24px line icon → Heading 6 → two-line Body Small → outline button → icon button → link with arrow. Tokens: surface-card, ink, accent, line.
 - **Black hero with star** — Open marketing pages and decks Anatomy: #0A0908 panel → white wordmark → thin grey rules radiating from the star → Heading 1 in white. Tokens: ink, on-ink, line-strong.
-- **Chip categories** — Tag automations by type Anatomy: 6px tags in pastel chip fills with black text. Tokens: chip palette, ink.
+- **Automation card** — Present an automation or capability Anatomy: 24px line icon → Heading 6 → two-line Body Small → outline button → icon button → link with arrow. Tokens: surface-card, ink, accent, line.
 - **Labelled form field** — Collect input clearly Anatomy: Body Medium Bold label → 48px field with inner shadow → helper text. Tokens: surface-card, ink, line-strong, danger, success.
+- **Chip categories** — Tag automations by type Anatomy: 6px tags in pastel chip fills with black text. Tokens: chip palette, ink.
