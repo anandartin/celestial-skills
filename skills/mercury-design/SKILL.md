@@ -245,7 +245,7 @@ p{color:var(--ink-2);margin:0}
 When building for Mercury: start from this CSS, keep every surface on these tokens, and let the primary carry the eye, with the secondary for balance.
 
 ## Brand colours
-Two brand colours balance every Mercury output. **Primary** `#2547d0` — the primary action, outline buttons (border `#2547d0`, label `#2547d0`, which is also the secondary button), the logo and the key figure. **Secondary** `#0e7a83` — accent buttons (`#0e7a83` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#0e7a83` where it is text. Never give the two equal weight side by side.
+Two brand colours balance every Mercury output. **Primary** `#2547d0` — the primary action, outline buttons (border `#2547d0`, label `#2547d0`, which is also the secondary button), the logo and the key figure. **Secondary** `#0e7a83` — accent buttons (`#0e7a83` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#0d6e76` where it is text. Never give the two equal weight side by side.
 
 **Button states** — every type has the same six states, each from its own colour: primary `#2547d0` → hover `#1b37a6` → active `#183092`; accent `#0e7a83` → `#0c6971` → `#0b5d64`; outline fill → `#e6e9f8` → `#d4dbf4`; ghost → `#ededef` → `#e4e4e6`. Focus-visible is a 2px `#2547d0` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 

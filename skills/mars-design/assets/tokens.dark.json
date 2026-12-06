@@ -130,7 +130,7 @@
     },
     "visited": {
       "$type": "color",
-      "$value": "#e0718f"
+      "$value": "#e27895"
     }
   },
   "overlay": {
@@ -2520,7 +2520,7 @@
     },
     "secondary-text": {
       "$type": "color",
-      "$value": "#e0718f"
+      "$value": "#e27895"
     },
     "alt-hover": {
       "$type": "color",

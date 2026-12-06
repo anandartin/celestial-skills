@@ -272,7 +272,7 @@ p{color:var(--ink-2);margin:0}
 When building for Bootstrap-based: start from this CSS, keep every surface on these tokens, and let the primary carry the eye, with the secondary for balance.
 
 ## Brand colours
-Two brand colours balance every Bootstrap-based output. **Primary** `#0d6efd` — the primary action, outline buttons (border `#6c757d`, label `#212529`), the logo and the key figure. **Secondary** `#6c757d` — the secondary button (`#6c757d` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#6c757d` where it is text. Never give the two equal weight side by side.
+Two brand colours balance every Bootstrap-based output. **Primary** `#0d6efd` — the primary action, outline buttons (border `#6c757d`, label `#212529`), the logo and the key figure. **Secondary** `#6c757d` — the secondary button (`#6c757d` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#5c636a` where it is text. Never give the two equal weight side by side.
 
 **Button states** — every type has the same six states, each from its own colour: primary `#0d6efd` → hover `#0b5ed7` → active `#0a58ca`; secondary `#6c757d` → `#5d656c` → `#52595f`; outline fill → `#f0f1f2` → `#e5e6e8`; ghost → `#f2f2f2` → `#e9e9ea`. Focus-visible is a 2px `#0d6efd` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 

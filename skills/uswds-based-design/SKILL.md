@@ -186,7 +186,7 @@ Layout family: **feature landing — hero, feature grid, stats, pricing, FAQ**.
 
 **States** (core anatomy, brand values) — hover `#1a4480` (label 9.6:1), active `#162e51` + 1px nudge, focus-visible 2px `#0076d6` ring offset 2px (4.6:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (`#d83933`) hovers to `#ba312c` and presses to `#a42b27`; outline hovers to `#e6eff6` and presses to `#d1e2ee` with its border in `#005ea2`; dark hovers to `#494949`; ghost hovers to `#f1f1f1` and presses to `#e8e8e8`. Focus, disabled and loading are the same for every type. Fields: hover border `#1b1b1b`, focus border + 3px soft ring in the focus colour, error `#b50909` border plus icon and written fix, success `#216e1f`, disabled on `#f0f0f0`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
 
-**Secondary button** — outline: transparent, 1px `#005ea2` border, text `#005ea2`, same geometry. **Accent button** — bg `#d83933`, text `#ffffff`. **Outline** — transparent, 1px `#005ea2` border, text `#d83933`; hover bg `#f0f0f0`. **Ghost** — no border, hover bg `#f0f0f0`.
+**Secondary button** — outline: transparent, 1px `#005ea2` border, text `#005ea2`, same geometry. **Accent button** — bg `#d83933`, text `#ffffff`. **Outline** — transparent, 1px `#005ea2` border, text `#b8302b`; hover bg `#f0f0f0`. **Ghost** — no border, hover bg `#f0f0f0`.
 
 *As the reference shows it — In USWDS: a square white 40px field with a 1px dark gray border, the label and hint above it; errors add a 4px dark red border.*
 
@@ -276,7 +276,7 @@ p{color:var(--ink-2);margin:0}
 When building for USWDS-based: start from this CSS, keep every surface on these tokens, and let the primary carry the eye, with the secondary for balance.
 
 ## Brand colours
-Two brand colours balance every USWDS-based output. **Primary** `#005ea2` — the primary action, outline buttons (border `#005ea2`, label `#005ea2`, which is also the secondary button), the logo and the key figure. **Secondary** `#d83933` — accent buttons (`#d83933` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#d83933` where it is text. Never give the two equal weight side by side.
+Two brand colours balance every USWDS-based output. **Primary** `#005ea2` — the primary action, outline buttons (border `#005ea2`, label `#005ea2`, which is also the secondary button), the logo and the key figure. **Secondary** `#d83933` — accent buttons (`#d83933` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#b8302b` where it is text. Never give the two equal weight side by side.
 
 **Button states** — every type has the same six states, each from its own colour: primary `#005ea2` → hover `#1a4480` → active `#162e51`; accent `#d83933` → `#ba312c` → `#a42b27`; outline fill → `#e6eff6` → `#d1e2ee`; ghost → `#f1f1f1` → `#e8e8e8`. Focus-visible is a 2px `#0076d6` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 
