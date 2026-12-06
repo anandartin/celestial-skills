@@ -3,7 +3,7 @@
 Part of the USWDS-based design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications and sign-in. Every value here comes from the same tokens as `tokens.json`.
 
 ## Patterns (core v1.6)
-Compositions of core components for recurring jobs. Each uses only contract tokens, so it renders in USWDS-based and in any other brand.
+Compositions of core components for recurring jobs. Each uses only contract tokens, so it renders in USWDS-based and in any other brand. USWDS-based's own signature patterns follow at the end.
 
 ### Navigation
 - **App shell:** side navigation with the logo on top and 4–7 destinations (icon and label), one marked current (`aria-current="page"`); content on the right under a page title.
@@ -74,3 +74,9 @@ Compositions of core components for recurring jobs. Each uses only contract toke
 - A prompt that invites a job, a streamed answer that cites its sources, and 2–3 suggestions to continue.
 - Anything irreversible stops at an **approval step** — what will happen, why, and the data it touches — with Approve, Edit and Reject. Never act first.
 - Long runs show progress; the person's prompt stays editable.
+
+### USWDS-based signature patterns
+- **Official site banner** — Tell people the site is official and secure before they share anything Anatomy: A 13px line on the light-grey band naming who runs the site → a ‘how you know’ toggle that opens two notes (official address, secure connection) with outlined icons → the site header with the active item underlined in a 4px primary bar. Tokens: surface-band, ink, accent, line.
+- **Step indicator** — Show where people are in a long form and how much is left Anatomy: Segments in a row (finished in the darkest primary, current in primary, to-do in grey) with labels under them → a numbered circle, ‘of 4’ and the step heading in Merriweather → one line on what this step needs. Tokens: accent, primary-darker, line, ink-muted.
+- **Summary box** — Put the few things people must do first in one place Anatomy: A pale info fill with a 1px info border → a Merriweather heading → a short list of links (visited links in purple). Tokens: info-lighter, info accent, link, visited link.
+- **Alert with a left bar** — Say something important about the page without blocking it Anatomy: A light fill in the status colour with an 8px bar on the left → icon → a Merriweather heading → one sentence; the text stays ink, never the status colour. Tokens: info / warning / success / error accents and their light fills, ink.
