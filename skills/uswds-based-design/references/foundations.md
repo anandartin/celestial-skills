@@ -1,6 +1,6 @@
 # USWDS-based — Foundations in detail
 
-Part of the USWDS-based design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours. Every value here comes from the same tokens as `tokens.json`.
+Part of the USWDS-based design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, and the colour token layers (semantic roles and component tokens). Every value here comes from the same tokens as `tokens.json`.
 
 ## Text roles
 Use text by role, never by raw size: every role below is a token in `tokens.json` (`type.role.*`) and a Tailwind class (`text-<role>`). 11 of 11 roles carry USWDS-based's own values; the rest are derived from its body size and type ratio.
@@ -127,8 +127,8 @@ The tonal ramps behind USWDS-based's colour roles (`color.<ramp>.50–950`; 500 
 | `secondary` | `#fcefef` | `#f9dfde` | `#f3c0be` | `#eb9895` | `#e16964` | `#d83933` | `#ba312c` | `#972824` | `#751f1c` | `#521613` | `#340e0c` |
 | `neutral` | `#f6f6f6` | `#ededed` | `#dbdbdb` | `#c4c4c4` | `#a8a8a8` | `#8d8d8d` | `#797979` | `#636363` | `#4c4c4c` | `#363636` | `#222222` |
 | `success` | `#edf3ed` | `#dbe8db` | `#b8d1b7` | `#8cb48b` | `#569155` | `#216e1f` | `#1c5f1b` | `#174d16` | `#123b11` | `#0d2a0c` | `#081a07` |
-| `warning` | `#f6f3ef` | `#eee8df` | `#dcd1bf` | `#c7b498` | `#ad9268` | `#936f38` | `#7e5f30` | `#674e27` | `#4f3c1e` | `#382a15` | `#231b0d` |
-| `error` | `#f9ebeb` | `#f3d8d8` | `#e7b0b0` | `#d97f7f` | `#c74444` | `#b50909` | `#9c0808` | `#7f0606` | `#620505` | `#450303` | `#2b0202` |
+| `warning` | `#f6f3ef` | `#efe9e1` | `#dcd1bf` | `#c7b498` | `#ad9268` | `#936f38` | `#7d5e30` | `#674e27` | `#4f3c1e` | `#382a15` | `#231b0d` |
+| `error` | `#f9ebeb` | `#f4dada` | `#e7b0b0` | `#d97f7f` | `#c74444` | `#b50909` | `#9c0808` | `#7f0606` | `#620505` | `#450303` | `#2b0202` |
 
 | State | Value | Use it for |
 |---|---|---|
@@ -139,3 +139,158 @@ The tonal ramps behind USWDS-based's colour roles (`color.<ramp>.50–950`; 500 
 | `state.focus` | `#0076d6` | The focus ring |
 | `state.focus-soft` | `#c7e1f6` | A soft halo around focused fields |
 | `state.disabled-opacity` | 0.45 | Disabled controls: 45% opacity, never a new grey; disabled text is exempt from contrast |
+
+## Colour tokens
+USWDS-based's colours come in three layers in `tokens.json` (W3C design-tokens format). Each layer points only at the one below it:
+
+1. **Palette** — the only raw values: tonal ramps (`color.brand.50–950`, `color.neutral.*`, `color.success.*` …, with between steps such as `color.brand.650` where a role needs an exact colour), `color.white`, `color.black` and named colours.
+2. **Semantic roles** — what a colour is for. Each is a `{reference}` to a palette step.
+3. **Component tokens** — where it is used. Each is a `{reference}` to a semantic role.
+
+Use component tokens inside components, semantic roles in layouts and anything without a component token, and a palette step only for illustration, tints no role covers and the logo. Dark mode and sub-brands change which steps the roles point at; component tokens stay the same. Tools that can't follow references read `assets/tokens.resolved.json`. In Tailwind each token is a variable (`--color-action-primary-background`, `--color-button-primary-background`), so `bg-button-primary-background` works in every mode.
+
+### Semantic roles
+| Token | Points at | Value | Use it for |
+|---|---|---|---|
+| `color.background.canvas` | `color.white` | `#ffffff` | The page behind everything |
+| `color.background.subtle` | `color.neutral.75` | `#f0f0f0` | Bands, wells and alternate sections |
+| `color.background.inverse` | `color.neutral.975` | `#1b1b1b` | Inverse sections, tooltips and snackbars |
+| `color.surface.default` | `color.white` | `#ffffff` | Cards, panels, menus and fields |
+| `color.surface.raised` | `color.white` | `#ffffff` | Navigation and raised areas |
+| `color.surface.selected` | `color.brand.75` | `#dbe8f2` | The selected row, tab, chip or tile |
+| `color.surface.hover` | `color.neutral.63` | `#f1f1f1` | Behind a hovered row, menu item or ghost button |
+| `color.surface.pressed` | `color.neutral.150` | `#e8e8e8` | Behind a pressed row, menu item or ghost button |
+| `color.text.primary` | `color.neutral.975` | `#1b1b1b` | Headings and primary text |
+| `color.text.body` | `color.neutral.975` | `#1b1b1b` | Running text |
+| `color.text.secondary` | `color.neutral.750` | `#565c65` | Captions, hints and help text |
+| `color.text.disabled` | `color.neutral.350` | `#b3b6ba` | Disabled text: secondary text at 45% over the canvas. Exempt from contrast; components still draw disabled with opacity |
+| `color.text.inverse` | `color.white` | `#ffffff` | Text on the inverse background |
+| `color.text.link` | `color.brand.500` | `#005ea2` | Text links |
+| `color.text.link-visited` | `color.extra.text-link-visited` | `#54278f` | Visited links |
+| `color.text.on-selected` | `color.brand.500` | `#005ea2` | Text and icons on the selected surface |
+| `color.icon.primary` | `color.neutral.975` | `#1b1b1b` | Icons beside primary text and on their own |
+| `color.icon.secondary` | `color.neutral.750` | `#565c65` | Icons beside secondary text |
+| `color.icon.disabled` | `color.neutral.350` | `#b3b6ba` | Disabled icons. Exempt from contrast |
+| `color.border.subtle` | `color.neutral.175` | `#dfe1e2` | Dividers between rows and sections |
+| `color.border.default` | `color.neutral.175` | `#dfe1e2` | The edge of cards and panels |
+| `color.border.strong` | `color.neutral.750` | `#565c65` | Inputs, checkboxes and radios: 3:1 against the page |
+| `color.border.hover` | `color.neutral.975` | `#1b1b1b` | A field border under the pointer |
+| `color.border.selected` | `color.brand.500` | `#005ea2` | The selected item, tab or tile |
+| `color.border.error` | `color.error.500` | `#b50909` | A field with an error, always with a message |
+| `color.action.primary.background.default` | `color.brand.500` | `#005ea2` | The primary button |
+| `color.action.primary.background.hover` | `color.brand.650` | `#1a4480` | The primary button, hovered |
+| `color.action.primary.background.pressed` | `color.brand.850` | `#162e51` | The primary button, pressed |
+| `color.action.primary.text` | `color.white` | `#ffffff` | The label on the primary button |
+| `color.action.secondary.background.default` | `color.brand.500` | `#005ea2` | The secondary button (outline: its border and label) |
+| `color.action.secondary.background.hover` | `color.brand.63` | `#e6eff6` | The secondary button, hovered |
+| `color.action.secondary.background.pressed` | `color.brand.150` | `#d1e2ee` | The secondary button, pressed |
+| `color.action.secondary.text` | `color.brand.500` | `#005ea2` | The label on the secondary button |
+| `color.action.destructive.background.default` | `color.error.500` | `#b50909` | A button that deletes or cannot be undone |
+| `color.action.destructive.background.hover` | `color.error.600` | `#9c0808` | The destructive button, hovered |
+| `color.action.destructive.background.pressed` | `color.error.650` | `#8a0707` | The destructive button, pressed |
+| `color.action.destructive.text` | `color.white` | `#ffffff` | The label on the destructive button |
+| `color.action.outline.border` | `color.brand.500` | `#005ea2` | The outline button's border |
+| `color.action.outline.text` | `color.brand.500` | `#005ea2` | The outline button's label |
+| `color.action.outline.background.hover` | `color.brand.63` | `#e6eff6` | The outline button, hovered |
+| `color.action.outline.background.pressed` | `color.brand.150` | `#d1e2ee` | The outline button, pressed |
+| `color.action.ghost.background.hover` | `color.neutral.63` | `#f1f1f1` | A ghost button or icon button, hovered |
+| `color.action.ghost.background.pressed` | `color.neutral.150` | `#e8e8e8` | A ghost button or icon button, pressed |
+| `color.action.selected.background` | `color.brand.500` | `#005ea2` | A checked checkbox, radio, switch or other selected control |
+| `color.action.selected.text` | `color.white` | `#ffffff` | The tick, dot or label on a selected control |
+| `color.feedback.success.default` | `color.success.500` | `#216e1f` | The success colour: icons, borders and short text |
+| `color.feedback.success.subtle` | `color.success.75` | `#dee9dd` | A tinted success background (alerts, badges) |
+| `color.feedback.success.text` | `color.success.500` | `#216e1f` | Success text on the page or on the success tint |
+| `color.feedback.warning.default` | `color.warning.500` | `#936f38` | The warning colour: icons, borders and short text |
+| `color.feedback.warning.subtle` | `color.warning.100` | `#efe9e1` | A tinted warning background (alerts, badges) |
+| `color.feedback.warning.text` | `color.warning.600` | `#7d5e30` | Warning text on the page or on the warning tint |
+| `color.feedback.error.default` | `color.error.500` | `#b50909` | The error colour: icons, borders and short text |
+| `color.feedback.error.subtle` | `color.error.100` | `#f4dada` | A tinted error background (alerts, badges) |
+| `color.feedback.error.text` | `color.error.500` | `#b50909` | Error text on the page or on the error tint |
+| `color.feedback.info.default` | `color.info.500` | `#2e6276` | The info colour: icons, borders and short text |
+| `color.feedback.info.subtle` | `color.info.100` | `#e0e7ea` | A tinted info background (alerts, badges) |
+| `color.feedback.info.text` | `color.info.500` | `#2e6276` | Info text on the page or on the info tint |
+| `color.focus.ring` | `color.brand.450` | `#0076d6` | The focus ring on every interactive element |
+| `color.focus.halo` | `color.brand.175` | `#c7e1f6` | A soft halo around focused fields |
+| `color.overlay.scrim` | `color.alpha.scrim` | `rgba(27,27,27,0.48)` | Behind dialogs and drawers |
+| `color.chart.1` | `color.brand.500` | `#005ea2` | Data series 1, in order |
+| `color.chart.2` | `color.brand.675` | `#094773` | Data series 2, in order |
+| `color.chart.3` | `color.brand.350` | `#73a6cc` | Data series 3, in order |
+| `color.chart.4` | `color.neutral.975` | `#1b1b1b` | Data series 4, in order |
+| `color.chart.5` | `color.neutral.750` | `#565c65` | Data series 5, in order |
+| `color.chart.6` | `color.brand.188` | `#bfd7e8` | Data series 6, in order |
+
+### Component tokens
+| Token | Points at | Value |
+|---|---|---|
+| `button.primary.background.default` | `color.action.primary.background.default` | `#005ea2` |
+| `button.primary.background.hover` | `color.action.primary.background.hover` | `#1a4480` |
+| `button.primary.background.pressed` | `color.action.primary.background.pressed` | `#162e51` |
+| `button.primary.text` | `color.action.primary.text` | `#ffffff` |
+| `button.secondary.background.default` | `color.action.secondary.background.default` | `#005ea2` |
+| `button.secondary.background.hover` | `color.action.secondary.background.hover` | `#e6eff6` |
+| `button.secondary.background.pressed` | `color.action.secondary.background.pressed` | `#d1e2ee` |
+| `button.secondary.text` | `color.action.secondary.text` | `#005ea2` |
+| `button.secondary.border` | `color.action.secondary.background.default` | `#005ea2` |
+| `button.destructive.background.default` | `color.action.destructive.background.default` | `#b50909` |
+| `button.destructive.background.hover` | `color.action.destructive.background.hover` | `#9c0808` |
+| `button.destructive.background.pressed` | `color.action.destructive.background.pressed` | `#8a0707` |
+| `button.destructive.text` | `color.action.destructive.text` | `#ffffff` |
+| `button.outline.border` | `color.action.outline.border` | `#005ea2` |
+| `button.outline.text` | `color.action.outline.text` | `#005ea2` |
+| `button.outline.background.hover` | `color.action.outline.background.hover` | `#e6eff6` |
+| `button.outline.background.pressed` | `color.action.outline.background.pressed` | `#d1e2ee` |
+| `button.ghost.text` | `color.text.primary` | `#1b1b1b` |
+| `button.ghost.background.hover` | `color.action.ghost.background.hover` | `#f1f1f1` |
+| `button.ghost.background.pressed` | `color.action.ghost.background.pressed` | `#e8e8e8` |
+| `input.background.default` | `color.surface.default` | `#ffffff` |
+| `input.background.disabled` | `color.background.subtle` | `#f0f0f0` |
+| `input.text` | `color.text.primary` | `#1b1b1b` |
+| `input.placeholder` | `color.text.secondary` | `#565c65` |
+| `input.border.default` | `color.border.strong` | `#565c65` |
+| `input.border.hover` | `color.border.hover` | `#1b1b1b` |
+| `input.border.focus` | `color.focus.ring` | `#0076d6` |
+| `input.border.error` | `color.border.error` | `#b50909` |
+| `checkbox.background.checked` | `color.action.selected.background` | `#005ea2` |
+| `checkbox.border` | `color.border.strong` | `#565c65` |
+| `checkbox.mark` | `color.action.selected.text` | `#ffffff` |
+| `radio.border.default` | `color.border.strong` | `#565c65` |
+| `radio.border.checked` | `color.action.selected.background` | `#005ea2` |
+| `radio.dot` | `color.action.selected.background` | `#005ea2` |
+| `switch.track.off` | `color.border.default` | `#dfe1e2` |
+| `switch.track.on` | `color.action.selected.background` | `#005ea2` |
+| `switch.thumb` | `color.surface.default` | `#ffffff` |
+| `card.background` | `color.surface.default` | `#ffffff` |
+| `card.border` | `color.border.default` | `#dfe1e2` |
+| `badge.neutral.background` | `color.background.subtle` | `#f0f0f0` |
+| `badge.neutral.text` | `color.text.body` | `#1b1b1b` |
+| `badge.brand.background` | `color.surface.selected` | `#dbe8f2` |
+| `badge.brand.text` | `color.text.on-selected` | `#005ea2` |
+| `badge.success.background` | `color.feedback.success.subtle` | `#dee9dd` |
+| `badge.success.text` | `color.feedback.success.text` | `#216e1f` |
+| `badge.warning.background` | `color.feedback.warning.subtle` | `#efe9e1` |
+| `badge.warning.text` | `color.feedback.warning.text` | `#7d5e30` |
+| `badge.error.background` | `color.feedback.error.subtle` | `#f4dada` |
+| `badge.error.text` | `color.feedback.error.text` | `#b50909` |
+| `badge.info.background` | `color.feedback.info.subtle` | `#e0e7ea` |
+| `badge.info.text` | `color.feedback.info.text` | `#2e6276` |
+| `link.text.default` | `color.text.link` | `#005ea2` |
+| `link.text.visited` | `color.text.link-visited` | `#54278f` |
+| `nav.item.text` | `color.text.body` | `#1b1b1b` |
+| `nav.item.hover.background` | `color.surface.hover` | `#f1f1f1` |
+| `nav.item.selected.background` | `color.background.subtle` | `#f0f0f0` |
+| `nav.item.selected.text` | `color.text.primary` | `#1b1b1b` |
+| `alert.success.background` | `color.feedback.success.subtle` | `#dee9dd` |
+| `alert.success.border` | `color.feedback.success.default` | `#216e1f` |
+| `alert.success.text` | `color.text.primary` | `#1b1b1b` |
+| `alert.warning.background` | `color.feedback.warning.subtle` | `#efe9e1` |
+| `alert.warning.border` | `color.feedback.warning.default` | `#936f38` |
+| `alert.warning.text` | `color.text.primary` | `#1b1b1b` |
+| `alert.error.background` | `color.feedback.error.subtle` | `#f4dada` |
+| `alert.error.border` | `color.feedback.error.default` | `#b50909` |
+| `alert.error.text` | `color.text.primary` | `#1b1b1b` |
+| `alert.info.background` | `color.feedback.info.subtle` | `#e0e7ea` |
+| `alert.info.border` | `color.feedback.info.default` | `#2e6276` |
+| `alert.info.text` | `color.text.primary` | `#1b1b1b` |
+| `toast.background` | `color.background.inverse` | `#1b1b1b` |
+| `toast.text` | `color.text.inverse` | `#ffffff` |
+| `focus.ring` | `color.focus.ring` | `#0076d6` |

@@ -312,7 +312,7 @@ Rules: follow the user's system setting unless they choose a mode, and remember 
 
 ## Agent prompt guide
 How an AI agent should build anything with USWDS-based:
-1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them.
+1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.
 2. **Actions.** One primary action per view: `#005ea2` with a `#ffffff` label, 4px corners, 40px tall. Next most important: an outline button (`#005ea2` border, `#005ea2` label). Everything else: outline or ghost.
 3. **Type.** Headings in Merriweather at weight 700; body in Source Sans 3 at 17px; labels in Sentence case.
 4. **Surfaces.** Page `#ffffff`, cards `#ffffff` with 8px corners, hairlines `#dfe1e2`, field borders `#565c65`.
@@ -347,7 +347,7 @@ This file holds what every USWDS-based task needs. The detail is in files beside
 - [`references/patterns.md`](references/patterns.md) — common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications and sign-in
 - [`references/templates.md`](references/templates.md) — a whole page, app screen, journey or starter project: the composition to follow and the starter files
 - [`references/outputs.md`](references/outputs.md) — decks, documents, PDFs, emails, social posts, charts and print
-- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours
+- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, and the colour token layers (semantic roles and component tokens)
 - [`references/accessibility.md`](references/accessibility.md) — checking or writing for accessibility: the WCAG 2.2 AA requirements this skill must meet
 - [`references/tailwind.md`](references/tailwind.md) — working in Tailwind: the theme, how the roles map to utilities, and dark mode
 - [`references/core.md`](references/core.md) — anything structural the sections above do not settle: the shared ladders, grid, breakpoints, motion and token contract

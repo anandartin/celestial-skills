@@ -54,6 +54,7 @@
               "color.text.on-selected",
               "color.border.selected",
               "color.action.primary.background.default",
+              "color.action.selected.background",
               "color.chart.1",
               "color.accent"
             ]
@@ -250,18 +251,6 @@
       },
       "919": {
         "$type": "color",
-        "$value": "#45373b",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.feedback.error.subtle"
-            ]
-          }
-        }
-      },
-      "922": {
-        "$type": "color",
         "$value": "#3c3943",
         "$extensions": {
           "celestial": {
@@ -288,6 +277,18 @@
       "950": {
         "$type": "color",
         "$value": "#312f35"
+      },
+      "957": {
+        "$type": "color",
+        "$value": "#352b30",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.feedback.error.subtle"
+            ]
+          }
+        }
       },
       "963": {
         "$type": "color",
@@ -340,6 +341,7 @@
             "between": true,
             "pinned": [
               "color.text.body",
+              "color.border.hover",
               "color.chart.4"
             ]
           }
@@ -394,6 +396,18 @@
       "900": {
         "$type": "color",
         "$value": "#302e31"
+      },
+      "913": {
+        "$type": "color",
+        "$value": "#1f2e29",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.feedback.success.subtle"
+            ]
+          }
+        }
       },
       "925": {
         "$type": "color",
@@ -458,7 +472,8 @@
             "pinned": [
               "color.action.primary.text",
               "color.action.secondary.text",
-              "color.action.destructive.text"
+              "color.action.destructive.text",
+              "color.action.selected.text"
             ]
           }
         }
@@ -491,7 +506,8 @@
         "$extensions": {
           "celestial": {
             "pinned": [
-              "color.feedback.success.default"
+              "color.feedback.success.default",
+              "color.feedback.success.text"
             ]
           }
         }
@@ -511,18 +527,6 @@
       "900": {
         "$type": "color",
         "$value": "#244f34"
-      },
-      "925": {
-        "$type": "color",
-        "$value": "#253c31",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.feedback.success.subtle"
-            ]
-          }
-        }
       },
       "950": {
         "$type": "color",
@@ -556,7 +560,8 @@
         "$extensions": {
           "celestial": {
             "pinned": [
-              "color.feedback.warning.default"
+              "color.feedback.warning.default",
+              "color.feedback.warning.text"
             ]
           }
         }
@@ -576,18 +581,6 @@
       "900": {
         "$type": "color",
         "$value": "#5b4422"
-      },
-      "925": {
-        "$type": "color",
-        "$value": "#443527",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.feedback.warning.subtle"
-            ]
-          }
-        }
       },
       "950": {
         "$type": "color",
@@ -623,7 +616,8 @@
             "pinned": [
               "color.border.error",
               "color.action.destructive.background.default",
-              "color.feedback.error.default"
+              "color.feedback.error.default",
+              "color.feedback.error.text"
             ]
           }
         }
@@ -666,6 +660,18 @@
       "950": {
         "$type": "color",
         "$value": "#3a2c2b"
+      },
+      "975": {
+        "$type": "color",
+        "$value": "#352a22",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.feedback.warning.subtle"
+            ]
+          }
+        }
       }
     },
     "info": {
@@ -695,7 +701,8 @@
         "$extensions": {
           "celestial": {
             "pinned": [
-              "color.feedback.info.default"
+              "color.feedback.info.default",
+              "color.feedback.info.text"
             ]
           }
         }
@@ -718,7 +725,7 @@
       },
       "925": {
         "$type": "color",
-        "$value": "#2a334b",
+        "$value": "#23283b",
         "$extensions": {
           "celestial": {
             "between": true,
@@ -873,6 +880,11 @@
         "$value": "#938f99",
         "$description": "Inputs, checkboxes and radios: 3:1 against the page"
       },
+      "hover": {
+        "$type": "color",
+        "$value": "#aba6ae",
+        "$description": "A field border under the pointer"
+      },
       "selected": {
         "$type": "color",
         "$value": "#d0bcff",
@@ -994,6 +1006,18 @@
             "$description": "A ghost button or icon button, pressed"
           }
         }
+      },
+      "selected": {
+        "background": {
+          "$type": "color",
+          "$value": "#d0bcff",
+          "$description": "A checked checkbox, radio, switch or other selected control"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "#111111",
+          "$description": "The tick, dot or label on a selected control"
+        }
       }
     },
     "feedback": {
@@ -1005,8 +1029,13 @@
         },
         "subtle": {
           "$type": "color",
-          "$value": "#253c31",
-          "$description": "A tinted success background behind ink text (alerts, badges)"
+          "$value": "#1f2e29",
+          "$description": "A tinted success background (alerts, badges)"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "#5fcf8a",
+          "$description": "Success text on the page or on the success tint"
         }
       },
       "warning": {
@@ -1017,8 +1046,13 @@
         },
         "subtle": {
           "$type": "color",
-          "$value": "#443527",
-          "$description": "A tinted warning background behind ink text (alerts, badges)"
+          "$value": "#352a22",
+          "$description": "A tinted warning background (alerts, badges)"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "#f0b35a",
+          "$description": "Warning text on the page or on the warning tint"
         }
       },
       "error": {
@@ -1029,8 +1063,13 @@
         },
         "subtle": {
           "$type": "color",
-          "$value": "#45373b",
-          "$description": "A tinted error background behind ink text (alerts, badges)"
+          "$value": "#352b30",
+          "$description": "A tinted error background (alerts, badges)"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "#f2b8b5",
+          "$description": "Error text on the page or on the error tint"
         }
       },
       "info": {
@@ -1041,8 +1080,13 @@
         },
         "subtle": {
           "$type": "color",
-          "$value": "#2a334b",
-          "$description": "A tinted info background behind ink text (alerts, badges)"
+          "$value": "#23283b",
+          "$description": "A tinted info background (alerts, badges)"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "#7aa7ff",
+          "$description": "Info text on the page or on the info tint"
         }
       }
     },
@@ -1213,6 +1257,16 @@
     }
   },
   "link": {
+    "text": {
+      "default": {
+        "$type": "color",
+        "$value": "#d0bcff"
+      },
+      "visited": {
+        "$type": "color",
+        "$value": "#ccc2dc"
+      }
+    },
     "default": {
       "$type": "color",
       "$value": "#d0bcff"
@@ -2990,7 +3044,363 @@
       }
     }
   },
+  "button": {
+    "primary": {
+      "background": {
+        "default": {
+          "$type": "color",
+          "$value": "#d0bcff"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "#b3a2db"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "#9e8fc1"
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#111111"
+      }
+    },
+    "secondary": {
+      "background": {
+        "default": {
+          "$type": "color",
+          "$value": "#ccc2dc"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "#afa7bd"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "#9b93a7"
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#111111"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#ccc2dc"
+      }
+    },
+    "destructive": {
+      "background": {
+        "default": {
+          "$type": "color",
+          "$value": "#f2b8b5"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "#d09e9c"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "#b88c8a"
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#111111"
+      }
+    },
+    "outline": {
+      "border": {
+        "$type": "color",
+        "$value": "#938f99"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#e6e0e9"
+      },
+      "background": {
+        "hover": {
+          "$type": "color",
+          "$value": "#211f25"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "#2b292f"
+        }
+      }
+    },
+    "ghost": {
+      "text": {
+        "$type": "color",
+        "$value": "#e6e0e9"
+      },
+      "background": {
+        "hover": {
+          "$type": "color",
+          "$value": "#29272d"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "#363339"
+        }
+      }
+    }
+  },
+  "input": {
+    "background": {
+      "default": {
+        "$type": "color",
+        "$value": "#1d1b20"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "#211f26"
+      }
+    },
+    "text": {
+      "$type": "color",
+      "$value": "#e6e0e9"
+    },
+    "placeholder": {
+      "$type": "color",
+      "$value": "#cac4d0"
+    },
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "#938f99"
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "#aba6ae"
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "#ccc2dc"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "#f2b8b5"
+      }
+    }
+  },
+  "checkbox": {
+    "background": {
+      "checked": {
+        "$type": "color",
+        "$value": "#d0bcff"
+      }
+    },
+    "border": {
+      "$type": "color",
+      "$value": "#938f99"
+    },
+    "mark": {
+      "$type": "color",
+      "$value": "#111111"
+    }
+  },
+  "radio": {
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "#938f99"
+      },
+      "checked": {
+        "$type": "color",
+        "$value": "#d0bcff"
+      }
+    },
+    "dot": {
+      "$type": "color",
+      "$value": "#d0bcff"
+    }
+  },
+  "switch": {
+    "track": {
+      "off": {
+        "$type": "color",
+        "$value": "#49454f"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "#d0bcff"
+      }
+    },
+    "thumb": {
+      "$type": "color",
+      "$value": "#1d1b20"
+    }
+  },
+  "badge": {
+    "neutral": {
+      "background": {
+        "$type": "color",
+        "$value": "#211f26"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#aba6ae"
+      }
+    },
+    "brand": {
+      "background": {
+        "$type": "color",
+        "$value": "#494259"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#d0bcff"
+      }
+    },
+    "success": {
+      "background": {
+        "$type": "color",
+        "$value": "#1f2e29"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#5fcf8a"
+      }
+    },
+    "warning": {
+      "background": {
+        "$type": "color",
+        "$value": "#352a22"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#f0b35a"
+      }
+    },
+    "error": {
+      "background": {
+        "$type": "color",
+        "$value": "#352b30"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#f2b8b5"
+      }
+    },
+    "info": {
+      "background": {
+        "$type": "color",
+        "$value": "#23283b"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#7aa7ff"
+      }
+    }
+  },
+  "nav": {
+    "item": {
+      "text": {
+        "$type": "color",
+        "$value": "#aba6ae"
+      },
+      "hover": {
+        "background": {
+          "$type": "color",
+          "$value": "#29272d"
+        }
+      },
+      "selected": {
+        "background": {
+          "$type": "color",
+          "$value": "#211f26"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "#e6e0e9"
+        }
+      }
+    }
+  },
+  "alert": {
+    "success": {
+      "background": {
+        "$type": "color",
+        "$value": "#1f2e29"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#5fcf8a"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#e6e0e9"
+      }
+    },
+    "warning": {
+      "background": {
+        "$type": "color",
+        "$value": "#352a22"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#f0b35a"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#e6e0e9"
+      }
+    },
+    "error": {
+      "background": {
+        "$type": "color",
+        "$value": "#352b30"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#f2b8b5"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#e6e0e9"
+      }
+    },
+    "info": {
+      "background": {
+        "$type": "color",
+        "$value": "#23283b"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#7aa7ff"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#e6e0e9"
+      }
+    }
+  },
+  "toast": {
+    "background": {
+      "$type": "color",
+      "$value": "#e6e0e9"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "#141218"
+    }
+  },
+  "focus": {
+    "ring": {
+      "$type": "color",
+      "$value": "#ccc2dc"
+    }
+  },
   "card": {
+    "background": {
+      "$type": "color",
+      "$value": "#1d1b20"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "#49454f"
+    },
     "radius": {
       "$type": "dimension",
       "$value": "12px",
@@ -3211,7 +3621,7 @@
   },
   "$extensions": {
     "celestial": {
-      "layers": "palette → semantic → component (core v1.7): use color.<role> tokens, not palette steps; tokens.resolved.json holds the same values with every reference resolved",
+      "layers": "palette → semantic → component (core v1.7): components read their own tokens (button.*, input.*, badge.* …), which point at semantic roles (color.<role>), which point at palette steps; never use a palette step in a component. assets/tokens.resolved.json holds the same values with every reference resolved",
       "preview": {
         "bg": {
           "$type": "color",
