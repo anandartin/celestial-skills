@@ -65,10 +65,10 @@ Sample copy: headline "Automate the work, keep the judgement." · body "Nova run
   --nova-primary-blue-400:    #232C8C;  /* pressed; label on sky-blue and outline buttons */
   --nova-sky-blue:            #7EE3FF;  /* secondary button fill, highlights */
   --nova-sky-blue-200:        #5AC8FA;
-  --nova-sky-blue-400:        #479FC8;
+  --nova-sky-blue-400:        #3D9AC5;
   --nova-light-green:         #8FFFB1;  /* positive highlight */
   --nova-light-green-200:     #6FE392;
-  --nova-light-green-400:     #49B46B;
+  --nova-light-green-400:     #42A260;
 
   /* Chips */
   --nova-chip-blue:   #D9E8FF;  --nova-chip-cyan:   #C5EEF9;  --nova-chip-pink:  #FAD8F3;
@@ -216,14 +216,14 @@ Nova's colours beyond the role palette, by group. Use each only for its job: a *
 ### Sky blue ramp
 | Name | Light | Dark | Job | Use |
 |---|---|---|---|---|
-| `nova-sky-blue-200` | `#5ac8fa` | `#5ac8fa` | chart | sky blue ramp — illustrations and charts |
-| `nova-sky-blue-400` | `#479fc8` | `#479fc8` | chart | sky blue ramp — illustrations and charts |
+| `nova-sky-blue-200` | `#5ac8fa` | `#30627b` | decorative | sky blue ramp — illustrations only, not for data |
+| `nova-sky-blue-400` | `#3d9ac5` | `#3d9ac5` | chart | sky blue ramp — chart series (3:1 on the page) |
 
 ### Green ramp
 | Name | Light | Dark | Job | Use |
 |---|---|---|---|---|
-| `nova-light-green-200` | `#6fe392` | `#6fe392` | chart | green ramp — illustrations and charts |
-| `nova-light-green-400` | `#49b46b` | `#49b46b` | chart | green ramp — illustrations and charts |
+| `nova-light-green-200` | `#6fe392` | `#396e4d` | decorative | green ramp — illustrations only, not for data |
+| `nova-light-green-400` | `#42a260` | `#42a260` | chart | green ramp — chart series (3:1 on the page) |
 
 ### Chip fills
 | Name | Light | Dark | Job | Use |
