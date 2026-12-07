@@ -16,9 +16,7 @@ extension Color {
     static let primaryButtonPressedNovaPrimaryBlue-400 = Color(red: 0.137, green: 0.173, blue: 0.549)   // #232c8c
     static let secondaryButtonLabelOnSkyBlueNovaPrimaryBlue-400 = Color(red: 0.137, green: 0.173, blue: 0.549)   // #232c8c
     static let outlineButtonLabelNovaPrimaryBlue-400 = Color(red: 0.137, green: 0.173, blue: 0.549)   // #232c8c
-    static let secondaryLightGreenHighlight = Color(red: 0.561, green: 1.000, blue: 0.694)   // #8fffb1
     static let darkSurfaceAndInputBorderNovaDarkGrey = Color(red: 0.094, green: 0.114, blue: 0.129)   // #181d21
-    static let chipBlue = Color(red: 0.851, green: 0.910, blue: 1.000)   // #d9e8ff
     static let success = Color(red: 0.024, green: 0.510, blue: 0.298)   // #06824c
     static let warningAmber = Color(red: 0.651, green: 0.380, blue: 0.000)   // #a66100
     static let error = Color(red: 0.800, green: 0.235, blue: 0.114)   // #cc3c1d

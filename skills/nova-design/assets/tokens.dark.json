@@ -2406,58 +2406,146 @@
   "named": {
     "nova-extra-light-grey": {
       "$type": "color",
-      "$value": "#f8f8f8",
-      "$description": "table stripe and hover fill"
+      "$value": "#484a50",
+      "$description": "table stripe and hover fill",
+      "$extensions": {
+        "celestial": {
+          "group": "Table and hover",
+          "job": "fill"
+        }
+      }
     },
     "nova-sky-blue-200": {
       "$type": "color",
       "$value": "#5ac8fa",
-      "$description": "sky blue ramp — illustrations and charts"
+      "$description": "sky blue ramp — illustrations and charts",
+      "$extensions": {
+        "celestial": {
+          "group": "Sky blue ramp",
+          "job": "chart"
+        }
+      }
     },
     "nova-sky-blue-400": {
       "$type": "color",
       "$value": "#479fc8",
-      "$description": "sky blue ramp — illustrations and charts"
+      "$description": "sky blue ramp — illustrations and charts",
+      "$extensions": {
+        "celestial": {
+          "group": "Sky blue ramp",
+          "job": "chart"
+        }
+      }
     },
     "nova-light-green-200": {
       "$type": "color",
       "$value": "#6fe392",
-      "$description": "green ramp — illustrations and charts"
+      "$description": "green ramp — illustrations and charts",
+      "$extensions": {
+        "celestial": {
+          "group": "Green ramp",
+          "job": "chart"
+        }
+      }
     },
     "nova-light-green-400": {
       "$type": "color",
       "$value": "#49b46b",
-      "$description": "green ramp — illustrations and charts"
+      "$description": "green ramp — illustrations and charts",
+      "$extensions": {
+        "celestial": {
+          "group": "Green ramp",
+          "job": "chart"
+        }
+      }
     },
     "nova-chip-cyan": {
       "$type": "color",
-      "$value": "#c5eef9",
-      "$description": "chip fill — with ink text"
+      "$value": "#3d4850",
+      "$description": "chip fill — with ink text",
+      "$extensions": {
+        "celestial": {
+          "group": "Chip fills",
+          "job": "fill"
+        }
+      }
     },
     "nova-chip-pink": {
       "$type": "color",
-      "$value": "#fad8f3",
-      "$description": "chip fill — with ink text"
+      "$value": "#48434e",
+      "$description": "chip fill — with ink text",
+      "$extensions": {
+        "celestial": {
+          "group": "Chip fills",
+          "job": "fill"
+        }
+      }
     },
     "nova-chip-orange": {
       "$type": "color",
-      "$value": "#f8e3ca",
-      "$description": "chip fill — with ink text"
+      "$value": "#484545",
+      "$description": "chip fill — with ink text",
+      "$extensions": {
+        "celestial": {
+          "group": "Chip fills",
+          "job": "fill"
+        }
+      }
     },
     "nova-chip-teal": {
       "$type": "color",
-      "$value": "#9ef0f0",
-      "$description": "chip fill — with ink text"
+      "$value": "#34484e",
+      "$description": "chip fill — with ink text",
+      "$extensions": {
+        "celestial": {
+          "group": "Chip fills",
+          "job": "fill"
+        }
+      }
     },
     "nova-chip-purple": {
       "$type": "color",
-      "$value": "#e8daff",
-      "$description": "chip fill — with ink text"
+      "$value": "#444351",
+      "$description": "chip fill — with ink text",
+      "$extensions": {
+        "celestial": {
+          "group": "Chip fills",
+          "job": "fill"
+        }
+      }
     },
     "nova-chip-cool": {
       "$type": "color",
-      "$value": "#dde1e6",
-      "$description": "chip fill — neutral status, with ink text"
+      "$value": "#42454c",
+      "$description": "chip fill — neutral status, with ink text",
+      "$extensions": {
+        "celestial": {
+          "group": "Chip fills",
+          "job": "fill"
+        }
+      }
+    },
+    "nova-chip-blue": {
+      "$type": "color",
+      "$value": "#414751",
+      "$description": "chip fill — with ink text",
+      "$extensions": {
+        "celestial": {
+          "group": "Chip fills",
+          "job": "fill"
+        }
+      }
+    },
+    "nova-light-green-highlight": {
+      "$type": "color",
+      "$value": "#314c40",
+      "$description": "highlight fill — with ink text",
+      "$extensions": {
+        "celestial": {
+          "group": "Highlights",
+          "job": "fill"
+        }
+      }
     }
   },
   "theme": {

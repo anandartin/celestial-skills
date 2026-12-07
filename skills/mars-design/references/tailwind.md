@@ -46,6 +46,13 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --color-input-border: #a07e76;
   --color-body-text: #451804;
   --color-secondary-tint: #f3e6ea;
+  --color-mars-ink-50: #8d6e67;
+  --color-mars-ink-10: #e6d6d4;
+  --color-mars-ink-5: #f0e4e3;
+  --color-mars-canvas: #ebdcda;
+  --color-mars-linen: #e3d0cd;
+  --color-mars-clay: #d9c3bf;
+  --color-mars-beige: #d6c0bb;
   --font-display: 'IBM Plex Serif', Georgia, serif;
   --font-sans: 'Inter', system-ui, sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, monospace;
@@ -214,8 +221,8 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
 
 /* dark mode: add class="dark" or data-theme="dark", or follow the system setting */
 @custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
-.dark, [data-theme="dark"] { --color-brand: #ee8052; --color-primary: #c1440e; --color-primary-hover: #bf4d1c; --color-primary-active: #a84419; --color-on-primary: #ffffff; --color-secondary: #e0718f; --color-on-secondary: #111111; --color-page: #18111a; --color-surface: #221824; --color-band: #2c2030; --color-ink: #f1e9e6; --color-ink-2: #ddd0cc; --color-muted: #b39c98; --color-line: #3b2b38; --color-line-strong: #8e727b; --color-focus: #ee8052; --color-success: #7fbf80; --color-warning: #e3a750; --color-error: #ef6b74; --color-state-hover: #2e272e; --color-state-pressed: #3b343b; --color-state-selected: #54302a; --color-state-on-selected: #f08d63; }
-@media (prefers-color-scheme: dark) { :root:not(.light):not([data-theme="light"]) { --color-brand: #ee8052; --color-primary: #c1440e; --color-primary-hover: #bf4d1c; --color-primary-active: #a84419; --color-on-primary: #ffffff; --color-secondary: #e0718f; --color-on-secondary: #111111; --color-page: #18111a; --color-surface: #221824; --color-band: #2c2030; --color-ink: #f1e9e6; --color-ink-2: #ddd0cc; --color-muted: #b39c98; --color-line: #3b2b38; --color-line-strong: #8e727b; --color-focus: #ee8052; --color-success: #7fbf80; --color-warning: #e3a750; --color-error: #ef6b74; --color-state-hover: #2e272e; --color-state-pressed: #3b343b; --color-state-selected: #54302a; --color-state-on-selected: #f08d63; } }
+.dark, [data-theme="dark"] { --color-brand: #ee8052; --color-primary: #c1440e; --color-primary-hover: #bf4d1c; --color-primary-active: #a84419; --color-on-primary: #ffffff; --color-secondary: #e0718f; --color-on-secondary: #111111; --color-page: #18111a; --color-surface: #221824; --color-band: #2c2030; --color-ink: #f1e9e6; --color-ink-2: #ddd0cc; --color-muted: #b39c98; --color-line: #3b2b38; --color-line-strong: #8e727b; --color-focus: #ee8052; --color-success: #7fbf80; --color-warning: #e3a750; --color-error: #ef6b74; --color-state-hover: #2e272e; --color-state-pressed: #3b343b; --color-state-selected: #54302a; --color-state-on-selected: #f08d63; --color-mars-ink-50: #8d6e67; --color-mars-ink-10: #4d424b; --color-mars-ink-5: #4f454e; --color-mars-canvas: #4e434c; --color-mars-linen: #4c4049; --color-mars-clay: #6f6164; --color-mars-beige: #4a3d45; }
+@media (prefers-color-scheme: dark) { :root:not(.light):not([data-theme="light"]) { --color-brand: #ee8052; --color-primary: #c1440e; --color-primary-hover: #bf4d1c; --color-primary-active: #a84419; --color-on-primary: #ffffff; --color-secondary: #e0718f; --color-on-secondary: #111111; --color-page: #18111a; --color-surface: #221824; --color-band: #2c2030; --color-ink: #f1e9e6; --color-ink-2: #ddd0cc; --color-muted: #b39c98; --color-line: #3b2b38; --color-line-strong: #8e727b; --color-focus: #ee8052; --color-success: #7fbf80; --color-warning: #e3a750; --color-error: #ef6b74; --color-state-hover: #2e272e; --color-state-pressed: #3b343b; --color-state-selected: #54302a; --color-state-on-selected: #f08d63; --color-mars-ink-50: #8d6e67; --color-mars-ink-10: #4d424b; --color-mars-ink-5: #4f454e; --color-mars-canvas: #4e434c; --color-mars-linen: #4c4049; --color-mars-clay: #6f6164; --color-mars-beige: #4a3d45; } }
 
 /* reduced motion: movement off, status animation kept */
 @media (prefers-reduced-motion: reduce) {

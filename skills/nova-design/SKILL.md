@@ -205,6 +205,42 @@ Two brand colours balance every Nova output. **Primary** `#3c4eee` — the prima
 
 **Button states** — every type has the same six states, each from its own colour: primary `#3c4eee` → hover `#303cbd` → active `#232c8c`; secondary `#7ee3ff` → `#6cc3db` → `#60adc2`; outline fill → `#e7ebfc` → `#d8ddfb`; ghost → `#ecedef` → `#e2e4e5`. Focus-visible is a 2px `#3c4eee` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 
+## Named colours
+Nova's colours beyond the role palette, by group. Use each only for its job: a **fill** carries ink text, **text** reads at 4.5:1, **graphic** and **chart** colours reach 3:1 against the page, **decorative** colours never carry meaning. In code use the variable (`var(--mk-named-<name>)`, Tailwind `bg-<name>`) or the token (`named.<name>` in `tokens.json`), never the hex, so dark mode follows.
+
+### Table and hover
+| Name | Light | Dark | Job | Use |
+|---|---|---|---|---|
+| `nova-extra-light-grey` | `#f8f8f8` | `#484a50` | fill | table stripe and hover fill |
+
+### Sky blue ramp
+| Name | Light | Dark | Job | Use |
+|---|---|---|---|---|
+| `nova-sky-blue-200` | `#5ac8fa` | `#5ac8fa` | chart | sky blue ramp — illustrations and charts |
+| `nova-sky-blue-400` | `#479fc8` | `#479fc8` | chart | sky blue ramp — illustrations and charts |
+
+### Green ramp
+| Name | Light | Dark | Job | Use |
+|---|---|---|---|---|
+| `nova-light-green-200` | `#6fe392` | `#6fe392` | chart | green ramp — illustrations and charts |
+| `nova-light-green-400` | `#49b46b` | `#49b46b` | chart | green ramp — illustrations and charts |
+
+### Chip fills
+| Name | Light | Dark | Job | Use |
+|---|---|---|---|---|
+| `nova-chip-cyan` | `#c5eef9` | `#3d4850` | fill | chip fill — with ink text |
+| `nova-chip-pink` | `#fad8f3` | `#48434e` | fill | chip fill — with ink text |
+| `nova-chip-orange` | `#f8e3ca` | `#484545` | fill | chip fill — with ink text |
+| `nova-chip-teal` | `#9ef0f0` | `#34484e` | fill | chip fill — with ink text |
+| `nova-chip-purple` | `#e8daff` | `#444351` | fill | chip fill — with ink text |
+| `nova-chip-cool` | `#dde1e6` | `#42454c` | fill | chip fill — neutral status, with ink text |
+| `nova-chip-blue` | `#d9e8ff` | `#414751` | fill | chip fill — with ink text |
+
+### Highlights
+| Name | Light | Dark | Job | Use |
+|---|---|---|---|---|
+| `nova-light-green-highlight` | `#8fffb1` | `#314c40` | fill | highlight fill — with ink text |
+
 ## Dark mode
 Nova's dark palette was designed for this skill and checked against the same contrast rules as the light one. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `assets/tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
 

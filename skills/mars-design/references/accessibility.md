@@ -45,6 +45,12 @@ Every WCAG 2.2 Level A and AA success criterion (55 of 55; 4.1.1 Parsing is obso
 | warning · as text | `#8a4f00` on `#fbf7f6` | 6.17:1 | 4.5:1 | Pass |
 | success · as an icon | `#3a733b` on `#fbf7f6` | 5.34:1 | 3:1 | Pass |
 | success · as text | `#3a733b` on `#fbf7f6` | 5.34:1 | 4.5:1 | Pass |
+| mars-ink-50 · neutral borders and dividers · graphic | `#8d6e67` on `#fbf7f6` | 4.33:1 | 3:1 | Pass |
+| mars-ink-10 · ink tint · ink label on it | `#241721` on `#e6d6d4` | 12.25:1 | 4.5:1 | Pass |
+| mars-ink-5 · ink tint · ink label on it | `#241721` on `#f0e4e3` | 13.87:1 | 4.5:1 | Pass |
+| mars-canvas · darker warm panel · ink label on it | `#241721` on `#ebdcda` | 12.94:1 | 4.5:1 | Pass |
+| mars-linen · warm neutral fill · ink label on it | `#241721` on `#e3d0cd` | 11.62:1 | 4.5:1 | Pass |
+| mars-beige · warm neutral fill · ink label on it | `#241721` on `#d6c0bb` | 9.94:1 | 4.5:1 | Pass |
 | Primary button label | `#ffffff` on `#c1440e` | 5.12:1 | 4.5:1 | Pass |
 | Primary button label · hover | `#ffffff` on `#9a3409` | 7.32:1 | 4.5:1 | Pass |
 | Focus ring | `#c1440e` on `#fbf7f6` | 4.81:1 | 3:1 | Pass |

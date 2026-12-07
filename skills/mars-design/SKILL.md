@@ -275,6 +275,36 @@ Two brand colours balance every Mars output. **Primary** `#c1440e` — the prima
 
 **Button states** — every type has the same six states, each from its own colour: primary `#c1440e` → hover `#9a3409` → active `#882e08`; secondary `#741630` → `#641329` → `#581124`; outline fill → `#f5e5df` → `#f1d7cc`; ghost → `#eeeae9` → `#e6e1e1`. Focus-visible is a 2px `#c1440e` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 
+## Named colours
+Mars's colours beyond the role palette, by group. Use each only for its job: a **fill** carries ink text, **text** reads at 4.5:1, **graphic** and **chart** colours reach 3:1 against the page, **decorative** colours never carry meaning. In code use the variable (`var(--mk-named-<name>)`, Tailwind `bg-<name>`) or the token (`named.<name>` in `tokens.json`), never the hex, so dark mode follows.
+
+### neutral borders and dividers
+| Name | Light | Dark | Job | Use |
+|---|---|---|---|---|
+| `mars-ink-50` | `#8d6e67` | `#8d6e67` | graphic | neutral borders and dividers (graphics) |
+
+### ink tint
+| Name | Light | Dark | Job | Use |
+|---|---|---|---|---|
+| `mars-ink-10` | `#e6d6d4` | `#4d424b` | fill | ink tint — quiet fills |
+| `mars-ink-5` | `#f0e4e3` | `#4f454e` | fill | ink tint — the faintest fill |
+
+### darker warm panel
+| Name | Light | Dark | Job | Use |
+|---|---|---|---|---|
+| `mars-canvas` | `#ebdcda` | `#4e434c` | fill | darker warm panel |
+
+### warm neutral fill
+| Name | Light | Dark | Job | Use |
+|---|---|---|---|---|
+| `mars-linen` | `#e3d0cd` | `#4c4049` | fill | warm neutral fill |
+| `mars-beige` | `#d6c0bb` | `#4a3d45` | fill | warm neutral fill — paper tone |
+
+### muted UI
+| Name | Light | Dark | Job | Use |
+|---|---|---|---|---|
+| `mars-clay` | `#d9c3bf` | `#6f6164` | decorative | muted UI, disabled and logo-wall grey (graphics) |
+
 ## Dark mode
 Mars's dark palette was designed for this skill and checked against the same contrast rules as the light one. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `assets/tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
 

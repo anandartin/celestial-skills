@@ -2356,37 +2356,79 @@
     "mars-ink-50": {
       "$type": "color",
       "$value": "#8d6e67",
-      "$description": "neutral borders and dividers (graphics)"
+      "$description": "neutral borders and dividers (graphics)",
+      "$extensions": {
+        "celestial": {
+          "group": "neutral borders and dividers",
+          "job": "graphic"
+        }
+      }
     },
     "mars-ink-10": {
       "$type": "color",
-      "$value": "#e6d6d4",
-      "$description": "ink tint — quiet fills"
+      "$value": "#4d424b",
+      "$description": "ink tint — quiet fills",
+      "$extensions": {
+        "celestial": {
+          "group": "ink tint",
+          "job": "fill"
+        }
+      }
     },
     "mars-ink-5": {
       "$type": "color",
-      "$value": "#f0e4e3",
-      "$description": "ink tint — the faintest fill"
+      "$value": "#4f454e",
+      "$description": "ink tint — the faintest fill",
+      "$extensions": {
+        "celestial": {
+          "group": "ink tint",
+          "job": "fill"
+        }
+      }
     },
     "mars-canvas": {
       "$type": "color",
-      "$value": "#ebdcda",
-      "$description": "darker warm panel"
+      "$value": "#4e434c",
+      "$description": "darker warm panel",
+      "$extensions": {
+        "celestial": {
+          "group": "darker warm panel",
+          "job": "fill"
+        }
+      }
     },
     "mars-linen": {
       "$type": "color",
-      "$value": "#e3d0cd",
-      "$description": "warm neutral fill"
+      "$value": "#4c4049",
+      "$description": "warm neutral fill",
+      "$extensions": {
+        "celestial": {
+          "group": "warm neutral fill",
+          "job": "fill"
+        }
+      }
     },
     "mars-clay": {
       "$type": "color",
-      "$value": "#d9c3bf",
-      "$description": "muted UI, disabled and logo-wall grey (graphics)"
+      "$value": "#6f6164",
+      "$description": "muted UI, disabled and logo-wall grey (graphics)",
+      "$extensions": {
+        "celestial": {
+          "group": "muted UI",
+          "job": "decorative"
+        }
+      }
     },
     "mars-beige": {
       "$type": "color",
-      "$value": "#d6c0bb",
-      "$description": "warm neutral fill — paper tone"
+      "$value": "#4a3d45",
+      "$description": "warm neutral fill — paper tone",
+      "$extensions": {
+        "celestial": {
+          "group": "warm neutral fill",
+          "job": "fill"
+        }
+      }
     }
   },
   "theme": {
