@@ -12,61 +12,9 @@
   "accent-scope": "primary actions, selection, links and the active indicator",
   "color": {
     "brand": {
-      "25": {
-        "$type": "color",
-        "$value": "#fef7ff",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.background.canvas",
-              "color.text.inverse"
-            ]
-          }
-        }
-      },
-      "38": {
-        "$type": "color",
-        "$value": "#f7f2fa",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.surface.default",
-              "color.surface.raised"
-            ]
-          }
-        }
-      },
       "50": {
         "$type": "color",
         "$value": "#f3f1f8"
-      },
-      "75": {
-        "$type": "color",
-        "$value": "#f3edf7",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.background.subtle"
-            ]
-          }
-        }
-      },
-      "88": {
-        "$type": "color",
-        "$value": "#f1eaf2",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.surface.hover",
-              "color.action.outline.background.hover",
-              "color.action.ghost.background.hover"
-            ]
-          }
-        }
       },
       "100": {
         "$type": "color",
@@ -86,31 +34,6 @@
       },
       "175": {
         "$type": "color",
-        "$value": "#e8e1e9",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.surface.pressed",
-              "color.action.ghost.background.pressed"
-            ]
-          }
-        }
-      },
-      "188": {
-        "$type": "color",
-        "$value": "#e6dfe8",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.action.outline.background.pressed"
-            ]
-          }
-        }
-      },
-      "194": {
-        "$type": "color",
         "$value": "#dcd5e0",
         "$extensions": {
           "celestial": {
@@ -121,7 +44,7 @@
           }
         }
       },
-      "197": {
+      "188": {
         "$type": "color",
         "$value": "#d8cde8",
         "$extensions": {
@@ -167,10 +90,35 @@
               "color.text.on-selected",
               "color.border.selected",
               "color.action.primary.background.default",
-              "color.action.outline.text",
               "color.action.selected.background",
               "color.chart.1",
               "color.accent"
+            ]
+          }
+        }
+      },
+      "550": {
+        "$type": "color",
+        "$value": "#625b71",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.text.link-visited",
+              "color.focus.ring",
+              "color.secondary"
+            ]
+          }
+        }
+      },
+      "575": {
+        "$type": "color",
+        "$value": "#5c595e",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.chart.4"
             ]
           }
         }
@@ -194,6 +142,18 @@
             "between": true,
             "pinned": [
               "color.action.primary.background.pressed"
+            ]
+          }
+        }
+      },
+      "663": {
+        "$type": "color",
+        "$value": "#49454f",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.chart.5"
             ]
           }
         }
@@ -240,35 +200,9 @@
         "$type": "color",
         "$value": "#cdcbd2"
       },
-      "250": {
-        "$type": "color",
-        "$value": "#cac4d0",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.border.subtle",
-              "color.border.default"
-            ]
-          }
-        }
-      },
       "300": {
         "$type": "color",
         "$value": "#adaab5"
-      },
-      "350": {
-        "$type": "color",
-        "$value": "#ada7b0",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.text.disabled",
-              "color.icon.disabled"
-            ]
-          }
-        }
       },
       "400": {
         "$type": "color",
@@ -280,10 +214,7 @@
         "$extensions": {
           "celestial": {
             "pinned": [
-              "color.text.link-visited",
-              "color.action.secondary.background.default",
-              "color.focus.ring",
-              "color.secondary"
+              "color.action.secondary.background.default"
             ]
           }
         }
@@ -299,7 +230,7 @@
           }
         }
       },
-      "625": {
+      "650": {
         "$type": "color",
         "$value": "#4a4556",
         "$extensions": {
@@ -307,20 +238,6 @@
             "between": true,
             "pinned": [
               "color.action.secondary.background.pressed"
-            ]
-          }
-        }
-      },
-      "650": {
-        "$type": "color",
-        "$value": "#49454f",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.text.secondary",
-              "color.icon.secondary",
-              "color.chart.5"
             ]
           }
         }
@@ -337,41 +254,130 @@
         "$type": "color",
         "$value": "#25232b"
       },
-      "925": {
-        "$type": "color",
-        "$value": "#1d1b20",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.background.inverse",
-              "color.text.primary",
-              "color.icon.primary"
-            ]
-          }
-        }
-      },
       "950": {
         "$type": "color",
         "$value": "#18161b"
       }
     },
     "neutral": {
+      "25": {
+        "$type": "color",
+        "$value": "#fef7ff",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.background.canvas",
+              "color.text.inverse"
+            ]
+          }
+        }
+      },
       "50": {
         "$type": "color",
         "$value": "#f6f6f6"
+      },
+      "63": {
+        "$type": "color",
+        "$value": "#f7f2fa",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.surface.default",
+              "color.surface.raised"
+            ]
+          }
+        }
+      },
+      "75": {
+        "$type": "color",
+        "$value": "#f3edf7",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.background.subtle"
+            ]
+          }
+        }
       },
       "100": {
         "$type": "color",
         "$value": "#edeced"
       },
+      "150": {
+        "$type": "color",
+        "$value": "#f1eaf2",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.surface.hover",
+              "color.action.outline.background.hover",
+              "color.action.ghost.background.hover"
+            ]
+          }
+        }
+      },
+      "175": {
+        "$type": "color",
+        "$value": "#e8e1e9",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.surface.pressed",
+              "color.action.ghost.background.pressed"
+            ]
+          }
+        }
+      },
+      "188": {
+        "$type": "color",
+        "$value": "#e6dfe8",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.outline.background.pressed"
+            ]
+          }
+        }
+      },
       "200": {
         "$type": "color",
         "$value": "#dbd9db"
       },
+      "250": {
+        "$type": "color",
+        "$value": "#cac4d0",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.border.subtle",
+              "color.border.default"
+            ]
+          }
+        }
+      },
       "300": {
         "$type": "color",
         "$value": "#c4c2c5"
+      },
+      "350": {
+        "$type": "color",
+        "$value": "#ada7b0",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.text.disabled",
+              "color.icon.disabled"
+            ]
+          }
+        }
       },
       "400": {
         "$type": "color",
@@ -402,6 +408,18 @@
         "$type": "color",
         "$value": "#636065"
       },
+      "725": {
+        "$type": "color",
+        "$value": "#6750a4",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.outline.text"
+            ]
+          }
+        }
+      },
       "750": {
         "$type": "color",
         "$value": "#5c595e",
@@ -410,8 +428,7 @@
             "between": true,
             "pinned": [
               "color.text.body",
-              "color.border.hover",
-              "color.chart.4"
+              "color.border.hover"
             ]
           }
         }
@@ -420,6 +437,19 @@
         "$type": "color",
         "$value": "#4d4a4e"
       },
+      "850": {
+        "$type": "color",
+        "$value": "#49454f",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.text.secondary",
+              "color.icon.secondary"
+            ]
+          }
+        }
+      },
       "900": {
         "$type": "color",
         "$value": "#363437"
@@ -427,6 +457,20 @@
       "950": {
         "$type": "color",
         "$value": "#222123"
+      },
+      "975": {
+        "$type": "color",
+        "$value": "#1d1b20",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.background.inverse",
+              "color.text.primary",
+              "color.icon.primary"
+            ]
+          }
+        }
       }
     },
     "success": {
@@ -515,6 +559,18 @@
         "$type": "color",
         "$value": "#f4e8d6"
       },
+      "150": {
+        "$type": "color",
+        "$value": "#f4e2d9",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.feedback.warning.subtle"
+            ]
+          }
+        }
+      },
       "200": {
         "$type": "color",
         "$value": "#e8d1ad"
@@ -575,18 +631,6 @@
       "50": {
         "$type": "color",
         "$value": "#f9eeed"
-      },
-      "75": {
-        "$type": "color",
-        "$value": "#f4e2d9",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.feedback.warning.subtle"
-            ]
-          }
-        }
       },
       "100": {
         "$type": "color",
@@ -3503,6 +3547,7 @@
   },
   "modes": {
     "dark": {
+      "$description": "Dark values under the v1.0–v1.6 names, resolved. The dark palette, semantic roles and component tokens as references are in assets/tokens.dark.json (core v1.7).",
       "source": {
         "$type": "string",
         "$value": "references"
@@ -4038,6 +4083,10 @@
   },
   "$extensions": {
     "celestial": {
+      "themes": {
+        "light": "tokens.json",
+        "dark": "assets/tokens.dark.json"
+      },
       "layers": "palette → semantic → component (core v1.7): components read their own tokens (button.*, input.*, badge.* …), which point at semantic roles (color.<role>), which point at palette steps; never use a palette step in a component. assets/tokens.resolved.json holds the same values with every reference resolved",
       "preview": {
         "bg": {

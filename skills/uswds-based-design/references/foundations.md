@@ -166,7 +166,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.text.disabled` | `color.neutral.350` | `#b3b6ba` | Disabled text: secondary text at 45% over the canvas. Exempt from contrast; components still draw disabled with opacity |
 | `color.text.inverse` | `color.white` | `#ffffff` | Text on the inverse background |
 | `color.text.link` | `color.brand.500` | `#005ea2` | Text links |
-| `color.text.link-visited` | `color.extra.text-link-visited` | `#54278f` | Visited links |
+| `color.text.link-visited` | `color.brand.650` | `#54278f` | Visited links |
 | `color.text.on-selected` | `color.brand.500` | `#005ea2` | Text and icons on the selected surface |
 | `color.icon.primary` | `color.neutral.975` | `#1b1b1b` | Icons beside primary text and on their own |
 | `color.icon.secondary` | `color.neutral.750` | `#565c65` | Icons beside secondary text |
@@ -178,21 +178,21 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.border.selected` | `color.brand.500` | `#005ea2` | The selected item, tab or tile |
 | `color.border.error` | `color.error.500` | `#b50909` | A field with an error, always with a message |
 | `color.action.primary.background.default` | `color.brand.500` | `#005ea2` | The primary button |
-| `color.action.primary.background.hover` | `color.brand.650` | `#1a4480` | The primary button, hovered |
+| `color.action.primary.background.hover` | `color.brand.625` | `#1a4480` | The primary button, hovered |
 | `color.action.primary.background.pressed` | `color.brand.850` | `#162e51` | The primary button, pressed |
 | `color.action.primary.text` | `color.white` | `#ffffff` | The label on the primary button |
-| `color.action.secondary.background.default` | `color.brand.500` | `#005ea2` | The secondary button (outline: its border and label) |
-| `color.action.secondary.background.hover` | `color.brand.63` | `#e6eff6` | The secondary button, hovered |
-| `color.action.secondary.background.pressed` | `color.brand.150` | `#d1e2ee` | The secondary button, pressed |
-| `color.action.secondary.text` | `color.brand.500` | `#005ea2` | The label on the secondary button |
+| `color.action.secondary.background.default` | `color.secondary.650` | `#005ea2` | The secondary button (outline: its border and label) |
+| `color.action.secondary.background.hover` | `color.secondary.75` | `#e6eff6` | The secondary button, hovered |
+| `color.action.secondary.background.pressed` | `color.secondary.150` | `#d1e2ee` | The secondary button, pressed |
+| `color.action.secondary.text` | `color.neutral.725` | `#005ea2` | The label on the secondary button |
 | `color.action.destructive.background.default` | `color.error.500` | `#b50909` | A button that deletes or cannot be undone |
 | `color.action.destructive.background.hover` | `color.error.600` | `#9c0808` | The destructive button, hovered |
 | `color.action.destructive.background.pressed` | `color.error.650` | `#8a0707` | The destructive button, pressed |
 | `color.action.destructive.text` | `color.white` | `#ffffff` | The label on the destructive button |
-| `color.action.outline.border` | `color.brand.500` | `#005ea2` | The outline button's border |
-| `color.action.outline.text` | `color.brand.500` | `#005ea2` | The outline button's label |
-| `color.action.outline.background.hover` | `color.brand.63` | `#e6eff6` | The outline button, hovered |
-| `color.action.outline.background.pressed` | `color.brand.150` | `#d1e2ee` | The outline button, pressed |
+| `color.action.outline.border` | `color.neutral.725` | `#005ea2` | The outline button's border |
+| `color.action.outline.text` | `color.neutral.725` | `#005ea2` | The outline button's label |
+| `color.action.outline.background.hover` | `color.neutral.88` | `#e6eff6` | The outline button, hovered |
+| `color.action.outline.background.pressed` | `color.neutral.188` | `#d1e2ee` | The outline button, pressed |
 | `color.action.ghost.background.hover` | `color.neutral.63` | `#f1f1f1` | A ghost button or icon button, hovered |
 | `color.action.ghost.background.pressed` | `color.neutral.150` | `#e8e8e8` | A ghost button or icon button, pressed |
 | `color.action.selected.background` | `color.brand.500` | `#005ea2` | A checked checkbox, radio, switch or other selected control |
@@ -210,14 +210,14 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.feedback.info.subtle` | `color.info.100` | `#e0e7ea` | A tinted info background (alerts, badges) |
 | `color.feedback.info.text` | `color.info.500` | `#2e6276` | Info text on the page or on the info tint |
 | `color.focus.ring` | `color.brand.450` | `#0076d6` | The focus ring on every interactive element |
-| `color.focus.halo` | `color.brand.175` | `#c7e1f6` | A soft halo around focused fields |
+| `color.focus.halo` | `color.brand.150` | `#c7e1f6` | A soft halo around focused fields |
 | `color.overlay.scrim` | `color.alpha.scrim` | `rgba(27,27,27,0.48)` | Behind dialogs and drawers |
 | `color.chart.1` | `color.brand.500` | `#005ea2` | Data series 1, in order |
-| `color.chart.2` | `color.brand.675` | `#094773` | Data series 2, in order |
+| `color.chart.2` | `color.brand.638` | `#094773` | Data series 2, in order |
 | `color.chart.3` | `color.brand.350` | `#73a6cc` | Data series 3, in order |
-| `color.chart.4` | `color.neutral.975` | `#1b1b1b` | Data series 4, in order |
-| `color.chart.5` | `color.neutral.750` | `#565c65` | Data series 5, in order |
-| `color.chart.6` | `color.brand.188` | `#bfd7e8` | Data series 6, in order |
+| `color.chart.4` | `color.brand.925` | `#1b1b1b` | Data series 4, in order |
+| `color.chart.5` | `color.brand.550` | `#565c65` | Data series 5, in order |
+| `color.chart.6` | `color.brand.175` | `#bfd7e8` | Data series 6, in order |
 
 ### Component tokens
 | Token | Points at | Value |

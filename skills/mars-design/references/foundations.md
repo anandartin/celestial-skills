@@ -126,7 +126,7 @@ The tonal ramps behind Mars's colour roles (`color.<ramp>.50–950`; 500 is the 
 
 | Ramp | 50 | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 950 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `brand` | `#faf0ec` | `#f5e1d8` | `#ebc3b2` | `#df9e82` | `#d07148` | `#c1440e` | `#a43a0c` | `#87300a` | `#682508` | `#491a05` | `#2e1003` |
+| `brand` | `#faf0ec` | `#f5e1d8` | `#ebc3b2` | `#df9e82` | `#d07148` | `#c1440e` | `#a63a0c` | `#87300a` | `#682508` | `#491a05` | `#2e1003` |
 | `secondary` | `#f4ecee` | `#e9dade` | `#d3b4bd` | `#b78693` | `#954e62` | `#741630` | `#641329` | `#510f22` | `#3f0c1a` | `#2c0812` | `#1c050c` |
 | `neutral` | `#f6f5f6` | `#edeced` | `#dbd9da` | `#c5c1c3` | `#aba4a8` | `#90878c` | `#7c7478` | `#655f62` | `#4e494c` | `#373335` | `#232022` |
 | `success` | `#eff4ef` | `#dfe9e0` | `#c0d2c0` | `#99b699` | `#69956a` | `#3a733b` | `#326333` | `#295129` | `#1f3e20` | `#162c16` | `#0e1c0e` |
@@ -156,33 +156,33 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | Token | Points at | Value | Use it for |
 |---|---|---|---|
 | `color.background.canvas` | `color.neutral.25` | `#fbf7f6` | The page behind everything |
-| `color.background.subtle` | `color.secondary.75` | `#f0e7e7` | Bands, wells and alternate sections |
-| `color.background.inverse` | `color.secondary.850` | `#241721` | Inverse sections, tooltips and snackbars |
-| `color.surface.default` | `color.error.25` | `#f6efee` | Cards, panels, menus and fields |
-| `color.surface.raised` | `color.error.25` | `#f6efee` | Navigation and raised areas |
+| `color.background.subtle` | `color.neutral.150` | `#f0e7e7` | Bands, wells and alternate sections |
+| `color.background.inverse` | `color.neutral.975` | `#241721` | Inverse sections, tooltips and snackbars |
+| `color.surface.default` | `color.neutral.75` | `#f6efee` | Cards, panels, menus and fields |
+| `color.surface.raised` | `color.neutral.75` | `#f6efee` | Navigation and raised areas |
 | `color.surface.selected` | `color.brand.150` | `#f3ded6` | The selected row, tab, chip or tile |
-| `color.surface.hover` | `color.neutral.150` | `#eeeae9` | Behind a hovered row, menu item or ghost button |
-| `color.surface.pressed` | `color.secondary.88` | `#e6e1e1` | Behind a pressed row, menu item or ghost button |
-| `color.text.primary` | `color.secondary.850` | `#241721` | Headings and primary text |
-| `color.text.body` | `color.brand.925` | `#451804` | Running text |
+| `color.surface.hover` | `color.neutral.125` | `#eeeae9` | Behind a hovered row, menu item or ghost button |
+| `color.surface.pressed` | `color.neutral.175` | `#e6e1e1` | Behind a pressed row, menu item or ghost button |
+| `color.text.primary` | `color.neutral.975` | `#241721` | Headings and primary text |
+| `color.text.body` | `color.neutral.925` | `#451804` | Running text |
 | `color.text.secondary` | `color.neutral.750` | `#735650` | Captions, hints and help text |
 | `color.text.disabled` | `color.neutral.350` | `#beafab` | Disabled text: secondary text at 45% over the canvas. Exempt from contrast; components still draw disabled with opacity |
 | `color.text.inverse` | `color.neutral.25` | `#fbf7f6` | Text on the inverse background |
 | `color.text.link` | `color.brand.550` | `#ae3d0d` | Text links |
-| `color.text.link-visited` | `color.secondary.500` | `#741630` | Visited links |
+| `color.text.link-visited` | `color.brand.750` | `#741630` | Visited links |
 | `color.text.on-selected` | `color.brand.550` | `#ae3d0d` | Text and icons on the selected surface |
-| `color.icon.primary` | `color.secondary.850` | `#241721` | Icons beside primary text and on their own |
+| `color.icon.primary` | `color.neutral.975` | `#241721` | Icons beside primary text and on their own |
 | `color.icon.secondary` | `color.neutral.750` | `#735650` | Icons beside secondary text |
 | `color.icon.disabled` | `color.neutral.350` | `#beafab` | Disabled icons. Exempt from contrast |
-| `color.border.subtle` | `color.secondary.150` | `#dccac7` | Dividers between rows and sections |
-| `color.border.default` | `color.secondary.150` | `#dccac7` | The edge of cards and panels |
+| `color.border.subtle` | `color.neutral.250` | `#dccac7` | Dividers between rows and sections |
+| `color.border.default` | `color.neutral.250` | `#dccac7` | The edge of cards and panels |
 | `color.border.strong` | `color.neutral.550` | `#a07e76` | Inputs, checkboxes and radios: 3:1 against the page |
-| `color.border.hover` | `color.brand.925` | `#451804` | A field border under the pointer |
+| `color.border.hover` | `color.neutral.925` | `#451804` | A field border under the pointer |
 | `color.border.selected` | `color.brand.500` | `#c1440e` | The selected item, tab or tile |
 | `color.border.error` | `color.error.500` | `#a81b28` | A field with an error, always with a message |
 | `color.action.primary.background.default` | `color.brand.500` | `#c1440e` | The primary button |
 | `color.action.primary.background.hover` | `color.brand.650` | `#9a3409` | The primary button, hovered |
-| `color.action.primary.background.pressed` | `color.brand.750` | `#882e08` | The primary button, pressed |
+| `color.action.primary.background.pressed` | `color.brand.725` | `#882e08` | The primary button, pressed |
 | `color.action.primary.text` | `color.white` | `#ffffff` | The label on the primary button |
 | `color.action.secondary.background.default` | `color.secondary.500` | `#741630` | The secondary button |
 | `color.action.secondary.background.hover` | `color.secondary.600` | `#641329` | The secondary button, hovered |
@@ -192,12 +192,12 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.action.destructive.background.hover` | `color.error.600` | `#901722` | The destructive button, hovered |
 | `color.action.destructive.background.pressed` | `color.error.650` | `#80151e` | The destructive button, pressed |
 | `color.action.destructive.text` | `color.white` | `#ffffff` | The label on the destructive button |
-| `color.action.outline.border` | `color.brand.500` | `#c1440e` | The outline button's border |
-| `color.action.outline.text` | `color.brand.600` | `#a43a0c` | The outline button's label |
-| `color.action.outline.background.hover` | `color.brand.75` | `#f5e5df` | The outline button, hovered |
-| `color.action.outline.background.pressed` | `color.brand.175` | `#f1d7cc` | The outline button, pressed |
-| `color.action.ghost.background.hover` | `color.neutral.150` | `#eeeae9` | A ghost button or icon button, hovered |
-| `color.action.ghost.background.pressed` | `color.secondary.88` | `#e6e1e1` | A ghost button or icon button, pressed |
+| `color.action.outline.border` | `color.neutral.650` | `#c1440e` | The outline button's border |
+| `color.action.outline.text` | `color.neutral.725` | `#a43a0c` | The outline button's label |
+| `color.action.outline.background.hover` | `color.neutral.163` | `#f5e5df` | The outline button, hovered |
+| `color.action.outline.background.pressed` | `color.neutral.188` | `#f1d7cc` | The outline button, pressed |
+| `color.action.ghost.background.hover` | `color.neutral.125` | `#eeeae9` | A ghost button or icon button, hovered |
+| `color.action.ghost.background.pressed` | `color.neutral.175` | `#e6e1e1` | A ghost button or icon button, pressed |
 | `color.action.selected.background` | `color.brand.500` | `#c1440e` | A checked checkbox, radio, switch or other selected control |
 | `color.action.selected.text` | `color.white` | `#ffffff` | The tick, dot or label on a selected control |
 | `color.feedback.success.default` | `color.success.500` | `#3a733b` | The success colour: icons, borders and short text |
@@ -213,14 +213,14 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.feedback.info.subtle` | `color.info.150` | `#dce1f0` | A tinted info background (alerts, badges) |
 | `color.feedback.info.text` | `color.info.500` | `#2f62d0` | Info text on the page or on the info tint |
 | `color.focus.ring` | `color.brand.500` | `#c1440e` | The focus ring on every interactive element |
-| `color.focus.halo` | `color.brand.188` | `#eed0c3` | A soft halo around focused fields |
+| `color.focus.halo` | `color.brand.175` | `#eed0c3` | A soft halo around focused fields |
 | `color.overlay.scrim` | `color.alpha.scrim` | `rgba(36,23,33,0.48)` | Behind dialogs and drawers |
 | `color.chart.1` | `color.brand.500` | `#c1440e` | Data series 1, in order |
 | `color.chart.2` | `color.brand.675` | `#8a3415` | Data series 2, in order |
 | `color.chart.3` | `color.brand.350` | `#db9576` | Data series 3, in order |
 | `color.chart.4` | `color.brand.925` | `#451804` | Data series 4, in order |
-| `color.chart.5` | `color.neutral.750` | `#735650` | Data series 5, in order |
-| `color.chart.6` | `color.brand.194` | `#edcabc` | Data series 6, in order |
+| `color.chart.5` | `color.brand.625` | `#735650` | Data series 5, in order |
+| `color.chart.6` | `color.brand.188` | `#edcabc` | Data series 6, in order |
 
 ### Component tokens
 | Token | Points at | Value |
