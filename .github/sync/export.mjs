@@ -8,7 +8,7 @@
 // README.md; LICENSE, NOTICE and .github are left alone. skills/ is replaced, so unpublished or deleted skills disappear.
 //
 // Safe by construction: the export is built in a temporary folder and validated (every expected skill present, required
-// files and metadata, no unresolved token aliases, local links resolve, no sudden drop in the catalogue). Only a complete,
+// files and metadata, every token reference resolves (and the resolved copy holds none), local links resolve, no sudden drop in the catalogue). Only a complete,
 // valid export replaces skills/; anything else exits non-zero and the workflow commits nothing.
 import { JSDOM, VirtualConsole } from 'jsdom';
 import { readFile, writeFile, mkdir, rm, rename, readdir, stat } from 'node:fs/promises';
@@ -122,8 +122,14 @@ for (const { s, kind, dir } of expected) {
   if (kind === 'design') {
     const tok = await readFile(join(dir, 'tokens.json'), 'utf8').catch(() => null);
     if (tok === null) problems.push(`${s._slug}: tokens.json missing`);
-    else { try { JSON.parse(tok); } catch { problems.push(`${s._slug}: tokens.json is not valid JSON`); }
-      const alias = tok.match(/"\$value"\s*:\s*"\{[^}]+\}"/g); if (alias) problems.push(`${s._slug}: tokens.json has unresolved aliases ${alias.slice(0, 3).join(', ')}`); }
+    else { let j = null; try { j = JSON.parse(tok); } catch { problems.push(`${s._slug}: tokens.json is not valid JSON`); }
+      // core v1.7: tokens.json uses {references} (palette → semantic roles). Every reference must resolve inside the file, with
+      // no cycles; the resolved copy (assets/tokens.resolved.json) must hold none. A page without the checker keeps the old rule.
+      if (j && typeof w.tokenRefProblems === 'function') {
+        problems.push(...w.tokenRefProblems(j, 'tokens.json').map((p) => `${s._slug}: tokens.json ${p}`));
+        if (/"\$value"\s*:\s*"\{/.test(tok)) { const res = await readFile(join(dir, 'assets', 'tokens.resolved.json'), 'utf8').catch(() => null);
+          if (res === null) problems.push(`${s._slug}: assets/tokens.resolved.json missing`); else if (/"\$value"\s*:\s*"\{[^}]+\}"/.test(res)) problems.push(`${s._slug}: assets/tokens.resolved.json still holds references`); }
+      } else { const alias = tok.match(/"\$value"\s*:\s*"\{[^}]+\}"/g); if (alias) problems.push(`${s._slug}: tokens.json has unresolved aliases ${alias.slice(0, 3).join(', ')}`); } }
   }
   // local links in the package's markdown must resolve inside the package
   for (const f of (await readdir(dir, { recursive: true })).filter((x) => x.endsWith('.md'))) {
