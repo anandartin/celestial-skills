@@ -2,7 +2,7 @@
 name: mercury-design
 description: "Design-system skill for Mercury. Use whenever creating any UI, landing page, dashboard, app screen, document, deck, report, prototype, or graphic that should look like Mercury — A bright workspace for AI agents: Manrope at weight 500–700, graphite ink on cool white, soft-shadow cards with 16px corners, and one cobalt for actions and agent states. Fonts: Manrope, DM Mono. Icons: Lucide. Triggers on 'Mercury style', 'Mercury look', or any request to design something for a Mercury-branded product. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
 metadata:
-  core: "1.6"
+  core: "1.7"
   dials: "{ density: default, shape: soft, depth: layered, contrast: standard }"
   accent-scope: "actions, links and agent states"
   icons: "lucide"
@@ -21,7 +21,7 @@ Original brand created for Celestial. Cobalt is for actions, links and agent sta
 ## Where these values come from
 - **No reference link recorded:** the values come from this skill's own brief or design source (see the introduction), not from a linked website.
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
-- **Celestial core v1.6:** spacing, grid, motion and the accessibility minimums.
+- **Celestial core v1.7:** spacing, grid, motion and the accessibility minimums.
 
 ## Brand Personality
 
@@ -125,7 +125,7 @@ Load from Google Fonts: `https://fonts.googleapis.com/css2?family=Manrope&family
 
 ## Shape and density — dials on the core ladders
 
-Everything structural follows **Celestial core v1.6** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Mercury sits on each ladder.
+Everything structural follows **Celestial core v1.7** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Mercury sits on each ladder.
 
 | Dial | Mercury | Sets |
 |---|---|---|

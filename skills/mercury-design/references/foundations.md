@@ -119,13 +119,13 @@ Pages reflow at these breakpoints with no horizontal scrolling down to 320px (`b
 | `layout.margin` | 32px (desktop) | Space between the content and the screen edge |
 
 ## Colour primitives and states
-The tonal ramps behind Mercury's colour roles (`color.<ramp>.50–950`; 500 is the brand's own value). Build with the roles above — `surface`, `ink`, `action`, `status` — and reach for a ramp step only for charts, illustrations and tints the roles don't cover.
+The tonal ramps behind Mercury's colour roles (`color.<ramp>.50–950`; 500 is the brand's own value). Build with the semantic colour tokens — `color.background`, `color.surface`, `color.text`, `color.icon`, `color.border`, `color.action`, `color.feedback`, `color.focus`, `color.overlay`, each a reference to a step here — and reach for a ramp step only for illustrations and tints no role covers.
 
 | Ramp | 50 | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 950 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `brand` | `#eef0fb` | `#dce2f7` | `#b9c4f0` | `#8e9fe7` | `#5973db` | `#2547d0` | `#203db3` | `#1a3292` | `#142670` | `#0e1b4f` | `#091132` |
+| `brand` | `#eef0fb` | `#dde2f6` | `#b9c4f0` | `#8e9fe7` | `#5973db` | `#2547d0` | `#203db3` | `#1a3292` | `#142670` | `#0e1b4f` | `#091132` |
 | `secondary` | `#ecf4f5` | `#d8eaeb` | `#b2d4d7` | `#82babf` | `#489aa1` | `#0e7a83` | `#0c6971` | `#0a555c` | `#084247` | `#052e32` | `#031d1f` |
-| `neutral` | `#f5f6f6` | `#ececed` | `#d9d9da` | `#c1c2c3` | `#a5a5a8` | `#88898c` | `#757678` | `#5f6062` | `#494a4c` | `#343435` | `#212122` |
+| `neutral` | `#f5f6f6` | `#ededef` | `#d9d9da` | `#c1c2c3` | `#a5a5a8` | `#88898c` | `#757678` | `#5f6062` | `#494a4c` | `#343435` | `#212122` |
 | `success` | `#edf4f1` | `#dbeae2` | `#b7d4c6` | `#89baa2` | `#539a77` | `#1d7a4c` | `#196941` | `#145535` | `#104229` | `#0b2e1d` | `#071d12` |
 | `warning` | `#f6f2eb` | `#ece5d6` | `#dacaad` | `#c2a97a` | `#a6823d` | `#8a5a00` | `#774d00` | `#613f00` | `#4b3100` | `#342200` | `#211600` |
 | `error` | `#f9eded` | `#f3dcda` | `#e7b9b5` | `#d88d87` | `#c6584f` | `#b42318` | `#9b1e15` | `#7e1911` | `#61130d` | `#440d09` | `#2b0806` |

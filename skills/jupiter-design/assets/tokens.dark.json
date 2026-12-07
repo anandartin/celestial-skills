@@ -1,7 +1,7 @@
 {
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "Jupiter Admin Kit",
-  "core": "1.6",
+  "core": "1.7",
   "dials": {
     "density": "Compact",
     "shape": "Soft",
@@ -9,46 +9,1325 @@
     "contrast": "Standard"
   },
   "accent-scope": "primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights",
+  "color": {
+    "brand": {
+      "50": {
+        "$type": "color",
+        "$value": "#f5f8fa"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#ecf2f5"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#d8e4eb"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#c0d3df"
+      },
+      "350": {
+        "$type": "color",
+        "$value": "#a8c2d2",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.chart.2"
+            ]
+          }
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#a3bfd1"
+      },
+      "450": {
+        "$type": "color",
+        "$value": "#8cafc5",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.text.on-selected"
+            ]
+          }
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#86abc2",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.text.link",
+              "color.border.selected",
+              "color.action.outline.border",
+              "color.action.outline.text",
+              "color.focus.ring",
+              "color.chart.1",
+              "color.accent"
+            ]
+          }
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#7393a7"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#5e7888"
+      },
+      "750": {
+        "$type": "color",
+        "$value": "#62747f",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.border.strong"
+            ]
+          }
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#485c69"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#33414a"
+      },
+      "925": {
+        "$type": "color",
+        "$value": "#303e48",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.surface.selected"
+            ]
+          }
+        }
+      },
+      "932": {
+        "$type": "color",
+        "$value": "#2d3a43",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.chart.6"
+            ]
+          }
+        }
+      },
+      "938": {
+        "$type": "color",
+        "$value": "#252a2e",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.surface.hover",
+              "color.action.ghost.background.hover"
+            ]
+          }
+        }
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#20292f"
+      },
+      "975": {
+        "$type": "color",
+        "$value": "#1c252b",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.background.subtle",
+              "color.surface.raised"
+            ]
+          }
+        }
+      },
+      "988": {
+        "$type": "color",
+        "$value": "#1b2329",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.outline.background.hover"
+            ]
+          }
+        }
+      }
+    },
+    "button": {
+      "50": {
+        "$type": "color",
+        "$value": "#f1f4f6"
+      },
+      "75": {
+        "$type": "color",
+        "$value": "#e6edf1",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.background.inverse",
+              "color.text.primary",
+              "color.icon.primary"
+            ]
+          }
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#e3eaee"
+      },
+      "150": {
+        "$type": "color",
+        "$value": "#cdd7dd",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.text.body",
+              "color.chart.4"
+            ]
+          }
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#c7d4dc"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#a4b9c6"
+      },
+      "350": {
+        "$type": "color",
+        "$value": "#98a8b3",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.text.secondary",
+              "color.icon.secondary",
+              "color.chart.5"
+            ]
+          }
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#7a99ac"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#507992",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.action.primary.background.default"
+            ]
+          }
+        }
+      },
+      "550": {
+        "$type": "color",
+        "$value": "#4d7085",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.primary.background.hover"
+            ]
+          }
+        }
+      },
+      "575": {
+        "$type": "color",
+        "$value": "#506776",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.chart.3"
+            ]
+          }
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#45687e"
+      },
+      "650": {
+        "$type": "color",
+        "$value": "#446375",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.primary.background.pressed"
+            ]
+          }
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#385566"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#2b414f"
+      },
+      "825": {
+        "$type": "color",
+        "$value": "#29353d",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.focus.halo"
+            ]
+          }
+        }
+      },
+      "850": {
+        "$type": "color",
+        "$value": "#29343c",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.border.subtle",
+              "color.border.default"
+            ]
+          }
+        }
+      },
+      "875": {
+        "$type": "color",
+        "$value": "#242f37",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.outline.background.pressed"
+            ]
+          }
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#1e2e37"
+      },
+      "925": {
+        "$type": "color",
+        "$value": "#161d22",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.surface.default"
+            ]
+          }
+        }
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#131d23"
+      },
+      "975": {
+        "$type": "color",
+        "$value": "#0f1418",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.background.canvas",
+              "color.text.inverse"
+            ]
+          }
+        }
+      },
+      "988": {
+        "$type": "color",
+        "$value": "#111111",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.secondary.text",
+              "color.action.destructive.text"
+            ]
+          }
+        }
+      }
+    },
+    "secondary": {
+      "50": {
+        "$type": "color",
+        "$value": "#fcf6f3"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#f9ece6"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#f3dacd"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#ebc2ae"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#e2a688"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#d98a63",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.text.link-visited",
+              "color.action.secondary.background.default",
+              "color.secondary"
+            ]
+          }
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#bb7755",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.action.secondary.background.hover"
+            ]
+          }
+        }
+      },
+      "650": {
+        "$type": "color",
+        "$value": "#ae785d",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.secondary.background.pressed"
+            ]
+          }
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#986145"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#754b35"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#523426"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#342118"
+      }
+    },
+    "neutral": {
+      "50": {
+        "$type": "color",
+        "$value": "#f4f5f5"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#eaebeb"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#d5d7d8"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#babdc0"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#9b9fa2"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#7b8185"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#6a6f72"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#565a5d"
+      },
+      "750": {
+        "$type": "color",
+        "$value": "#4d575e",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.text.disabled",
+              "color.icon.disabled"
+            ]
+          }
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#424648"
+      },
+      "850": {
+        "$type": "color",
+        "$value": "#31373b",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.surface.pressed",
+              "color.action.ghost.background.pressed"
+            ]
+          }
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#2f3133"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#1e1f20"
+      }
+    },
+    "success": {
+      "50": {
+        "$type": "color",
+        "$value": "#f2fbf5"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#e5f6eb"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#caedd6"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#a9e2bc"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#82d49e"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#5ac77f",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.feedback.success.default"
+            ]
+          }
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#4dab6d"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#3f8b59"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#316b45"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#224c30"
+      },
+      "925": {
+        "$type": "color",
+        "$value": "#203b2f",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.feedback.success.subtle"
+            ]
+          }
+        }
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#16301e"
+      }
+    },
+    "warning": {
+      "50": {
+        "$type": "color",
+        "$value": "#fdf8f1"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#faf2e3"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#f6e5c6"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#f0d4a3"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#e9c178"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#e2ad4e",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.feedback.warning.default"
+            ]
+          }
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#c29543"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#9e7937"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#7a5d2a"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#56421e"
+      },
+      "925": {
+        "$type": "color",
+        "$value": "#3d3624",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.feedback.warning.subtle"
+            ]
+          }
+        }
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#362a13"
+      }
+    },
+    "error": {
+      "50": {
+        "$type": "color",
+        "$value": "#fef4f3"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#fde9e7"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#fad3d0"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#f7b8b2"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#f4978f"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#f0766b",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.border.error",
+              "color.action.destructive.background.default",
+              "color.feedback.error.default"
+            ]
+          }
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#ce655c",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.action.destructive.background.hover"
+            ]
+          }
+        }
+      },
+      "650": {
+        "$type": "color",
+        "$value": "#bd6b62",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.destructive.background.pressed"
+            ]
+          }
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#a8534b"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#82403a"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#5b2d29"
+      },
+      "925": {
+        "$type": "color",
+        "$value": "#412a2a",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.feedback.error.subtle"
+            ]
+          }
+        }
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#3a1c1a"
+      }
+    },
+    "info": {
+      "50": {
+        "$type": "color",
+        "$value": "#f4f8ff"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#eaf1ff"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#d4e3ff"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#bad1ff"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#9abcff"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#7aa7ff",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.feedback.info.default"
+            ]
+          }
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#6990db"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#5575b3"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#425a8a"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#2e3f61"
+      },
+      "925": {
+        "$type": "color",
+        "$value": "#27344b",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.feedback.info.subtle"
+            ]
+          }
+        }
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#1d283d"
+      }
+    },
+    "white": {
+      "$type": "color",
+      "$value": "#ffffff"
+    },
+    "black": {
+      "$type": "color",
+      "$value": "#000000"
+    },
+    "alpha": {
+      "scrim": {
+        "$type": "color",
+        "$value": "rgba(0,0,0,0.64)",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.overlay.scrim"
+            ]
+          }
+        }
+      }
+    },
+    "background": {
+      "canvas": {
+        "$type": "color",
+        "$value": "{color.button.975}",
+        "$description": "The page behind everything"
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{color.brand.975}",
+        "$description": "Bands, wells and alternate sections"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.button.75}",
+        "$description": "Inverse sections, tooltips and snackbars"
+      }
+    },
+    "surface": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.button.925}",
+        "$description": "Cards, panels, menus and fields"
+      },
+      "raised": {
+        "$type": "color",
+        "$value": "{color.brand.975}",
+        "$description": "Navigation and raised areas"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "{color.brand.925}",
+        "$description": "The selected row, tab, chip or tile"
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "{color.brand.938}",
+        "$description": "Behind a hovered row, menu item or ghost button"
+      },
+      "pressed": {
+        "$type": "color",
+        "$value": "{color.neutral.850}",
+        "$description": "Behind a pressed row, menu item or ghost button"
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.button.75}",
+        "$description": "Headings and primary text"
+      },
+      "body": {
+        "$type": "color",
+        "$value": "{color.button.150}",
+        "$description": "Running text"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.button.350}",
+        "$description": "Captions, hints and help text"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.neutral.750}",
+        "$description": "Disabled text: secondary text at 45% over the canvas. Exempt from contrast; components still draw disabled with opacity"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.button.975}",
+        "$description": "Text on the inverse background"
+      },
+      "link": {
+        "$type": "color",
+        "$value": "{color.brand.500}",
+        "$description": "Text links"
+      },
+      "link-visited": {
+        "$type": "color",
+        "$value": "{color.secondary.500}",
+        "$description": "Visited links"
+      },
+      "on-selected": {
+        "$type": "color",
+        "$value": "{color.brand.450}",
+        "$description": "Text and icons on the selected surface"
+      }
+    },
+    "icon": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.button.75}",
+        "$description": "Icons beside primary text and on their own"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.button.350}",
+        "$description": "Icons beside secondary text"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.neutral.750}",
+        "$description": "Disabled icons. Exempt from contrast"
+      }
+    },
+    "border": {
+      "subtle": {
+        "$type": "color",
+        "$value": "{color.button.850}",
+        "$description": "Dividers between rows and sections"
+      },
+      "default": {
+        "$type": "color",
+        "$value": "{color.button.850}",
+        "$description": "The edge of cards and panels"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.brand.750}",
+        "$description": "Inputs, checkboxes and radios: 3:1 against the page"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "{color.brand.500}",
+        "$description": "The selected item, tab or tile"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.error.500}",
+        "$description": "A field with an error, always with a message"
+      }
+    },
+    "action": {
+      "50": {
+        "$type": "color",
+        "$value": "{color.button.50}",
+        "$deprecated": "Use color.button.50: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "75": {
+        "$type": "color",
+        "$value": "{color.button.75}",
+        "$deprecated": "Use color.button.75: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "100": {
+        "$type": "color",
+        "$value": "{color.button.100}",
+        "$deprecated": "Use color.button.100: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "150": {
+        "$type": "color",
+        "$value": "{color.button.150}",
+        "$deprecated": "Use color.button.150: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "200": {
+        "$type": "color",
+        "$value": "{color.button.200}",
+        "$deprecated": "Use color.button.200: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "300": {
+        "$type": "color",
+        "$value": "{color.button.300}",
+        "$deprecated": "Use color.button.300: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "350": {
+        "$type": "color",
+        "$value": "{color.button.350}",
+        "$deprecated": "Use color.button.350: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "400": {
+        "$type": "color",
+        "$value": "{color.button.400}",
+        "$deprecated": "Use color.button.400: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "500": {
+        "$type": "color",
+        "$value": "{color.button.500}",
+        "$deprecated": "Use color.button.500: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "550": {
+        "$type": "color",
+        "$value": "{color.button.550}",
+        "$deprecated": "Use color.button.550: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "575": {
+        "$type": "color",
+        "$value": "{color.button.575}",
+        "$deprecated": "Use color.button.575: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "600": {
+        "$type": "color",
+        "$value": "{color.button.600}",
+        "$deprecated": "Use color.button.600: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "650": {
+        "$type": "color",
+        "$value": "{color.button.650}",
+        "$deprecated": "Use color.button.650: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "700": {
+        "$type": "color",
+        "$value": "{color.button.700}",
+        "$deprecated": "Use color.button.700: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "800": {
+        "$type": "color",
+        "$value": "{color.button.800}",
+        "$deprecated": "Use color.button.800: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "825": {
+        "$type": "color",
+        "$value": "{color.button.825}",
+        "$deprecated": "Use color.button.825: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "850": {
+        "$type": "color",
+        "$value": "{color.button.850}",
+        "$deprecated": "Use color.button.850: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "875": {
+        "$type": "color",
+        "$value": "{color.button.875}",
+        "$deprecated": "Use color.button.875: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "900": {
+        "$type": "color",
+        "$value": "{color.button.900}",
+        "$deprecated": "Use color.button.900: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "925": {
+        "$type": "color",
+        "$value": "{color.button.925}",
+        "$deprecated": "Use color.button.925: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "950": {
+        "$type": "color",
+        "$value": "{color.button.950}",
+        "$deprecated": "Use color.button.950: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "975": {
+        "$type": "color",
+        "$value": "{color.button.975}",
+        "$deprecated": "Use color.button.975: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "988": {
+        "$type": "color",
+        "$value": "{color.button.988}",
+        "$deprecated": "Use color.button.988: the button ramp was renamed in core v1.7 so color.action holds only the action roles. Removed in core v2.0."
+      },
+      "primary": {
+        "background": {
+          "default": {
+            "$type": "color",
+            "$value": "{color.button.500}",
+            "$description": "The primary button"
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "{color.button.550}",
+            "$description": "The primary button, hovered"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "{color.button.650}",
+            "$description": "The primary button, pressed"
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.white}",
+          "$description": "The label on the primary button"
+        }
+      },
+      "secondary": {
+        "background": {
+          "default": {
+            "$type": "color",
+            "$value": "{color.secondary.500}",
+            "$description": "The secondary button"
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "{color.secondary.600}",
+            "$description": "The secondary button, hovered"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "{color.secondary.650}",
+            "$description": "The secondary button, pressed"
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.button.988}",
+          "$description": "The label on the secondary button"
+        }
+      },
+      "destructive": {
+        "background": {
+          "default": {
+            "$type": "color",
+            "$value": "{color.error.500}",
+            "$description": "A button that deletes or cannot be undone"
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "{color.error.600}",
+            "$description": "The destructive button, hovered"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "{color.error.650}",
+            "$description": "The destructive button, pressed"
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.button.988}",
+          "$description": "The label on the destructive button"
+        }
+      },
+      "outline": {
+        "border": {
+          "$type": "color",
+          "$value": "{color.brand.500}",
+          "$description": "The outline button's border"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.brand.500}",
+          "$description": "The outline button's label"
+        },
+        "background": {
+          "hover": {
+            "$type": "color",
+            "$value": "{color.brand.988}",
+            "$description": "The outline button, hovered"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "{color.button.875}",
+            "$description": "The outline button, pressed"
+          }
+        }
+      },
+      "ghost": {
+        "background": {
+          "hover": {
+            "$type": "color",
+            "$value": "{color.brand.938}",
+            "$description": "A ghost button or icon button, hovered"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "{color.neutral.850}",
+            "$description": "A ghost button or icon button, pressed"
+          }
+        }
+      }
+    },
+    "feedback": {
+      "success": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.success.500}",
+          "$description": "The success colour: icons, borders and short text"
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "{color.success.925}",
+          "$description": "A tinted success background behind ink text (alerts, badges)"
+        }
+      },
+      "warning": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.warning.500}",
+          "$description": "The warning colour: icons, borders and short text"
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "{color.warning.925}",
+          "$description": "A tinted warning background behind ink text (alerts, badges)"
+        }
+      },
+      "error": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.error.500}",
+          "$description": "The error colour: icons, borders and short text"
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "{color.error.925}",
+          "$description": "A tinted error background behind ink text (alerts, badges)"
+        }
+      },
+      "info": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.info.500}",
+          "$description": "The info colour: icons, borders and short text"
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "{color.info.925}",
+          "$description": "A tinted info background behind ink text (alerts, badges)"
+        }
+      }
+    },
+    "focus": {
+      "ring": {
+        "$type": "color",
+        "$value": "{color.brand.500}",
+        "$description": "The focus ring on every interactive element"
+      },
+      "halo": {
+        "$type": "color",
+        "$value": "{color.button.825}",
+        "$description": "A soft halo around focused fields"
+      }
+    },
+    "overlay": {
+      "scrim": {
+        "$type": "color",
+        "$value": "{color.alpha.scrim}",
+        "$description": "Behind dialogs and drawers"
+      }
+    },
+    "chart": {
+      "1": {
+        "$type": "color",
+        "$value": "{color.brand.500}",
+        "$description": "Data series 1, in order"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{color.brand.350}",
+        "$description": "Data series 2, in order"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{color.button.575}",
+        "$description": "Data series 3, in order"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{color.button.150}",
+        "$description": "Data series 4, in order"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{color.button.350}",
+        "$description": "Data series 5, in order"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{color.brand.932}",
+        "$description": "Data series 6, in order"
+      }
+    }
+  },
   "surface": {
     "ground": {
       "$type": "color",
-      "$value": "#0f1418"
+      "$value": "{color.background.canvas}",
+      "$deprecated": "Use color.background.canvas. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "raised": {
       "$type": "color",
-      "$value": "#1c252b"
+      "$value": "{color.surface.raised}",
+      "$deprecated": "Use color.surface.raised. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "card": {
       "$type": "color",
-      "$value": "#161d22"
+      "$value": "{color.surface.default}",
+      "$deprecated": "Use color.surface.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "muted": {
       "$type": "color",
-      "$value": "#1c252b"
+      "$value": "{color.background.subtle}",
+      "$deprecated": "Use color.background.subtle. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     }
   },
   "ink": {
     "primary": {
       "$type": "color",
-      "$value": "#e6edf1"
+      "$value": "{color.text.primary}",
+      "$deprecated": "Use color.text.primary. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "body": {
       "$type": "color",
-      "$value": "#cdd7dd"
+      "$value": "{color.text.body}",
+      "$deprecated": "Use color.text.body. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "muted": {
       "$type": "color",
-      "$value": "#98a8b3"
+      "$value": "{color.text.secondary}",
+      "$deprecated": "Use color.text.secondary. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     }
   },
   "line": {
     "default": {
       "$type": "color",
-      "$value": "#29343c"
+      "$value": "{color.border.default}",
+      "$deprecated": "Use color.border.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "input": {
       "$type": "color",
-      "$value": "#62747f"
+      "$value": "{color.border.strong}",
+      "$deprecated": "Use color.border.strong. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "width": {
       "$type": "dimension",
@@ -61,92 +1340,112 @@
   },
   "accent": {
     "$type": "color",
-    "$value": "#86abc2"
+    "$value": "{color.brand.500}",
+    "$deprecated": "Use color.brand.500. Kept for readers of core v1.0–v1.6; removed in core v2.0."
   },
   "secondary": {
     "$type": "color",
-    "$value": "#d98a63"
+    "$value": "{color.secondary.500}",
+    "$deprecated": "Use color.secondary.500. Kept for readers of core v1.0–v1.6; removed in core v2.0."
   },
   "action": {
     "primary-bg": {
       "$type": "color",
-      "$value": "#507992"
+      "$value": "{color.action.primary.background.default}",
+      "$deprecated": "Use color.action.primary.background.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "primary-hover": {
       "$type": "color",
-      "$value": "#4d7085"
+      "$value": "{color.action.primary.background.hover}",
+      "$deprecated": "Use color.action.primary.background.hover. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "primary-active": {
       "$type": "color",
-      "$value": "#446375"
+      "$value": "{color.action.primary.background.pressed}",
+      "$deprecated": "Use color.action.primary.background.pressed. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "secondary-bg": {
       "$type": "color",
-      "$value": "#d98a63"
+      "$value": "{color.action.secondary.background.default}",
+      "$deprecated": "Use color.action.secondary.background.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "secondary-hover": {
       "$type": "color",
-      "$value": "#bb7755"
+      "$value": "{color.action.secondary.background.hover}",
+      "$deprecated": "Use color.action.secondary.background.hover. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "secondary-active": {
       "$type": "color",
-      "$value": "#ae785d"
+      "$value": "{color.action.secondary.background.pressed}",
+      "$deprecated": "Use color.action.secondary.background.pressed. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "outline-hover": {
       "$type": "color",
-      "$value": "#1b2329"
+      "$value": "{color.action.outline.background.hover}",
+      "$deprecated": "Use color.action.outline.background.hover. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "ghost-hover": {
       "$type": "color",
-      "$value": "#252a2e"
+      "$value": "{color.action.ghost.background.hover}",
+      "$deprecated": "Use color.action.ghost.background.hover. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "focus-ring": {
       "$type": "color",
-      "$value": "#86abc2"
+      "$value": "{color.focus.ring}",
+      "$deprecated": "Use color.focus.ring. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     }
   },
   "status": {
     "success": {
       "$type": "color",
-      "$value": "#5ac77f"
+      "$value": "{color.feedback.success.default}",
+      "$deprecated": "Use color.feedback.success.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "warning": {
       "$type": "color",
-      "$value": "#e2ad4e"
+      "$value": "{color.feedback.warning.default}",
+      "$deprecated": "Use color.feedback.warning.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "error": {
       "$type": "color",
-      "$value": "#f0766b"
+      "$value": "{color.feedback.error.default}",
+      "$deprecated": "Use color.feedback.error.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "info": {
       "$type": "color",
-      "$value": "#7aa7ff"
+      "$value": "{color.feedback.info.default}",
+      "$deprecated": "Use color.feedback.info.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     }
   },
   "link": {
     "default": {
       "$type": "color",
-      "$value": "#86abc2"
+      "$value": "{color.text.link}",
+      "$deprecated": "Use color.text.link. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "visited": {
       "$type": "color",
-      "$value": "#d98a63"
+      "$value": "{color.text.link-visited}",
+      "$deprecated": "Use color.text.link-visited. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     }
   },
   "overlay": {
     "scrim": {
       "$type": "color",
-      "$value": "rgba(0,0,0,0.64)"
+      "$value": "{color.overlay.scrim}",
+      "$deprecated": "Use color.overlay.scrim. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     }
   },
   "inverse": {
     "surface": {
       "$type": "color",
-      "$value": "#e6edf1"
+      "$value": "{color.background.inverse}",
+      "$deprecated": "Use color.background.inverse. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "ink": {
       "$type": "color",
-      "$value": "#0f1418"
+      "$value": "{color.text.inverse}",
+      "$deprecated": "Use color.text.inverse. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     }
   },
   "size": {
@@ -1255,7 +2554,7 @@
       "$type": "border",
       "$description": "Decorative: rules between rows and sections",
       "$value": {
-        "color": "#29343c",
+        "color": "{color.border.subtle}",
         "width": "1px",
         "style": "solid"
       },
@@ -1271,7 +2570,7 @@
       "$type": "border",
       "$description": "Decorative: the edge of cards and panels",
       "$value": {
-        "color": "#29343c",
+        "color": "{color.border.default}",
         "width": "1px",
         "style": "solid"
       },
@@ -1287,7 +2586,7 @@
       "$type": "border",
       "$description": "Functional: inputs, checkboxes and radios (3:1 against the page)",
       "$value": {
-        "color": "#62747f",
+        "color": "{color.border.strong}",
         "width": "1px",
         "style": "solid"
       },
@@ -1303,7 +2602,7 @@
       "$type": "border",
       "$description": "Functional: the selected item, tab or tile",
       "$value": {
-        "color": "#86abc2",
+        "color": "{color.border.selected}",
         "width": "2px",
         "style": "solid"
       },
@@ -1319,7 +2618,7 @@
       "$type": "border",
       "$description": "Functional: a field with an error, always with a message",
       "$value": {
-        "color": "#f0766b",
+        "color": "{color.border.error}",
         "width": "2px",
         "style": "solid"
       },
@@ -1335,7 +2634,7 @@
       "$type": "border",
       "$description": "Functional: the focus ring, offset 2px, on every interactive element",
       "$value": {
-        "color": "#86abc2",
+        "color": "{color.focus.ring}",
         "width": "2px",
         "style": "solid"
       },
@@ -1561,360 +2860,42 @@
       }
     }
   },
-  "color": {
-    "brand": {
-      "50": {
-        "$type": "color",
-        "$value": "#f5f8fa"
-      },
-      "100": {
-        "$type": "color",
-        "$value": "#ecf2f5"
-      },
-      "200": {
-        "$type": "color",
-        "$value": "#d8e4eb"
-      },
-      "300": {
-        "$type": "color",
-        "$value": "#c0d3df"
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#a3bfd1"
-      },
-      "500": {
-        "$type": "color",
-        "$value": "#86abc2"
-      },
-      "600": {
-        "$type": "color",
-        "$value": "#7393a7"
-      },
-      "700": {
-        "$type": "color",
-        "$value": "#5e7888"
-      },
-      "800": {
-        "$type": "color",
-        "$value": "#485c69"
-      },
-      "900": {
-        "$type": "color",
-        "$value": "#33414a"
-      },
-      "950": {
-        "$type": "color",
-        "$value": "#20292f"
-      }
-    },
-    "action": {
-      "50": {
-        "$type": "color",
-        "$value": "#f1f4f6"
-      },
-      "100": {
-        "$type": "color",
-        "$value": "#e3eaee"
-      },
-      "200": {
-        "$type": "color",
-        "$value": "#c7d4dc"
-      },
-      "300": {
-        "$type": "color",
-        "$value": "#a4b9c6"
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#7a99ac"
-      },
-      "500": {
-        "$type": "color",
-        "$value": "#507992"
-      },
-      "600": {
-        "$type": "color",
-        "$value": "#45687e"
-      },
-      "700": {
-        "$type": "color",
-        "$value": "#385566"
-      },
-      "800": {
-        "$type": "color",
-        "$value": "#2b414f"
-      },
-      "900": {
-        "$type": "color",
-        "$value": "#1e2e37"
-      },
-      "950": {
-        "$type": "color",
-        "$value": "#131d23"
-      }
-    },
-    "secondary": {
-      "50": {
-        "$type": "color",
-        "$value": "#fcf6f3"
-      },
-      "100": {
-        "$type": "color",
-        "$value": "#f9ece6"
-      },
-      "200": {
-        "$type": "color",
-        "$value": "#f3dacd"
-      },
-      "300": {
-        "$type": "color",
-        "$value": "#ebc2ae"
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#e2a688"
-      },
-      "500": {
-        "$type": "color",
-        "$value": "#d98a63"
-      },
-      "600": {
-        "$type": "color",
-        "$value": "#bb7755"
-      },
-      "700": {
-        "$type": "color",
-        "$value": "#986145"
-      },
-      "800": {
-        "$type": "color",
-        "$value": "#754b35"
-      },
-      "900": {
-        "$type": "color",
-        "$value": "#523426"
-      },
-      "950": {
-        "$type": "color",
-        "$value": "#342118"
-      }
-    },
-    "neutral": {
-      "50": {
-        "$type": "color",
-        "$value": "#f4f5f5"
-      },
-      "100": {
-        "$type": "color",
-        "$value": "#eaebeb"
-      },
-      "200": {
-        "$type": "color",
-        "$value": "#d5d7d8"
-      },
-      "300": {
-        "$type": "color",
-        "$value": "#babdc0"
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#9b9fa2"
-      },
-      "500": {
-        "$type": "color",
-        "$value": "#7b8185"
-      },
-      "600": {
-        "$type": "color",
-        "$value": "#6a6f72"
-      },
-      "700": {
-        "$type": "color",
-        "$value": "#565a5d"
-      },
-      "800": {
-        "$type": "color",
-        "$value": "#424648"
-      },
-      "900": {
-        "$type": "color",
-        "$value": "#2f3133"
-      },
-      "950": {
-        "$type": "color",
-        "$value": "#1e1f20"
-      }
-    },
-    "success": {
-      "50": {
-        "$type": "color",
-        "$value": "#f2fbf5"
-      },
-      "100": {
-        "$type": "color",
-        "$value": "#e5f6eb"
-      },
-      "200": {
-        "$type": "color",
-        "$value": "#caedd6"
-      },
-      "300": {
-        "$type": "color",
-        "$value": "#a9e2bc"
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#82d49e"
-      },
-      "500": {
-        "$type": "color",
-        "$value": "#5ac77f"
-      },
-      "600": {
-        "$type": "color",
-        "$value": "#4dab6d"
-      },
-      "700": {
-        "$type": "color",
-        "$value": "#3f8b59"
-      },
-      "800": {
-        "$type": "color",
-        "$value": "#316b45"
-      },
-      "900": {
-        "$type": "color",
-        "$value": "#224c30"
-      },
-      "950": {
-        "$type": "color",
-        "$value": "#16301e"
-      }
-    },
-    "warning": {
-      "50": {
-        "$type": "color",
-        "$value": "#fdf8f1"
-      },
-      "100": {
-        "$type": "color",
-        "$value": "#faf2e3"
-      },
-      "200": {
-        "$type": "color",
-        "$value": "#f6e5c6"
-      },
-      "300": {
-        "$type": "color",
-        "$value": "#f0d4a3"
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#e9c178"
-      },
-      "500": {
-        "$type": "color",
-        "$value": "#e2ad4e"
-      },
-      "600": {
-        "$type": "color",
-        "$value": "#c29543"
-      },
-      "700": {
-        "$type": "color",
-        "$value": "#9e7937"
-      },
-      "800": {
-        "$type": "color",
-        "$value": "#7a5d2a"
-      },
-      "900": {
-        "$type": "color",
-        "$value": "#56421e"
-      },
-      "950": {
-        "$type": "color",
-        "$value": "#362a13"
-      }
-    },
-    "error": {
-      "50": {
-        "$type": "color",
-        "$value": "#fef4f3"
-      },
-      "100": {
-        "$type": "color",
-        "$value": "#fde9e7"
-      },
-      "200": {
-        "$type": "color",
-        "$value": "#fad3d0"
-      },
-      "300": {
-        "$type": "color",
-        "$value": "#f7b8b2"
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#f4978f"
-      },
-      "500": {
-        "$type": "color",
-        "$value": "#f0766b"
-      },
-      "600": {
-        "$type": "color",
-        "$value": "#ce655c"
-      },
-      "700": {
-        "$type": "color",
-        "$value": "#a8534b"
-      },
-      "800": {
-        "$type": "color",
-        "$value": "#82403a"
-      },
-      "900": {
-        "$type": "color",
-        "$value": "#5b2d29"
-      },
-      "950": {
-        "$type": "color",
-        "$value": "#3a1c1a"
-      }
-    }
-  },
   "state": {
     "hover": {
       "$type": "color",
-      "$value": "#252a2e",
-      "$description": "Fill behind a hovered row, ghost button or menu item"
+      "$value": "{color.surface.hover}",
+      "$description": "Fill behind a hovered row, ghost button or menu item",
+      "$deprecated": "Use color.surface.hover. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "pressed": {
       "$type": "color",
-      "$value": "#31373b",
-      "$description": "Fill behind a pressed row, ghost button or menu item"
+      "$value": "{color.surface.pressed}",
+      "$description": "Fill behind a pressed row, ghost button or menu item",
+      "$deprecated": "Use color.surface.pressed. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "selected": {
       "$type": "color",
-      "$value": "#303e48",
-      "$description": "Fill behind the selected row, tab, chip or tile"
+      "$value": "{color.surface.selected}",
+      "$description": "Fill behind the selected row, tab, chip or tile",
+      "$deprecated": "Use color.surface.selected. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "on-selected": {
       "$type": "color",
-      "$value": "#8cafc5",
-      "$description": "Text and icons on the selected fill"
+      "$value": "{color.text.on-selected}",
+      "$description": "Text and icons on the selected fill",
+      "$deprecated": "Use color.text.on-selected. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "focus": {
       "$type": "color",
-      "$value": "#86abc2",
-      "$description": "The focus ring"
+      "$value": "{color.focus.ring}",
+      "$description": "The focus ring",
+      "$deprecated": "Use color.focus.ring. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "focus-soft": {
       "$type": "color",
-      "$value": "#29353d",
-      "$description": "A soft halo around focused fields"
+      "$value": "{color.focus.halo}",
+      "$description": "A soft halo around focused fields",
+      "$deprecated": "Use color.focus.halo. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     },
     "disabled-opacity": {
       "$type": "number",
@@ -2247,188 +3228,199 @@
       "$description": "focus ring"
     }
   },
-  "theme": {
-    "bg": {
-      "$type": "color",
-      "$value": "#0f1418"
-    },
-    "surface": {
-      "$type": "color",
-      "$value": "#161d22"
-    },
-    "band": {
-      "$type": "color",
-      "$value": "#1c252b"
-    },
-    "ink": {
-      "$type": "color",
-      "$value": "#e6edf1"
-    },
-    "ink2": {
-      "$type": "color",
-      "$value": "#cdd7dd"
-    },
-    "muted": {
-      "$type": "color",
-      "$value": "#98a8b3"
-    },
-    "line": {
-      "$type": "color",
-      "$value": "#29343c"
-    },
-    "line-strong": {
-      "$type": "color",
-      "$value": "#62747f"
-    },
-    "accent": {
-      "$type": "color",
-      "$value": "#86abc2"
-    },
-    "on-accent": {
-      "$type": "color",
-      "$value": "#111111"
-    },
-    "accent-text": {
-      "$type": "color",
-      "$value": "#8cafc5"
-    },
-    "btn": {
-      "$type": "color",
-      "$value": "#507992"
-    },
-    "on-btn": {
-      "$type": "color",
-      "$value": "#ffffff"
-    },
-    "on-bad": {
-      "$type": "color",
-      "$value": "#111111"
-    },
-    "accent-soft": {
-      "$type": "color",
-      "$value": "#303e48"
-    },
-    "on-ink": {
-      "$type": "color",
-      "$value": "#111111"
-    },
-    "ok": {
-      "$type": "color",
-      "$value": "#5ac77f"
-    },
-    "warn": {
-      "$type": "color",
-      "$value": "#e2ad4e"
-    },
-    "bad": {
-      "$type": "color",
-      "$value": "#f0766b"
-    },
-    "ok-text": {
-      "$type": "color",
-      "$value": "#5ac77f"
-    },
-    "warn-text": {
-      "$type": "color",
-      "$value": "#e2ad4e"
-    },
-    "bad-text": {
-      "$type": "color",
-      "$value": "#f0766b"
-    },
-    "sec-hex": {
-      "$type": "color",
-      "$value": "#86abc2"
-    },
-    "btn-hover": {
-      "$type": "color",
-      "$value": "#4d7085"
-    },
-    "btn-active": {
-      "$type": "color",
-      "$value": "#446375"
-    },
-    "focus": {
-      "$type": "color",
-      "$value": "#86abc2"
-    },
-    "focus-soft": {
-      "$type": "color",
-      "$value": "#29353d"
-    },
-    "ink-hover": {
-      "$type": "color",
-      "$value": "#b8bec1"
-    },
-    "hover-fill": {
-      "$type": "color",
-      "$value": "#252a2e"
-    },
-    "press-fill": {
-      "$type": "color",
-      "$value": "#31373b"
-    },
-    "secondary": {
-      "$type": "color",
-      "$value": "#d98a63"
-    },
-    "on-secondary": {
-      "$type": "color",
-      "$value": "#111111"
-    },
-    "secondary-text": {
-      "$type": "color",
-      "$value": "#d98a63"
-    },
-    "alt-hover": {
-      "$type": "color",
-      "$value": "#bb7755"
-    },
-    "alt-active": {
-      "$type": "color",
-      "$value": "#ae785d"
-    },
-    "out-hover": {
-      "$type": "color",
-      "$value": "#1b2329"
-    },
-    "out-active": {
-      "$type": "color",
-      "$value": "#242f37"
-    },
-    "out-color": {
-      "$type": "color",
-      "$value": "#86abc2"
-    },
-    "out-text": {
-      "$type": "color",
-      "$value": "#86abc2"
-    }
-  },
   "deck": {
     "accent-1": {
       "$type": "color",
-      "$value": "#86abc2"
+      "$value": "{color.chart.1}",
+      "$deprecated": "Use color.chart.1. Removed in core v2.0."
     },
     "accent-2": {
       "$type": "color",
-      "$value": "#a8c2d2"
+      "$value": "{color.chart.2}",
+      "$deprecated": "Use color.chart.2. Removed in core v2.0."
     },
     "accent-3": {
       "$type": "color",
-      "$value": "#506776"
+      "$value": "{color.chart.3}",
+      "$deprecated": "Use color.chart.3. Removed in core v2.0."
     },
     "accent-4": {
       "$type": "color",
-      "$value": "#cdd7dd"
+      "$value": "{color.chart.4}",
+      "$deprecated": "Use color.chart.4. Removed in core v2.0."
     },
     "accent-5": {
       "$type": "color",
-      "$value": "#98a8b3"
+      "$value": "{color.chart.5}",
+      "$deprecated": "Use color.chart.5. Removed in core v2.0."
     },
     "accent-6": {
       "$type": "color",
-      "$value": "#2d3a43"
+      "$value": "{color.chart.6}",
+      "$deprecated": "Use color.chart.6. Removed in core v2.0."
+    }
+  },
+  "$extensions": {
+    "celestial": {
+      "layers": "palette → semantic → component (core v1.7): use color.<role> tokens, not palette steps; tokens.resolved.json holds the same values with every reference resolved",
+      "preview": {
+        "bg": {
+          "$type": "color",
+          "$value": "#0f1418"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#161d22"
+        },
+        "band": {
+          "$type": "color",
+          "$value": "#1c252b"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#e6edf1"
+        },
+        "ink2": {
+          "$type": "color",
+          "$value": "#cdd7dd"
+        },
+        "muted": {
+          "$type": "color",
+          "$value": "#98a8b3"
+        },
+        "line": {
+          "$type": "color",
+          "$value": "#29343c"
+        },
+        "line-strong": {
+          "$type": "color",
+          "$value": "#62747f"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#86abc2"
+        },
+        "on-accent": {
+          "$type": "color",
+          "$value": "#111111"
+        },
+        "accent-text": {
+          "$type": "color",
+          "$value": "#8cafc5"
+        },
+        "btn": {
+          "$type": "color",
+          "$value": "#507992"
+        },
+        "on-btn": {
+          "$type": "color",
+          "$value": "#ffffff"
+        },
+        "on-bad": {
+          "$type": "color",
+          "$value": "#111111"
+        },
+        "accent-soft": {
+          "$type": "color",
+          "$value": "#303e48"
+        },
+        "on-ink": {
+          "$type": "color",
+          "$value": "#111111"
+        },
+        "ok": {
+          "$type": "color",
+          "$value": "#5ac77f"
+        },
+        "warn": {
+          "$type": "color",
+          "$value": "#e2ad4e"
+        },
+        "bad": {
+          "$type": "color",
+          "$value": "#f0766b"
+        },
+        "ok-text": {
+          "$type": "color",
+          "$value": "#5ac77f"
+        },
+        "warn-text": {
+          "$type": "color",
+          "$value": "#e2ad4e"
+        },
+        "bad-text": {
+          "$type": "color",
+          "$value": "#f0766b"
+        },
+        "sec-hex": {
+          "$type": "color",
+          "$value": "#86abc2"
+        },
+        "btn-hover": {
+          "$type": "color",
+          "$value": "#4d7085"
+        },
+        "btn-active": {
+          "$type": "color",
+          "$value": "#446375"
+        },
+        "focus": {
+          "$type": "color",
+          "$value": "#86abc2"
+        },
+        "focus-soft": {
+          "$type": "color",
+          "$value": "#29353d"
+        },
+        "ink-hover": {
+          "$type": "color",
+          "$value": "#b8bec1"
+        },
+        "hover-fill": {
+          "$type": "color",
+          "$value": "#252a2e"
+        },
+        "press-fill": {
+          "$type": "color",
+          "$value": "#31373b"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#d98a63"
+        },
+        "on-secondary": {
+          "$type": "color",
+          "$value": "#111111"
+        },
+        "secondary-text": {
+          "$type": "color",
+          "$value": "#d98a63"
+        },
+        "alt-hover": {
+          "$type": "color",
+          "$value": "#bb7755"
+        },
+        "alt-active": {
+          "$type": "color",
+          "$value": "#ae785d"
+        },
+        "out-hover": {
+          "$type": "color",
+          "$value": "#1b2329"
+        },
+        "out-active": {
+          "$type": "color",
+          "$value": "#242f37"
+        },
+        "out-color": {
+          "$type": "color",
+          "$value": "#86abc2"
+        },
+        "out-text": {
+          "$type": "color",
+          "$value": "#86abc2"
+        }
+      }
     }
   },
   "overrides": []

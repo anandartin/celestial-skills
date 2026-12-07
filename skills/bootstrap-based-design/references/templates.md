@@ -2,7 +2,7 @@
 
 Part of the Bootstrap-based design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for a whole page, app screen, journey or starter project: the composition to follow and the starter files. Every value here comes from the same tokens as `tokens.json`.
 
-## Templates (core v1.6)
+## Templates (core v1.7)
 
 Ready-made compositions of the components and patterns (`references/components.md`, `references/patterns.md`), drawn in Bootstrap-based's tokens. Build any page, screen, journey or document from the recipe that fits; swap the copy and data, keep the order, and take every value from the tokens. Every screen also needs its empty, loading and error states from *Patterns*. The starter code and documents sit beside this file in `templates/` (in the download and the public repository), and a linked copy lists each one's web address under *Files with this skill*.
 

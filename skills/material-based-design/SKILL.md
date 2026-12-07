@@ -2,7 +2,7 @@
 name: material-based-design
 description: "Use when designing or building product UI in the style of Material Design 3 — baseline purple primary, tonal surfaces, Roboto type scale, pill buttons, 56px text fields, 12px cards and state layers. Adapted from the open-source Material Web token set. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
 metadata:
-  core: "1.6"
+  core: "1.7"
   dials: "density: Comfortable; shape: Round; depth: Layered; contrast: Standard"
   accent-scope: "primary actions, selection, links and the active indicator"
   icons: "lucide"
@@ -18,7 +18,7 @@ This skill describes an interface language adapted from Material Design 3 and it
 ## Where these values come from
 - **From the references:** exact colours, fonts, corner radii, sizes and the main button are taken from the website https://m3.material.io/ (Material Design 3 (Material Web tokens), Apache License 2.0).
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
-- **Celestial core v1.6:** spacing, grid, motion and the accessibility minimums.
+- **Celestial core v1.7:** spacing, grid, motion and the accessibility minimums.
 - **Off the core ladders:** 5 values (listed under `overrides` in the frontmatter, each with its reason).
 
 ## Brand Personality

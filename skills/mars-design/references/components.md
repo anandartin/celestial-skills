@@ -2,7 +2,7 @@
 
 Part of the Mars design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for building or reviewing a component: anatomy, sizes, variants, every state, and this skill's own custom components. Every value here comes from the same tokens as `tokens.json`.
 
-## Components (core v1.6)
+## Components (core v1.7)
 Every component's anatomy and states are core: Mars only supplies the token values. Control sizes for Mars: SM 32px · MD 40px · LG 48px · XL 56px; anything under 44px keeps a 44px hit area on touch. Borders are drawn inside. Disabled is 0.45 opacity with `aria-disabled`.
 
 | Group | Component | Anatomy | Sizes | States | Keyboard and accessibility |

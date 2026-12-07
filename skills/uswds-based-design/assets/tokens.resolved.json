@@ -1,0 +1,3475 @@
+{
+  "$description": "tokens.json with every {reference} replaced by its value, for tools that can't follow references. tokens.json is the source: change that, not this copy.",
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$name": "USWDS-based",
+  "core": "1.7",
+  "dials": {
+    "density": "Comfortable",
+    "shape": "Soft",
+    "depth": "Hairline",
+    "contrast": "Bold"
+  },
+  "accent-scope": "primary actions, links and selected states",
+  "color": {
+    "brand": {
+      "50": {
+        "$type": "color",
+        "$value": "#ebf2f8"
+      },
+      "63": {
+        "$type": "color",
+        "$value": "#e6eff6",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.secondary.background.hover",
+              "color.action.outline.background.hover"
+            ]
+          }
+        }
+      },
+      "75": {
+        "$type": "color",
+        "$value": "#dbe8f2",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.surface.selected"
+            ]
+          }
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#d6e5f0"
+      },
+      "150": {
+        "$type": "color",
+        "$value": "#d1e2ee",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.secondary.background.pressed",
+              "color.action.outline.background.pressed"
+            ]
+          }
+        }
+      },
+      "175": {
+        "$type": "color",
+        "$value": "#c7e1f6",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.focus.halo"
+            ]
+          }
+        }
+      },
+      "188": {
+        "$type": "color",
+        "$value": "#bfd7e8",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.chart.6"
+            ]
+          }
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#adcbe1"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#7aabcf"
+      },
+      "350": {
+        "$type": "color",
+        "$value": "#73a6cc",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.chart.3"
+            ]
+          }
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#3d85b8"
+      },
+      "450": {
+        "$type": "color",
+        "$value": "#0076d6",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.focus.ring"
+            ]
+          }
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#005ea2",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.text.link",
+              "color.text.on-selected",
+              "color.border.selected",
+              "color.action.primary.background.default",
+              "color.action.secondary.background.default",
+              "color.action.secondary.text",
+              "color.action.outline.border",
+              "color.action.outline.text",
+              "color.chart.1",
+              "color.accent"
+            ]
+          }
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#00518b"
+      },
+      "650": {
+        "$type": "color",
+        "$value": "#1a4480",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.primary.background.hover"
+            ]
+          }
+        }
+      },
+      "675": {
+        "$type": "color",
+        "$value": "#094773",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.chart.2"
+            ]
+          }
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#004271"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#003357"
+      },
+      "850": {
+        "$type": "color",
+        "$value": "#162e51",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.primary.background.pressed"
+            ]
+          }
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#00243e"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#001727"
+      }
+    },
+    "secondary": {
+      "50": {
+        "$type": "color",
+        "$value": "#fcefef"
+      },
+      "75": {
+        "$type": "color",
+        "$value": "#f6e1e1",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.feedback.error.subtle"
+            ]
+          }
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#f9dfde"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#f3c0be"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#eb9895"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#e16964"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#d83933"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#ba312c"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#972824"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#751f1c"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#521613"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#340e0c"
+      }
+    },
+    "neutral": {
+      "50": {
+        "$type": "color",
+        "$value": "#f6f6f6"
+      },
+      "63": {
+        "$type": "color",
+        "$value": "#f1f1f1",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.surface.hover",
+              "color.action.ghost.background.hover"
+            ]
+          }
+        }
+      },
+      "75": {
+        "$type": "color",
+        "$value": "#f0f0f0",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.background.subtle"
+            ]
+          }
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#ededed"
+      },
+      "150": {
+        "$type": "color",
+        "$value": "#e8e8e8",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.surface.pressed",
+              "color.action.ghost.background.pressed"
+            ]
+          }
+        }
+      },
+      "175": {
+        "$type": "color",
+        "$value": "#dfe1e2",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.border.subtle",
+              "color.border.default"
+            ]
+          }
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#dbdbdb"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#c4c4c4"
+      },
+      "350": {
+        "$type": "color",
+        "$value": "#b3b6ba",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.text.disabled",
+              "color.icon.disabled"
+            ]
+          }
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#a8a8a8"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#8d8d8d"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#797979"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#636363"
+      },
+      "750": {
+        "$type": "color",
+        "$value": "#565c65",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.text.secondary",
+              "color.icon.secondary",
+              "color.border.strong",
+              "color.chart.5"
+            ]
+          }
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#4c4c4c"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#363636"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#222222"
+      },
+      "975": {
+        "$type": "color",
+        "$value": "#1b1b1b",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.background.inverse",
+              "color.text.primary",
+              "color.text.body",
+              "color.icon.primary",
+              "color.chart.4"
+            ]
+          }
+        }
+      }
+    },
+    "success": {
+      "50": {
+        "$type": "color",
+        "$value": "#edf3ed"
+      },
+      "75": {
+        "$type": "color",
+        "$value": "#e4eee4",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.feedback.success.subtle"
+            ]
+          }
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#dbe8db"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#b8d1b7"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#8cb48b"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#569155"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#216e1f",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.feedback.success.default"
+            ]
+          }
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#1c5f1b"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#174d16"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#123b11"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#0d2a0c"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#081a07"
+      }
+    },
+    "warning": {
+      "50": {
+        "$type": "color",
+        "$value": "#f6f3ef"
+      },
+      "75": {
+        "$type": "color",
+        "$value": "#f2eee7",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.feedback.warning.subtle"
+            ]
+          }
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#eee8df"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#dcd1bf"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#c7b498"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#ad9268"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#936f38",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.feedback.warning.default"
+            ]
+          }
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#7e5f30"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#674e27"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#4f3c1e"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#382a15"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#231b0d"
+      }
+    },
+    "error": {
+      "50": {
+        "$type": "color",
+        "$value": "#f9ebeb"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#f3d8d8"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#e7b0b0"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#d97f7f"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#c74444"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#b50909",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.border.error",
+              "color.action.destructive.background.default",
+              "color.feedback.error.default"
+            ]
+          }
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#9c0808",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.action.destructive.background.hover"
+            ]
+          }
+        }
+      },
+      "650": {
+        "$type": "color",
+        "$value": "#8a0707",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.destructive.background.pressed"
+            ]
+          }
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#7f0606"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#620505"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#450303"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#2b0202"
+      }
+    },
+    "info": {
+      "50": {
+        "$type": "color",
+        "$value": "#eef2f4"
+      },
+      "75": {
+        "$type": "color",
+        "$value": "#e6ecef",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.feedback.info.subtle"
+            ]
+          }
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#dee6e9"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#bccdd3"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#92adb8"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#608897"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#2e6276",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.feedback.info.default"
+            ]
+          }
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#285465"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#204553"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#193540"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#11252d"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#0b181c"
+      }
+    },
+    "white": {
+      "$type": "color",
+      "$value": "#ffffff"
+    },
+    "black": {
+      "$type": "color",
+      "$value": "#000000"
+    },
+    "extra": {
+      "text-link-visited": {
+        "$type": "color",
+        "$value": "#54278f",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.text.link-visited"
+            ]
+          }
+        }
+      }
+    },
+    "alpha": {
+      "scrim": {
+        "$type": "color",
+        "$value": "rgba(27,27,27,0.48)",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.overlay.scrim"
+            ]
+          }
+        }
+      }
+    },
+    "background": {
+      "canvas": {
+        "$type": "color",
+        "$value": "#ffffff",
+        "$description": "The page behind everything"
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "#f0f0f0",
+        "$description": "Bands, wells and alternate sections"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "#1b1b1b",
+        "$description": "Inverse sections, tooltips and snackbars"
+      }
+    },
+    "surface": {
+      "default": {
+        "$type": "color",
+        "$value": "#ffffff",
+        "$description": "Cards, panels, menus and fields"
+      },
+      "raised": {
+        "$type": "color",
+        "$value": "#ffffff",
+        "$description": "Navigation and raised areas"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "#dbe8f2",
+        "$description": "The selected row, tab, chip or tile"
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "#f1f1f1",
+        "$description": "Behind a hovered row, menu item or ghost button"
+      },
+      "pressed": {
+        "$type": "color",
+        "$value": "#e8e8e8",
+        "$description": "Behind a pressed row, menu item or ghost button"
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "#1b1b1b",
+        "$description": "Headings and primary text"
+      },
+      "body": {
+        "$type": "color",
+        "$value": "#1b1b1b",
+        "$description": "Running text"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#565c65",
+        "$description": "Captions, hints and help text"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "#b3b6ba",
+        "$description": "Disabled text: secondary text at 45% over the canvas. Exempt from contrast; components still draw disabled with opacity"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "#ffffff",
+        "$description": "Text on the inverse background"
+      },
+      "link": {
+        "$type": "color",
+        "$value": "#005ea2",
+        "$description": "Text links"
+      },
+      "link-visited": {
+        "$type": "color",
+        "$value": "#54278f",
+        "$description": "Visited links"
+      },
+      "on-selected": {
+        "$type": "color",
+        "$value": "#005ea2",
+        "$description": "Text and icons on the selected surface"
+      }
+    },
+    "icon": {
+      "primary": {
+        "$type": "color",
+        "$value": "#1b1b1b",
+        "$description": "Icons beside primary text and on their own"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#565c65",
+        "$description": "Icons beside secondary text"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "#b3b6ba",
+        "$description": "Disabled icons. Exempt from contrast"
+      }
+    },
+    "border": {
+      "subtle": {
+        "$type": "color",
+        "$value": "#dfe1e2",
+        "$description": "Dividers between rows and sections"
+      },
+      "default": {
+        "$type": "color",
+        "$value": "#dfe1e2",
+        "$description": "The edge of cards and panels"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "#565c65",
+        "$description": "Inputs, checkboxes and radios: 3:1 against the page"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "#005ea2",
+        "$description": "The selected item, tab or tile"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "#b50909",
+        "$description": "A field with an error, always with a message"
+      }
+    },
+    "action": {
+      "primary": {
+        "background": {
+          "default": {
+            "$type": "color",
+            "$value": "#005ea2",
+            "$description": "The primary button"
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "#1a4480",
+            "$description": "The primary button, hovered"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "#162e51",
+            "$description": "The primary button, pressed"
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "#ffffff",
+          "$description": "The label on the primary button"
+        }
+      },
+      "secondary": {
+        "background": {
+          "default": {
+            "$type": "color",
+            "$value": "#005ea2",
+            "$description": "The secondary button (outline: its border and label)"
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "#e6eff6",
+            "$description": "The secondary button, hovered"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "#d1e2ee",
+            "$description": "The secondary button, pressed"
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "#005ea2",
+          "$description": "The label on the secondary button"
+        }
+      },
+      "destructive": {
+        "background": {
+          "default": {
+            "$type": "color",
+            "$value": "#b50909",
+            "$description": "A button that deletes or cannot be undone"
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "#9c0808",
+            "$description": "The destructive button, hovered"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "#8a0707",
+            "$description": "The destructive button, pressed"
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "#ffffff",
+          "$description": "The label on the destructive button"
+        }
+      },
+      "outline": {
+        "border": {
+          "$type": "color",
+          "$value": "#005ea2",
+          "$description": "The outline button's border"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "#005ea2",
+          "$description": "The outline button's label"
+        },
+        "background": {
+          "hover": {
+            "$type": "color",
+            "$value": "#e6eff6",
+            "$description": "The outline button, hovered"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "#d1e2ee",
+            "$description": "The outline button, pressed"
+          }
+        }
+      },
+      "ghost": {
+        "background": {
+          "hover": {
+            "$type": "color",
+            "$value": "#f1f1f1",
+            "$description": "A ghost button or icon button, hovered"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "#e8e8e8",
+            "$description": "A ghost button or icon button, pressed"
+          }
+        }
+      }
+    },
+    "feedback": {
+      "success": {
+        "default": {
+          "$type": "color",
+          "$value": "#216e1f",
+          "$description": "The success colour: icons, borders and short text"
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "#e4eee4",
+          "$description": "A tinted success background behind ink text (alerts, badges)"
+        }
+      },
+      "warning": {
+        "default": {
+          "$type": "color",
+          "$value": "#936f38",
+          "$description": "The warning colour: icons, borders and short text"
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "#f2eee7",
+          "$description": "A tinted warning background behind ink text (alerts, badges)"
+        }
+      },
+      "error": {
+        "default": {
+          "$type": "color",
+          "$value": "#b50909",
+          "$description": "The error colour: icons, borders and short text"
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "#f6e1e1",
+          "$description": "A tinted error background behind ink text (alerts, badges)"
+        }
+      },
+      "info": {
+        "default": {
+          "$type": "color",
+          "$value": "#2e6276",
+          "$description": "The info colour: icons, borders and short text"
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "#e6ecef",
+          "$description": "A tinted info background behind ink text (alerts, badges)"
+        }
+      }
+    },
+    "focus": {
+      "ring": {
+        "$type": "color",
+        "$value": "#0076d6",
+        "$description": "The focus ring on every interactive element"
+      },
+      "halo": {
+        "$type": "color",
+        "$value": "#c7e1f6",
+        "$description": "A soft halo around focused fields"
+      }
+    },
+    "overlay": {
+      "scrim": {
+        "$type": "color",
+        "$value": "rgba(27,27,27,0.48)",
+        "$description": "Behind dialogs and drawers"
+      }
+    },
+    "chart": {
+      "1": {
+        "$type": "color",
+        "$value": "#005ea2",
+        "$description": "Data series 1, in order"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#094773",
+        "$description": "Data series 2, in order"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#73a6cc",
+        "$description": "Data series 3, in order"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#1b1b1b",
+        "$description": "Data series 4, in order"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#565c65",
+        "$description": "Data series 5, in order"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#bfd7e8",
+        "$description": "Data series 6, in order"
+      }
+    }
+  },
+  "surface": {
+    "ground": {
+      "$type": "color",
+      "$value": "#ffffff"
+    },
+    "raised": {
+      "$type": "color",
+      "$value": "#ffffff"
+    },
+    "card": {
+      "$type": "color",
+      "$value": "#ffffff"
+    },
+    "muted": {
+      "$type": "color",
+      "$value": "#f0f0f0"
+    }
+  },
+  "ink": {
+    "primary": {
+      "$type": "color",
+      "$value": "#1b1b1b"
+    },
+    "body": {
+      "$type": "color",
+      "$value": "#1b1b1b"
+    },
+    "muted": {
+      "$type": "color",
+      "$value": "#565c65"
+    }
+  },
+  "line": {
+    "default": {
+      "$type": "color",
+      "$value": "#dfe1e2"
+    },
+    "input": {
+      "$type": "color",
+      "$value": "#565c65"
+    },
+    "width": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "style": {
+      "$type": "string",
+      "$value": "solid 1px"
+    }
+  },
+  "accent": {
+    "$type": "color",
+    "$value": "#005ea2"
+  },
+  "secondary": {
+    "$type": "color",
+    "$value": "#d83933"
+  },
+  "action": {
+    "primary-bg": {
+      "$type": "color",
+      "$value": "#005ea2"
+    },
+    "primary-hover": {
+      "$type": "color",
+      "$value": "#1a4480"
+    },
+    "primary-active": {
+      "$type": "color",
+      "$value": "#162e51"
+    },
+    "secondary-bg": {
+      "$type": "color",
+      "$value": "#005ea2"
+    },
+    "secondary-hover": {
+      "$type": "color",
+      "$value": "#e6eff6"
+    },
+    "secondary-active": {
+      "$type": "color",
+      "$value": "#d1e2ee"
+    },
+    "outline-hover": {
+      "$type": "color",
+      "$value": "#e6eff6"
+    },
+    "ghost-hover": {
+      "$type": "color",
+      "$value": "#f1f1f1"
+    },
+    "focus-ring": {
+      "$type": "color",
+      "$value": "#0076d6"
+    }
+  },
+  "status": {
+    "success": {
+      "$type": "color",
+      "$value": "#216e1f"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "#936f38"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "#b50909"
+    },
+    "info": {
+      "$type": "color",
+      "$value": "#2e6276"
+    }
+  },
+  "link": {
+    "default": {
+      "$type": "color",
+      "$value": "#005ea2"
+    },
+    "visited": {
+      "$type": "color",
+      "$value": "#54278f"
+    }
+  },
+  "overlay": {
+    "scrim": {
+      "$type": "color",
+      "$value": "rgba(27,27,27,0.48)"
+    }
+  },
+  "inverse": {
+    "surface": {
+      "$type": "color",
+      "$value": "#1b1b1b"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#ffffff"
+    }
+  },
+  "size": {
+    "control-sm": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "control-md": {
+      "$type": "dimension",
+      "$value": "40px"
+    },
+    "control-lg": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "control-xl": {
+      "$type": "dimension",
+      "$value": "56px"
+    },
+    "selection-sm": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "selection-md": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "selection-lg": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "icon-12": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "icon-16": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "icon-20": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "icon-24": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "icon-32": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "icon-48": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "avatar-24": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "avatar-32": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "avatar-40": {
+      "$type": "dimension",
+      "$value": "40px"
+    },
+    "avatar-48": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "avatar-64": {
+      "$type": "dimension",
+      "$value": "64px"
+    },
+    "avatar-96": {
+      "$type": "dimension",
+      "$value": "96px"
+    }
+  },
+  "opacity": {
+    "hairline": {
+      "$type": "number",
+      "$value": 0.04
+    },
+    "subtle": {
+      "$type": "number",
+      "$value": 0.08
+    },
+    "soft": {
+      "$type": "number",
+      "$value": 0.12
+    },
+    "muted": {
+      "$type": "number",
+      "$value": 0.16
+    },
+    "strong": {
+      "$type": "number",
+      "$value": 0.24
+    },
+    "bold": {
+      "$type": "number",
+      "$value": 0.32
+    },
+    "scrim": {
+      "$type": "number",
+      "$value": 0.48
+    },
+    "heavy": {
+      "$type": "number",
+      "$value": 0.64
+    },
+    "dense": {
+      "$type": "number",
+      "$value": 0.8
+    }
+  },
+  "paragraph": {
+    "tight": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "compact": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "default": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "reading": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "long-form": {
+      "$type": "dimension",
+      "$value": "24px"
+    }
+  },
+  "type": {
+    "family": {
+      "display": {
+        "$type": "fontFamily",
+        "$value": [
+          "Merriweather"
+        ]
+      },
+      "body": {
+        "$type": "fontFamily",
+        "$value": [
+          "Source Sans 3"
+        ]
+      },
+      "mono": {
+        "$type": "fontFamily",
+        "$value": [
+          "Roboto Mono"
+        ]
+      }
+    },
+    "weight": {
+      "regular": {
+        "$type": "fontWeight",
+        "$value": 400
+      },
+      "bold": {
+        "$type": "fontWeight",
+        "$value": 700
+      }
+    },
+    "size": {
+      "100": {
+        "$type": "dimension",
+        "$value": "15px"
+      },
+      "200": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "300": {
+        "$type": "dimension",
+        "$value": "17px"
+      },
+      "400": {
+        "$type": "dimension",
+        "$value": "21px"
+      },
+      "500": {
+        "$type": "dimension",
+        "$value": "31px"
+      },
+      "600": {
+        "$type": "dimension",
+        "$value": "39px"
+      }
+    },
+    "line-height": {
+      "100": {
+        "$type": "number",
+        "$value": 1.2
+      },
+      "200": {
+        "$type": "number",
+        "$value": 1.3
+      },
+      "300": {
+        "$type": "number",
+        "$value": 1.5
+      }
+    },
+    "letter-spacing": {
+      "normal": {
+        "$type": "dimension",
+        "$value": "0em"
+      }
+    },
+    "role": {
+      "display": {
+        "$type": "typography",
+        "$description": "Hero and campaign headlines, one per page",
+        "$value": {
+          "fontFamily": [
+            "Merriweather"
+          ],
+          "fontSize": "39px",
+          "fontWeight": 700,
+          "lineHeight": 1.2,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.600",
+              "fontWeight": "type.weight.bold",
+              "lineHeight": "type.line-height.100",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "39px",
+              "lineHeight": 1.2,
+              "refs": {
+                "fontSize": "type.size.600",
+                "lineHeight": "type.line-height.100"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "heading-xl": {
+        "$type": "typography",
+        "$description": "Page title (h1)",
+        "$value": {
+          "fontFamily": [
+            "Merriweather"
+          ],
+          "fontSize": "39px",
+          "fontWeight": 700,
+          "lineHeight": 1.2,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.600",
+              "fontWeight": "type.weight.bold",
+              "lineHeight": "type.line-height.100",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "39px",
+              "lineHeight": 1.2,
+              "refs": {
+                "fontSize": "type.size.600",
+                "lineHeight": "type.line-height.100"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "heading-lg": {
+        "$type": "typography",
+        "$description": "Section heading (h2)",
+        "$value": {
+          "fontFamily": [
+            "Merriweather"
+          ],
+          "fontSize": "31px",
+          "fontWeight": 700,
+          "lineHeight": 1.2,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.500",
+              "fontWeight": "type.weight.bold",
+              "lineHeight": "type.line-height.100",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "31px",
+              "lineHeight": 1.2,
+              "refs": {
+                "fontSize": "type.size.500",
+                "lineHeight": "type.line-height.100"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "heading-md": {
+        "$type": "typography",
+        "$description": "Sub-section and card-group heading (h3)",
+        "$value": {
+          "fontFamily": [
+            "Merriweather"
+          ],
+          "fontSize": "21px",
+          "fontWeight": 700,
+          "lineHeight": 1.2,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.400",
+              "fontWeight": "type.weight.bold",
+              "lineHeight": "type.line-height.100",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "21px",
+              "lineHeight": 1.2,
+              "refs": {
+                "fontSize": "type.size.400",
+                "lineHeight": "type.line-height.100"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "heading-sm": {
+        "$type": "typography",
+        "$description": "Card title and small heading (h4)",
+        "$value": {
+          "fontFamily": [
+            "Merriweather"
+          ],
+          "fontSize": "16px",
+          "fontWeight": 700,
+          "lineHeight": 1.2,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.display",
+              "fontSize": "type.size.200",
+              "fontWeight": "type.weight.bold",
+              "lineHeight": "type.line-height.100",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "16px",
+              "lineHeight": 1.2,
+              "refs": {
+                "fontSize": "type.size.200",
+                "lineHeight": "type.line-height.100"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "body-lg": {
+        "$type": "typography",
+        "$description": "Lead paragraph and intro text",
+        "$value": {
+          "fontFamily": [
+            "Source Sans 3"
+          ],
+          "fontSize": "21px",
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.400",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.300",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "21px",
+              "lineHeight": 1.5,
+              "refs": {
+                "fontSize": "type.size.400",
+                "lineHeight": "type.line-height.300"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "body-md": {
+        "$type": "typography",
+        "$description": "Default body text and form values",
+        "$value": {
+          "fontFamily": [
+            "Source Sans 3"
+          ],
+          "fontSize": "17px",
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.300",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.300",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "17px",
+              "lineHeight": 1.5,
+              "refs": {
+                "fontSize": "type.size.300",
+                "lineHeight": "type.line-height.300"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "body-sm": {
+        "$type": "typography",
+        "$description": "Supporting body text, table cells, help text",
+        "$value": {
+          "fontFamily": [
+            "Source Sans 3"
+          ],
+          "fontSize": "15px",
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.100",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.300",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "15px",
+              "lineHeight": 1.5,
+              "refs": {
+                "fontSize": "type.size.100",
+                "lineHeight": "type.line-height.300"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "label": {
+        "$type": "typography",
+        "$description": "Buttons, field labels, tabs and chips",
+        "$value": {
+          "fontFamily": [
+            "Source Sans 3"
+          ],
+          "fontSize": "17px",
+          "fontWeight": 400,
+          "lineHeight": 1.3,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.300",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.200",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "17px",
+              "lineHeight": 1.3,
+              "refs": {
+                "fontSize": "type.size.300",
+                "lineHeight": "type.line-height.200"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "caption": {
+        "$type": "typography",
+        "$description": "Captions, meta and timestamps",
+        "$value": {
+          "fontFamily": [
+            "Source Sans 3"
+          ],
+          "fontSize": "15px",
+          "fontWeight": 400,
+          "lineHeight": 1.3,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.body",
+              "fontSize": "type.size.100",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.200",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "15px",
+              "lineHeight": 1.3,
+              "refs": {
+                "fontSize": "type.size.100",
+                "lineHeight": "type.line-height.200"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      },
+      "code": {
+        "$type": "typography",
+        "$description": "Code, IDs and tabular figures",
+        "$value": {
+          "fontFamily": [
+            "Roboto Mono"
+          ],
+          "fontSize": "15px",
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "celestial": {
+            "refs": {
+              "fontFamily": "type.family.mono",
+              "fontSize": "type.size.100",
+              "fontWeight": "type.weight.regular",
+              "lineHeight": "type.line-height.300",
+              "letterSpacing": "type.letter-spacing.normal"
+            },
+            "mobile": {
+              "fontSize": "15px",
+              "lineHeight": 1.5,
+              "refs": {
+                "fontSize": "type.size.100",
+                "lineHeight": "type.line-height.300"
+              }
+            },
+            "source": "skill"
+          }
+        }
+      }
+    }
+  },
+  "space": {
+    "0": {
+      "$type": "dimension",
+      "$value": "0px"
+    },
+    "1": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "3": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "5": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "8": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "10": {
+      "$type": "dimension",
+      "$value": "40px"
+    },
+    "12": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "16": {
+      "$type": "dimension",
+      "$value": "64px"
+    },
+    "20": {
+      "$type": "dimension",
+      "$value": "80px"
+    },
+    "24": {
+      "$type": "dimension",
+      "$value": "96px"
+    },
+    "32": {
+      "$type": "dimension",
+      "$value": "128px"
+    },
+    "40": {
+      "$type": "dimension",
+      "$value": "160px"
+    },
+    "inset": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "Inside chips, tags and tight controls",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.1",
+            "density": {
+              "compact": "4px",
+              "default": "4px",
+              "comfortable": "4px"
+            }
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "12px",
+        "$description": "Inside buttons and inputs (vertical), list rows",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.3",
+            "density": {
+              "compact": "8px",
+              "default": "8px",
+              "comfortable": "12px"
+            }
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "20px",
+        "$description": "Inside buttons and inputs (horizontal), small cards",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.5",
+            "density": {
+              "compact": "12px",
+              "default": "16px",
+              "comfortable": "20px"
+            }
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "24px",
+        "$description": "Inside cards and panels",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.6",
+            "density": {
+              "compact": "16px",
+              "default": "20px",
+              "comfortable": "24px"
+            }
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "32px",
+        "$description": "Inside dialogs, sheets and hero panels",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.8",
+            "density": {
+              "compact": "24px",
+              "default": "32px",
+              "comfortable": "32px"
+            }
+          }
+        }
+      }
+    },
+    "stack": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "8px",
+        "$description": "Label to its field, icon to its caption",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.2",
+            "density": {
+              "compact": "4px",
+              "default": "4px",
+              "comfortable": "8px"
+            }
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "12px",
+        "$description": "Between related lines and list items",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.3",
+            "density": {
+              "compact": "8px",
+              "default": "8px",
+              "comfortable": "12px"
+            }
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "16px",
+        "$description": "Between form fields and paragraphs",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.4",
+            "density": {
+              "compact": "12px",
+              "default": "16px",
+              "comfortable": "16px"
+            }
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "32px",
+        "$description": "Between groups inside a section",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.8",
+            "density": {
+              "compact": "20px",
+              "default": "24px",
+              "comfortable": "32px"
+            }
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "48px",
+        "$description": "Between a heading block and its content",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.12",
+            "density": {
+              "compact": "32px",
+              "default": "40px",
+              "comfortable": "48px"
+            }
+          }
+        }
+      }
+    },
+    "inline": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "Icon to its label",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.1",
+            "density": {
+              "compact": "4px",
+              "default": "4px",
+              "comfortable": "4px"
+            }
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "8px",
+        "$description": "Between chips, tags and inline actions",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.2",
+            "density": {
+              "compact": "8px",
+              "default": "8px",
+              "comfortable": "8px"
+            }
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "16px",
+        "$description": "Between buttons in a group",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.4",
+            "density": {
+              "compact": "12px",
+              "default": "12px",
+              "comfortable": "16px"
+            }
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "24px",
+        "$description": "Between columns of a toolbar or header",
+        "$extensions": {
+          "celestial": {
+            "ref": "space.6",
+            "density": {
+              "compact": "16px",
+              "default": "16px",
+              "comfortable": "24px"
+            }
+          }
+        }
+      }
+    },
+    "section": {
+      "$type": "dimension",
+      "$value": "96px",
+      "$description": "Between page sections",
+      "$extensions": {
+        "celestial": {
+          "ref": "space.24",
+          "density": {
+            "compact": "64px",
+            "default": "80px",
+            "comfortable": "96px"
+          }
+        }
+      }
+    }
+  },
+  "radius": {
+    "0": {
+      "$type": "dimension",
+      "$value": "0px"
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": "2px"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": "6px"
+    },
+    "8": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "12": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "14": {
+      "$type": "dimension",
+      "$value": "14px"
+    },
+    "16": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "24": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "full": {
+      "$type": "dimension",
+      "$value": "9999px"
+    },
+    "control": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "Buttons, toggles and other pressable controls",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.4"
+        }
+      }
+    },
+    "field": {
+      "$type": "dimension",
+      "$value": "0px",
+      "$description": "Inputs, selects and text areas",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.0"
+        }
+      }
+    },
+    "badge": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$description": "Badges, tags and chips",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.2"
+        }
+      }
+    },
+    "box": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "Alerts, toasts, tooltips and other small boxes of text",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.4"
+        }
+      }
+    },
+    "surface": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "Cards, panels and tiles",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.8"
+        }
+      }
+    },
+    "overlay": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "Dialogs, sheets and drawers",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.8"
+        }
+      }
+    },
+    "popover": {
+      "$type": "dimension",
+      "$value": "0px",
+      "$description": "Menus, popovers and dropdown lists",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.0"
+        }
+      }
+    },
+    "nested": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$description": "An element inside a surface: the surface radius minus its padding step, never larger than its parent",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.2"
+        }
+      }
+    },
+    "round": {
+      "$type": "dimension",
+      "$value": "9999px",
+      "$description": "Avatars, pills and round icon buttons",
+      "$extensions": {
+        "celestial": {
+          "ref": "radius.full"
+        }
+      }
+    }
+  },
+  "border": {
+    "width": {
+      "1": {
+        "$type": "dimension",
+        "$value": "1px"
+      },
+      "2": {
+        "$type": "dimension",
+        "$value": "2px"
+      },
+      "0-5": {
+        "$type": "dimension",
+        "$value": "0.5px"
+      },
+      "1-5": {
+        "$type": "dimension",
+        "$value": "1.5px"
+      }
+    },
+    "divider": {
+      "$type": "border",
+      "$description": "Decorative: rules between rows and sections",
+      "$value": {
+        "color": "#dfe1e2",
+        "width": "1px",
+        "style": "solid"
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "width": "border.width.1"
+          }
+        }
+      }
+    },
+    "surface": {
+      "$type": "border",
+      "$description": "Decorative: the edge of cards and panels",
+      "$value": {
+        "color": "#dfe1e2",
+        "width": "2px",
+        "style": "solid"
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "width": "border.width.2"
+          }
+        }
+      }
+    },
+    "field": {
+      "$type": "border",
+      "$description": "Functional: inputs, checkboxes and radios (3:1 against the page)",
+      "$value": {
+        "color": "#565c65",
+        "width": "1px",
+        "style": "solid"
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "width": "border.width.1"
+          }
+        }
+      }
+    },
+    "selected": {
+      "$type": "border",
+      "$description": "Functional: the selected item, tab or tile",
+      "$value": {
+        "color": "#005ea2",
+        "width": "2px",
+        "style": "solid"
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "width": "border.width.2"
+          }
+        }
+      }
+    },
+    "error": {
+      "$type": "border",
+      "$description": "Functional: a field with an error, always with a message",
+      "$value": {
+        "color": "#b50909",
+        "width": "2px",
+        "style": "solid"
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "width": "border.width.2"
+          }
+        }
+      }
+    },
+    "focus": {
+      "$type": "border",
+      "$description": "Functional: the focus ring, offset 2px, on every interactive element",
+      "$value": {
+        "color": "#0076d6",
+        "width": "2px",
+        "style": "solid"
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "width": "border.width.2"
+          }
+        }
+      }
+    }
+  },
+  "shadow": {
+    "0": {
+      "$type": "shadow",
+      "$value": "none"
+    },
+    "1": {
+      "$type": "shadow",
+      "$value": "0 12px 32px -8px rgba(0,0,0,.22)"
+    }
+  },
+  "z": {
+    "base": {
+      "$type": "number",
+      "$value": 0
+    },
+    "sticky": {
+      "$type": "number",
+      "$value": 100
+    },
+    "dropdown": {
+      "$type": "number",
+      "$value": 200
+    },
+    "overlay": {
+      "$type": "number",
+      "$value": 300
+    },
+    "modal": {
+      "$type": "number",
+      "$value": 400
+    },
+    "toast": {
+      "$type": "number",
+      "$value": 500
+    }
+  },
+  "motion": {
+    "duration": {
+      "micro": {
+        "$type": "duration",
+        "$value": "120ms"
+      },
+      "standard": {
+        "$type": "duration",
+        "$value": "200ms"
+      },
+      "enter": {
+        "$type": "duration",
+        "$value": "320ms"
+      },
+      "loading": {
+        "$type": "duration",
+        "$value": "800ms"
+      }
+    },
+    "easing": {
+      "standard": {
+        "$type": "cubicBezier",
+        "$value": [
+          0.4,
+          0,
+          0.2,
+          1
+        ]
+      },
+      "enter": {
+        "$type": "cubicBezier",
+        "$value": [
+          0,
+          0,
+          0.2,
+          1
+        ]
+      },
+      "exit": {
+        "$type": "cubicBezier",
+        "$value": [
+          0.4,
+          0,
+          1,
+          1
+        ]
+      },
+      "linear": {
+        "$type": "cubicBezier",
+        "$value": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    "feedback": {
+      "$type": "transition",
+      "$description": "Hover, press, toggle and focus changes",
+      "$value": {
+        "duration": "120ms",
+        "delay": "0ms",
+        "timingFunction": [
+          0.4,
+          0,
+          0.2,
+          1
+        ]
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "duration": "motion.duration.micro",
+            "timingFunction": "motion.easing.standard"
+          },
+          "reducedMotion": "instant"
+        }
+      }
+    },
+    "transition": {
+      "$type": "transition",
+      "$description": "Expanding, revealing, switching tabs and moving within a page",
+      "$value": {
+        "duration": "200ms",
+        "delay": "0ms",
+        "timingFunction": [
+          0.4,
+          0,
+          0.2,
+          1
+        ]
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "duration": "motion.duration.standard",
+            "timingFunction": "motion.easing.standard"
+          },
+          "reducedMotion": "instant"
+        }
+      }
+    },
+    "enter": {
+      "$type": "transition",
+      "$description": "Dialogs, drawers, toasts and pages arriving",
+      "$value": {
+        "duration": "320ms",
+        "delay": "0ms",
+        "timingFunction": [
+          0,
+          0,
+          0.2,
+          1
+        ]
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "duration": "motion.duration.enter",
+            "timingFunction": "motion.easing.enter"
+          },
+          "reducedMotion": "a short fade, no movement"
+        }
+      }
+    },
+    "exit": {
+      "$type": "transition",
+      "$description": "Dialogs, drawers and toasts leaving",
+      "$value": {
+        "duration": "200ms",
+        "delay": "0ms",
+        "timingFunction": [
+          0.4,
+          0,
+          1,
+          1
+        ]
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "duration": "motion.duration.standard",
+            "timingFunction": "motion.easing.exit"
+          },
+          "reducedMotion": "instant"
+        }
+      }
+    },
+    "loading": {
+      "$type": "transition",
+      "$description": "Spinners and progress that loop while work is under way",
+      "$value": {
+        "duration": "800ms",
+        "delay": "0ms",
+        "timingFunction": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "$extensions": {
+        "celestial": {
+          "refs": {
+            "duration": "motion.duration.loading",
+            "timingFunction": "motion.easing.linear"
+          },
+          "reducedMotion": "kept, as it reports status"
+        }
+      }
+    }
+  },
+  "state": {
+    "hover": {
+      "$type": "color",
+      "$value": "#f1f1f1",
+      "$description": "Fill behind a hovered row, ghost button or menu item"
+    },
+    "pressed": {
+      "$type": "color",
+      "$value": "#e8e8e8",
+      "$description": "Fill behind a pressed row, ghost button or menu item"
+    },
+    "selected": {
+      "$type": "color",
+      "$value": "#dbe8f2",
+      "$description": "Fill behind the selected row, tab, chip or tile"
+    },
+    "on-selected": {
+      "$type": "color",
+      "$value": "#005ea2",
+      "$description": "Text and icons on the selected fill"
+    },
+    "focus": {
+      "$type": "color",
+      "$value": "#0076d6",
+      "$description": "The focus ring"
+    },
+    "focus-soft": {
+      "$type": "color",
+      "$value": "#c7e1f6",
+      "$description": "A soft halo around focused fields"
+    },
+    "disabled-opacity": {
+      "$type": "number",
+      "$value": 0.45,
+      "$description": "Disabled controls: 45% opacity, never a new grey; disabled text is exempt from contrast"
+    }
+  },
+  "breakpoint": {
+    "mobile": {
+      "$type": "dimension",
+      "$value": "0px"
+    },
+    "tablet": {
+      "$type": "dimension",
+      "$value": "640px"
+    },
+    "desktop": {
+      "$type": "dimension",
+      "$value": "1024px"
+    },
+    "wide": {
+      "$type": "dimension",
+      "$value": "1440px"
+    }
+  },
+  "layout": {
+    "container": {
+      "$type": "dimension",
+      "$value": "1200px",
+      "$description": "The widest the page content grows; centred, with the margin either side"
+    },
+    "reading": {
+      "$type": "dimension",
+      "$value": "68ch",
+      "$description": "The widest a column of running text grows"
+    },
+    "columns": {
+      "$type": "number",
+      "$value": 12,
+      "$description": "Columns in the page grid",
+      "$extensions": {
+        "celestial": {
+          "breakpoints": {
+            "mobile": 4,
+            "tablet": 8,
+            "desktop": 12,
+            "wide": 12
+          }
+        }
+      }
+    },
+    "gutter": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "Space between grid columns",
+      "$extensions": {
+        "celestial": {
+          "breakpoints": {
+            "mobile": "16px",
+            "tablet": "24px",
+            "desktop": "24px",
+            "wide": "32px"
+          }
+        }
+      }
+    },
+    "margin": {
+      "$type": "dimension",
+      "$value": "32px",
+      "$description": "Space between the content and the screen edge",
+      "$extensions": {
+        "celestial": {
+          "breakpoints": {
+            "mobile": "16px",
+            "tablet": "32px",
+            "desktop": "32px",
+            "wide": "32px"
+          }
+        }
+      }
+    }
+  },
+  "font": {
+    "display": {
+      "$type": "fontFamily",
+      "$value": [
+        "Merriweather"
+      ]
+    },
+    "body": {
+      "$type": "fontFamily",
+      "$value": [
+        "Source Sans 3"
+      ]
+    },
+    "mono": {
+      "$type": "fontFamily",
+      "$value": [
+        "Roboto Mono"
+      ]
+    },
+    "weight-display": {
+      "$type": "fontWeight",
+      "$value": 700
+    },
+    "tracking-display": {
+      "$type": "dimension",
+      "$value": "-.02em"
+    },
+    "case-label": {
+      "$type": "string",
+      "$value": "Sentence case"
+    }
+  },
+  "control": {
+    "height": {
+      "$type": "dimension",
+      "$value": "40px",
+      "$extensions": {
+        "celestial": {
+          "core-step": "control.40"
+        }
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$extensions": {
+        "celestial": {
+          "core-step": "radius.4"
+        }
+      }
+    }
+  },
+  "card": {
+    "radius": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$extensions": {
+        "celestial": {
+          "core-step": "radius.8"
+        }
+      }
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "shadow": {
+      "$type": "shadow",
+      "$value": "none"
+    }
+  },
+  "elevation": {
+    "mode": {
+      "$type": "string",
+      "$value": "Hairline only"
+    },
+    "surface": {
+      "$type": "shadow",
+      "$description": "The page and flat sections",
+      "$value": "none",
+      "$extensions": {
+        "celestial": {
+          "ref": "shadow.0",
+          "zIndex": 0
+        }
+      }
+    },
+    "card": {
+      "$type": "shadow",
+      "$description": "Cards and tiles; separated by a 1px #dfe1e2 border or a tone step",
+      "$value": "none",
+      "$extensions": {
+        "celestial": {
+          "ref": "shadow.0",
+          "zIndex": 0
+        }
+      }
+    },
+    "raised": {
+      "$type": "shadow",
+      "$description": "Hovered or dragged cards, sticky headers; separated by a 1px #dfe1e2 border or a tone step",
+      "$value": "none",
+      "$extensions": {
+        "celestial": {
+          "ref": "shadow.0",
+          "zIndex": 100
+        }
+      }
+    },
+    "overlay": {
+      "$type": "shadow",
+      "$description": "Menus, popovers and tooltips",
+      "$value": "none",
+      "$extensions": {
+        "celestial": {
+          "ref": "shadow.0",
+          "zIndex": 200
+        }
+      }
+    },
+    "modal": {
+      "$type": "shadow",
+      "$description": "Dialogs, sheets and drawers, above a scrim",
+      "$value": "0 12px 32px -8px rgba(0,0,0,.22)",
+      "$extensions": {
+        "celestial": {
+          "ref": "shadow.1",
+          "zIndex": 400
+        }
+      }
+    },
+    "toast": {
+      "$type": "shadow",
+      "$description": "Toasts and snackbars, above everything",
+      "$value": "none",
+      "$extensions": {
+        "celestial": {
+          "ref": "shadow.0",
+          "zIndex": 500
+        }
+      }
+    }
+  },
+  "icons": {
+    "set": {
+      "$type": "string",
+      "$value": "lucide"
+    }
+  },
+  "modes": {
+    "dark": {
+      "source": {
+        "$type": "string",
+        "$value": "derived"
+      },
+      "surface": {
+        "ground": {
+          "$type": "color",
+          "$value": "#121314"
+        },
+        "card": {
+          "$type": "color",
+          "$value": "#1c1e1f"
+        },
+        "muted": {
+          "$type": "color",
+          "$value": "#242729"
+        }
+      },
+      "ink": {
+        "primary": {
+          "$type": "color",
+          "$value": "#e8eaeb"
+        },
+        "body": {
+          "$type": "color",
+          "$value": "#d4d7d9"
+        },
+        "muted": {
+          "$type": "color",
+          "$value": "#a3a9ae"
+        }
+      },
+      "line": {
+        "default": {
+          "$type": "color",
+          "$value": "#303336"
+        },
+        "input": {
+          "$type": "color",
+          "$value": "#6d7379"
+        }
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#49a6e9"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#e26965"
+      },
+      "action": {
+        "primary-bg": {
+          "$type": "color",
+          "$value": "#49a6e9"
+        },
+        "primary-hover": {
+          "$type": "color",
+          "$value": "#3f8fc8"
+        },
+        "primary-active": {
+          "$type": "color",
+          "$value": "#4b8bb8"
+        },
+        "primary-label": {
+          "$type": "color",
+          "$value": "#111111"
+        },
+        "outline-hover": {
+          "$type": "color",
+          "$value": "#182229"
+        },
+        "ghost-hover": {
+          "$type": "color",
+          "$value": "#27292a"
+        },
+        "focus-ring": {
+          "$type": "color",
+          "$value": "#49a1e9"
+        }
+      },
+      "status": {
+        "success": {
+          "$type": "color",
+          "$value": "#63d260"
+        },
+        "warning": {
+          "$type": "color",
+          "$value": "#c7a36b"
+        },
+        "error": {
+          "$type": "color",
+          "$value": "#ee6363"
+        }
+      },
+      "link": {
+        "default": {
+          "$type": "color",
+          "$value": "#5bafeb"
+        }
+      },
+      "state": {
+        "hover": {
+          "$type": "color",
+          "$value": "#27292a"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "#343536"
+        },
+        "selected": {
+          "$type": "color",
+          "$value": "#213c50"
+        },
+        "on-selected": {
+          "$type": "color",
+          "$value": "#5bafeb"
+        }
+      },
+      "palette": {
+        "page-background": {
+          "$type": "color",
+          "$value": "#121314",
+          "$description": "page background"
+        },
+        "card-surface": {
+          "$type": "color",
+          "$value": "#1c1e1f",
+          "$description": "card surface — cards, inputs and menus"
+        },
+        "section-band": {
+          "$type": "color",
+          "$value": "#242729",
+          "$description": "section band — a step lighter than the page"
+        },
+        "ink-text": {
+          "$type": "color",
+          "$value": "#e8eaeb",
+          "$description": "ink text — headings"
+        },
+        "body-text": {
+          "$type": "color",
+          "$value": "#d4d7d9",
+          "$description": "body text"
+        },
+        "muted-text": {
+          "$type": "color",
+          "$value": "#a3a9ae",
+          "$description": "muted text — captions and hints"
+        },
+        "border": {
+          "$type": "color",
+          "$value": "#303336",
+          "$description": "border — hairlines and dividers"
+        },
+        "input-border": {
+          "$type": "color",
+          "$value": "#6d7379",
+          "$description": "input border — fields, checkboxes and radios (3:1)"
+        },
+        "brand-accent": {
+          "$type": "color",
+          "$value": "#49a6e9",
+          "$description": "brand accent — links, selected states and the logo"
+        },
+        "secondary-brand-colour": {
+          "$type": "color",
+          "$value": "#e26965",
+          "$description": "secondary brand colour — second data series and secondary highlights"
+        },
+        "success": {
+          "$type": "color",
+          "$value": "#63d260",
+          "$description": "success"
+        },
+        "warning": {
+          "$type": "color",
+          "$value": "#c7a36b",
+          "$description": "warning"
+        },
+        "error": {
+          "$type": "color",
+          "$value": "#ee6363",
+          "$description": "error"
+        },
+        "focus-ring": {
+          "$type": "color",
+          "$value": "#49a1e9",
+          "$description": "focus ring"
+        }
+      },
+      "theme": {
+        "bg": {
+          "$type": "color",
+          "$value": "#121314"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#1c1e1f"
+        },
+        "band": {
+          "$type": "color",
+          "$value": "#242729"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#e8eaeb"
+        },
+        "ink2": {
+          "$type": "color",
+          "$value": "#d4d7d9"
+        },
+        "muted": {
+          "$type": "color",
+          "$value": "#a3a9ae"
+        },
+        "line": {
+          "$type": "color",
+          "$value": "#303336"
+        },
+        "line-strong": {
+          "$type": "color",
+          "$value": "#6d7379"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#49a6e9"
+        },
+        "on-accent": {
+          "$type": "color",
+          "$value": "#111111"
+        },
+        "accent-text": {
+          "$type": "color",
+          "$value": "#5bafeb"
+        },
+        "btn": {
+          "$type": "color",
+          "$value": "#49a6e9"
+        },
+        "on-btn": {
+          "$type": "color",
+          "$value": "#111111"
+        },
+        "on-bad": {
+          "$type": "color",
+          "$value": "#111111"
+        },
+        "accent-soft": {
+          "$type": "color",
+          "$value": "#213c50"
+        },
+        "on-ink": {
+          "$type": "color",
+          "$value": "#111111"
+        },
+        "ok": {
+          "$type": "color",
+          "$value": "#63d260"
+        },
+        "warn": {
+          "$type": "color",
+          "$value": "#c7a36b"
+        },
+        "bad": {
+          "$type": "color",
+          "$value": "#ee6363"
+        },
+        "ok-text": {
+          "$type": "color",
+          "$value": "#63d260"
+        },
+        "warn-text": {
+          "$type": "color",
+          "$value": "#c7a36b"
+        },
+        "bad-text": {
+          "$type": "color",
+          "$value": "#ee6363"
+        },
+        "sec-hex": {
+          "$type": "color",
+          "$value": "#49a6e9"
+        },
+        "btn-hover": {
+          "$type": "color",
+          "$value": "#3f8fc8"
+        },
+        "btn-active": {
+          "$type": "color",
+          "$value": "#4b8bb8"
+        },
+        "focus": {
+          "$type": "color",
+          "$value": "#49a1e9"
+        },
+        "focus-soft": {
+          "$type": "color",
+          "$value": "#1e3243"
+        },
+        "ink-hover": {
+          "$type": "color",
+          "$value": "#babbbc"
+        },
+        "hover-fill": {
+          "$type": "color",
+          "$value": "#27292a"
+        },
+        "press-fill": {
+          "$type": "color",
+          "$value": "#343536"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#e26965"
+        },
+        "on-secondary": {
+          "$type": "color",
+          "$value": "#111111"
+        },
+        "secondary-text": {
+          "$type": "color",
+          "$value": "#e57874"
+        },
+        "alt-hover": {
+          "$type": "color",
+          "$value": "#c86b68"
+        },
+        "alt-active": {
+          "$type": "color",
+          "$value": "#bc726f"
+        },
+        "out-hover": {
+          "$type": "color",
+          "$value": "#182229"
+        },
+        "out-active": {
+          "$type": "color",
+          "$value": "#1c2d3a"
+        },
+        "out-color": {
+          "$type": "color",
+          "$value": "#49a6e9"
+        },
+        "out-text": {
+          "$type": "color",
+          "$value": "#49a6e9"
+        }
+      },
+      "$extensions": {
+        "celestial": {
+          "contrastFailures": 0
+        }
+      },
+      "elevation": {
+        "$type": "string",
+        "$value": "On dark, lift with a lighter surface step, not a darker shadow"
+      }
+    }
+  },
+  "palette": {
+    "page-background": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "page background"
+    },
+    "card-surface": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "card surface — cards, fields and menus"
+    },
+    "section-band": {
+      "$type": "color",
+      "$value": "#f0f0f0",
+      "$description": "section band — base-lightest: alternating sections, alerts and wells"
+    },
+    "ink-text": {
+      "$type": "color",
+      "$value": "#1b1b1b",
+      "$description": "ink text — headings"
+    },
+    "body-text": {
+      "$type": "color",
+      "$value": "#1b1b1b",
+      "$description": "body text"
+    },
+    "muted-text": {
+      "$type": "color",
+      "$value": "#565c65",
+      "$description": "muted text — base-dark: hints, captions and secondary text"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "#dfe1e2",
+      "$description": "border — base-lighter: hairlines, card borders and dividers"
+    },
+    "input-border": {
+      "$type": "color",
+      "$value": "#565c65",
+      "$description": "input border — base-dark: fields, selects, checkboxes and radios (3:1)"
+    },
+    "brand-accent": {
+      "$type": "color",
+      "$value": "#005ea2",
+      "$description": "brand accent — primary: primary buttons, links and selected states"
+    },
+    "primary-button-hover": {
+      "$type": "color",
+      "$value": "#1a4480",
+      "$description": "primary button hover — primary-dark"
+    },
+    "primary-button-pressed": {
+      "$type": "color",
+      "$value": "#162e51",
+      "$description": "primary button pressed — primary-darker"
+    },
+    "primary-tint": {
+      "$type": "color",
+      "$value": "#d9e8f6",
+      "$description": "primary tint — primary-lighter: selected rows and highlighted panels (fill only)"
+    },
+    "secondary-brand-colour": {
+      "$type": "color",
+      "$value": "#d83933",
+      "$description": "secondary brand colour — secondary: the red secondary button fill with a white label, chart series and highlight shapes (graphics; never text)"
+    },
+    "secondary-button-hover": {
+      "$type": "color",
+      "$value": "#b50909",
+      "$description": "secondary button hover — secondary-dark"
+    },
+    "visited-link": {
+      "$type": "color",
+      "$value": "#54278f",
+      "$description": "visited link"
+    },
+    "focus-ring": {
+      "$type": "color",
+      "$value": "#0076d6",
+      "$description": "focus ring — 4px outline, no offset"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "#216e1f",
+      "$description": "success — success-darker: text and icons"
+    },
+    "success-accent": {
+      "$type": "color",
+      "$value": "#00a91c",
+      "$description": "success accent — the success border on alerts and fields (graphics)"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "#936f38",
+      "$description": "warning — warning-darker: text and icons"
+    },
+    "warning-accent": {
+      "$type": "color",
+      "$value": "#ffbe2e",
+      "$description": "warning accent — the warning border on alerts (graphics)"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "#b50909",
+      "$description": "error — error-dark: error messages, text and icons"
+    },
+    "error-accent": {
+      "$type": "color",
+      "$value": "#d54309",
+      "$description": "error accent — the error border on alerts (graphics)"
+    },
+    "info": {
+      "$type": "color",
+      "$value": "#2e6276",
+      "$description": "info — info-darker: text and icons"
+    },
+    "info-accent": {
+      "$type": "color",
+      "$value": "#00bde3",
+      "$description": "info accent — the info border on alerts (graphics)"
+    }
+  },
+  "deck": {
+    "accent-1": {
+      "$type": "color",
+      "$value": "#005ea2"
+    },
+    "accent-2": {
+      "$type": "color",
+      "$value": "#094773"
+    },
+    "accent-3": {
+      "$type": "color",
+      "$value": "#73a6cc"
+    },
+    "accent-4": {
+      "$type": "color",
+      "$value": "#1b1b1b"
+    },
+    "accent-5": {
+      "$type": "color",
+      "$value": "#565c65"
+    },
+    "accent-6": {
+      "$type": "color",
+      "$value": "#bfd7e8"
+    }
+  },
+  "$extensions": {
+    "celestial": {
+      "layers": "palette → semantic → component (core v1.7): use color.<role> tokens, not palette steps; tokens.resolved.json holds the same values with every reference resolved",
+      "preview": {
+        "bg": {
+          "$type": "color",
+          "$value": "#ffffff"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#ffffff"
+        },
+        "band": {
+          "$type": "color",
+          "$value": "#f0f0f0"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#1b1b1b"
+        },
+        "ink2": {
+          "$type": "color",
+          "$value": "#1b1b1b"
+        },
+        "muted": {
+          "$type": "color",
+          "$value": "#565c65"
+        },
+        "line": {
+          "$type": "color",
+          "$value": "#dfe1e2"
+        },
+        "line-strong": {
+          "$type": "color",
+          "$value": "#565c65"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#005ea2"
+        },
+        "on-accent": {
+          "$type": "color",
+          "$value": "#ffffff"
+        },
+        "accent-text": {
+          "$type": "color",
+          "$value": "#005ea2"
+        },
+        "btn": {
+          "$type": "color",
+          "$value": "#005ea2"
+        },
+        "on-btn": {
+          "$type": "color",
+          "$value": "#ffffff"
+        },
+        "on-bad": {
+          "$type": "color",
+          "$value": "#ffffff"
+        },
+        "accent-soft": {
+          "$type": "color",
+          "$value": "#dbe8f2"
+        },
+        "on-ink": {
+          "$type": "color",
+          "$value": "#ffffff"
+        },
+        "ok": {
+          "$type": "color",
+          "$value": "#216e1f"
+        },
+        "warn": {
+          "$type": "color",
+          "$value": "#936f38"
+        },
+        "bad": {
+          "$type": "color",
+          "$value": "#b50909"
+        },
+        "ok-text": {
+          "$type": "color",
+          "$value": "#216e1f"
+        },
+        "warn-text": {
+          "$type": "color",
+          "$value": "#7d5e30"
+        },
+        "bad-text": {
+          "$type": "color",
+          "$value": "#b50909"
+        },
+        "sec-hex": {
+          "$type": "color",
+          "$value": "#005ea2"
+        },
+        "btn-hover": {
+          "$type": "color",
+          "$value": "#1a4480"
+        },
+        "btn-active": {
+          "$type": "color",
+          "$value": "#162e51"
+        },
+        "focus": {
+          "$type": "color",
+          "$value": "#0076d6"
+        },
+        "focus-soft": {
+          "$type": "color",
+          "$value": "#c7e1f6"
+        },
+        "ink-hover": {
+          "$type": "color",
+          "$value": "#494949"
+        },
+        "hover-fill": {
+          "$type": "color",
+          "$value": "#f1f1f1"
+        },
+        "press-fill": {
+          "$type": "color",
+          "$value": "#e8e8e8"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#d83933"
+        },
+        "on-secondary": {
+          "$type": "color",
+          "$value": "#ffffff"
+        },
+        "secondary-text": {
+          "$type": "color",
+          "$value": "#b8302b"
+        },
+        "alt-hover": {
+          "$type": "color",
+          "$value": "#ba312c"
+        },
+        "alt-active": {
+          "$type": "color",
+          "$value": "#a42b27"
+        },
+        "out-hover": {
+          "$type": "color",
+          "$value": "#e6eff6"
+        },
+        "out-active": {
+          "$type": "color",
+          "$value": "#d1e2ee"
+        },
+        "out-color": {
+          "$type": "color",
+          "$value": "#005ea2"
+        },
+        "out-text": {
+          "$type": "color",
+          "$value": "#005ea2"
+        }
+      }
+    }
+  },
+  "overrides": [
+    {
+      "token": "radius-field",
+      "value": "0px",
+      "reason": "Matches the reference: USWDS fields are square while buttons have 4px corners"
+    },
+    {
+      "token": "card-border",
+      "value": "2px",
+      "reason": "Matches the reference: USWDS cards use a 2px light border"
+    },
+    {
+      "token": "focus-ring",
+      "value": "4px solid #0076d6, no offset",
+      "reason": "Accessibility: the USWDS focus outline is 4px with no offset in #2491ff, which is 2.81:1 on the #f0f0f0 band; blue-50v #0076d6 from the USWDS palette reaches 3:1 on every background"
+    },
+    {
+      "token": "muted-text",
+      "value": "#565c65",
+      "reason": "Accessibility: the USWDS hint colour #71767a is 4.03:1 on the #f0f0f0 band; base-dark #565c65 reaches 4.5:1 on every background"
+    },
+    {
+      "token": "border-error",
+      "value": "4px",
+      "reason": "Matches the reference: a USWDS field in error takes a 4px dark red border, so the error never relies on colour alone"
+    }
+  ]
+}

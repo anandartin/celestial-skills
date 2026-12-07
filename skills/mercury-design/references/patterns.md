@@ -2,7 +2,7 @@
 
 Part of the Mercury design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications and sign-in. Every value here comes from the same tokens as `tokens.json`.
 
-## Patterns (core v1.6)
+## Patterns (core v1.7)
 Compositions of core components for recurring jobs. Each uses only contract tokens, so it renders in Mercury and in any other brand. Mercury's own signature patterns follow at the end.
 
 ### Navigation

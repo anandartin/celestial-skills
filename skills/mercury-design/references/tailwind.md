@@ -131,7 +131,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --border-width-error: 2px;
   --border-width-focus: 2px;
   --color-brand-50: #eef0fb;
-  --color-brand-100: #dce2f7;
+  --color-brand-100: #dde2f6;
   --color-brand-200: #b9c4f0;
   --color-brand-300: #8e9fe7;
   --color-brand-400: #5973db;
@@ -153,7 +153,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --color-secondary-900: #052e32;
   --color-secondary-950: #031d1f;
   --color-neutral-50: #f5f6f6;
-  --color-neutral-100: #ececed;
+  --color-neutral-100: #ededef;
   --color-neutral-200: #d9d9da;
   --color-neutral-300: #c1c2c3;
   --color-neutral-400: #a5a5a8;

@@ -119,11 +119,11 @@ Pages reflow at these breakpoints with no horizontal scrolling down to 320px (`b
 | `layout.margin` | 32px (desktop) | Space between the content and the screen edge |
 
 ## Colour primitives and states
-The tonal ramps behind Jupiter Admin Kit's colour roles (`color.<ramp>.50–950`; 500 is the brand's own value). Build with the roles above — `surface`, `ink`, `action`, `status` — and reach for a ramp step only for charts, illustrations and tints the roles don't cover.
+The tonal ramps behind Jupiter Admin Kit's colour roles (`color.<ramp>.50–950`; 500 is the brand's own value). Build with the semantic colour tokens — `color.background`, `color.surface`, `color.text`, `color.icon`, `color.border`, `color.action`, `color.feedback`, `color.focus`, `color.overlay`, each a reference to a step here — and reach for a ramp step only for illustrations and tints no role covers.
 
 | Ramp | 50 | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 950 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `brand` | `#f1f4f6` | `#e3eaee` | `#c7d4dc` | `#a4b9c6` | `#7a99ac` | `#507992` | `#45687e` | `#385566` | `#2b414f` | `#1e2e37` | `#131d23` |
+| `brand` | `#f3f6f8` | `#e3eaee` | `#c7d4dc` | `#a4b9c6` | `#7a99ac` | `#507992` | `#44677c` | `#385566` | `#2b414f` | `#1e2e37` | `#131d23` |
 | `secondary` | `#f8f1ee` | `#f1e4de` | `#e3c9bc` | `#d2a793` | `#bd7f61` | `#a8562f` | `#904a28` | `#763c21` | `#5b2e19` | `#402112` | `#28150b` |
 | `neutral` | `#f6f6f7` | `#edeeef` | `#dbddde` | `#c4c7c9` | `#a9aeb1` | `#8e9498` | `#7a7f83` | `#63686a` | `#4d5052` | `#36383a` | `#222424` |
 | `success` | `#edf4f0` | `#dbeae0` | `#b7d4c1` | `#8aba9b` | `#549a6c` | `#1e7a3e` | `#1a6935` | `#15552b` | `#104221` | `#0b2e18` | `#071d0f` |

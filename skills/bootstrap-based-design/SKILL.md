@@ -2,7 +2,7 @@
 name: bootstrap-based-design
 description: "Design-system skill for Bootstrap-based (getbootstrap.com). Use whenever creating any UI, landing page, dashboard, app screen, document, deck, report, prototype, or graphic that should look like Bootstrap-based — A familiar, neutral web UI language adapted from Bootstrap 5.3: one confident blue, gray neutrals, the system font, 6px corners and 38px controls — for admin screens, internal tools, documentation and quick product sites. Fonts: system-ui, ui-monospace. Icons: Lucide. Triggers on 'Bootstrap-based style', 'Bootstrap-based look', or any request to design something for a Bootstrap-based-branded product. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
 metadata:
-  core: "1.6"
+  core: "1.7"
   dials: "{ density: default, shape: soft, depth: hairline, contrast: standard }"
   accent-scope: "primary actions, links, active and selected states"
   icons: "lucide"
@@ -24,7 +24,7 @@ Values are Bootstrap 5.3.9's, read from its published CSS. The field border and 
 ## Where these values come from
 - **From the references:** exact colours, fonts, corner radii, sizes and the main button are taken from the website https://getbootstrap.com/ (Bootstrap 5.3.9, MIT License).
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
-- **Celestial core v1.6:** spacing, grid, motion and the accessibility minimums.
+- **Celestial core v1.7:** spacing, grid, motion and the accessibility minimums.
 - **Off the core ladders:** 6 values (listed under `overrides` in the frontmatter, each with its reason).
 
 ## Brand Personality
@@ -131,7 +131,7 @@ Sample copy in the brand voice: eyebrow `Getting started` · headline "Ship the 
 
 ## Shape and density — dials on the core ladders
 
-Everything structural follows **Celestial core v1.6** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Bootstrap-based sits on each ladder.
+Everything structural follows **Celestial core v1.7** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Bootstrap-based sits on each ladder.
 
 | Dial | Bootstrap-based | Sets |
 |---|---|---|

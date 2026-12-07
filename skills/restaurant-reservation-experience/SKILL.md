@@ -7,7 +7,7 @@ metadata:
   persona: "Retired engineer (68), uses a walking frame"
   domain: "Hospitality"
   technology: "Responsive web and tablet"
-  core: "1.6"
+  core: "1.7"
 ---
 
 # Reserving a restaurant table with access needs and deposits
@@ -16,7 +16,7 @@ A diner reserves a table for their group, says what access or dietary needs they
 
 **Outcome** — At least 90% of reservations with access notes are seated as requested, and no-shows fall by 30% without deposit complaints rising.
 
-This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.6 components and patterns, and let the active design skill render them.
+This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.7 components and patterns, and let the active design skill render them.
 
 ---
 

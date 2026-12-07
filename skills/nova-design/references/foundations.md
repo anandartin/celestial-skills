@@ -123,11 +123,11 @@ Pages reflow at these breakpoints with no horizontal scrolling down to 320px (`b
 | `layout.margin` | 32px (desktop) | Space between the content and the screen edge |
 
 ## Colour primitives and states
-The tonal ramps behind Nova's colour roles (`color.<ramp>.50–950`; 500 is the brand's own value). Build with the roles above — `surface`, `ink`, `action`, `status` — and reach for a ramp step only for charts, illustrations and tints the roles don't cover.
+The tonal ramps behind Nova's colour roles (`color.<ramp>.50–950`; 500 is the brand's own value). Build with the semantic colour tokens — `color.background`, `color.surface`, `color.text`, `color.icon`, `color.border`, `color.action`, `color.feedback`, `color.focus`, `color.overlay`, each a reference to a step here — and reach for a ramp step only for illustrations and tints no role covers.
 
 | Ramp | 50 | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 950 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `brand` | `#eff1fe` | `#e0e3fc` | `#c1c6fa` | `#9aa3f6` | `#6b78f2` | `#3c4eee` | `#3443cd` | `#2a37a7` | `#202a81` | `#171e5a` | `#0e1339` |
+| `brand` | `#eff1fe` | `#dfe4fc` | `#c1c6fa` | `#9aa3f6` | `#6b78f2` | `#3c4eee` | `#3443cd` | `#2a37a7` | `#202a81` | `#171e5a` | `#0e1339` |
 | `secondary` | `#f5fdff` | `#eafbff` | `#d6f6ff` | `#bcf0ff` | `#9deaff` | `#7ee3ff` | `#6cc3db` | `#589fb3` | `#447b8a` | `#305661` | `#1e363d` |
 | `neutral` | `#f5f5f5` | `#ebebeb` | `#d7d7d7` | `#bebfbf` | `#a0a1a1` | `#828383` | `#707171` | `#5b5c5c` | `#464747` | `#313232` | `#1f1f1f` |
 | `success` | `#ebf5f1` | `#d7ebe2` | `#afd7c6` | `#7ebea2` | `#42a077` | `#06824c` | `#057041` | `#045b35` | `#034629` | `#02311d` | `#011f12` |

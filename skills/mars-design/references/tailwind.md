@@ -160,7 +160,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --color-brand-300: #df9e82;
   --color-brand-400: #d07148;
   --color-brand-500: #c1440e;
-  --color-brand-600: #a63a0c;
+  --color-brand-600: #a43a0c;
   --color-brand-700: #87300a;
   --color-brand-800: #682508;
   --color-brand-900: #491a05;

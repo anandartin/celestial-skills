@@ -150,13 +150,13 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --color-brand-800: #073b89;
   --color-brand-900: #052a60;
   --color-brand-950: #031a3d;
-  --color-secondary-50: #f3f4f5;
-  --color-secondary-100: #e7e9ea;
+  --color-secondary-50: #f2f2f2;
+  --color-secondary-100: #e9e9ea;
   --color-secondary-200: #d0d3d5;
   --color-secondary-300: #b3b7bb;
   --color-secondary-400: #8f969c;
   --color-secondary-500: #6c757d;
-  --color-secondary-600: #5d656c;
+  --color-secondary-600: #5c636a;
   --color-secondary-700: #4c5258;
   --color-secondary-800: #3a3f44;
   --color-secondary-900: #292c30;

@@ -165,7 +165,7 @@ The same tokens as a Tailwind v4 theme (also in `assets/tailwind.css`): classes 
   --border-width-error: 2px;
   --border-width-focus: 2px;
   --color-brand-50: #eff1fe;
-  --color-brand-100: #e0e3fc;
+  --color-brand-100: #dfe4fc;
   --color-brand-200: #c1c6fa;
   --color-brand-300: #9aa3f6;
   --color-brand-400: #6b78f2;

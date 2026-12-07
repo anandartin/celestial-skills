@@ -7,7 +7,7 @@ metadata:
   persona: "Subscriber (58), cutting household costs"
   domain: "Subscriptions"
   technology: "Web and mobile app"
-  core: "1.6"
+  core: "1.7"
 ---
 
 # Cancelling a subscription in as few steps as signing up
@@ -16,7 +16,7 @@ A subscriber finds cancel where they expect it, sees what happens to their acces
 
 **Outcome** — Cancellation takes no more steps than sign-up, completes in under 90 seconds, and generates no support contacts to finish it.
 
-This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.6 components and patterns, and let the active design skill render them.
+This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.7 components and patterns, and let the active design skill render them.
 
 ---
 
