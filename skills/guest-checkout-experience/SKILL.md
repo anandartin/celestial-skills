@@ -7,7 +7,7 @@ metadata:
   persona: "Guest shopper (29), buying a gift"
   domain: "Payments and e-commerce"
   technology: "Responsive web"
-  core: "1.7"
+  core: "2.0"
 ---
 
 # Checking out as a guest on the web with address lookup and secure payment
@@ -18,7 +18,7 @@ A shopper pays without creating an account, with an address lookup, clear totals
 
 **Agent and system (HAI).** If the product has an AI assistant or agent, build every step marked "Agent and system (HAI)" exactly as recorded — mode, trigger, goal, actions, failure response and handover; no step runs above Assistive — and open the HAI skill (`hai-experience`, Human-Centred Agentic Intelligence) for the full rules. The AI always calls itself an "AI assistant" or "AI agent", never just "agent".
 
-This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.7 components and patterns, and let the active design skill render them.
+This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v2.0 components and patterns, and let the active design skill render them.
 
 ---
 

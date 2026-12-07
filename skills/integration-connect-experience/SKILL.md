@@ -7,7 +7,7 @@ metadata:
   persona: "Software engineer (31), connects tools for his team; keyboard-only user"
   domain: "Integrations and delegated access"
   technology: "B2B web app with redirect to the other tool's authorisation page"
-  core: "1.7"
+  core: "2.0"
 ---
 
 # Connecting a third-party tool through an authorisation screen
@@ -16,7 +16,7 @@ A work user connects another tool to their workspace, sees exactly what access i
 
 **Outcome** — At least 85% of started connections complete with a successful test sync, and fewer than 3% are disconnected within a week because of unexpected access.
 
-This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.7 components and patterns, and let the active design skill render them.
+This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v2.0 components and patterns, and let the active design skill render them.
 
 ---
 

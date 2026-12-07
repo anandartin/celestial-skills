@@ -1,7 +1,7 @@
 {
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "USWDS-based",
-  "core": "1.7",
+  "core": "2.0",
   "dials": {
     "density": "Comfortable",
     "shape": "Soft",
@@ -86,8 +86,7 @@
               "color.border.selected",
               "color.action.primary.background.default",
               "color.action.selected.background",
-              "color.chart.1",
-              "color.accent"
+              "color.chart.1"
             ]
           }
         }
@@ -1276,56 +1275,7 @@
       }
     }
   },
-  "surface": {
-    "ground": {
-      "$type": "color",
-      "$value": "{color.background.canvas}",
-      "$deprecated": "Use color.background.canvas. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "raised": {
-      "$type": "color",
-      "$value": "{color.surface.raised}",
-      "$deprecated": "Use color.surface.raised. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "card": {
-      "$type": "color",
-      "$value": "{color.surface.default}",
-      "$deprecated": "Use color.surface.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "muted": {
-      "$type": "color",
-      "$value": "{color.background.subtle}",
-      "$deprecated": "Use color.background.subtle. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    }
-  },
-  "ink": {
-    "primary": {
-      "$type": "color",
-      "$value": "{color.text.primary}",
-      "$deprecated": "Use color.text.primary. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "body": {
-      "$type": "color",
-      "$value": "{color.text.body}",
-      "$deprecated": "Use color.text.body. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "muted": {
-      "$type": "color",
-      "$value": "{color.text.secondary}",
-      "$deprecated": "Use color.text.secondary. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    }
-  },
   "line": {
-    "default": {
-      "$type": "color",
-      "$value": "{color.border.default}",
-      "$deprecated": "Use color.border.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "input": {
-      "$type": "color",
-      "$value": "{color.border.strong}",
-      "$deprecated": "Use color.border.strong. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
     "width": {
       "$type": "dimension",
       "$value": "1px"
@@ -1333,85 +1283,6 @@
     "style": {
       "$type": "string",
       "$value": "solid 1px"
-    }
-  },
-  "accent": {
-    "$type": "color",
-    "$value": "{color.brand.400}",
-    "$deprecated": "Use color.brand.400. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-  },
-  "secondary": {
-    "$type": "color",
-    "$value": "{color.secondary.500}",
-    "$deprecated": "Use color.secondary.500. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-  },
-  "action": {
-    "primary-bg": {
-      "$type": "color",
-      "$value": "{color.action.primary.background.default}",
-      "$deprecated": "Use color.action.primary.background.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "primary-hover": {
-      "$type": "color",
-      "$value": "{color.action.primary.background.hover}",
-      "$deprecated": "Use color.action.primary.background.hover. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "primary-active": {
-      "$type": "color",
-      "$value": "{color.action.primary.background.pressed}",
-      "$deprecated": "Use color.action.primary.background.pressed. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "secondary-bg": {
-      "$type": "color",
-      "$value": "{color.action.secondary.background.default}",
-      "$deprecated": "Use color.action.secondary.background.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "secondary-hover": {
-      "$type": "color",
-      "$value": "{color.action.secondary.background.hover}",
-      "$deprecated": "Use color.action.secondary.background.hover. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "secondary-active": {
-      "$type": "color",
-      "$value": "{color.action.secondary.background.pressed}",
-      "$deprecated": "Use color.action.secondary.background.pressed. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "outline-hover": {
-      "$type": "color",
-      "$value": "{color.action.outline.background.hover}",
-      "$deprecated": "Use color.action.outline.background.hover. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "ghost-hover": {
-      "$type": "color",
-      "$value": "{color.action.ghost.background.hover}",
-      "$deprecated": "Use color.action.ghost.background.hover. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "focus-ring": {
-      "$type": "color",
-      "$value": "{color.focus.ring}",
-      "$deprecated": "Use color.focus.ring. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    }
-  },
-  "status": {
-    "success": {
-      "$type": "color",
-      "$value": "{color.feedback.success.default}",
-      "$deprecated": "Use color.feedback.success.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "warning": {
-      "$type": "color",
-      "$value": "{color.feedback.warning.default}",
-      "$deprecated": "Use color.feedback.warning.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "error": {
-      "$type": "color",
-      "$value": "{color.feedback.error.default}",
-      "$deprecated": "Use color.feedback.error.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "info": {
-      "$type": "color",
-      "$value": "{color.feedback.info.default}",
-      "$deprecated": "Use color.feedback.info.default. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     }
   },
   "link": {
@@ -1424,35 +1295,6 @@
         "$type": "color",
         "$value": "{color.text.link-visited}"
       }
-    },
-    "default": {
-      "$type": "color",
-      "$value": "{color.text.link}",
-      "$deprecated": "Use color.text.link. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "visited": {
-      "$type": "color",
-      "$value": "{color.text.link-visited}",
-      "$deprecated": "Use color.text.link-visited. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    }
-  },
-  "overlay": {
-    "scrim": {
-      "$type": "color",
-      "$value": "{color.overlay.scrim}",
-      "$deprecated": "Use color.overlay.scrim. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    }
-  },
-  "inverse": {
-    "surface": {
-      "$type": "color",
-      "$value": "{color.background.inverse}",
-      "$deprecated": "Use color.background.inverse. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "ink": {
-      "$type": "color",
-      "$value": "{color.text.inverse}",
-      "$deprecated": "Use color.text.inverse. Kept for readers of core v1.0–v1.6; removed in core v2.0."
     }
   },
   "size": {
@@ -2787,42 +2629,6 @@
     }
   },
   "state": {
-    "hover": {
-      "$type": "color",
-      "$value": "{color.surface.hover}",
-      "$description": "Fill behind a hovered row, ghost button or menu item",
-      "$deprecated": "Use color.surface.hover. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "pressed": {
-      "$type": "color",
-      "$value": "{color.surface.pressed}",
-      "$description": "Fill behind a pressed row, ghost button or menu item",
-      "$deprecated": "Use color.surface.pressed. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "selected": {
-      "$type": "color",
-      "$value": "{color.surface.selected}",
-      "$description": "Fill behind the selected row, tab, chip or tile",
-      "$deprecated": "Use color.surface.selected. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "on-selected": {
-      "$type": "color",
-      "$value": "{color.text.on-selected}",
-      "$description": "Text and icons on the selected fill",
-      "$deprecated": "Use color.text.on-selected. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "focus": {
-      "$type": "color",
-      "$value": "{color.focus.ring}",
-      "$description": "The focus ring",
-      "$deprecated": "Use color.focus.ring. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
-    "focus-soft": {
-      "$type": "color",
-      "$value": "{color.focus.halo}",
-      "$description": "A soft halo around focused fields",
-      "$deprecated": "Use color.focus.halo. Kept for readers of core v1.0–v1.6; removed in core v2.0."
-    },
     "disabled-opacity": {
       "$type": "number",
       "$value": 0.45,
@@ -3485,45 +3291,13 @@
       "$description": "focus ring"
     }
   },
-  "deck": {
-    "accent-1": {
-      "$type": "color",
-      "$value": "{color.chart.1}",
-      "$deprecated": "Use color.chart.1. Removed in core v2.0."
-    },
-    "accent-2": {
-      "$type": "color",
-      "$value": "{color.chart.2}",
-      "$deprecated": "Use color.chart.2. Removed in core v2.0."
-    },
-    "accent-3": {
-      "$type": "color",
-      "$value": "{color.chart.3}",
-      "$deprecated": "Use color.chart.3. Removed in core v2.0."
-    },
-    "accent-4": {
-      "$type": "color",
-      "$value": "{color.chart.4}",
-      "$deprecated": "Use color.chart.4. Removed in core v2.0."
-    },
-    "accent-5": {
-      "$type": "color",
-      "$value": "{color.chart.5}",
-      "$deprecated": "Use color.chart.5. Removed in core v2.0."
-    },
-    "accent-6": {
-      "$type": "color",
-      "$value": "{color.chart.6}",
-      "$deprecated": "Use color.chart.6. Removed in core v2.0."
-    }
-  },
   "$extensions": {
     "celestial": {
       "themes": {
         "light": "tokens.json",
         "dark": "assets/tokens.dark.json"
       },
-      "layers": "palette → semantic → component (core v1.7): components read their own tokens (button.*, input.*, badge.* …), which point at semantic roles (color.<role>), which point at palette steps; never use a palette step in a component. assets/tokens.resolved.json holds the same values with every reference resolved",
+      "layers": "palette → semantic → component (core v2.0): components read their own tokens (button.*, input.*, badge.* …, and custom.<component>.* for the skill's own components), which point at semantic roles (color.<role>), which point at palette steps; never use a palette step in a component. assets/tokens.resolved.json holds the same values with every reference resolved",
       "preview": {
         "bg": {
           "$type": "color",

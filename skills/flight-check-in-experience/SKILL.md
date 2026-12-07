@@ -7,7 +7,7 @@ metadata:
   persona: "Mother (35) flying with a toddler and her father"
   domain: "Air travel"
   technology: "Native mobile app with mobile web fallback"
-  core: "1.7"
+  core: "2.0"
 ---
 
 # Checking in for a flight on a phone
@@ -18,7 +18,7 @@ A passenger checks in on their phone, chooses or keeps a seat, and gets a boardi
 
 **Agent and system (HAI).** If the product has an AI assistant or agent, build every step marked "Agent and system (HAI)" exactly as recorded — mode, trigger, goal, actions, failure response and handover; no step runs above Assistive — and open the HAI skill (`hai-experience`, Human-Centred Agentic Intelligence) for the full rules. The AI always calls itself an "AI assistant" or "AI agent", never just "agent".
 
-This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.7 components and patterns, and let the active design skill render them.
+This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v2.0 components and patterns, and let the active design skill render them.
 
 ---
 

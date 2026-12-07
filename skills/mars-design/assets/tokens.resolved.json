@@ -2,7 +2,7 @@
   "$description": "tokens.json with every {reference} replaced by its value, for tools that can't follow references. tokens.json is the source: change that, not this copy.",
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "Mars",
-  "core": "1.7",
+  "core": "2.0",
   "dials": {
     "density": "Comfortable",
     "shape": "Sharp",
@@ -90,8 +90,7 @@
               "color.action.primary.background.default",
               "color.action.selected.background",
               "color.focus.ring",
-              "color.chart.1",
-              "color.accent"
+              "color.chart.1"
             ]
           }
         }
@@ -167,8 +166,7 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.text.link-visited",
-              "color.secondary"
+              "color.text.link-visited"
             ]
           }
         }
@@ -1324,47 +1322,7 @@
       }
     }
   },
-  "surface": {
-    "ground": {
-      "$type": "color",
-      "$value": "#fbf7f6"
-    },
-    "raised": {
-      "$type": "color",
-      "$value": "#f6efee"
-    },
-    "card": {
-      "$type": "color",
-      "$value": "#f6efee"
-    },
-    "muted": {
-      "$type": "color",
-      "$value": "#f0e7e7"
-    }
-  },
-  "ink": {
-    "primary": {
-      "$type": "color",
-      "$value": "#241721"
-    },
-    "body": {
-      "$type": "color",
-      "$value": "#451804"
-    },
-    "muted": {
-      "$type": "color",
-      "$value": "#735650"
-    }
-  },
   "line": {
-    "default": {
-      "$type": "color",
-      "$value": "#dccac7"
-    },
-    "input": {
-      "$type": "color",
-      "$value": "#a07e76"
-    },
     "width": {
       "$type": "dimension",
       "$value": "1px"
@@ -1372,70 +1330,6 @@
     "style": {
       "$type": "string",
       "$value": "solid 1px"
-    }
-  },
-  "accent": {
-    "$type": "color",
-    "$value": "#c1440e"
-  },
-  "secondary": {
-    "$type": "color",
-    "$value": "#741630"
-  },
-  "action": {
-    "primary-bg": {
-      "$type": "color",
-      "$value": "#c1440e"
-    },
-    "primary-hover": {
-      "$type": "color",
-      "$value": "#9a3409"
-    },
-    "primary-active": {
-      "$type": "color",
-      "$value": "#882e08"
-    },
-    "secondary-bg": {
-      "$type": "color",
-      "$value": "#741630"
-    },
-    "secondary-hover": {
-      "$type": "color",
-      "$value": "#641329"
-    },
-    "secondary-active": {
-      "$type": "color",
-      "$value": "#581124"
-    },
-    "outline-hover": {
-      "$type": "color",
-      "$value": "#f5e5df"
-    },
-    "ghost-hover": {
-      "$type": "color",
-      "$value": "#eeeae9"
-    },
-    "focus-ring": {
-      "$type": "color",
-      "$value": "#c1440e"
-    }
-  },
-  "status": {
-    "success": {
-      "$type": "color",
-      "$value": "#3a733b"
-    },
-    "warning": {
-      "$type": "color",
-      "$value": "#8a4f00"
-    },
-    "error": {
-      "$type": "color",
-      "$value": "#a81b28"
-    },
-    "info": {
-      "$type": "color",
-      "$value": "#2f62d0"
     }
   },
   "link": {
@@ -1448,30 +1342,6 @@
         "$type": "color",
         "$value": "#741630"
       }
-    },
-    "default": {
-      "$type": "color",
-      "$value": "#ae3d0d"
-    },
-    "visited": {
-      "$type": "color",
-      "$value": "#741630"
-    }
-  },
-  "overlay": {
-    "scrim": {
-      "$type": "color",
-      "$value": "rgba(36,23,33,0.48)"
-    }
-  },
-  "inverse": {
-    "surface": {
-      "$type": "color",
-      "$value": "#241721"
-    },
-    "ink": {
-      "$type": "color",
-      "$value": "#fbf7f6"
     }
   },
   "size": {
@@ -3002,36 +2872,6 @@
     }
   },
   "state": {
-    "hover": {
-      "$type": "color",
-      "$value": "#eeeae9",
-      "$description": "Fill behind a hovered row, ghost button or menu item"
-    },
-    "pressed": {
-      "$type": "color",
-      "$value": "#e6e1e1",
-      "$description": "Fill behind a pressed row, ghost button or menu item"
-    },
-    "selected": {
-      "$type": "color",
-      "$value": "#f3ded6",
-      "$description": "Fill behind the selected row, tab, chip or tile"
-    },
-    "on-selected": {
-      "$type": "color",
-      "$value": "#ae3d0d",
-      "$description": "Text and icons on the selected fill"
-    },
-    "focus": {
-      "$type": "color",
-      "$value": "#c1440e",
-      "$description": "The focus ring"
-    },
-    "focus-soft": {
-      "$type": "color",
-      "$value": "#eed0c3",
-      "$description": "A soft halo around focused fields"
-    },
     "disabled-opacity": {
       "$type": "number",
       "$value": 0.45,
@@ -3620,123 +3460,482 @@
   },
   "modes": {
     "dark": {
-      "$description": "Dark values under the v1.0–v1.6 names, resolved. The dark palette, semantic roles and component tokens as references are in assets/tokens.dark.json (core v1.7).",
+      "$description": "Dark mode: the semantic roles (color.<role>) resolved. The dark palette, semantic roles and component tokens as references are in assets/tokens.dark.json.",
       "source": {
         "$type": "string",
         "$value": "drafted"
       },
-      "surface": {
-        "ground": {
-          "$type": "color",
-          "$value": "#18111a"
+      "color": {
+        "background": {
+          "canvas": {
+            "$type": "color",
+            "$value": "#18111a",
+            "$description": "The page behind everything"
+          },
+          "subtle": {
+            "$type": "color",
+            "$value": "#2c2030",
+            "$description": "Bands, wells and alternate sections"
+          },
+          "inverse": {
+            "$type": "color",
+            "$value": "#f1e9e6",
+            "$description": "Inverse sections, tooltips and snackbars"
+          }
         },
-        "card": {
-          "$type": "color",
-          "$value": "#221824"
+        "surface": {
+          "default": {
+            "$type": "color",
+            "$value": "#221824",
+            "$description": "Cards, panels, menus and fields"
+          },
+          "raised": {
+            "$type": "color",
+            "$value": "#221824",
+            "$description": "Navigation and raised areas"
+          },
+          "selected": {
+            "$type": "color",
+            "$value": "#54302a",
+            "$description": "The selected row, tab, chip or tile"
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "#2e272e",
+            "$description": "Behind a hovered row, menu item or ghost button"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "#3b343b",
+            "$description": "Behind a pressed row, menu item or ghost button"
+          }
         },
-        "muted": {
-          "$type": "color",
-          "$value": "#2c2030"
-        }
-      },
-      "ink": {
-        "primary": {
-          "$type": "color",
-          "$value": "#f1e9e6"
+        "text": {
+          "primary": {
+            "$type": "color",
+            "$value": "#f1e9e6",
+            "$description": "Headings and primary text"
+          },
+          "body": {
+            "$type": "color",
+            "$value": "#ddd0cc",
+            "$description": "Running text"
+          },
+          "secondary": {
+            "$type": "color",
+            "$value": "#b39c98",
+            "$description": "Captions, hints and help text"
+          },
+          "disabled": {
+            "$type": "color",
+            "$value": "#5e5053",
+            "$description": "Disabled text: secondary text at 45% over the canvas. Exempt from contrast; components still draw disabled with opacity"
+          },
+          "inverse": {
+            "$type": "color",
+            "$value": "#18111a",
+            "$description": "Text on the inverse background"
+          },
+          "link": {
+            "$type": "color",
+            "$value": "#ee8052",
+            "$description": "Text links"
+          },
+          "link-visited": {
+            "$type": "color",
+            "$value": "#e27895",
+            "$description": "Visited links"
+          },
+          "on-selected": {
+            "$type": "color",
+            "$value": "#f08d63",
+            "$description": "Text and icons on the selected surface"
+          }
         },
-        "body": {
-          "$type": "color",
-          "$value": "#ddd0cc"
+        "icon": {
+          "primary": {
+            "$type": "color",
+            "$value": "#f1e9e6",
+            "$description": "Icons beside primary text and on their own"
+          },
+          "secondary": {
+            "$type": "color",
+            "$value": "#b39c98",
+            "$description": "Icons beside secondary text"
+          },
+          "disabled": {
+            "$type": "color",
+            "$value": "#5e5053",
+            "$description": "Disabled icons. Exempt from contrast"
+          }
         },
-        "muted": {
-          "$type": "color",
-          "$value": "#b39c98"
-        }
-      },
-      "line": {
-        "default": {
-          "$type": "color",
-          "$value": "#3b2b38"
+        "border": {
+          "subtle": {
+            "$type": "color",
+            "$value": "#3b2b38",
+            "$description": "Dividers between rows and sections"
+          },
+          "default": {
+            "$type": "color",
+            "$value": "#3b2b38",
+            "$description": "The edge of cards and panels"
+          },
+          "strong": {
+            "$type": "color",
+            "$value": "#8e727b",
+            "$description": "Inputs, checkboxes and radios: 3:1 against the page"
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "#ddd0cc",
+            "$description": "A field border under the pointer"
+          },
+          "selected": {
+            "$type": "color",
+            "$value": "#ee8052",
+            "$description": "The selected item, tab or tile"
+          },
+          "error": {
+            "$type": "color",
+            "$value": "#ef6b74",
+            "$description": "A field with an error, always with a message"
+          }
         },
-        "input": {
-          "$type": "color",
-          "$value": "#8e727b"
-        }
-      },
-      "accent": {
-        "$type": "color",
-        "$value": "#ee8052"
-      },
-      "secondary": {
-        "$type": "color",
-        "$value": "#e0718f"
-      },
-      "action": {
-        "primary-bg": {
-          "$type": "color",
-          "$value": "#c1440e"
+        "action": {
+          "primary": {
+            "background": {
+              "default": {
+                "$type": "color",
+                "$value": "#c1440e",
+                "$description": "The primary button"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "#bf4d1c",
+                "$description": "The primary button, hovered"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "#a84419",
+                "$description": "The primary button, pressed"
+              }
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#ffffff",
+              "$description": "The label on the primary button"
+            }
+          },
+          "secondary": {
+            "background": {
+              "default": {
+                "$type": "color",
+                "$value": "#e0718f",
+                "$description": "The secondary button"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "#c1617b",
+                "$description": "The secondary button, hovered"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "#b3677c",
+                "$description": "The secondary button, pressed"
+              }
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#111111",
+              "$description": "The label on the secondary button"
+            }
+          },
+          "destructive": {
+            "background": {
+              "default": {
+                "$type": "color",
+                "$value": "#ef6b74",
+                "$description": "A button that deletes or cannot be undone"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "#ce5c64",
+                "$description": "The destructive button, hovered"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "#bd6269",
+                "$description": "The destructive button, pressed"
+              }
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#111111",
+              "$description": "The label on the destructive button"
+            }
+          },
+          "outline": {
+            "border": {
+              "$type": "color",
+              "$value": "#ee8052",
+              "$description": "The outline button's border"
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#ee8052",
+              "$description": "The outline button's label"
+            },
+            "background": {
+              "hover": {
+                "$type": "color",
+                "$value": "#2d1c20",
+                "$description": "The outline button, hovered"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "#3f2524",
+                "$description": "The outline button, pressed"
+              }
+            }
+          },
+          "ghost": {
+            "background": {
+              "hover": {
+                "$type": "color",
+                "$value": "#2e272e",
+                "$description": "A ghost button or icon button, hovered"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "#3b343b",
+                "$description": "A ghost button or icon button, pressed"
+              }
+            }
+          },
+          "selected": {
+            "background": {
+              "$type": "color",
+              "$value": "#ee8052",
+              "$description": "A checked checkbox, radio, switch or other selected control"
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#111111",
+              "$description": "The tick, dot or label on a selected control"
+            }
+          }
         },
-        "primary-hover": {
-          "$type": "color",
-          "$value": "#bf4d1c"
+        "feedback": {
+          "success": {
+            "default": {
+              "$type": "color",
+              "$value": "#7fbf80",
+              "$description": "The success colour: icons, borders and short text"
+            },
+            "subtle": {
+              "$type": "color",
+              "$value": "#272b29",
+              "$description": "A tinted success background (alerts, badges)"
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#7fbf80",
+              "$description": "Success text on the page or on the success tint"
+            }
+          },
+          "warning": {
+            "default": {
+              "$type": "color",
+              "$value": "#e3a750",
+              "$description": "The warning colour: icons, borders and short text"
+            },
+            "subtle": {
+              "$type": "color",
+              "$value": "#362822",
+              "$description": "A tinted warning background (alerts, badges)"
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#e3a750",
+              "$description": "Warning text on the page or on the warning tint"
+            }
+          },
+          "error": {
+            "default": {
+              "$type": "color",
+              "$value": "#ef6b74",
+              "$description": "The error colour: icons, borders and short text"
+            },
+            "subtle": {
+              "$type": "color",
+              "$value": "#381f28",
+              "$description": "A tinted error background (alerts, badges)"
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#ef6b74",
+              "$description": "Error text on the page or on the error tint"
+            }
+          },
+          "info": {
+            "default": {
+              "$type": "color",
+              "$value": "#7aa7ff",
+              "$description": "The info colour: icons, borders and short text"
+            },
+            "subtle": {
+              "$type": "color",
+              "$value": "#27283c",
+              "$description": "A tinted info background (alerts, badges)"
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#7aa7ff",
+              "$description": "Info text on the page or on the info tint"
+            }
+          }
         },
-        "primary-active": {
-          "$type": "color",
-          "$value": "#a84419"
+        "focus": {
+          "ring": {
+            "$type": "color",
+            "$value": "#ee8052",
+            "$description": "The focus ring on every interactive element"
+          },
+          "halo": {
+            "$type": "color",
+            "$value": "#472926",
+            "$description": "A soft halo around focused fields"
+          }
         },
-        "primary-label": {
-          "$type": "color",
-          "$value": "#ffffff"
+        "overlay": {
+          "scrim": {
+            "$type": "color",
+            "$value": "rgba(0,0,0,0.64)",
+            "$description": "Behind dialogs and drawers"
+          }
         },
-        "outline-hover": {
-          "$type": "color",
-          "$value": "#2d1c20"
+        "chart": {
+          "1": {
+            "$type": "color",
+            "$value": "#ee8052",
+            "$description": "Data series 1, in order"
+          },
+          "2": {
+            "$type": "color",
+            "$value": "#efa586",
+            "$description": "Data series 2, in order"
+          },
+          "3": {
+            "$type": "color",
+            "$value": "#8e4e39",
+            "$description": "Data series 3, in order"
+          },
+          "4": {
+            "$type": "color",
+            "$value": "#ddd0cc",
+            "$description": "Data series 4, in order"
+          },
+          "5": {
+            "$type": "color",
+            "$value": "#b39c98",
+            "$description": "Data series 5, in order"
+          },
+          "6": {
+            "$type": "color",
+            "$value": "#4e2d28",
+            "$description": "Data series 6, in order"
+          }
         },
-        "ghost-hover": {
-          "$type": "color",
-          "$value": "#2e272e"
+        "brand": {
+          "base": {
+            "$type": "color",
+            "$value": "#ee8052"
+          }
         },
-        "focus-ring": {
-          "$type": "color",
-          "$value": "#ee8052"
-        }
-      },
-      "status": {
-        "success": {
-          "$type": "color",
-          "$value": "#7fbf80"
+        "secondary": {
+          "base": {
+            "$type": "color",
+            "$value": "#e0718f"
+          }
         },
-        "warning": {
-          "$type": "color",
-          "$value": "#e3a750"
-        },
-        "error": {
-          "$type": "color",
-          "$value": "#ef6b74"
-        }
-      },
-      "link": {
-        "default": {
-          "$type": "color",
-          "$value": "#f08d63"
-        }
-      },
-      "state": {
-        "hover": {
-          "$type": "color",
-          "$value": "#2e272e"
-        },
-        "pressed": {
-          "$type": "color",
-          "$value": "#3b343b"
-        },
-        "selected": {
-          "$type": "color",
-          "$value": "#54302a"
-        },
-        "on-selected": {
-          "$type": "color",
-          "$value": "#f08d63"
+        "named": {
+          "mars-ink-50": {
+            "$type": "color",
+            "$value": "#8d6e67",
+            "$description": "neutral borders and dividers (graphics)",
+            "$extensions": {
+              "celestial": {
+                "group": "neutral borders and dividers",
+                "job": "graphic"
+              }
+            }
+          },
+          "mars-ink-10": {
+            "$type": "color",
+            "$value": "#4d424b",
+            "$description": "ink tint — quiet fills",
+            "$extensions": {
+              "celestial": {
+                "group": "ink tint",
+                "job": "fill"
+              }
+            }
+          },
+          "mars-ink-5": {
+            "$type": "color",
+            "$value": "#4f454e",
+            "$description": "ink tint — the faintest fill",
+            "$extensions": {
+              "celestial": {
+                "group": "ink tint",
+                "job": "fill"
+              }
+            }
+          },
+          "mars-canvas": {
+            "$type": "color",
+            "$value": "#4e434c",
+            "$description": "darker warm panel",
+            "$extensions": {
+              "celestial": {
+                "group": "darker warm panel",
+                "job": "fill"
+              }
+            }
+          },
+          "mars-linen": {
+            "$type": "color",
+            "$value": "#4c4049",
+            "$description": "warm neutral fill",
+            "$extensions": {
+              "celestial": {
+                "group": "warm neutral fill",
+                "job": "fill"
+              }
+            }
+          },
+          "mars-clay": {
+            "$type": "color",
+            "$value": "#6f6164",
+            "$description": "muted UI, disabled and logo-wall grey (graphics)",
+            "$extensions": {
+              "celestial": {
+                "group": "muted UI",
+                "job": "decorative"
+              }
+            }
+          },
+          "mars-beige": {
+            "$type": "color",
+            "$value": "#4a3d45",
+            "$description": "warm neutral fill — paper tone",
+            "$extensions": {
+              "celestial": {
+                "group": "warm neutral fill",
+                "job": "fill"
+              }
+            }
+          }
         }
       },
       "palette": {
@@ -3824,243 +4023,6 @@
           "$type": "color",
           "$value": "#ee8052",
           "$description": "focus ring"
-        }
-      },
-      "named": {
-        "mars-ink-50": {
-          "$type": "color",
-          "$value": "#8d6e67",
-          "$description": "neutral borders and dividers (graphics)",
-          "$extensions": {
-            "celestial": {
-              "group": "neutral borders and dividers",
-              "job": "graphic"
-            }
-          }
-        },
-        "mars-ink-10": {
-          "$type": "color",
-          "$value": "#4d424b",
-          "$description": "ink tint — quiet fills",
-          "$extensions": {
-            "celestial": {
-              "group": "ink tint",
-              "job": "fill"
-            }
-          }
-        },
-        "mars-ink-5": {
-          "$type": "color",
-          "$value": "#4f454e",
-          "$description": "ink tint — the faintest fill",
-          "$extensions": {
-            "celestial": {
-              "group": "ink tint",
-              "job": "fill"
-            }
-          }
-        },
-        "mars-canvas": {
-          "$type": "color",
-          "$value": "#4e434c",
-          "$description": "darker warm panel",
-          "$extensions": {
-            "celestial": {
-              "group": "darker warm panel",
-              "job": "fill"
-            }
-          }
-        },
-        "mars-linen": {
-          "$type": "color",
-          "$value": "#4c4049",
-          "$description": "warm neutral fill",
-          "$extensions": {
-            "celestial": {
-              "group": "warm neutral fill",
-              "job": "fill"
-            }
-          }
-        },
-        "mars-clay": {
-          "$type": "color",
-          "$value": "#6f6164",
-          "$description": "muted UI, disabled and logo-wall grey (graphics)",
-          "$extensions": {
-            "celestial": {
-              "group": "muted UI",
-              "job": "decorative"
-            }
-          }
-        },
-        "mars-beige": {
-          "$type": "color",
-          "$value": "#4a3d45",
-          "$description": "warm neutral fill — paper tone",
-          "$extensions": {
-            "celestial": {
-              "group": "warm neutral fill",
-              "job": "fill"
-            }
-          }
-        }
-      },
-      "theme": {
-        "bg": {
-          "$type": "color",
-          "$value": "#18111a"
-        },
-        "surface": {
-          "$type": "color",
-          "$value": "#221824"
-        },
-        "band": {
-          "$type": "color",
-          "$value": "#2c2030"
-        },
-        "ink": {
-          "$type": "color",
-          "$value": "#f1e9e6"
-        },
-        "ink2": {
-          "$type": "color",
-          "$value": "#ddd0cc"
-        },
-        "muted": {
-          "$type": "color",
-          "$value": "#b39c98"
-        },
-        "line": {
-          "$type": "color",
-          "$value": "#3b2b38"
-        },
-        "line-strong": {
-          "$type": "color",
-          "$value": "#8e727b"
-        },
-        "accent": {
-          "$type": "color",
-          "$value": "#ee8052"
-        },
-        "on-accent": {
-          "$type": "color",
-          "$value": "#111111"
-        },
-        "accent-text": {
-          "$type": "color",
-          "$value": "#f08d63"
-        },
-        "btn": {
-          "$type": "color",
-          "$value": "#c1440e"
-        },
-        "on-btn": {
-          "$type": "color",
-          "$value": "#ffffff"
-        },
-        "on-bad": {
-          "$type": "color",
-          "$value": "#111111"
-        },
-        "accent-soft": {
-          "$type": "color",
-          "$value": "#54302a"
-        },
-        "on-ink": {
-          "$type": "color",
-          "$value": "#111111"
-        },
-        "ok": {
-          "$type": "color",
-          "$value": "#7fbf80"
-        },
-        "warn": {
-          "$type": "color",
-          "$value": "#e3a750"
-        },
-        "bad": {
-          "$type": "color",
-          "$value": "#ef6b74"
-        },
-        "ok-text": {
-          "$type": "color",
-          "$value": "#7fbf80"
-        },
-        "warn-text": {
-          "$type": "color",
-          "$value": "#e3a750"
-        },
-        "bad-text": {
-          "$type": "color",
-          "$value": "#ef6b74"
-        },
-        "sec-hex": {
-          "$type": "color",
-          "$value": "#ee8052"
-        },
-        "btn-hover": {
-          "$type": "color",
-          "$value": "#bf4d1c"
-        },
-        "btn-active": {
-          "$type": "color",
-          "$value": "#a84419"
-        },
-        "focus": {
-          "$type": "color",
-          "$value": "#ee8052"
-        },
-        "focus-soft": {
-          "$type": "color",
-          "$value": "#472926"
-        },
-        "ink-hover": {
-          "$type": "color",
-          "$value": "#c1bab8"
-        },
-        "hover-fill": {
-          "$type": "color",
-          "$value": "#2e272e"
-        },
-        "press-fill": {
-          "$type": "color",
-          "$value": "#3b343b"
-        },
-        "secondary": {
-          "$type": "color",
-          "$value": "#e0718f"
-        },
-        "on-secondary": {
-          "$type": "color",
-          "$value": "#111111"
-        },
-        "secondary-text": {
-          "$type": "color",
-          "$value": "#e27895"
-        },
-        "alt-hover": {
-          "$type": "color",
-          "$value": "#c1617b"
-        },
-        "alt-active": {
-          "$type": "color",
-          "$value": "#b3677c"
-        },
-        "out-hover": {
-          "$type": "color",
-          "$value": "#2d1c20"
-        },
-        "out-active": {
-          "$type": "color",
-          "$value": "#3f2524"
-        },
-        "out-color": {
-          "$type": "color",
-          "$value": "#ee8052"
-        },
-        "out-text": {
-          "$type": "color",
-          "$value": "#ee8052"
         }
       },
       "$extensions": {
@@ -4166,118 +4128,13 @@
       "$description": "secondary tint (fill only)"
     }
   },
-  "named": {
-    "mars-ink-50": {
-      "$type": "color",
-      "$value": "#8d6e67",
-      "$description": "neutral borders and dividers (graphics)",
-      "$extensions": {
-        "celestial": {
-          "group": "neutral borders and dividers",
-          "job": "graphic"
-        }
-      }
-    },
-    "mars-ink-10": {
-      "$type": "color",
-      "$value": "#e6d6d4",
-      "$description": "ink tint — quiet fills",
-      "$extensions": {
-        "celestial": {
-          "group": "ink tint",
-          "job": "fill"
-        }
-      }
-    },
-    "mars-ink-5": {
-      "$type": "color",
-      "$value": "#f0e4e3",
-      "$description": "ink tint — the faintest fill",
-      "$extensions": {
-        "celestial": {
-          "group": "ink tint",
-          "job": "fill"
-        }
-      }
-    },
-    "mars-canvas": {
-      "$type": "color",
-      "$value": "#ebdcda",
-      "$description": "darker warm panel",
-      "$extensions": {
-        "celestial": {
-          "group": "darker warm panel",
-          "job": "fill"
-        }
-      }
-    },
-    "mars-linen": {
-      "$type": "color",
-      "$value": "#e3d0cd",
-      "$description": "warm neutral fill",
-      "$extensions": {
-        "celestial": {
-          "group": "warm neutral fill",
-          "job": "fill"
-        }
-      }
-    },
-    "mars-clay": {
-      "$type": "color",
-      "$value": "#d9c3bf",
-      "$description": "muted UI, disabled and logo-wall grey (graphics)",
-      "$extensions": {
-        "celestial": {
-          "group": "muted UI",
-          "job": "decorative"
-        }
-      }
-    },
-    "mars-beige": {
-      "$type": "color",
-      "$value": "#d6c0bb",
-      "$description": "warm neutral fill — paper tone",
-      "$extensions": {
-        "celestial": {
-          "group": "warm neutral fill",
-          "job": "fill"
-        }
-      }
-    }
-  },
-  "deck": {
-    "accent-1": {
-      "$type": "color",
-      "$value": "#c1440e"
-    },
-    "accent-2": {
-      "$type": "color",
-      "$value": "#8a3415"
-    },
-    "accent-3": {
-      "$type": "color",
-      "$value": "#db9576"
-    },
-    "accent-4": {
-      "$type": "color",
-      "$value": "#451804"
-    },
-    "accent-5": {
-      "$type": "color",
-      "$value": "#735650"
-    },
-    "accent-6": {
-      "$type": "color",
-      "$value": "#edcabc"
-    }
-  },
   "$extensions": {
     "celestial": {
       "themes": {
         "light": "tokens.json",
         "dark": "assets/tokens.dark.json"
       },
-      "layers": "palette → semantic → component (core v1.7): components read their own tokens (button.*, input.*, badge.* …), which point at semantic roles (color.<role>), which point at palette steps; never use a palette step in a component. assets/tokens.resolved.json holds the same values with every reference resolved",
+      "layers": "palette → semantic → component (core v2.0): components read their own tokens (button.*, input.*, badge.* …, and custom.<component>.* for the skill's own components), which point at semantic roles (color.<role>), which point at palette steps; never use a palette step in a component. assets/tokens.resolved.json holds the same values with every reference resolved",
       "preview": {
         "bg": {
           "$type": "color",

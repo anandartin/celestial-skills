@@ -2,7 +2,7 @@
   "$description": "assets/tokens.dark.json with every {reference} replaced by its value, for tools that can't follow references. assets/tokens.dark.json is the source: change that, not this copy.",
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "Nova",
-  "core": "1.7",
+  "core": "2.0",
   "dials": {
     "density": "Default",
     "shape": "Soft",
@@ -43,8 +43,7 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.text.link-visited",
-              "color.secondary"
+              "color.text.link-visited"
             ]
           }
         }
@@ -80,8 +79,7 @@
             "base": true,
             "pinned": [
               "color.text.link",
-              "color.chart.1",
-              "color.accent"
+              "color.chart.1"
             ]
           }
         }
@@ -1221,78 +1219,6 @@
       }
     },
     "action": {
-      "50": {
-        "$type": "color",
-        "$value": "#f6f7fe"
-      },
-      "100": {
-        "$type": "color",
-        "$value": "#ecedfe"
-      },
-      "200": {
-        "$type": "color",
-        "$value": "#d3d7fc"
-      },
-      "300": {
-        "$type": "color",
-        "$value": "#b6bdfb"
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#949ef9"
-      },
-      "450": {
-        "$type": "color",
-        "$value": "#8d98ff"
-      },
-      "475": {
-        "$type": "color",
-        "$value": "#8793ff"
-      },
-      "500": {
-        "$type": "color",
-        "$value": "#717ef7"
-      },
-      "550": {
-        "$type": "color",
-        "$value": "#5968de"
-      },
-      "600": {
-        "$type": "color",
-        "$value": "#4f60f5"
-      },
-      "650": {
-        "$type": "color",
-        "$value": "#4e5cc3"
-      },
-      "700": {
-        "$type": "color",
-        "$value": "#3f4cc3"
-      },
-      "800": {
-        "$type": "color",
-        "$value": "#2f3a93"
-      },
-      "850": {
-        "$type": "color",
-        "$value": "#2f3456"
-      },
-      "900": {
-        "$type": "color",
-        "$value": "#22296a"
-      },
-      "925": {
-        "$type": "color",
-        "$value": "#282c48"
-      },
-      "950": {
-        "$type": "color",
-        "$value": "#171c48"
-      },
-      "base": {
-        "$type": "color",
-        "$value": "#4f60f5"
-      },
       "primary": {
         "background": {
           "default": {
@@ -1538,47 +1464,7 @@
       }
     }
   },
-  "surface": {
-    "ground": {
-      "$type": "color",
-      "$value": "#0d0f14"
-    },
-    "raised": {
-      "$type": "color",
-      "$value": "#161920"
-    },
-    "card": {
-      "$type": "color",
-      "$value": "#161920"
-    },
-    "muted": {
-      "$type": "color",
-      "$value": "#1e222b"
-    }
-  },
-  "ink": {
-    "primary": {
-      "$type": "color",
-      "$value": "#f2f4f8"
-    },
-    "body": {
-      "$type": "color",
-      "$value": "#d5d8e2"
-    },
-    "muted": {
-      "$type": "color",
-      "$value": "#a2a6b4"
-    }
-  },
   "line": {
-    "default": {
-      "$type": "color",
-      "$value": "#2a2e3a"
-    },
-    "input": {
-      "$type": "color",
-      "$value": "#6c7182"
-    },
     "width": {
       "$type": "dimension",
       "$value": "1px"
@@ -1586,70 +1472,6 @@
     "style": {
       "$type": "string",
       "$value": "solid 1px"
-    }
-  },
-  "accent": {
-    "$type": "color",
-    "$value": "#8793ff"
-  },
-  "secondary": {
-    "$type": "color",
-    "$value": "#7ee3ff"
-  },
-  "action": {
-    "primary-bg": {
-      "$type": "color",
-      "$value": "#4f60f5"
-    },
-    "primary-hover": {
-      "$type": "color",
-      "$value": "#5968de"
-    },
-    "primary-active": {
-      "$type": "color",
-      "$value": "#4e5cc3"
-    },
-    "secondary-bg": {
-      "$type": "color",
-      "$value": "#7ee3ff"
-    },
-    "secondary-hover": {
-      "$type": "color",
-      "$value": "#6cc3db"
-    },
-    "secondary-active": {
-      "$type": "color",
-      "$value": "#60adc2"
-    },
-    "outline-hover": {
-      "$type": "color",
-      "$value": "#191c2c"
-    },
-    "ghost-hover": {
-      "$type": "color",
-      "$value": "#24262b"
-    },
-    "focus-ring": {
-      "$type": "color",
-      "$value": "#8793ff"
-    }
-  },
-  "status": {
-    "success": {
-      "$type": "color",
-      "$value": "#45c98b"
-    },
-    "warning": {
-      "$type": "color",
-      "$value": "#e8a94a"
-    },
-    "error": {
-      "$type": "color",
-      "$value": "#f27a5e"
-    },
-    "info": {
-      "$type": "color",
-      "$value": "#7aa7ff"
     }
   },
   "link": {
@@ -1662,30 +1484,6 @@
         "$type": "color",
         "$value": "#7ee3ff"
       }
-    },
-    "default": {
-      "$type": "color",
-      "$value": "#8793ff"
-    },
-    "visited": {
-      "$type": "color",
-      "$value": "#7ee3ff"
-    }
-  },
-  "overlay": {
-    "scrim": {
-      "$type": "color",
-      "$value": "rgba(0,0,0,0.64)"
-    }
-  },
-  "inverse": {
-    "surface": {
-      "$type": "color",
-      "$value": "#f2f4f8"
-    },
-    "ink": {
-      "$type": "color",
-      "$value": "#0d0f14"
     }
   },
   "size": {
@@ -3262,36 +3060,6 @@
     }
   },
   "state": {
-    "hover": {
-      "$type": "color",
-      "$value": "#24262b",
-      "$description": "Fill behind a hovered row, ghost button or menu item"
-    },
-    "pressed": {
-      "$type": "color",
-      "$value": "#323438",
-      "$description": "Fill behind a pressed row, ghost button or menu item"
-    },
-    "selected": {
-      "$type": "color",
-      "$value": "#2f3456",
-      "$description": "Fill behind the selected row, tab, chip or tile"
-    },
-    "on-selected": {
-      "$type": "color",
-      "$value": "#8d98ff",
-      "$description": "Text and icons on the selected fill"
-    },
-    "focus": {
-      "$type": "color",
-      "$value": "#8793ff",
-      "$description": "The focus ring"
-    },
-    "focus-soft": {
-      "$type": "color",
-      "$value": "#282c48",
-      "$description": "A soft halo around focused fields"
-    },
     "disabled-opacity": {
       "$type": "number",
       "$value": 0.4,
@@ -3974,184 +3742,13 @@
       "$description": "focus ring"
     }
   },
-  "named": {
-    "nova-extra-light-grey": {
-      "$type": "color",
-      "$value": "#484a50",
-      "$description": "table stripe and hover fill",
-      "$extensions": {
-        "celestial": {
-          "group": "Table and hover",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-sky-blue-200": {
-      "$type": "color",
-      "$value": "#30627b",
-      "$description": "sky blue ramp — illustrations only, not for data",
-      "$extensions": {
-        "celestial": {
-          "group": "Sky blue ramp",
-          "job": "decorative"
-        }
-      }
-    },
-    "nova-sky-blue-400": {
-      "$type": "color",
-      "$value": "#3d9ac5",
-      "$description": "sky blue ramp — chart series (3:1 on the page)",
-      "$extensions": {
-        "celestial": {
-          "group": "Sky blue ramp",
-          "job": "chart"
-        }
-      }
-    },
-    "nova-light-green-200": {
-      "$type": "color",
-      "$value": "#396e4d",
-      "$description": "green ramp — illustrations only, not for data",
-      "$extensions": {
-        "celestial": {
-          "group": "Green ramp",
-          "job": "decorative"
-        }
-      }
-    },
-    "nova-light-green-400": {
-      "$type": "color",
-      "$value": "#42a260",
-      "$description": "green ramp — chart series (3:1 on the page)",
-      "$extensions": {
-        "celestial": {
-          "group": "Green ramp",
-          "job": "chart"
-        }
-      }
-    },
-    "nova-chip-cyan": {
-      "$type": "color",
-      "$value": "#3d4850",
-      "$description": "chip fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-chip-pink": {
-      "$type": "color",
-      "$value": "#48434e",
-      "$description": "chip fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-chip-orange": {
-      "$type": "color",
-      "$value": "#484545",
-      "$description": "chip fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-chip-teal": {
-      "$type": "color",
-      "$value": "#34484e",
-      "$description": "chip fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-chip-purple": {
-      "$type": "color",
-      "$value": "#444351",
-      "$description": "chip fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-chip-cool": {
-      "$type": "color",
-      "$value": "#42454c",
-      "$description": "chip fill — neutral status, with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-chip-blue": {
-      "$type": "color",
-      "$value": "#414751",
-      "$description": "chip fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-light-green-highlight": {
-      "$type": "color",
-      "$value": "#314c40",
-      "$description": "highlight fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Highlights",
-          "job": "fill"
-        }
-      }
-    }
-  },
-  "deck": {
-    "accent-1": {
-      "$type": "color",
-      "$value": "#8793ff"
-    },
-    "accent-2": {
-      "$type": "color",
-      "$value": "#acb5fd"
-    },
-    "accent-3": {
-      "$type": "color",
-      "$value": "#505895"
-    },
-    "accent-4": {
-      "$type": "color",
-      "$value": "#d5d8e2"
-    },
-    "accent-5": {
-      "$type": "color",
-      "$value": "#a2a6b4"
-    },
-    "accent-6": {
-      "$type": "color",
-      "$value": "#2c304f"
-    }
-  },
   "$extensions": {
     "celestial": {
       "themes": {
         "light": "tokens.json",
         "dark": "assets/tokens.dark.json"
       },
-      "layers": "palette → semantic → component (core v1.7): components read their own tokens (button.*, input.*, badge.* …), which point at semantic roles (color.<role>), which point at palette steps; never use a palette step in a component. assets/tokens.resolved.json holds the same values with every reference resolved",
+      "layers": "palette → semantic → component (core v2.0): components read their own tokens (button.*, input.*, badge.* …, and custom.<component>.* for the skill's own components), which point at semantic roles (color.<role>), which point at palette steps; never use a palette step in a component. assets/tokens.resolved.json holds the same values with every reference resolved",
       "preview": {
         "bg": {
           "$type": "color",

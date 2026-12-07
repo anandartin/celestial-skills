@@ -2,7 +2,7 @@
   "$description": "assets/tokens.dark.json with every {reference} replaced by its value, for tools that can't follow references. assets/tokens.dark.json is the source: change that, not this copy.",
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "USWDS-based",
-  "core": "1.7",
+  "core": "2.0",
   "dials": {
     "density": "Comfortable",
     "shape": "Soft",
@@ -87,8 +87,7 @@
               "color.border.selected",
               "color.action.primary.background.default",
               "color.action.selected.background",
-              "color.chart.1",
-              "color.accent"
+              "color.chart.1"
             ]
           }
         }
@@ -1277,47 +1276,7 @@
       }
     }
   },
-  "surface": {
-    "ground": {
-      "$type": "color",
-      "$value": "#121314"
-    },
-    "raised": {
-      "$type": "color",
-      "$value": "#1c1e1f"
-    },
-    "card": {
-      "$type": "color",
-      "$value": "#1c1e1f"
-    },
-    "muted": {
-      "$type": "color",
-      "$value": "#242729"
-    }
-  },
-  "ink": {
-    "primary": {
-      "$type": "color",
-      "$value": "#e8eaeb"
-    },
-    "body": {
-      "$type": "color",
-      "$value": "#d4d7d9"
-    },
-    "muted": {
-      "$type": "color",
-      "$value": "#a3a9ae"
-    }
-  },
   "line": {
-    "default": {
-      "$type": "color",
-      "$value": "#303336"
-    },
-    "input": {
-      "$type": "color",
-      "$value": "#6d7379"
-    },
     "width": {
       "$type": "dimension",
       "$value": "1px"
@@ -1325,70 +1284,6 @@
     "style": {
       "$type": "string",
       "$value": "solid 1px"
-    }
-  },
-  "accent": {
-    "$type": "color",
-    "$value": "#49a6e9"
-  },
-  "secondary": {
-    "$type": "color",
-    "$value": "#e26965"
-  },
-  "action": {
-    "primary-bg": {
-      "$type": "color",
-      "$value": "#49a6e9"
-    },
-    "primary-hover": {
-      "$type": "color",
-      "$value": "#3f8fc8"
-    },
-    "primary-active": {
-      "$type": "color",
-      "$value": "#4b8bb8"
-    },
-    "secondary-bg": {
-      "$type": "color",
-      "$value": "#49a6e9"
-    },
-    "secondary-hover": {
-      "$type": "color",
-      "$value": "#182229"
-    },
-    "secondary-active": {
-      "$type": "color",
-      "$value": "#1c2d3a"
-    },
-    "outline-hover": {
-      "$type": "color",
-      "$value": "#182229"
-    },
-    "ghost-hover": {
-      "$type": "color",
-      "$value": "#27292a"
-    },
-    "focus-ring": {
-      "$type": "color",
-      "$value": "#49a1e9"
-    }
-  },
-  "status": {
-    "success": {
-      "$type": "color",
-      "$value": "#63d260"
-    },
-    "warning": {
-      "$type": "color",
-      "$value": "#c7a36b"
-    },
-    "error": {
-      "$type": "color",
-      "$value": "#ee6363"
-    },
-    "info": {
-      "$type": "color",
-      "$value": "#7aa7ff"
     }
   },
   "link": {
@@ -1401,30 +1296,6 @@
         "$type": "color",
         "$value": "#e57874"
       }
-    },
-    "default": {
-      "$type": "color",
-      "$value": "#49a6e9"
-    },
-    "visited": {
-      "$type": "color",
-      "$value": "#e57874"
-    }
-  },
-  "overlay": {
-    "scrim": {
-      "$type": "color",
-      "$value": "rgba(0,0,0,0.64)"
-    }
-  },
-  "inverse": {
-    "surface": {
-      "$type": "color",
-      "$value": "#e8eaeb"
-    },
-    "ink": {
-      "$type": "color",
-      "$value": "#121314"
     }
   },
   "size": {
@@ -2759,36 +2630,6 @@
     }
   },
   "state": {
-    "hover": {
-      "$type": "color",
-      "$value": "#27292a",
-      "$description": "Fill behind a hovered row, ghost button or menu item"
-    },
-    "pressed": {
-      "$type": "color",
-      "$value": "#343536",
-      "$description": "Fill behind a pressed row, ghost button or menu item"
-    },
-    "selected": {
-      "$type": "color",
-      "$value": "#213c50",
-      "$description": "Fill behind the selected row, tab, chip or tile"
-    },
-    "on-selected": {
-      "$type": "color",
-      "$value": "#5bafeb",
-      "$description": "Text and icons on the selected fill"
-    },
-    "focus": {
-      "$type": "color",
-      "$value": "#49a1e9",
-      "$description": "The focus ring"
-    },
-    "focus-soft": {
-      "$type": "color",
-      "$value": "#1e3243",
-      "$description": "A soft halo around focused fields"
-    },
     "disabled-opacity": {
       "$type": "number",
       "$value": 0.45,
@@ -3451,39 +3292,13 @@
       "$description": "focus ring"
     }
   },
-  "deck": {
-    "accent-1": {
-      "$type": "color",
-      "$value": "#49a6e9"
-    },
-    "accent-2": {
-      "$type": "color",
-      "$value": "#81beea"
-    },
-    "accent-3": {
-      "$type": "color",
-      "$value": "#306489"
-    },
-    "accent-4": {
-      "$type": "color",
-      "$value": "#d4d7d9"
-    },
-    "accent-5": {
-      "$type": "color",
-      "$value": "#a3a9ae"
-    },
-    "accent-6": {
-      "$type": "color",
-      "$value": "#203849"
-    }
-  },
   "$extensions": {
     "celestial": {
       "themes": {
         "light": "tokens.json",
         "dark": "assets/tokens.dark.json"
       },
-      "layers": "palette → semantic → component (core v1.7): components read their own tokens (button.*, input.*, badge.* …), which point at semantic roles (color.<role>), which point at palette steps; never use a palette step in a component. assets/tokens.resolved.json holds the same values with every reference resolved",
+      "layers": "palette → semantic → component (core v2.0): components read their own tokens (button.*, input.*, badge.* …, and custom.<component>.* for the skill's own components), which point at semantic roles (color.<role>), which point at palette steps; never use a palette step in a component. assets/tokens.resolved.json holds the same values with every reference resolved",
       "preview": {
         "bg": {
           "$type": "color",

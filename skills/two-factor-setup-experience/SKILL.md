@@ -7,7 +7,7 @@ metadata:
   persona: "Freelance translator (38), blind, uses a screen reader"
   domain: "Account security"
   technology: "Web app settings, desktop and mobile"
-  core: "1.7"
+  core: "2.0"
 ---
 
 # Turning on two-step verification and saving recovery codes
@@ -16,7 +16,7 @@ A customer adds a second step to sign-in using an authenticator app, a security 
 
 **Outcome** — At least 80% of people who start set-up finish with a tested second factor and saved recovery codes, and lockouts after set-up stay under 1%.
 
-This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.7 components and patterns, and let the active design skill render them.
+This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v2.0 components and patterns, and let the active design skill render them.
 
 ---
 

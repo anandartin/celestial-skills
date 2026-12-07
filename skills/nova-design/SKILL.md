@@ -2,7 +2,7 @@
 name: nova-design
 description: "Design-system skill for Nova, the HAI Automation Platform: Poppins everywhere (headings 500 with −2% tracking, body 400 tracked open), a near-white #FAFCFE canvas with white cards, Nova Primary Blue #3C4EEE for primary actions and links, Secondary Sky Blue #7EE3FF for secondary actions, #0A0908 ink, #E6E6E9 hairlines, 7px buttons, 8px inputs and cards, Lucide-style line icons, and a white asterisk-star wordmark on black. Use for any Nova-branded product UI, marketing page, doc, deck or graphic. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
 metadata:
-  core: "1.7"
+  core: "2.0"
   dials: "{ density: default, shape: soft, depth: flat, contrast: standard }"
   accent-scope: "primary actions, links and selected states"
   icons: "lucide"
@@ -20,7 +20,7 @@ Everything in this skill is read from the Nova Figma design system (Logo, Color 
 ## Where these values come from
 - **No reference link recorded:** the values come from this skill's own brief or design source (see the introduction), not from a linked website.
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
-- **Celestial core v1.7:** spacing, grid, motion and the accessibility minimums.
+- **Celestial core v2.0:** spacing, grid, motion and the accessibility minimums.
 - **Off the core ladders:** 5 values (listed under `overrides` in the frontmatter, each with its reason).
 
 ## Brand Personality
@@ -125,7 +125,7 @@ body { font: 400 16px/22px var(--nova-font); letter-spacing: 0.02em; color: #0A0
 - Depth: Flat. Inputs carry a soft inner shadow (`inset 0 2px 2px -1px rgba(74,74,104,.1)`); small menus may use `0 1px 3px rgba(10,13,18,.1)`. Cards sit on the page without shadow.
 - Density: Default. Controls 52 / 44 / 32px (large / medium / small); inputs 48px.
 
-Everything else follows Celestial core v1.7.
+Everything else follows Celestial core v2.0.
 
 ---
 

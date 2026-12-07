@@ -7,7 +7,7 @@ metadata:
   persona: "Support agent (31); team lead Hana; specialist team on call"
   domain: "Customer support · operations"
   technology: "Web app (agent workspace)"
-  core: "1.7"
+  core: "2.0"
 ---
 
 # Triaging support tickets with AI suggestions and agent review
@@ -18,7 +18,7 @@ Incoming tickets are categorised and prioritised with AI suggestions, agents con
 
 **Agent and system (HAI).** If the product has an AI assistant or agent, build every step marked "Agent and system (HAI)" exactly as recorded — mode, trigger, goal, actions, failure response and handover; no step runs above Advisory — and open the HAI skill (`hai-experience`, Human-Centred Agentic Intelligence) for the full rules. The AI always calls itself an "AI assistant" or "AI agent", never just "agent".
 
-This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.7 components and patterns, and let the active design skill render them.
+This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v2.0 components and patterns, and let the active design skill render them.
 
 ---
 

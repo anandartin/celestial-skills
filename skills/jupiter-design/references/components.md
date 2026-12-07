@@ -2,7 +2,7 @@
 
 Part of the Jupiter Admin Kit design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for building or reviewing a component: anatomy, sizes, variants, every state, and this skill's own custom components. Every value here comes from the same tokens as `tokens.json`.
 
-## Components (core v1.7)
+## Components (core v2.0)
 Every component's anatomy and states are core: Jupiter Admin Kit only supplies the token values. Control sizes for Jupiter Admin Kit: SM 28px · MD 36px · LG 44px · XL 56px; anything under 44px keeps a 44px hit area on touch. Borders are drawn inside. Disabled is 0.45 opacity with `aria-disabled`.
 
 | Group | Component | Anatomy | Sizes | States | Keyboard and accessibility |

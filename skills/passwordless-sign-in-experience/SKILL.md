@@ -7,7 +7,7 @@ metadata:
   persona: "Retired teacher (72), signs in on a tablet and a laptop"
   domain: "Authentication"
   technology: "Web app on desktop, tablet and phone"
-  core: "1.7"
+  core: "2.0"
 ---
 
 # Signing in with a passkey or one-time link, with a fallback
@@ -16,7 +16,7 @@ A returning customer signs in with a passkey on their device or a one-time email
 
 **Outcome** — At least 90% of sign-in attempts succeed on the first method chosen, and nobody is left without a working way back in.
 
-This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.7 components and patterns, and let the active design skill render them.
+This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v2.0 components and patterns, and let the active design skill render them.
 
 ---
 

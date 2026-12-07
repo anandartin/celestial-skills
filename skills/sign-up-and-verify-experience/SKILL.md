@@ -7,7 +7,7 @@ metadata:
   persona: "Student (22), signing up on a phone"
   domain: "Consumer accounts and consent"
   technology: "Responsive web app (mobile first)"
-  core: "1.7"
+  core: "2.0"
 ---
 
 # Creating an account and verifying email on a consumer web app
@@ -16,7 +16,7 @@ A new customer creates an account with only an email and password, confirms the 
 
 **Outcome** — At least 75% of people who start sign-up reach a verified account within five minutes, with fewer than 2% contacting support about the verification email.
 
-This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.7 components and patterns, and let the active design skill render them.
+This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v2.0 components and patterns, and let the active design skill render them.
 
 ---
 

@@ -7,7 +7,7 @@ metadata:
   persona: "New customer (24), first full-time job"
   domain: "Retail banking"
   technology: "Mobile web and native app (iOS / Android)"
-  core: "1.7"
+  core: "2.0"
 ---
 
 # Opening a current account online for a new customer
@@ -18,7 +18,7 @@ A new customer opens a current account on their phone, proves who they are once,
 
 **Agent and system (HAI).** If the product has an AI assistant or agent, build every step marked "Agent and system (HAI)" exactly as recorded — mode, trigger, goal, actions, failure response and handover; no step runs above Advisory — and open the HAI skill (`hai-experience`, Human-Centred Agentic Intelligence) for the full rules. The AI always calls itself an "AI assistant" or "AI agent", never just "agent".
 
-This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.7 components and patterns, and let the active design skill render them.
+This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v2.0 components and patterns, and let the active design skill render them.
 
 ---
 

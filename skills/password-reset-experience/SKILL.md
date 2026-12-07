@@ -7,7 +7,7 @@ metadata:
   persona: "Warehouse supervisor (54), resets on a work break"
   domain: "Account recovery"
   technology: "Responsive web, often reached from the sign-in screen"
-  core: "1.7"
+  core: "2.0"
 ---
 
 # Resetting a forgotten password safely
@@ -16,7 +16,7 @@ A customer who has forgotten their password proves control of their email, sets 
 
 **Outcome** — At least 85% of reset requests end in a successful sign-in within ten minutes, with no account-existence leaks and every reset notified.
 
-This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.7 components and patterns, and let the active design skill render them.
+This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v2.0 components and patterns, and let the active design skill render them.
 
 ---
 

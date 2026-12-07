@@ -2,7 +2,7 @@
   "$description": "tokens.json with every {reference} replaced by its value, for tools that can't follow references. tokens.json is the source: change that, not this copy.",
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "Nova",
-  "core": "1.7",
+  "core": "2.0",
   "dials": {
     "density": "Default",
     "shape": "Soft",
@@ -116,8 +116,7 @@
               "color.action.primary.background.default",
               "color.action.selected.background",
               "color.focus.ring",
-              "color.chart.1",
-              "color.accent"
+              "color.chart.1"
             ]
           }
         }
@@ -203,8 +202,7 @@
           "celestial": {
             "base": true,
             "pinned": [
-              "color.action.secondary.background.default",
-              "color.secondary"
+              "color.action.secondary.background.default"
             ]
           }
         }
@@ -1394,47 +1392,7 @@
       }
     }
   },
-  "surface": {
-    "ground": {
-      "$type": "color",
-      "$value": "#fafcfe"
-    },
-    "raised": {
-      "$type": "color",
-      "$value": "#ffffff"
-    },
-    "card": {
-      "$type": "color",
-      "$value": "#ffffff"
-    },
-    "muted": {
-      "$type": "color",
-      "$value": "#f5f5f5"
-    }
-  },
-  "ink": {
-    "primary": {
-      "$type": "color",
-      "$value": "#0a0908"
-    },
-    "body": {
-      "$type": "color",
-      "$value": "#4a4a68"
-    },
-    "muted": {
-      "$type": "color",
-      "$value": "#66666e"
-    }
-  },
   "line": {
-    "default": {
-      "$type": "color",
-      "$value": "#e6e6e9"
-    },
-    "input": {
-      "$type": "color",
-      "$value": "#181d21"
-    },
     "width": {
       "$type": "dimension",
       "$value": "1px"
@@ -1442,70 +1400,6 @@
     "style": {
       "$type": "string",
       "$value": "solid 1px"
-    }
-  },
-  "accent": {
-    "$type": "color",
-    "$value": "#3c4eee"
-  },
-  "secondary": {
-    "$type": "color",
-    "$value": "#7ee3ff"
-  },
-  "action": {
-    "primary-bg": {
-      "$type": "color",
-      "$value": "#3c4eee"
-    },
-    "primary-hover": {
-      "$type": "color",
-      "$value": "#303cbd"
-    },
-    "primary-active": {
-      "$type": "color",
-      "$value": "#232c8c"
-    },
-    "secondary-bg": {
-      "$type": "color",
-      "$value": "#7ee3ff"
-    },
-    "secondary-hover": {
-      "$type": "color",
-      "$value": "#6cc3db"
-    },
-    "secondary-active": {
-      "$type": "color",
-      "$value": "#60adc2"
-    },
-    "outline-hover": {
-      "$type": "color",
-      "$value": "#e7ebfc"
-    },
-    "ghost-hover": {
-      "$type": "color",
-      "$value": "#ecedef"
-    },
-    "focus-ring": {
-      "$type": "color",
-      "$value": "#3c4eee"
-    }
-  },
-  "status": {
-    "success": {
-      "$type": "color",
-      "$value": "#06824c"
-    },
-    "warning": {
-      "$type": "color",
-      "$value": "#a66100"
-    },
-    "error": {
-      "$type": "color",
-      "$value": "#cc3c1d"
-    },
-    "info": {
-      "$type": "color",
-      "$value": "#2f62d0"
     }
   },
   "link": {
@@ -1518,30 +1412,6 @@
         "$type": "color",
         "$value": "#3f7280"
       }
-    },
-    "default": {
-      "$type": "color",
-      "$value": "#3c4eee"
-    },
-    "visited": {
-      "$type": "color",
-      "$value": "#3f7280"
-    }
-  },
-  "overlay": {
-    "scrim": {
-      "$type": "color",
-      "$value": "rgba(10,9,8,0.48)"
-    }
-  },
-  "inverse": {
-    "surface": {
-      "$type": "color",
-      "$value": "#0a0908"
-    },
-    "ink": {
-      "$type": "color",
-      "$value": "#fafcfe"
     }
   },
   "size": {
@@ -3118,36 +2988,6 @@
     }
   },
   "state": {
-    "hover": {
-      "$type": "color",
-      "$value": "#ecedef",
-      "$description": "Fill behind a hovered row, ghost button or menu item"
-    },
-    "pressed": {
-      "$type": "color",
-      "$value": "#e2e4e5",
-      "$description": "Fill behind a pressed row, ghost button or menu item"
-    },
-    "selected": {
-      "$type": "color",
-      "$value": "#dfe4fc",
-      "$description": "Fill behind the selected row, tab, chip or tile"
-    },
-    "on-selected": {
-      "$type": "color",
-      "$value": "#3c4eee",
-      "$description": "Text and icons on the selected fill"
-    },
-    "focus": {
-      "$type": "color",
-      "$value": "#3c4eee",
-      "$description": "The focus ring"
-    },
-    "focus-soft": {
-      "$type": "color",
-      "$value": "#d0d6fa",
-      "$description": "A soft halo around focused fields"
-    },
     "disabled-opacity": {
       "$type": "number",
       "$value": 0.4,
@@ -3736,123 +3576,548 @@
   },
   "modes": {
     "dark": {
-      "$description": "Dark values under the v1.0–v1.6 names, resolved. The dark palette, semantic roles and component tokens as references are in assets/tokens.dark.json (core v1.7).",
+      "$description": "Dark mode: the semantic roles (color.<role>) resolved. The dark palette, semantic roles and component tokens as references are in assets/tokens.dark.json.",
       "source": {
         "$type": "string",
         "$value": "drafted"
       },
-      "surface": {
-        "ground": {
-          "$type": "color",
-          "$value": "#0d0f14"
+      "color": {
+        "background": {
+          "canvas": {
+            "$type": "color",
+            "$value": "#0d0f14",
+            "$description": "The page behind everything"
+          },
+          "subtle": {
+            "$type": "color",
+            "$value": "#1e222b",
+            "$description": "Bands, wells and alternate sections"
+          },
+          "inverse": {
+            "$type": "color",
+            "$value": "#f2f4f8",
+            "$description": "Inverse sections, tooltips and snackbars"
+          }
         },
-        "card": {
-          "$type": "color",
-          "$value": "#161920"
+        "surface": {
+          "default": {
+            "$type": "color",
+            "$value": "#161920",
+            "$description": "Cards, panels, menus and fields"
+          },
+          "raised": {
+            "$type": "color",
+            "$value": "#161920",
+            "$description": "Navigation and raised areas"
+          },
+          "selected": {
+            "$type": "color",
+            "$value": "#2f3456",
+            "$description": "The selected row, tab, chip or tile"
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "#24262b",
+            "$description": "Behind a hovered row, menu item or ghost button"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "#323438",
+            "$description": "Behind a pressed row, menu item or ghost button"
+          }
         },
-        "muted": {
-          "$type": "color",
-          "$value": "#1e222b"
-        }
-      },
-      "ink": {
-        "primary": {
-          "$type": "color",
-          "$value": "#f2f4f8"
+        "text": {
+          "primary": {
+            "$type": "color",
+            "$value": "#f2f4f8",
+            "$description": "Headings and primary text"
+          },
+          "body": {
+            "$type": "color",
+            "$value": "#d5d8e2",
+            "$description": "Running text"
+          },
+          "secondary": {
+            "$type": "color",
+            "$value": "#a2a6b4",
+            "$description": "Captions, hints and help text"
+          },
+          "disabled": {
+            "$type": "color",
+            "$value": "#494b54",
+            "$description": "Disabled text: secondary text at 40% over the canvas. Exempt from contrast; components still draw disabled with opacity"
+          },
+          "inverse": {
+            "$type": "color",
+            "$value": "#0d0f14",
+            "$description": "Text on the inverse background"
+          },
+          "link": {
+            "$type": "color",
+            "$value": "#8793ff",
+            "$description": "Text links"
+          },
+          "link-visited": {
+            "$type": "color",
+            "$value": "#7ee3ff",
+            "$description": "Visited links"
+          },
+          "on-selected": {
+            "$type": "color",
+            "$value": "#8d98ff",
+            "$description": "Text and icons on the selected surface"
+          }
         },
-        "body": {
-          "$type": "color",
-          "$value": "#d5d8e2"
+        "icon": {
+          "primary": {
+            "$type": "color",
+            "$value": "#f2f4f8",
+            "$description": "Icons beside primary text and on their own"
+          },
+          "secondary": {
+            "$type": "color",
+            "$value": "#a2a6b4",
+            "$description": "Icons beside secondary text"
+          },
+          "disabled": {
+            "$type": "color",
+            "$value": "#494b54",
+            "$description": "Disabled icons. Exempt from contrast"
+          }
         },
-        "muted": {
-          "$type": "color",
-          "$value": "#a2a6b4"
-        }
-      },
-      "line": {
-        "default": {
-          "$type": "color",
-          "$value": "#2a2e3a"
+        "border": {
+          "subtle": {
+            "$type": "color",
+            "$value": "#2a2e3a",
+            "$description": "Dividers between rows and sections"
+          },
+          "default": {
+            "$type": "color",
+            "$value": "#2a2e3a",
+            "$description": "The edge of cards and panels"
+          },
+          "strong": {
+            "$type": "color",
+            "$value": "#6c7182",
+            "$description": "Inputs, checkboxes and radios: 3:1 against the page"
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "#d5d8e2",
+            "$description": "A field border under the pointer"
+          },
+          "selected": {
+            "$type": "color",
+            "$value": "#8793ff",
+            "$description": "The selected item, tab or tile"
+          },
+          "error": {
+            "$type": "color",
+            "$value": "#f27a5e",
+            "$description": "A field with an error, always with a message"
+          }
         },
-        "input": {
-          "$type": "color",
-          "$value": "#6c7182"
-        }
-      },
-      "accent": {
-        "$type": "color",
-        "$value": "#8793ff"
-      },
-      "secondary": {
-        "$type": "color",
-        "$value": "#7ee3ff"
-      },
-      "action": {
-        "primary-bg": {
-          "$type": "color",
-          "$value": "#4f60f5"
+        "action": {
+          "primary": {
+            "background": {
+              "default": {
+                "$type": "color",
+                "$value": "#4f60f5",
+                "$description": "The primary button"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "#5968de",
+                "$description": "The primary button, hovered"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "#4e5cc3",
+                "$description": "The primary button, pressed"
+              }
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#ffffff",
+              "$description": "The label on the primary button"
+            }
+          },
+          "secondary": {
+            "background": {
+              "default": {
+                "$type": "color",
+                "$value": "#7ee3ff",
+                "$description": "The secondary button"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "#6cc3db",
+                "$description": "The secondary button, hovered"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "#60adc2",
+                "$description": "The secondary button, pressed"
+              }
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#111111",
+              "$description": "The label on the secondary button"
+            }
+          },
+          "destructive": {
+            "background": {
+              "default": {
+                "$type": "color",
+                "$value": "#f27a5e",
+                "$description": "A button that deletes or cannot be undone"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "#d06951",
+                "$description": "The destructive button, hovered"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "#bf6d59",
+                "$description": "The destructive button, pressed"
+              }
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#111111",
+              "$description": "The label on the destructive button"
+            }
+          },
+          "outline": {
+            "border": {
+              "$type": "color",
+              "$value": "#8793ff",
+              "$description": "The outline button's border"
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#8793ff",
+              "$description": "The outline button's label"
+            },
+            "background": {
+              "hover": {
+                "$type": "color",
+                "$value": "#191c2c",
+                "$description": "The outline button, hovered"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "#23273e",
+                "$description": "The outline button, pressed"
+              }
+            }
+          },
+          "ghost": {
+            "background": {
+              "hover": {
+                "$type": "color",
+                "$value": "#24262b",
+                "$description": "A ghost button or icon button, hovered"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "#323438",
+                "$description": "A ghost button or icon button, pressed"
+              }
+            }
+          },
+          "selected": {
+            "background": {
+              "$type": "color",
+              "$value": "#8793ff",
+              "$description": "A checked checkbox, radio, switch or other selected control"
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#111111",
+              "$description": "The tick, dot or label on a selected control"
+            }
+          }
         },
-        "primary-hover": {
-          "$type": "color",
-          "$value": "#5968de"
+        "feedback": {
+          "success": {
+            "default": {
+              "$type": "color",
+              "$value": "#45c98b",
+              "$description": "The success colour: icons, borders and short text"
+            },
+            "subtle": {
+              "$type": "color",
+              "$value": "#152b26",
+              "$description": "A tinted success background (alerts, badges)"
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#45c98b",
+              "$description": "Success text on the page or on the success tint"
+            }
+          },
+          "warning": {
+            "default": {
+              "$type": "color",
+              "$value": "#e8a94a",
+              "$description": "The warning colour: icons, borders and short text"
+            },
+            "subtle": {
+              "$type": "color",
+              "$value": "#2e261c",
+              "$description": "A tinted warning background (alerts, badges)"
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#e8a94a",
+              "$description": "Warning text on the page or on the warning tint"
+            }
+          },
+          "error": {
+            "default": {
+              "$type": "color",
+              "$value": "#f27a5e",
+              "$description": "The error colour: icons, borders and short text"
+            },
+            "subtle": {
+              "$type": "color",
+              "$value": "#2f1f1f",
+              "$description": "A tinted error background (alerts, badges)"
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#f27a5e",
+              "$description": "Error text on the page or on the error tint"
+            }
+          },
+          "info": {
+            "default": {
+              "$type": "color",
+              "$value": "#7aa7ff",
+              "$description": "The info colour: icons, borders and short text"
+            },
+            "subtle": {
+              "$type": "color",
+              "$value": "#1d2637",
+              "$description": "A tinted info background (alerts, badges)"
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#7aa7ff",
+              "$description": "Info text on the page or on the info tint"
+            }
+          }
         },
-        "primary-active": {
-          "$type": "color",
-          "$value": "#4e5cc3"
+        "focus": {
+          "ring": {
+            "$type": "color",
+            "$value": "#8793ff",
+            "$description": "The focus ring on every interactive element"
+          },
+          "halo": {
+            "$type": "color",
+            "$value": "#282c48",
+            "$description": "A soft halo around focused fields"
+          }
         },
-        "primary-label": {
-          "$type": "color",
-          "$value": "#ffffff"
+        "overlay": {
+          "scrim": {
+            "$type": "color",
+            "$value": "rgba(0,0,0,0.64)",
+            "$description": "Behind dialogs and drawers"
+          }
         },
-        "outline-hover": {
-          "$type": "color",
-          "$value": "#191c2c"
+        "chart": {
+          "1": {
+            "$type": "color",
+            "$value": "#8793ff",
+            "$description": "Data series 1, in order"
+          },
+          "2": {
+            "$type": "color",
+            "$value": "#acb5fd",
+            "$description": "Data series 2, in order"
+          },
+          "3": {
+            "$type": "color",
+            "$value": "#505895",
+            "$description": "Data series 3, in order"
+          },
+          "4": {
+            "$type": "color",
+            "$value": "#d5d8e2",
+            "$description": "Data series 4, in order"
+          },
+          "5": {
+            "$type": "color",
+            "$value": "#a2a6b4",
+            "$description": "Data series 5, in order"
+          },
+          "6": {
+            "$type": "color",
+            "$value": "#2c304f",
+            "$description": "Data series 6, in order"
+          }
         },
-        "ghost-hover": {
-          "$type": "color",
-          "$value": "#24262b"
+        "brand": {
+          "base": {
+            "$type": "color",
+            "$value": "#8793ff"
+          }
         },
-        "focus-ring": {
-          "$type": "color",
-          "$value": "#8793ff"
-        }
-      },
-      "status": {
-        "success": {
-          "$type": "color",
-          "$value": "#45c98b"
+        "secondary": {
+          "base": {
+            "$type": "color",
+            "$value": "#7ee3ff"
+          }
         },
-        "warning": {
-          "$type": "color",
-          "$value": "#e8a94a"
-        },
-        "error": {
-          "$type": "color",
-          "$value": "#f27a5e"
-        }
-      },
-      "link": {
-        "default": {
-          "$type": "color",
-          "$value": "#8d98ff"
-        }
-      },
-      "state": {
-        "hover": {
-          "$type": "color",
-          "$value": "#24262b"
-        },
-        "pressed": {
-          "$type": "color",
-          "$value": "#323438"
-        },
-        "selected": {
-          "$type": "color",
-          "$value": "#2f3456"
-        },
-        "on-selected": {
-          "$type": "color",
-          "$value": "#8d98ff"
+        "named": {
+          "nova-extra-light-grey": {
+            "$type": "color",
+            "$value": "#484a50",
+            "$description": "table stripe and hover fill",
+            "$extensions": {
+              "celestial": {
+                "group": "Table and hover",
+                "job": "fill"
+              }
+            }
+          },
+          "nova-sky-blue-200": {
+            "$type": "color",
+            "$value": "#30627b",
+            "$description": "sky blue ramp — illustrations only, not for data",
+            "$extensions": {
+              "celestial": {
+                "group": "Sky blue ramp",
+                "job": "decorative"
+              }
+            }
+          },
+          "nova-sky-blue-400": {
+            "$type": "color",
+            "$value": "#3d9ac5",
+            "$description": "sky blue ramp — chart series (3:1 on the page)",
+            "$extensions": {
+              "celestial": {
+                "group": "Sky blue ramp",
+                "job": "chart"
+              }
+            }
+          },
+          "nova-light-green-200": {
+            "$type": "color",
+            "$value": "#396e4d",
+            "$description": "green ramp — illustrations only, not for data",
+            "$extensions": {
+              "celestial": {
+                "group": "Green ramp",
+                "job": "decorative"
+              }
+            }
+          },
+          "nova-light-green-400": {
+            "$type": "color",
+            "$value": "#42a260",
+            "$description": "green ramp — chart series (3:1 on the page)",
+            "$extensions": {
+              "celestial": {
+                "group": "Green ramp",
+                "job": "chart"
+              }
+            }
+          },
+          "nova-chip-cyan": {
+            "$type": "color",
+            "$value": "#3d4850",
+            "$description": "chip fill — with ink text",
+            "$extensions": {
+              "celestial": {
+                "group": "Chip fills",
+                "job": "fill"
+              }
+            }
+          },
+          "nova-chip-pink": {
+            "$type": "color",
+            "$value": "#48434e",
+            "$description": "chip fill — with ink text",
+            "$extensions": {
+              "celestial": {
+                "group": "Chip fills",
+                "job": "fill"
+              }
+            }
+          },
+          "nova-chip-orange": {
+            "$type": "color",
+            "$value": "#484545",
+            "$description": "chip fill — with ink text",
+            "$extensions": {
+              "celestial": {
+                "group": "Chip fills",
+                "job": "fill"
+              }
+            }
+          },
+          "nova-chip-teal": {
+            "$type": "color",
+            "$value": "#34484e",
+            "$description": "chip fill — with ink text",
+            "$extensions": {
+              "celestial": {
+                "group": "Chip fills",
+                "job": "fill"
+              }
+            }
+          },
+          "nova-chip-purple": {
+            "$type": "color",
+            "$value": "#444351",
+            "$description": "chip fill — with ink text",
+            "$extensions": {
+              "celestial": {
+                "group": "Chip fills",
+                "job": "fill"
+              }
+            }
+          },
+          "nova-chip-cool": {
+            "$type": "color",
+            "$value": "#42454c",
+            "$description": "chip fill — neutral status, with ink text",
+            "$extensions": {
+              "celestial": {
+                "group": "Chip fills",
+                "job": "fill"
+              }
+            }
+          },
+          "nova-chip-blue": {
+            "$type": "color",
+            "$value": "#414751",
+            "$description": "chip fill — with ink text",
+            "$extensions": {
+              "celestial": {
+                "group": "Chip fills",
+                "job": "fill"
+              }
+            }
+          },
+          "nova-light-green-highlight": {
+            "$type": "color",
+            "$value": "#314c40",
+            "$description": "highlight fill — with ink text",
+            "$extensions": {
+              "celestial": {
+                "group": "Highlights",
+                "job": "fill"
+              }
+            }
+          }
         }
       },
       "palette": {
@@ -3945,309 +4210,6 @@
           "$type": "color",
           "$value": "#8793ff",
           "$description": "focus ring"
-        }
-      },
-      "named": {
-        "nova-extra-light-grey": {
-          "$type": "color",
-          "$value": "#484a50",
-          "$description": "table stripe and hover fill",
-          "$extensions": {
-            "celestial": {
-              "group": "Table and hover",
-              "job": "fill"
-            }
-          }
-        },
-        "nova-sky-blue-200": {
-          "$type": "color",
-          "$value": "#30627b",
-          "$description": "sky blue ramp — illustrations only, not for data",
-          "$extensions": {
-            "celestial": {
-              "group": "Sky blue ramp",
-              "job": "decorative"
-            }
-          }
-        },
-        "nova-sky-blue-400": {
-          "$type": "color",
-          "$value": "#3d9ac5",
-          "$description": "sky blue ramp — chart series (3:1 on the page)",
-          "$extensions": {
-            "celestial": {
-              "group": "Sky blue ramp",
-              "job": "chart"
-            }
-          }
-        },
-        "nova-light-green-200": {
-          "$type": "color",
-          "$value": "#396e4d",
-          "$description": "green ramp — illustrations only, not for data",
-          "$extensions": {
-            "celestial": {
-              "group": "Green ramp",
-              "job": "decorative"
-            }
-          }
-        },
-        "nova-light-green-400": {
-          "$type": "color",
-          "$value": "#42a260",
-          "$description": "green ramp — chart series (3:1 on the page)",
-          "$extensions": {
-            "celestial": {
-              "group": "Green ramp",
-              "job": "chart"
-            }
-          }
-        },
-        "nova-chip-cyan": {
-          "$type": "color",
-          "$value": "#3d4850",
-          "$description": "chip fill — with ink text",
-          "$extensions": {
-            "celestial": {
-              "group": "Chip fills",
-              "job": "fill"
-            }
-          }
-        },
-        "nova-chip-pink": {
-          "$type": "color",
-          "$value": "#48434e",
-          "$description": "chip fill — with ink text",
-          "$extensions": {
-            "celestial": {
-              "group": "Chip fills",
-              "job": "fill"
-            }
-          }
-        },
-        "nova-chip-orange": {
-          "$type": "color",
-          "$value": "#484545",
-          "$description": "chip fill — with ink text",
-          "$extensions": {
-            "celestial": {
-              "group": "Chip fills",
-              "job": "fill"
-            }
-          }
-        },
-        "nova-chip-teal": {
-          "$type": "color",
-          "$value": "#34484e",
-          "$description": "chip fill — with ink text",
-          "$extensions": {
-            "celestial": {
-              "group": "Chip fills",
-              "job": "fill"
-            }
-          }
-        },
-        "nova-chip-purple": {
-          "$type": "color",
-          "$value": "#444351",
-          "$description": "chip fill — with ink text",
-          "$extensions": {
-            "celestial": {
-              "group": "Chip fills",
-              "job": "fill"
-            }
-          }
-        },
-        "nova-chip-cool": {
-          "$type": "color",
-          "$value": "#42454c",
-          "$description": "chip fill — neutral status, with ink text",
-          "$extensions": {
-            "celestial": {
-              "group": "Chip fills",
-              "job": "fill"
-            }
-          }
-        },
-        "nova-chip-blue": {
-          "$type": "color",
-          "$value": "#414751",
-          "$description": "chip fill — with ink text",
-          "$extensions": {
-            "celestial": {
-              "group": "Chip fills",
-              "job": "fill"
-            }
-          }
-        },
-        "nova-light-green-highlight": {
-          "$type": "color",
-          "$value": "#314c40",
-          "$description": "highlight fill — with ink text",
-          "$extensions": {
-            "celestial": {
-              "group": "Highlights",
-              "job": "fill"
-            }
-          }
-        }
-      },
-      "theme": {
-        "bg": {
-          "$type": "color",
-          "$value": "#0d0f14"
-        },
-        "surface": {
-          "$type": "color",
-          "$value": "#161920"
-        },
-        "band": {
-          "$type": "color",
-          "$value": "#1e222b"
-        },
-        "ink": {
-          "$type": "color",
-          "$value": "#f2f4f8"
-        },
-        "ink2": {
-          "$type": "color",
-          "$value": "#d5d8e2"
-        },
-        "muted": {
-          "$type": "color",
-          "$value": "#a2a6b4"
-        },
-        "line": {
-          "$type": "color",
-          "$value": "#2a2e3a"
-        },
-        "line-strong": {
-          "$type": "color",
-          "$value": "#6c7182"
-        },
-        "accent": {
-          "$type": "color",
-          "$value": "#8793ff"
-        },
-        "on-accent": {
-          "$type": "color",
-          "$value": "#111111"
-        },
-        "accent-text": {
-          "$type": "color",
-          "$value": "#8d98ff"
-        },
-        "btn": {
-          "$type": "color",
-          "$value": "#4f60f5"
-        },
-        "on-btn": {
-          "$type": "color",
-          "$value": "#ffffff"
-        },
-        "on-bad": {
-          "$type": "color",
-          "$value": "#111111"
-        },
-        "accent-soft": {
-          "$type": "color",
-          "$value": "#2f3456"
-        },
-        "on-ink": {
-          "$type": "color",
-          "$value": "#111111"
-        },
-        "ok": {
-          "$type": "color",
-          "$value": "#45c98b"
-        },
-        "warn": {
-          "$type": "color",
-          "$value": "#e8a94a"
-        },
-        "bad": {
-          "$type": "color",
-          "$value": "#f27a5e"
-        },
-        "ok-text": {
-          "$type": "color",
-          "$value": "#45c98b"
-        },
-        "warn-text": {
-          "$type": "color",
-          "$value": "#e8a94a"
-        },
-        "bad-text": {
-          "$type": "color",
-          "$value": "#f27a5e"
-        },
-        "sec-hex": {
-          "$type": "color",
-          "$value": "#8793ff"
-        },
-        "btn-hover": {
-          "$type": "color",
-          "$value": "#5968de"
-        },
-        "btn-active": {
-          "$type": "color",
-          "$value": "#4e5cc3"
-        },
-        "focus": {
-          "$type": "color",
-          "$value": "#8793ff"
-        },
-        "focus-soft": {
-          "$type": "color",
-          "$value": "#282c48"
-        },
-        "ink-hover": {
-          "$type": "color",
-          "$value": "#c2c3c6"
-        },
-        "hover-fill": {
-          "$type": "color",
-          "$value": "#24262b"
-        },
-        "press-fill": {
-          "$type": "color",
-          "$value": "#323438"
-        },
-        "secondary": {
-          "$type": "color",
-          "$value": "#7ee3ff"
-        },
-        "on-secondary": {
-          "$type": "color",
-          "$value": "#111111"
-        },
-        "secondary-text": {
-          "$type": "color",
-          "$value": "#7ee3ff"
-        },
-        "alt-hover": {
-          "$type": "color",
-          "$value": "#6cc3db"
-        },
-        "alt-active": {
-          "$type": "color",
-          "$value": "#60adc2"
-        },
-        "out-hover": {
-          "$type": "color",
-          "$value": "#191c2c"
-        },
-        "out-active": {
-          "$type": "color",
-          "$value": "#23273e"
-        },
-        "out-color": {
-          "$type": "color",
-          "$value": "#8793ff"
-        },
-        "out-text": {
-          "$type": "color",
-          "$value": "#8793ff"
         }
       },
       "$extensions": {
@@ -4353,184 +4315,13 @@
       "$description": "body text — long-form copy"
     }
   },
-  "named": {
-    "nova-extra-light-grey": {
-      "$type": "color",
-      "$value": "#f8f8f8",
-      "$description": "table stripe and hover fill",
-      "$extensions": {
-        "celestial": {
-          "group": "Table and hover",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-sky-blue-200": {
-      "$type": "color",
-      "$value": "#5ac8fa",
-      "$description": "sky blue ramp — illustrations only, not for data",
-      "$extensions": {
-        "celestial": {
-          "group": "Sky blue ramp",
-          "job": "decorative"
-        }
-      }
-    },
-    "nova-sky-blue-400": {
-      "$type": "color",
-      "$value": "#3d9ac5",
-      "$description": "sky blue ramp — chart series (3:1 on the page)",
-      "$extensions": {
-        "celestial": {
-          "group": "Sky blue ramp",
-          "job": "chart"
-        }
-      }
-    },
-    "nova-light-green-200": {
-      "$type": "color",
-      "$value": "#6fe392",
-      "$description": "green ramp — illustrations only, not for data",
-      "$extensions": {
-        "celestial": {
-          "group": "Green ramp",
-          "job": "decorative"
-        }
-      }
-    },
-    "nova-light-green-400": {
-      "$type": "color",
-      "$value": "#42a260",
-      "$description": "green ramp — chart series (3:1 on the page)",
-      "$extensions": {
-        "celestial": {
-          "group": "Green ramp",
-          "job": "chart"
-        }
-      }
-    },
-    "nova-chip-cyan": {
-      "$type": "color",
-      "$value": "#c5eef9",
-      "$description": "chip fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-chip-pink": {
-      "$type": "color",
-      "$value": "#fad8f3",
-      "$description": "chip fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-chip-orange": {
-      "$type": "color",
-      "$value": "#f8e3ca",
-      "$description": "chip fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-chip-teal": {
-      "$type": "color",
-      "$value": "#9ef0f0",
-      "$description": "chip fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-chip-purple": {
-      "$type": "color",
-      "$value": "#e8daff",
-      "$description": "chip fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-chip-cool": {
-      "$type": "color",
-      "$value": "#dde1e6",
-      "$description": "chip fill — neutral status, with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-chip-blue": {
-      "$type": "color",
-      "$value": "#d9e8ff",
-      "$description": "chip fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Chip fills",
-          "job": "fill"
-        }
-      }
-    },
-    "nova-light-green-highlight": {
-      "$type": "color",
-      "$value": "#8fffb1",
-      "$description": "highlight fill — with ink text",
-      "$extensions": {
-        "celestial": {
-          "group": "Highlights",
-          "job": "fill"
-        }
-      }
-    }
-  },
-  "deck": {
-    "accent-1": {
-      "$type": "color",
-      "$value": "#3c4eee"
-    },
-    "accent-2": {
-      "$type": "color",
-      "$value": "#2b369e"
-    },
-    "accent-3": {
-      "$type": "color",
-      "$value": "#929cf5"
-    },
-    "accent-4": {
-      "$type": "color",
-      "$value": "#4a4a68"
-    },
-    "accent-5": {
-      "$type": "color",
-      "$value": "#66666e"
-    },
-    "accent-6": {
-      "$type": "color",
-      "$value": "#cbd1fa"
-    }
-  },
   "$extensions": {
     "celestial": {
       "themes": {
         "light": "tokens.json",
         "dark": "assets/tokens.dark.json"
       },
-      "layers": "palette → semantic → component (core v1.7): components read their own tokens (button.*, input.*, badge.* …), which point at semantic roles (color.<role>), which point at palette steps; never use a palette step in a component. assets/tokens.resolved.json holds the same values with every reference resolved",
+      "layers": "palette → semantic → component (core v2.0): components read their own tokens (button.*, input.*, badge.* …, and custom.<component>.* for the skill's own components), which point at semantic roles (color.<role>), which point at palette steps; never use a palette step in a component. assets/tokens.resolved.json holds the same values with every reference resolved",
       "preview": {
         "bg": {
           "$type": "color",

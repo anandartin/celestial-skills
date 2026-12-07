@@ -2,7 +2,7 @@
 name: jupiter-design
 description: "Design-system skill for Jupiter Admin Kit. Use whenever creating any UI, landing page, dashboard, app screen, document, deck, report, prototype, or graphic that should look like Jupiter Admin Kit — An admin kit of 36 ready templates across eight areas — operations, billing, CRM, inventory, support, analytics, team and account — in one calm shell: Public Sans at 14px, blue-grey hairlines, 6px corners, a blue-grey primary and its complement, terracotta, as the secondary brand colour. Fonts: Public Sans, JetBrains Mono. Icons: Lucide. Triggers on 'Jupiter Admin Kit style', 'Jupiter Admin Kit look', or any request to design something for a Jupiter Admin Kit-branded product. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
 metadata:
-  core: "1.7"
+  core: "2.0"
   dials: "{ density: compact, shape: soft, depth: hairline, contrast: standard }"
   accent-scope: "primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights"
   icons: "lucide"
@@ -21,7 +21,7 @@ Original brand created for Celestial. Two brand colours balance each other: pola
 ## Where these values come from
 - **No reference link recorded:** the values come from this skill's own brief or design source (see the introduction), not from a linked website.
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
-- **Celestial core v1.7:** spacing, grid, motion and the accessibility minimums.
+- **Celestial core v2.0:** spacing, grid, motion and the accessibility minimums.
 
 ## Brand Personality
 
@@ -128,7 +128,7 @@ Load from Google Fonts: `https://fonts.googleapis.com/css2?family=Public+Sans&fa
 
 ## Shape and density — dials on the core ladders
 
-Everything structural follows **Celestial core v1.7** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Jupiter Admin Kit sits on each ladder.
+Everything structural follows **Celestial core v2.0** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Jupiter Admin Kit sits on each ladder.
 
 | Dial | Jupiter Admin Kit | Sets |
 |---|---|---|

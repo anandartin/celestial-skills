@@ -7,7 +7,7 @@ metadata:
   persona: "Night-shift nurse (61), leaving a service she no longer uses"
   domain: "Privacy rights"
   technology: "Web app settings and account area"
-  core: "1.7"
+  core: "2.0"
 ---
 
 # Downloading your data and closing your account
@@ -16,7 +16,7 @@ A customer downloads a copy of their data in a readable format and closes their 
 
 **Outcome** — Every export and deletion request completes within the legal deadline (target 100%; any request past 80% of the deadline alerts the team), and 90% of people say they understood what would happen before confirming.
 
-This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.7 components and patterns, and let the active design skill render them.
+This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v2.0 components and patterns, and let the active design skill render them.
 
 ---
 

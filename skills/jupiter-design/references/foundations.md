@@ -294,3 +294,51 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `toast.background` | `color.background.inverse` | `#1c2830` |
 | `toast.text` | `color.text.inverse` | `#ffffff` |
 | `focus.ring` | `color.focus.ring` | `#507992` |
+
+### Moving from core v1.x names
+Core v2.0 removed the v1.0–v1.6 colour token names. Rename each to its v2.0 token; the values are the same.
+
+| v1.x name | v2.0 token |
+|---|---|
+| `surface.ground` | `color.background.canvas` |
+| `surface.raised` | `color.surface.raised` |
+| `surface.card` | `color.surface.default` |
+| `surface.muted` | `color.background.subtle` |
+| `ink.primary` | `color.text.primary` |
+| `ink.body` | `color.text.body` |
+| `ink.muted` | `color.text.secondary` |
+| `line.default` | `color.border.default` |
+| `line.input` | `color.border.strong` |
+| `action.primary-bg` | `color.action.primary.background.default` |
+| `action.primary-hover` | `color.action.primary.background.hover` |
+| `action.primary-active` | `color.action.primary.background.pressed` |
+| `action.secondary-bg` | `color.action.secondary.background.default` |
+| `action.secondary-hover` | `color.action.secondary.background.hover` |
+| `action.secondary-active` | `color.action.secondary.background.pressed` |
+| `action.outline-hover` | `color.action.outline.background.hover` |
+| `action.ghost-hover` | `color.action.ghost.background.hover` |
+| `action.focus-ring` | `color.focus.ring` |
+| `status.success` | `color.feedback.success.default` |
+| `status.warning` | `color.feedback.warning.default` |
+| `status.error` | `color.feedback.error.default` |
+| `status.info` | `color.feedback.info.default` |
+| `link.default` | `color.text.link` |
+| `link.visited` | `color.text.link-visited` |
+| `overlay.scrim` | `color.overlay.scrim` |
+| `inverse.surface` | `color.background.inverse` |
+| `inverse.ink` | `color.text.inverse` |
+| `state.hover` | `color.surface.hover` |
+| `state.pressed` | `color.surface.pressed` |
+| `state.selected` | `color.surface.selected` |
+| `state.on-selected` | `color.text.on-selected` |
+| `state.focus` | `color.focus.ring` |
+| `state.focus-soft` | `color.focus.halo` |
+| `accent` | `color.brand.base` |
+| `secondary` | `color.secondary.base` |
+| `action.primary-label` | `color.action.primary.text` |
+| `deck.accent-1…6` | `color.chart.1…6` |
+| `named.<name>` | `color.named.<name>` |
+| `color.action.<step> (the button ramp)` | `color.button.<step>` |
+| `theme.*` | `$extensions.celestial.preview` (not tokens) |
+| `modes.dark.surface / ink / action …` | `modes.dark.color.<role>` (the same v2.0 names) |
+| `themes.<id>.light / dark (old names)` | `themes.<id>.light` / dark .color.<role> |

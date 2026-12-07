@@ -7,7 +7,7 @@ metadata:
   persona: "Customer (72), waiting for a medical supplies parcel"
   domain: "Retail logistics"
   technology: "Responsive web tracking page plus SMS and email"
-  core: "1.7"
+  core: "2.0"
 ---
 
 # Following an order from dispatch to delivery, including delays
@@ -18,7 +18,7 @@ A customer always knows where their parcel is, when it will arrive and what to d
 
 **Agent and system (HAI).** If the product has an AI assistant or agent, build every step marked "Agent and system (HAI)" exactly as recorded — mode, trigger, goal, actions, failure response and handover; no step runs above Assistive — and open the HAI skill (`hai-experience`, Human-Centred Agentic Intelligence) for the full rules. The AI always calls itself an "AI assistant" or "AI agent", never just "agent".
 
-This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v1.7 components and patterns, and let the active design skill render them.
+This skill says *what happens and in what order*. It never specifies colour, type or spacing: describe screens as compositions of Celestial core v2.0 components and patterns, and let the active design skill render them.
 
 ---
 

@@ -2,7 +2,7 @@
 name: mars-design
 description: "Design-system skill for Mars, an original AI customer-agent brand: IBM Plex Serif 300 headlines on warm paper neutrals, Mars rust as the primary and wine as the secondary brand colour, aubergine ink, 4px buttons, numbered mono eyebrows, solid hairlines, Phosphor icons. Use for any Mars-branded UI, page, doc, deck or graphic. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
 metadata:
-  core: "1.7"
+  core: "2.0"
   dials: "{ density: comfortable, shape: sharp, depth: flat, contrast: quiet }"
   accent-scope: "primary action and stat numbers"
   icons: "phosphor"
@@ -18,7 +18,7 @@ Mars is an AI customer agent (an original brand — never reference or copy any 
 ## Where these values come from
 - **No reference link recorded:** the values come from this skill's own brief or design source (see the introduction), not from a linked website.
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
-- **Celestial core v1.7:** spacing, grid, motion and the accessibility minimums.
+- **Celestial core v2.0:** spacing, grid, motion and the accessibility minimums.
 
 ## Brand Personality
 
@@ -136,7 +136,7 @@ Mars's display face is **IBM Plex Serif**; the sans is **Inter** and the mono is
 
 ## Shape and density — dials on the core ladders
 
-Everything structural follows **Celestial core v1.7** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Mars sits on each ladder.
+Everything structural follows **Celestial core v2.0** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Mars sits on each ladder.
 
 | Dial | Mars | Sets |
 |---|---|---|
@@ -220,7 +220,7 @@ Mars extends core with four patterns, each built from contract tokens only (see 
 
 ## Interaction states and accessibility
 
-Anatomy and states are locked by Celestial core v1.7; this brand supplies only the values. Every component specifies default, hover, focus-visible, active, disabled and loading; fields add error and success.
+Anatomy and states are locked by Celestial core v2.0; this brand supplies only the values. Every component specifies default, hover, focus-visible, active, disabled and loading; fields add error and success.
 
 | State | Primary button | Secondary / ghost | Field |
 |---|---|---|---|
