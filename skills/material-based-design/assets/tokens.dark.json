@@ -13,25 +13,17 @@
     "brand": {
       "50": {
         "$type": "color",
-        "$value": "#fbfaff"
+        "$value": "#f8f6ff"
       },
       "100": {
         "$type": "color",
-        "$value": "#f7f4ff"
+        "$value": "#f2edff"
       },
       "200": {
         "$type": "color",
-        "$value": "#f0eaff"
+        "$value": "#e3d6ff"
       },
-      "300": {
-        "$type": "color",
-        "$value": "#e7dcff"
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#dbccff"
-      },
-      "450": {
+      "250": {
         "$type": "color",
         "$value": "#d8c9f7",
         "$extensions": {
@@ -43,11 +35,12 @@
           }
         }
       },
-      "500": {
+      "300": {
         "$type": "color",
         "$value": "#d0bcff",
         "$extensions": {
           "celestial": {
+            "base": true,
             "pinned": [
               "color.text.link",
               "color.text.on-selected",
@@ -60,7 +53,7 @@
           }
         }
       },
-      "525": {
+      "325": {
         "$type": "color",
         "$value": "#cac4d0",
         "$extensions": {
@@ -72,7 +65,7 @@
           }
         }
       },
-      "550": {
+      "350": {
         "$type": "color",
         "$value": "#ccc2dc",
         "$extensions": {
@@ -86,18 +79,19 @@
           }
         }
       },
-      "600": {
+      "375": {
         "$type": "color",
         "$value": "#b3a2db",
         "$extensions": {
           "celestial": {
+            "between": true,
             "pinned": [
               "color.action.primary.background.hover"
             ]
           }
         }
       },
-      "625": {
+      "388": {
         "$type": "color",
         "$value": "#aba6ae",
         "$extensions": {
@@ -109,7 +103,11 @@
           }
         }
       },
-      "650": {
+      "400": {
+        "$type": "color",
+        "$value": "#af9fd7"
+      },
+      "450": {
         "$type": "color",
         "$value": "#9e8fc1",
         "$extensions": {
@@ -121,11 +119,11 @@
           }
         }
       },
-      "700": {
+      "500": {
         "$type": "color",
-        "$value": "#9284b3"
+        "$value": "#9082b0"
       },
-      "750": {
+      "550": {
         "$type": "color",
         "$value": "#7b7097",
         "$extensions": {
@@ -137,15 +135,15 @@
           }
         }
       },
-      "800": {
+      "600": {
         "$type": "color",
-        "$value": "#70668a"
+        "$value": "#74698e"
       },
-      "900": {
+      "700": {
         "$type": "color",
-        "$value": "#4f4761"
+        "$value": "#5c5371"
       },
-      "925": {
+      "750": {
         "$type": "color",
         "$value": "#494259",
         "$extensions": {
@@ -157,7 +155,11 @@
           }
         }
       },
-      "932": {
+      "800": {
+        "$type": "color",
+        "$value": "#453e55"
+      },
+      "825": {
         "$type": "color",
         "$value": "#433d52",
         "$extensions": {
@@ -169,7 +171,7 @@
           }
         }
       },
-      "938": {
+      "850": {
         "$type": "color",
         "$value": "#3c3943",
         "$extensions": {
@@ -181,55 +183,62 @@
           }
         }
       },
+      "900": {
+        "$type": "color",
+        "$value": "#322d3e"
+      },
       "950": {
         "$type": "color",
-        "$value": "#322d3d"
+        "$value": "#221e29"
+      },
+      "base": {
+        "$type": "color",
+        "$value": "{color.brand.300}",
+        "$description": "The brand colour as approved, at the step its lightness belongs to (300)."
       }
     },
     "secondary": {
       "50": {
         "$type": "color",
-        "$value": "#fbfafc"
+        "$value": "#f8f6fa"
       },
       "100": {
         "$type": "color",
-        "$value": "#f7f5f9"
+        "$value": "#f1eff6"
       },
       "200": {
         "$type": "color",
-        "$value": "#efebf4"
+        "$value": "#e0dae9"
       },
       "300": {
-        "$type": "color",
-        "$value": "#e4dfed"
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#d8d1e4"
-      },
-      "500": {
         "$type": "color",
         "$value": "#ccc2dc",
         "$extensions": {
           "celestial": {
+            "base": true,
             "pinned": [
               "color.action.secondary.background.default"
             ]
           }
         }
       },
-      "600": {
+      "350": {
         "$type": "color",
         "$value": "#afa7bd",
         "$extensions": {
           "celestial": {
+            "between": true,
             "pinned": [
               "color.action.secondary.background.hover"
             ]
           }
         }
       },
-      "650": {
+      "400": {
+        "$type": "color",
+        "$value": "#aca4b9"
+      },
+      "450": {
         "$type": "color",
         "$value": "#9b93a7",
         "$extensions": {
@@ -241,31 +250,100 @@
           }
         }
       },
+      "500": {
+        "$type": "color",
+        "$value": "#8d8699"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#726d7b"
+      },
       "700": {
         "$type": "color",
-        "$value": "#8f889a"
+        "$value": "#5a5662"
       },
       "800": {
         "$type": "color",
-        "$value": "#6e6977"
+        "$value": "#444049"
       },
       "900": {
         "$type": "color",
-        "$value": "#4e4a54"
+        "$value": "#312e35"
       },
       "950": {
         "$type": "color",
-        "$value": "#312f35"
+        "$value": "#211f24"
+      },
+      "base": {
+        "$type": "color",
+        "$value": "{color.secondary.300}",
+        "$description": "The secondary colour as approved, at the step its lightness belongs to (300)."
+      }
+    },
+    "tertiary": {
+      "50": {
+        "$type": "color",
+        "$value": "#fdf6f8"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#fbecf1"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#f5d4dd"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#efb8c8",
+        "$extensions": {
+          "celestial": {
+            "base": true
+          }
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#c99ba9"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#a57f8a"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#85666f"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#6a5259"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#503d43"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#392c30"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#271e20"
+      },
+      "base": {
+        "$type": "color",
+        "$value": "{color.tertiary.300}",
+        "$description": "The tertiary colour as approved, at the step its lightness belongs to (300)."
       }
     },
     "neutral": {
       "50": {
         "$type": "color",
-        "$value": "#f5f4f5"
+        "$value": "#f6f5f6"
       },
       "100": {
         "$type": "color",
-        "$value": "#eaeaeb"
+        "$value": "#edecee"
       },
       "150": {
         "$type": "color",
@@ -284,7 +362,7 @@
       },
       "200": {
         "$type": "color",
-        "$value": "#d5d4d7"
+        "$value": "#d5d4d6"
       },
       "250": {
         "$type": "color",
@@ -318,7 +396,7 @@
       },
       "400": {
         "$type": "color",
-        "$value": "#9c999f"
+        "$value": "#9c989f"
       },
       "450": {
         "$type": "color",
@@ -335,13 +413,14 @@
       },
       "500": {
         "$type": "color",
-        "$value": "#7d7981"
+        "$value": "#7d7981",
+        "$extensions": {
+          "celestial": {
+            "base": true
+          }
+        }
       },
-      "600": {
-        "$type": "color",
-        "$value": "#6c686f"
-      },
-      "650": {
+      "550": {
         "$type": "color",
         "$value": "#66626b",
         "$extensions": {
@@ -354,9 +433,13 @@
           }
         }
       },
+      "600": {
+        "$type": "color",
+        "$value": "#656269"
+      },
       "700": {
         "$type": "color",
-        "$value": "#58555a"
+        "$value": "#514f54"
       },
       "750": {
         "$type": "color",
@@ -373,7 +456,7 @@
       },
       "800": {
         "$type": "color",
-        "$value": "#444146"
+        "$value": "#3d3c3f"
       },
       "850": {
         "$type": "color",
@@ -390,7 +473,7 @@
       },
       "900": {
         "$type": "color",
-        "$value": "#302e31"
+        "$value": "#2d2b2e"
       },
       "907": {
         "$type": "color",
@@ -443,7 +526,7 @@
       },
       "950": {
         "$type": "color",
-        "$value": "#1e1d1f"
+        "$value": "#1f1e1f"
       },
       "963": {
         "$type": "color",
@@ -485,34 +568,32 @@
             ]
           }
         }
+      },
+      "base": {
+        "$type": "color",
+        "$value": "{color.neutral.500}",
+        "$description": "The neutral ramp's mid tone, at the step its lightness belongs to (500)."
       }
     },
     "success": {
       "50": {
         "$type": "color",
-        "$value": "#f2fbf6"
+        "$value": "#ecf9f1"
       },
       "100": {
         "$type": "color",
-        "$value": "#e5f7ec"
+        "$value": "#d9f3e3"
       },
       "200": {
         "$type": "color",
-        "$value": "#ccf0da"
+        "$value": "#a1e3bb"
       },
       "300": {
-        "$type": "color",
-        "$value": "#ace6c2"
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#85dba6"
-      },
-      "500": {
         "$type": "color",
         "$value": "#5fcf8a",
         "$extensions": {
           "celestial": {
+            "base": true,
             "pinned": [
               "color.feedback.success.default",
               "color.feedback.success.text"
@@ -520,27 +601,31 @@
           }
         }
       },
+      "400": {
+        "$type": "color",
+        "$value": "#50af74"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#428f60"
+      },
       "600": {
         "$type": "color",
-        "$value": "#52b277"
+        "$value": "#35754e"
       },
       "700": {
         "$type": "color",
-        "$value": "#439161"
+        "$value": "#2a5d3e"
       },
       "800": {
         "$type": "color",
-        "$value": "#33704b"
+        "$value": "#20462f"
       },
       "900": {
         "$type": "color",
-        "$value": "#244f34"
+        "$value": "#183322"
       },
-      "950": {
-        "$type": "color",
-        "$value": "#173221"
-      },
-      "975": {
+      "925": {
         "$type": "color",
         "$value": "#1f2e29",
         "$extensions": {
@@ -551,34 +636,36 @@
             ]
           }
         }
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#102418"
+      },
+      "base": {
+        "$type": "color",
+        "$value": "{color.success.300}",
+        "$description": "The success colour as approved, at the step its lightness belongs to (300)."
       }
     },
     "warning": {
       "50": {
         "$type": "color",
-        "$value": "#fef9f2"
+        "$value": "#fdf5ea"
       },
       "100": {
         "$type": "color",
-        "$value": "#fdf3e5"
+        "$value": "#fbebd5"
       },
       "200": {
         "$type": "color",
-        "$value": "#fae7ca"
+        "$value": "#f6d29c"
       },
       "300": {
-        "$type": "color",
-        "$value": "#f7d7a9"
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#f4c582"
-      },
-      "500": {
         "$type": "color",
         "$value": "#f0b35a",
         "$extensions": {
           "celestial": {
+            "base": true,
             "pinned": [
               "color.feedback.warning.default",
               "color.feedback.warning.text"
@@ -586,27 +673,31 @@
           }
         }
       },
+      "400": {
+        "$type": "color",
+        "$value": "#ca974c"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#a77c3e"
+      },
       "600": {
         "$type": "color",
-        "$value": "#ce9a4d"
+        "$value": "#876433"
       },
       "700": {
         "$type": "color",
-        "$value": "#a87d3f"
+        "$value": "#6b5028"
       },
       "800": {
         "$type": "color",
-        "$value": "#826131"
+        "$value": "#513c1e"
       },
       "900": {
         "$type": "color",
-        "$value": "#5b4422"
+        "$value": "#3a2c16"
       },
-      "950": {
-        "$type": "color",
-        "$value": "#3a2b16"
-      },
-      "975": {
+      "925": {
         "$type": "color",
         "$value": "#352a22",
         "$extensions": {
@@ -617,34 +708,36 @@
             ]
           }
         }
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#281e0f"
+      },
+      "base": {
+        "$type": "color",
+        "$value": "{color.warning.300}",
+        "$description": "The warning colour as approved, at the step its lightness belongs to (300)."
       }
     },
     "error": {
       "50": {
         "$type": "color",
-        "$value": "#fef9f9"
+        "$value": "#fdf6f5"
       },
       "100": {
         "$type": "color",
-        "$value": "#fdf4f3"
+        "$value": "#fcecec"
       },
       "200": {
         "$type": "color",
-        "$value": "#fbe8e7"
+        "$value": "#f7d4d2"
       },
       "300": {
-        "$type": "color",
-        "$value": "#f8dad9"
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#f5c9c7"
-      },
-      "500": {
         "$type": "color",
         "$value": "#f2b8b5",
         "$extensions": {
           "celestial": {
+            "base": true,
             "pinned": [
               "color.border.error",
               "color.action.destructive.background.default",
@@ -654,18 +747,23 @@
           }
         }
       },
-      "600": {
+      "350": {
         "$type": "color",
         "$value": "#d09e9c",
         "$extensions": {
           "celestial": {
+            "between": true,
             "pinned": [
               "color.action.destructive.background.hover"
             ]
           }
         }
       },
-      "650": {
+      "400": {
+        "$type": "color",
+        "$value": "#cd9b99"
+      },
+      "450": {
         "$type": "color",
         "$value": "#b88c8a",
         "$extensions": {
@@ -677,23 +775,27 @@
           }
         }
       },
+      "500": {
+        "$type": "color",
+        "$value": "#a87f7d"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#876665"
+      },
       "700": {
         "$type": "color",
-        "$value": "#a9817f"
+        "$value": "#6b5250"
       },
       "800": {
         "$type": "color",
-        "$value": "#836362"
+        "$value": "#513d3c"
       },
       "900": {
         "$type": "color",
-        "$value": "#5c4645"
+        "$value": "#3b2c2c"
       },
-      "950": {
-        "$type": "color",
-        "$value": "#3a2c2b"
-      },
-      "975": {
+      "925": {
         "$type": "color",
         "$value": "#352b30",
         "$extensions": {
@@ -704,34 +806,40 @@
             ]
           }
         }
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#281e1e"
+      },
+      "base": {
+        "$type": "color",
+        "$value": "{color.error.300}",
+        "$description": "The error colour as approved, at the step its lightness belongs to (300)."
       }
     },
     "info": {
       "50": {
         "$type": "color",
-        "$value": "#f4f8ff"
+        "$value": "#f3f7ff"
       },
       "100": {
         "$type": "color",
-        "$value": "#eaf1ff"
+        "$value": "#e8efff"
       },
       "200": {
         "$type": "color",
-        "$value": "#d4e3ff"
+        "$value": "#c9dbff"
       },
       "300": {
         "$type": "color",
-        "$value": "#bad1ff"
+        "$value": "#a5c3ff"
       },
       "400": {
-        "$type": "color",
-        "$value": "#9abcff"
-      },
-      "500": {
         "$type": "color",
         "$value": "#7aa7ff",
         "$extensions": {
           "celestial": {
+            "base": true,
             "pinned": [
               "color.feedback.info.default",
               "color.feedback.info.text"
@@ -739,21 +847,25 @@
           }
         }
       },
+      "500": {
+        "$type": "color",
+        "$value": "#6489d1"
+      },
       "600": {
         "$type": "color",
-        "$value": "#6990db"
+        "$value": "#516fa9"
       },
       "700": {
         "$type": "color",
-        "$value": "#5575b3"
+        "$value": "#405886"
       },
       "800": {
         "$type": "color",
-        "$value": "#425a8a"
+        "$value": "#304265"
       },
       "900": {
         "$type": "color",
-        "$value": "#2e3f61"
+        "$value": "#232f49"
       },
       "925": {
         "$type": "color",
@@ -769,7 +881,12 @@
       },
       "950": {
         "$type": "color",
-        "$value": "#1d283d"
+        "$value": "#182032"
+      },
+      "base": {
+        "$type": "color",
+        "$value": "{color.info.400}",
+        "$description": "The info colour as approved, at the step its lightness belongs to (400)."
       }
     },
     "white": {
@@ -823,7 +940,7 @@
       },
       "selected": {
         "$type": "color",
-        "$value": "{color.brand.925}",
+        "$value": "{color.brand.750}",
         "$description": "The selected row, tab, chip or tile"
       },
       "hover": {
@@ -855,7 +972,7 @@
       },
       "disabled": {
         "$type": "color",
-        "$value": "{color.neutral.650}",
+        "$value": "{color.neutral.550}",
         "$description": "Disabled text: secondary text at 45% over the canvas. Exempt from contrast; components still draw disabled with opacity"
       },
       "inverse": {
@@ -865,17 +982,17 @@
       },
       "link": {
         "$type": "color",
-        "$value": "{color.brand.500}",
+        "$value": "{color.brand.300}",
         "$description": "Text links"
       },
       "link-visited": {
         "$type": "color",
-        "$value": "{color.brand.550}",
+        "$value": "{color.brand.350}",
         "$description": "Visited links"
       },
       "on-selected": {
         "$type": "color",
-        "$value": "{color.brand.500}",
+        "$value": "{color.brand.300}",
         "$description": "Text and icons on the selected surface"
       }
     },
@@ -892,7 +1009,7 @@
       },
       "disabled": {
         "$type": "color",
-        "$value": "{color.neutral.650}",
+        "$value": "{color.neutral.550}",
         "$description": "Disabled icons. Exempt from contrast"
       }
     },
@@ -919,12 +1036,12 @@
       },
       "selected": {
         "$type": "color",
-        "$value": "{color.brand.500}",
+        "$value": "{color.brand.300}",
         "$description": "The selected item, tab or tile"
       },
       "error": {
         "$type": "color",
-        "$value": "{color.error.500}",
+        "$value": "{color.error.300}",
         "$description": "A field with an error, always with a message"
       }
     },
@@ -933,17 +1050,17 @@
         "background": {
           "default": {
             "$type": "color",
-            "$value": "{color.brand.500}",
+            "$value": "{color.brand.300}",
             "$description": "The primary button"
           },
           "hover": {
             "$type": "color",
-            "$value": "{color.brand.600}",
+            "$value": "{color.brand.375}",
             "$description": "The primary button, hovered"
           },
           "pressed": {
             "$type": "color",
-            "$value": "{color.brand.650}",
+            "$value": "{color.brand.450}",
             "$description": "The primary button, pressed"
           }
         },
@@ -957,17 +1074,17 @@
         "background": {
           "default": {
             "$type": "color",
-            "$value": "{color.secondary.500}",
+            "$value": "{color.secondary.300}",
             "$description": "The secondary button"
           },
           "hover": {
             "$type": "color",
-            "$value": "{color.secondary.600}",
+            "$value": "{color.secondary.350}",
             "$description": "The secondary button, hovered"
           },
           "pressed": {
             "$type": "color",
-            "$value": "{color.secondary.650}",
+            "$value": "{color.secondary.450}",
             "$description": "The secondary button, pressed"
           }
         },
@@ -981,17 +1098,17 @@
         "background": {
           "default": {
             "$type": "color",
-            "$value": "{color.error.500}",
+            "$value": "{color.error.300}",
             "$description": "A button that deletes or cannot be undone"
           },
           "hover": {
             "$type": "color",
-            "$value": "{color.error.600}",
+            "$value": "{color.error.350}",
             "$description": "The destructive button, hovered"
           },
           "pressed": {
             "$type": "color",
-            "$value": "{color.error.650}",
+            "$value": "{color.error.450}",
             "$description": "The destructive button, pressed"
           }
         },
@@ -1042,7 +1159,7 @@
       "selected": {
         "background": {
           "$type": "color",
-          "$value": "{color.brand.500}",
+          "$value": "{color.brand.300}",
           "$description": "A checked checkbox, radio, switch or other selected control"
         },
         "text": {
@@ -1056,58 +1173,58 @@
       "success": {
         "default": {
           "$type": "color",
-          "$value": "{color.success.500}",
+          "$value": "{color.success.300}",
           "$description": "The success colour: icons, borders and short text"
         },
         "subtle": {
           "$type": "color",
-          "$value": "{color.success.975}",
+          "$value": "{color.success.925}",
           "$description": "A tinted success background (alerts, badges)"
         },
         "text": {
           "$type": "color",
-          "$value": "{color.success.500}",
+          "$value": "{color.success.300}",
           "$description": "Success text on the page or on the success tint"
         }
       },
       "warning": {
         "default": {
           "$type": "color",
-          "$value": "{color.warning.500}",
+          "$value": "{color.warning.300}",
           "$description": "The warning colour: icons, borders and short text"
         },
         "subtle": {
           "$type": "color",
-          "$value": "{color.warning.975}",
+          "$value": "{color.warning.925}",
           "$description": "A tinted warning background (alerts, badges)"
         },
         "text": {
           "$type": "color",
-          "$value": "{color.warning.500}",
+          "$value": "{color.warning.300}",
           "$description": "Warning text on the page or on the warning tint"
         }
       },
       "error": {
         "default": {
           "$type": "color",
-          "$value": "{color.error.500}",
+          "$value": "{color.error.300}",
           "$description": "The error colour: icons, borders and short text"
         },
         "subtle": {
           "$type": "color",
-          "$value": "{color.error.975}",
+          "$value": "{color.error.925}",
           "$description": "A tinted error background (alerts, badges)"
         },
         "text": {
           "$type": "color",
-          "$value": "{color.error.500}",
+          "$value": "{color.error.300}",
           "$description": "Error text on the page or on the error tint"
         }
       },
       "info": {
         "default": {
           "$type": "color",
-          "$value": "{color.info.500}",
+          "$value": "{color.info.400}",
           "$description": "The info colour: icons, borders and short text"
         },
         "subtle": {
@@ -1117,7 +1234,7 @@
         },
         "text": {
           "$type": "color",
-          "$value": "{color.info.500}",
+          "$value": "{color.info.400}",
           "$description": "Info text on the page or on the info tint"
         }
       }
@@ -1125,12 +1242,12 @@
     "focus": {
       "ring": {
         "$type": "color",
-        "$value": "{color.brand.550}",
+        "$value": "{color.brand.350}",
         "$description": "The focus ring on every interactive element"
       },
       "halo": {
         "$type": "color",
-        "$value": "{color.brand.938}",
+        "$value": "{color.brand.850}",
         "$description": "A soft halo around focused fields"
       }
     },
@@ -1144,32 +1261,32 @@
     "chart": {
       "1": {
         "$type": "color",
-        "$value": "{color.brand.500}",
+        "$value": "{color.brand.300}",
         "$description": "Data series 1, in order"
       },
       "2": {
         "$type": "color",
-        "$value": "{color.brand.450}",
+        "$value": "{color.brand.250}",
         "$description": "Data series 2, in order"
       },
       "3": {
         "$type": "color",
-        "$value": "{color.brand.750}",
+        "$value": "{color.brand.550}",
         "$description": "Data series 3, in order"
       },
       "4": {
         "$type": "color",
-        "$value": "{color.brand.625}",
+        "$value": "{color.brand.388}",
         "$description": "Data series 4, in order"
       },
       "5": {
         "$type": "color",
-        "$value": "{color.brand.525}",
+        "$value": "{color.brand.325}",
         "$description": "Data series 5, in order"
       },
       "6": {
         "$type": "color",
-        "$value": "{color.brand.932}",
+        "$value": "{color.brand.825}",
         "$description": "Data series 6, in order"
       }
     }
@@ -1235,13 +1352,13 @@
   },
   "accent": {
     "$type": "color",
-    "$value": "{color.brand.500}",
-    "$deprecated": "Use color.brand.500. Kept for readers of core v1.0–v1.6; removed in core v2.0."
+    "$value": "{color.brand.300}",
+    "$deprecated": "Use color.brand.300. Kept for readers of core v1.0–v1.6; removed in core v2.0."
   },
   "secondary": {
     "$type": "color",
-    "$value": "{color.brand.550}",
-    "$deprecated": "Use color.brand.550. Kept for readers of core v1.0–v1.6; removed in core v2.0."
+    "$value": "{color.brand.350}",
+    "$deprecated": "Use color.brand.350. Kept for readers of core v1.0–v1.6; removed in core v2.0."
   },
   "action": {
     "primary-bg": {

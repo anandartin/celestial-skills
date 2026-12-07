@@ -33,7 +33,7 @@ What's new in v1.7 (additive — no v1.0 value changed): Component size ladder: 
 
 ### Opacity, tones and paragraphs
 - Opacity: hairline 0.04 · subtle 0.08 · soft 0.12 · muted 0.16 · strong 0.24 · bold 0.32 · scrim 0.48 · heavy 0.64 · dense 0.8. Scrims use 0.48 on light themes and 0.64 on dark; disabled controls use 0.45.
-- Tonal steps: every colour ramp is named 50–950 (50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950); 500 is the base tone.
+- Tonal steps: every colour ramp is named 50–950 (50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950). Each step has a fixed lightness (CIELAB L* 97 / 94 / 86 / 77 / 66 / 55 / 45 / 36 / 27 / 19 / 12), the same in every family: 600 and darker read as text on white (4.5:1), 500 as a graphic (3:1). A colour keeps its exact value at the 100–900 step nearest its lightness — usually 500, 600 or 700 — and `color.<ramp>.base` names that step.
 - Paragraph spacing: tight 4px · compact 8px · default 12px · reading 16px · long-form 24px. Body copy uses default; long reading uses reading.
 - Smallest text is 12px; body text is 16px on mobile.
 
@@ -46,7 +46,7 @@ Every brand names the same roles, so a design or an agent asks for the job, not 
 - Elevation: surface, card, raised, overlay, modal, toast — a shadow by the depth dial and a z-index each.
 - Motion: feedback, transition, enter, exit, loading — with what remains under reduced motion.
 - Layout: breakpoints mobile, tablet, desktop, wide; container, reading, columns, gutter, margin.
-- Colour: tonal ramps 50–950 behind the colour roles (500 is the brand's own value) and states (hover, pressed, selected, focus, disabled).
+- Colour: tonal ramps 50–950 behind the colour roles (each colour at the step its lightness belongs to, `color.<ramp>.base`) and states (hover, pressed, selected, focus, disabled).
 
 ### Dark mode (v1.6)
 Every design skill has two colour modes, light and dark. The roles are the same in both; only colour values change. Type, spacing, radius, borders' widths, motion and layout are shared.
