@@ -306,6 +306,13 @@ Rules: follow the user's system setting unless they choose a mode, and remember 
 - **Icons:** 16px line icons in the text colour, beside labels and in buttons.
 - **Text over images:** only on a dark overlay that keeps text at 4.5:1.
 
+### Photos
+Chosen from the photo library to fit the brand (search: “web developer workspace laptop”). Show each from its link and keep its credit beside it; never copy the file into the product.
+
+- **Hero** — Laptop with code, headphones, phone, and mouse on desk. Photo by [Daniil Komov](https://unsplash.com/@dkomow?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1763568258320-c954a19683e3?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8MTF8fHdlYiUyMGRldmVsb3BlciUyMHdvcmtzcGFjZSUyMGxhcHRvcHxlbnwxfDB8fHwxNzk2Njk3OTc2fDA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+- **Feature** — black laptop computer turned on on table. Photo by [James Harrison](https://unsplash.com/@jstrippa?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1587620962725-abab7fe55159?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8NHx8d2ViJTIwZGV2ZWxvcGVyJTIwd29ya3NwYWNlJTIwbGFwdG9wfGVufDF8MHx8fDE3OTY2OTc5NzZ8MA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+- **People** — man programming using laptop. Photo by [Danial Igdery](https://unsplash.com/@ricaros?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1534665482403-a909d0d97c67?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8MTB8fHdlYiUyMGRldmVsb3BlciUyMHdvcmtzcGFjZSUyMGxhcHRvcHxlbnwxfDB8fHwxNzk2Njk3OTc2fDA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+
 ## Agent prompt guide
 How an AI agent should build anything with Bootstrap-based:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.
