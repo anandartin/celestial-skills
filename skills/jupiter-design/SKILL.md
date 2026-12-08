@@ -309,6 +309,13 @@ Chosen from the photo library to fit the brand (search: “calm office teams wor
 - **Feature** — two people working at screens by a bright window. Photo by [Tim van der Kuip](https://unsplash.com/@timmykp?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1551434678-e076c223a692?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8OHx8dGVhbSUyMHdvcmtpbmclMjBsYXB0b3BzJTIwY2FsbSUyMG9mZmljZXxlbnwxfDB8fHwxNzk2Njk3NzA5fDA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
 - **People** — man in blue dress shirt sitting on black office rolling chair. Photo by [ThisisEngineering](https://unsplash.com/@thisisengineering?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1581090123456-6405208b0264?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8M3x8dGVhbXMlMjBidWlsZGluZyUyMGFnZW50JTIwYXV0b21hdGlvbiUyMGV4cGxhaW4lMjB3b3Jrc3BhY2VzfGVufDF8MHx8Ymx1ZXwxNzk2Njk3Njk2fDA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
 
+### Illustration files
+Original illustrations drawn from this skill's tokens in its isometric line drawing style — the accent only where it marks the one thing that matters, corners from the shape dial. Use them as they are or as the model for new ones.
+
+- **Hero** — [`assets/illustrations/hero.svg`](assets/illustrations/hero.svg) · dark: [`assets/illustrations/hero-dark.svg`](assets/illustrations/hero-dark.svg)
+- **Feature** — [`assets/illustrations/feature.svg`](assets/illustrations/feature.svg) · dark: [`assets/illustrations/feature-dark.svg`](assets/illustrations/feature-dark.svg)
+- **Spot** — [`assets/illustrations/spot.svg`](assets/illustrations/spot.svg) · dark: [`assets/illustrations/spot-dark.svg`](assets/illustrations/spot-dark.svg)
+
 ## Agent prompt guide
 How an AI agent should build anything with Jupiter Admin Kit:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.

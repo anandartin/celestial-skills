@@ -302,6 +302,13 @@ Chosen from the photo library to fit the brand (search: “people using smartpho
 - **Feature** — man in black crew-neck top using smartphone. Photo by [Jonas Leupe](https://unsplash.com/@jonasleupe?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1572016047668-5b5e909e1605?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8M3x8cGVvcGxlJTIwdXNpbmclMjBzbWFydHBob25lcyUyMGV2ZXJ5ZGF5fGVufDF8MHx8fDE3OTY2OTc5NzV8MA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
 - **People** — woman using smartphone. Photo by [Artem Beliaikin](https://unsplash.com/@belart84?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1565035812153-a190783dbc09?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8MTJ8fHBlb3BsZSUyMHVzaW5nJTIwc21hcnRwaG9uZXMlMjBldmVyeWRheXxlbnwxfDB8fHwxNzk2Njk3OTc1fDA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
 
+### Illustration files
+Original illustrations drawn from this skill's tokens in its isometric line drawing style — the accent only where it marks the one thing that matters, corners from the shape dial. Use them as they are or as the model for new ones.
+
+- **Hero** — [`assets/illustrations/hero.svg`](assets/illustrations/hero.svg) · dark: [`assets/illustrations/hero-dark.svg`](assets/illustrations/hero-dark.svg)
+- **Feature** — [`assets/illustrations/feature.svg`](assets/illustrations/feature.svg) · dark: [`assets/illustrations/feature-dark.svg`](assets/illustrations/feature-dark.svg)
+- **Spot** — [`assets/illustrations/spot.svg`](assets/illustrations/spot.svg) · dark: [`assets/illustrations/spot-dark.svg`](assets/illustrations/spot-dark.svg)
+
 ## Agent prompt guide
 How an AI agent should build anything with Material-based:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.

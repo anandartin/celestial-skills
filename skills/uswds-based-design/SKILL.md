@@ -317,6 +317,13 @@ Chosen from the photo library to fit the brand (search: “people at a public li
 - **Feature** — People studying at tables in a modern library. Photo by [Fer Troulik](https://unsplash.com/@fertroulik?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1767102060241-130cb9260718?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8M3x8cGVvcGxlJTIwYXQlMjBhJTIwcHVibGljJTIwbGlicmFyeSUyMGRlc2t8ZW58MXwwfHx8MTc5NjY5Nzk5M3ww&ixlib=rb-4.1.0&w=1600&auto=format&q=80
 - **People** — A young woman and an older woman talking at a table during an art class. Photo by [Centre for Ageing Better](https://unsplash.com/@ageing_better?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1791298043001-d6488112d8da?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8Mnx8bmVpZ2hib3JzJTIwdGFsa2luZyUyMGluJTIwYSUyMGNvbW11bml0eSUyMGNlbnRlcnxlbnwxfDB8fHwxNzk2Njk3OTkzfDA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
 
+### Illustration files
+Original illustrations drawn from this skill's tokens in its flat two-tone shapes style — the accent only where it marks the one thing that matters, corners from the shape dial. Use them as they are or as the model for new ones.
+
+- **Hero** — [`assets/illustrations/hero.svg`](assets/illustrations/hero.svg) · dark: [`assets/illustrations/hero-dark.svg`](assets/illustrations/hero-dark.svg)
+- **Feature** — [`assets/illustrations/feature.svg`](assets/illustrations/feature.svg) · dark: [`assets/illustrations/feature-dark.svg`](assets/illustrations/feature-dark.svg)
+- **Spot** — [`assets/illustrations/spot.svg`](assets/illustrations/spot.svg) · dark: [`assets/illustrations/spot-dark.svg`](assets/illustrations/spot-dark.svg)
+
 ## Agent prompt guide
 How an AI agent should build anything with USWDS-based:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.

@@ -313,6 +313,13 @@ Chosen from the photo library to fit the brand (search: “web developer workspa
 - **Feature** — black laptop computer turned on on table. Photo by [James Harrison](https://unsplash.com/@jstrippa?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1587620962725-abab7fe55159?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8NHx8d2ViJTIwZGV2ZWxvcGVyJTIwd29ya3NwYWNlJTIwbGFwdG9wfGVufDF8MHx8fDE3OTY2OTc5NzZ8MA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
 - **People** — man programming using laptop. Photo by [Danial Igdery](https://unsplash.com/@ricaros?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1534665482403-a909d0d97c67?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8MTB8fHdlYiUyMGRldmVsb3BlciUyMHdvcmtzcGFjZSUyMGxhcHRvcHxlbnwxfDB8fHwxNzk2Njk3OTc2fDA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
 
+### Illustration files
+Original illustrations drawn from this skill's tokens in its flat two-tone shapes style — the accent only where it marks the one thing that matters, corners from the shape dial. Use them as they are or as the model for new ones.
+
+- **Hero** — [`assets/illustrations/hero.svg`](assets/illustrations/hero.svg) · dark: [`assets/illustrations/hero-dark.svg`](assets/illustrations/hero-dark.svg)
+- **Feature** — [`assets/illustrations/feature.svg`](assets/illustrations/feature.svg) · dark: [`assets/illustrations/feature-dark.svg`](assets/illustrations/feature-dark.svg)
+- **Spot** — [`assets/illustrations/spot.svg`](assets/illustrations/spot.svg) · dark: [`assets/illustrations/spot-dark.svg`](assets/illustrations/spot-dark.svg)
+
 ## Agent prompt guide
 How an AI agent should build anything with Bootstrap-based:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.

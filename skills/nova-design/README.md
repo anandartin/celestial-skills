@@ -20,6 +20,12 @@ A Celestial design skill — how the brand looks, on web, in decks, documents an
 - `assets/tokens.dark.json`
 - `assets/logo.svg`
 - `assets/fonts/fonts.css`
+- `assets/illustrations/hero.svg`
+- `assets/illustrations/hero-dark.svg`
+- `assets/illustrations/feature.svg`
+- `assets/illustrations/feature-dark.svg`
+- `assets/illustrations/spot.svg`
+- `assets/illustrations/spot-dark.svg`
 - `assets/tailwind.css`
 - `assets/tokens.resolved.json`
 - `assets/tokens.dark.resolved.json`
