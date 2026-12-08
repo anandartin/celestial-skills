@@ -310,6 +310,13 @@ Rules: follow the user's system setting unless they choose a mode, and remember 
 - **Icons:** line icons in the text colour, beside a text label, never alone for an action.
 - **Text over images:** avoid; if needed, on a dark overlay that keeps text at 4.5:1.
 
+### Photos
+Chosen from the photo library to fit the brand (search: “people at a public library”). Show each from its link and keep its credit beside it; never copy the file into the product.
+
+- **Hero** — Two people working on laptops at a long table in a sunlit library. Photo by [Yanhao Fang](https://unsplash.com/@alamanga?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1789630734528-dbb79433a2eb?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8N3x8cGVvcGxlJTIwYXQlMjBhJTIwcHVibGljJTIwbGlicmFyeSUyMGRlc2t8ZW58MXwwfHx8MTc5NjY5Nzk5M3ww&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+- **Feature** — People studying at tables in a modern library. Photo by [Fer Troulik](https://unsplash.com/@fertroulik?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1767102060241-130cb9260718?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8M3x8cGVvcGxlJTIwYXQlMjBhJTIwcHVibGljJTIwbGlicmFyeSUyMGRlc2t8ZW58MXwwfHx8MTc5NjY5Nzk5M3ww&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+- **People** — A young woman and an older woman talking at a table during an art class. Photo by [Centre for Ageing Better](https://unsplash.com/@ageing_better?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1791298043001-d6488112d8da?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8Mnx8bmVpZ2hib3JzJTIwdGFsa2luZyUyMGluJTIwYSUyMGNvbW11bml0eSUyMGNlbnRlcnxlbnwxfDB8fHwxNzk2Njk3OTkzfDA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+
 ## Agent prompt guide
 How an AI agent should build anything with USWDS-based:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.

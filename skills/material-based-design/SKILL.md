@@ -295,6 +295,13 @@ No imagery rules came with the references, so these Celestial defaults apply unt
 - **Icons:** Lucide icons at 16–24px in `currentColor`, never as the only label for an action.
 - **Text on images:** only over a scrim or a calm area, and still at 4.5:1.
 
+### Photos
+Chosen from the photo library to fit the brand (search: “people using smartphones everyday”). Show each from its link and keep its credit beside it; never copy the file into the product.
+
+- **Hero** — group of people standing on brown floor. Photo by [Creative Christians](https://unsplash.com/@creativechristians?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1598826867442-9ef9e2527b1e?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8NHx8cGVvcGxlJTIwdXNpbmclMjBzbWFydHBob25lcyUyMGV2ZXJ5ZGF5fGVufDF8MHx8fDE3OTY2OTc5NzV8MA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+- **Feature** — man in black crew-neck top using smartphone. Photo by [Jonas Leupe](https://unsplash.com/@jonasleupe?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1572016047668-5b5e909e1605?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8M3x8cGVvcGxlJTIwdXNpbmclMjBzbWFydHBob25lcyUyMGV2ZXJ5ZGF5fGVufDF8MHx8fDE3OTY2OTc5NzV8MA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+- **People** — woman using smartphone. Photo by [Artem Beliaikin](https://unsplash.com/@belart84?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1565035812153-a190783dbc09?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8MTJ8fHBlb3BsZSUyMHVzaW5nJTIwc21hcnRwaG9uZXMlMjBldmVyeWRheXxlbnwxfDB8fHwxNzk2Njk3OTc1fDA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+
 ## Agent prompt guide
 How an AI agent should build anything with Material-based:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.
