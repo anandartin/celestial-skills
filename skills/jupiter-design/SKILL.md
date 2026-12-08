@@ -302,6 +302,13 @@ No imagery rules came with the references, so these Celestial defaults apply unt
 - **Icons:** Lucide icons at 16–24px in `currentColor`, never as the only label for an action.
 - **Text on images:** only over a scrim or a calm area, and still at 4.5:1.
 
+### Photos
+Chosen from the photo library to fit the brand (search: “calm office teams working at screens”). Show each from its link and keep its credit beside it; never copy the file into the product.
+
+- **Hero** — people working at desks in open office. Photo by [Arlington Research](https://unsplash.com/@arlington_research?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1560264280-88b68371db39?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8NXx8dGVhbXMlMjBidWlsZGluZyUyMGFnZW50JTIwYXV0b21hdGlvbiUyMGV4cGxhaW4lMjB3b3Jrc3BhY2VzfGVufDF8MHx8fDE3OTY2OTc2OTZ8MA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+- **Feature** — man sitting on chair wearing gray crew-neck long-sleeved shirt using Apple Magic Keyboard. Photo by [Tim van der Kuip](https://unsplash.com/@timmykp?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1551434678-e076c223a692?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8OHx8dGVhbSUyMHdvcmtpbmclMjBsYXB0b3BzJTIwY2FsbSUyMG9mZmljZXxlbnwxfDB8fHwxNzk2Njk3NzA5fDA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+- **People** — man in blue dress shirt sitting on black office rolling chair. Photo by [ThisisEngineering](https://unsplash.com/@thisisengineering?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1581090123456-6405208b0264?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8M3x8dGVhbXMlMjBidWlsZGluZyUyMGFnZW50JTIwYXV0b21hdGlvbiUyMGV4cGxhaW4lMjB3b3Jrc3BhY2VzfGVufDF8MHx8Ymx1ZXwxNzk2Njk3Njk2fDA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+
 ## Agent prompt guide
 How an AI agent should build anything with Jupiter Admin Kit:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.

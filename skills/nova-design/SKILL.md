@@ -272,6 +272,13 @@ No imagery rules came with the references, so these Celestial defaults apply unt
 - **Icons:** Lucide icons at 16–24px in `currentColor`, never as the only label for an action.
 - **Text on images:** only over a scrim or a calm area, and still at 4.5:1.
 
+### Photos
+Chosen from the photo library to fit the brand (search: “operations team monitoring screens”). Show each from its link and keep its credit beside it; never copy the file into the product.
+
+- **Hero** — a room with many computer screens. Photo by [Gregg Tavares](https://unsplash.com/@greggman?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1648611648035-805e9ae87437?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8NXx8b3BlcmF0aW9ucyUyMHRlYW0lMjBtb25pdG9yaW5nJTIwc2NyZWVuc3xlbnwxfDB8fGJsdWV8MTc5NjY5NzcxMHww&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+- **Feature** — a woman points to a chart on a large screen. Photo by [Spencer Davis](https://unsplash.com/@spencerdavis?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1698306642516-9841228dcff3?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8Mnx8b3BlcmF0aW9ucyUyMHRlYW0lMjBtb25pdG9yaW5nJTIwc2NyZWVuc3xlbnwxfDB8fGJsdWV8MTc5NjY5NzcxMHww&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+- **People** — three men facing computer monitors. Photo by [Alvaro Reyes](https://unsplash.com/@alvarordesign?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1528820624198-03cf9845bec0?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8OXx8b3BlcmF0aW9ucyUyMHRlYW1zJTIwYnVpbGRpbmclMjBzdXBlcnZpc2luZyUyMGF1dG9tYXRpb25zJTIwYWdlbnRzfGVufDF8MHx8fDE3OTY2OTc2OTh8MA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+
 ## Agent prompt guide
 How an AI agent should build anything with Nova:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.

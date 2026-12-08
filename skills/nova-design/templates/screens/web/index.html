@@ -35,6 +35,10 @@
   .hero-rays { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
   .hero .btn.secondary { color:#ffffff; border-color:color-mix(in srgb, #ffffff 45%, transparent); }
   @media (max-width:800px) { .hero-split { grid-template-columns:1fr; gap:32px; } }
+  .photo { margin:0; }
+  .photo img { display:block; width:100%; aspect-ratio:21/9; object-fit:cover; border-radius:var(--radius-card,12px); }
+  .photo figcaption { margin-top:8px; font-size:12px; color:var(--muted); }
+  .photo figcaption a { color:inherit; }
   .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; padding:48px 0; }
   @media (max-width:800px) { .grid { grid-template-columns:1fr; } }
 </style>
@@ -65,6 +69,8 @@
       <h1>Automate the work, keep the judgement.</h1>
       <p>Nova runs routine operations with AI agents and hands every decision that matters back to you.</p>
       <a class="btn" href="#">Create automation</a> <a class="btn secondary" href="#">Learn more</a></div></section>
+  <!-- Brand photo: shown from the photo library's link with its credit, as its licence asks; don't copy the file -->
+  <div class="wrap"><figure class="photo"><img src="https://images.unsplash.com/photo-1648611648035-805e9ae87437?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8NXx8b3BlcmF0aW9ucyUyMHRlYW0lMjBtb25pdG9yaW5nJTIwc2NyZWVuc3xlbnwxfDB8fGJsdWV8MTc5NjY5NzcxMHww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=686&amp;fit=crop&amp;auto=format&amp;q=80" alt="a room with many computer screens" width="1600" height="686" loading="lazy"><figcaption>Photo by <a href="https://unsplash.com/@greggman?utm_source=celestial&amp;utm_medium=referral" target="_blank" rel="noopener">Gregg Tavares</a> on <a href="https://unsplash.com/?utm_source=celestial&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a></figcaption></figure></div>
   <div class="wrap"><div class="grid">
     <div class="card"><h3>Feature one</h3><p>Describe the benefit in one plain sentence.</p></div>
     <div class="card"><h3>Feature two</h3><p>Describe the benefit in one plain sentence.</p></div>

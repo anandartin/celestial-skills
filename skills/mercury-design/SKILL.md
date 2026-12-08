@@ -280,6 +280,13 @@ No imagery rules came with the references, so these Celestial defaults apply unt
 - **Icons:** Lucide icons at 16–24px in `currentColor`, never as the only label for an action.
 - **Text on images:** only over a scrim or a calm area, and still at 4.5:1.
 
+### Photos
+Chosen from the photo library to fit the brand (search: “bright modern office team at work”). Show each from its link and keep its credit beside it; never copy the file into the product.
+
+- **Hero** — turned on MacBook Pro on table. Photo by [NordWood Themes](https://unsplash.com/@nordwood?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1566476927456-446189d7b1ca?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8M3x8YnJpZ2h0JTIwbW9kZXJuJTIwb2ZmaWNlJTIwdGVhbSUyMGxhcHRvcHxlbnwxfDB8fGJsdWV8MTc5NjY5NzcwOHww&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+- **Feature** — woman in black shirt using macbook pro. Photo by [ThisisEngineering](https://unsplash.com/@thisisengineering?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1581090698407-7d93959da202?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8N3x8YnJpZ2h0JTIwbW9kZXJuJTIwb2ZmaWNlJTIwdGVhbSUyMGxhcHRvcHxlbnwxfDB8fGJsdWV8MTc5NjY5NzcwOHww&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+- **People** — three women sitting on chairs front of table. Photo by [Christina @ wocintechchat.com M](https://unsplash.com/@wocintechchat?utm_source=celestial&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=celestial&utm_medium=referral). Image: https://images.unsplash.com/photo-1573497701175-00c200fd57f0?ixid=M3wxMTU2NTc3fDB8MXxzZWFyY2h8NXx8dGVhbXMlMjBidWlsZGluZyUyMGFnZW50JTIwYXV0b21hdGlvbiUyMGV4cGxhaW4lMjB3b3Jrc3BhY2VzfGVufDF8MHx8Ymx1ZXwxNzk2Njk3Njk2fDA&ixlib=rb-4.1.0&w=1600&auto=format&q=80
+
 ## Agent prompt guide
 How an AI agent should build anything with Mercury:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.
