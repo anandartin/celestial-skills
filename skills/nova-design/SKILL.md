@@ -18,7 +18,7 @@ Everything in this skill is read from the Nova Figma design system (Logo, Color 
 ---
 
 ## Where these values come from
-- **From the references:** exact colours, fonts, corner radii, sizes and the main button are taken from the website https://stateofaidesign.com/.
+- **No reference link recorded:** the values come from this skill's own brief or design source (see the introduction), not from a linked website.
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
 - **Celestial core v2.0:** spacing, grid, motion and the accessibility minimums.
 - **Off the core ladders:** 7 values (listed under `overrides` in the frontmatter, each with its reason).
