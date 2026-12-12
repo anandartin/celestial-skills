@@ -6,7 +6,7 @@ metadata:
   dials: "{ density: default, shape: soft, depth: flat, contrast: standard }"
   accent-scope: "primary actions, links and selected states"
   icons: "lucide"
-  overrides: "radius-control = 7px — Nova buttons use a 7px corner between the 6px and 8px core steps; inputs and cards use 8px; letter-spacing-body = 0.02em–0.07em — Body and small text are tracked open (+1–2px), headings tight (−2%, −0.02em); control-height = 48px inputs, 52px large buttons — From the Nova design file: touch-first forms use 48px fields and 52px large buttons; 32 / 44px stay on the ladder; control-sm = 32px — Nova small buttons and icon buttons are 32px, below the 36px core step; they keep a 44px hit area; disabled-opacity = 0.4 — Nova disables controls at 40% opacity, a step lighter than the core 45%"
+  overrides: "radius-control = 7px — Nova buttons use a 7px corner between the 6px and 8px core steps; inputs and cards use 8px; letter-spacing-body = 0.02em–0.07em — Body and small text are tracked open (+1–2px), headings tight (−2%, −0.02em); control-height = 48px inputs, 52px large buttons — From the Nova design file: touch-first forms use 48px fields and 52px large buttons; 32 / 44px stay on the ladder; control-sm = 32px — Nova small buttons and icon buttons are 32px, below the 36px core step; they keep a 44px hit area; disabled-opacity = 0.4 — Nova disables controls at 40% opacity, a step lighter than the core 45%; radius-button = 7px — Matches the reference: buttons use 7px corners; control-height-field = 48px — Matches the reference: fields are 48px tall"
 ---
 
 # Nova — Design System Skill
@@ -18,10 +18,10 @@ Everything in this skill is read from the Nova Figma design system (Logo, Color 
 ---
 
 ## Where these values come from
-- **No reference link recorded:** the values come from this skill's own brief or design source (see the introduction), not from a linked website.
+- **From the references:** exact colours, fonts, corner radii, sizes and the main button are taken from the website https://stateofaidesign.com/.
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
 - **Celestial core v2.0:** spacing, grid, motion and the accessibility minimums.
-- **Off the core ladders:** 5 values (listed under `overrides` in the frontmatter, each with its reason).
+- **Off the core ladders:** 7 values (listed under `overrides` in the frontmatter, each with its reason).
 
 ## Brand Personality
 
@@ -177,6 +177,7 @@ Product-led: a near-white canvas, white cards on a `#F5F5F5` band for grouped co
 - **Black hero with star** — `#0A0908` panel, white wordmark, thin grey rules radiating from the asterisk star, Heading 1 in white.
 - **Chip categories** — pastel chip colours tag automations by type (blue, cyan, pink, orange, teal, purple, cool grey).
 - **Labelled form field** — Body Medium Bold label, 48px field with inner shadow, helper text below; error and success swap only the border and helper colour.
+- **Step-by-step setup** — the Stepper above one card per step (step count, a question, fields with inline errors) and a "So far" panel listing finished steps with Edit links; Back, Save draft and Next in the footer. Next names the following step; an error keeps you on the step and says what to fix.
 
 ---
 

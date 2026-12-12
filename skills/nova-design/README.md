@@ -48,6 +48,7 @@ A Celestial design skill — how the brand looks, on web, in decks, documents an
 - `templates/documents/poster-1080x1350.html`
 - `templates/documents/banners-digital.html`
 - `templates/documents/banners-print.html`
+- `templates/custom/annual-report-landing.html`
 - `README.md`
 
 ## Use it

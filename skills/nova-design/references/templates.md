@@ -111,3 +111,10 @@ Print and digital documents as token-driven HTML. The site's Templates tab also 
 - **Poster** (Print · A3, Social · 1080×1350): One big typographic statement in the display face with the last word in the accent, an accent edge band, and the brand lockup at the foot. A3 portrait for print, 1080×1350 for social; the .pptx is a single custom-size slide you can export to PDF or PNG. Files: `templates/documents/poster-a3.html`, `templates/documents/poster-1080x1350.html`.
 
 - **Banner** (Digital ad sizes, Print · roll-up 850×2000): Digital ad set (728×90 leaderboard, 300×250 rectangle, 1080×1080 square, 1200×628 landscape) or an 850×2000 mm roll-up, each with logo, headline and button from the tokens. The .pptx has one custom-size slide per format. Files: `templates/documents/banners-digital.html`, `templates/documents/banners-print.html`.
+
+### Custom templates
+Templates added for Nova beside the standard set. Each is drawn from the skill's tokens (`var(--mk-*)`) and ships as a starter file.
+
+**Annual report landing** (Marketing page) — `templates/custom/annual-report-landing.html`
+A long-form survey-results page for a yearly report, with an editorial hero, chapter navigation, key findings, charts, quotes and a closing download call to action. Use it when publishing research or annual benchmark data.
+Built from: buttons, cards, badges.

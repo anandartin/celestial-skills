@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annual report landing · Nova</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<style>
+  /* Nova tokens as the --mk-* variables this template uses (light, then dark). Class names such as btn, badge
+     and mcard are the skill's components: style them from SKILL.md's Components section, or swap in your own. */
+  .mk {
+    --mk-alt-hover:#6cc3db;
+    --mk-alt-active:#60adc2;
+    --mk-out-hover:#e7ebfc;
+    --mk-out-active:#d8ddfb;
+    --mk-secondary:#7ee3ff;
+    --mk-on-secondary:#232c8c;
+    --mk-secondary-text:#3f7280;
+    --mk-bg:#fafcfe;
+    --mk-surface:#ffffff;
+    --mk-band:#f5f5f5;
+    --mk-ink:#0a0908;
+    --mk-ink2:#4a4a68;
+    --mk-muted:#66666e;
+    --mk-line:#e6e6e9;
+    --mk-line-strong:#181d21;
+    --mk-accent:#3c4eee;
+    --mk-on-accent:#ffffff;
+    --mk-accent-text:#3c4eee;
+    --mk-accent-soft:#dfe4fc;
+    --mk-on-ink:#ffffff;
+    --mk-btn:#3c4eee;
+    --mk-sel:#0a0908;
+    --mk-on-sel:#ffffff;
+    --mk-sel-hover:#3b3a39;
+    --mk-brand-text:#232c8c;
+    --mk-brand-line:#3c4eee;
+    --mk-on-btn:#ffffff;
+    --mk-on-bad:#ffffff;
+    --mk-ok:#06824c;
+    --mk-ok-t:#056f41;
+    --mk-warn-t:#955700;
+    --mk-bad-t:#ad3319;
+    --mk-ok-soft:#d5eae3;
+    --mk-warn:#a66100;
+    --mk-warn-soft:#ede5d8;
+    --mk-bad:#cc3c1d;
+    --mk-bad-soft:#f3dfdc;
+    --mk-r:8px;
+    --mk-rb:8px;
+    --mk-rc:8px;
+    --mk-display:'Poppins', system-ui, sans-serif;
+    --mk-body:'Poppins', system-ui, sans-serif;
+    --mk-mono:'monospace', ui-monospace, monospace;
+    --mk-hw:500;
+    --mk-track:-.01em;
+    --mk-shadow:none;
+    --mk-shadow-lg:0 12px 32px -8px rgba(0,0,0,.22);
+    --mk-btn-hover:#303cbd;
+    --mk-btn-active:#232c8c;
+    --mk-focus:#3c4eee;
+    --mk-focus-soft:#d0d6fa;
+    --mk-ink-hover:#3b3a39;
+    --mk-hover:#ecedef;
+    --mk-press:#e2e4e5;
+    --mk-btn-sh:none;
+    --mk-sec-sh:none;
+    --mk-press-y:1px;
+    --mk-bw:1px;
+    --mk-fw:2px;
+    --mk-fdk:transparent;
+    --mk-named-nova-extra-light-grey:#f8f8f8;
+    --mk-named-nova-sky-blue-200:#5ac8fa;
+    --mk-named-nova-sky-blue-400:#3d9ac5;
+    --mk-named-nova-light-green-200:#6fe392;
+    --mk-named-nova-light-green-400:#42a260;
+    --mk-named-nova-chip-cyan:#c5eef9;
+    --mk-named-nova-chip-pink:#fad8f3;
+    --mk-named-nova-chip-orange:#f8e3ca;
+    --mk-named-nova-chip-teal:#9ef0f0;
+    --mk-named-nova-chip-purple:#e8daff;
+    --mk-named-nova-chip-cool:#dde1e6;
+    --mk-named-nova-chip-blue:#d9e8ff;
+    --mk-named-nova-light-green-highlight:#8fffb1;
+    --mk-own-type:1;
+    --mk-t-md:16px;
+    --mk-t-sm:14px;
+    --mk-t-lb:14px;
+    --mk-t-cp:12px;
+    --mk-btn-fs:14px;
+    --mk-in-fs:16px;
+    --mk-bdg-fs:12px;
+    --mk-btn-h:44px;
+    --mk-btn-fs:14px;
+    --mk-btn-fw:600;
+    --mk-btn-ls:0em;
+    --mk-btn-tt:none;
+    --mk-btn-r:7px;
+    --mk-btn-px:24px;
+    --mk-sel:#7ee3ff;
+    --mk-on-sel:#232c8c;
+    --mk-sel-hover:#71cce6;
+    --mk-in-h:48px;
+    --mk-in-fs:16px;
+    --mk-in-r:8px;
+    --mk-in-bw:1px;
+    --mk-rc:8px;
+    --mk-card-p:20px;
+    --mk-card-bw:0px;
+    --mk-card-sh:none;
+    --mk-bdg-r:6px;
+    --mk-bdg-fs:14px;
+    --mk-bdg-fw:400;
+    --mk-bdg-tt:none;
+    --mk-hw:500;
+    --mk-track:-0.02em;
+    --mk-h-lh:1.1;
+    --mk-h-tt:none;
+    --mk-body-fs:16px;
+    --mk-body-lh:1.38;
+    font-family: var(--mk-body); color: var(--mk-ink); background: var(--mk-bg);
+  }
+  @media (prefers-color-scheme: dark) {
+    .mk {
+    --mk-alt-hover:#6cc3db;
+    --mk-alt-active:#60adc2;
+    --mk-out-hover:#191c2c;
+    --mk-out-active:#23273e;
+    --mk-secondary:#7ee3ff;
+    --mk-on-secondary:#111111;
+    --mk-secondary-text:#7ee3ff;
+    --mk-bg:#0d0f14;
+    --mk-surface:#161920;
+    --mk-band:#1e222b;
+    --mk-ink:#f2f4f8;
+    --mk-ink2:#d5d8e2;
+    --mk-muted:#a2a6b4;
+    --mk-line:#2a2e3a;
+    --mk-line-strong:#6c7182;
+    --mk-accent:#8793ff;
+    --mk-on-accent:#111111;
+    --mk-accent-text:#8d98ff;
+    --mk-accent-soft:#2f3456;
+    --mk-on-ink:#111111;
+    --mk-btn:#4f60f5;
+    --mk-sel:#f2f4f8;
+    --mk-on-sel:#111111;
+    --mk-sel-hover:#c2c3c6;
+    --mk-brand-text:#8793ff;
+    --mk-brand-line:#8793ff;
+    --mk-on-btn:#ffffff;
+    --mk-on-bad:#111111;
+    --mk-ok:#45c98b;
+    --mk-ok-t:#45c98b;
+    --mk-warn-t:#e8a94a;
+    --mk-bad-t:#f27a5e;
+    --mk-ok-soft:#152b26;
+    --mk-warn:#e8a94a;
+    --mk-warn-soft:#2e261c;
+    --mk-bad:#f27a5e;
+    --mk-bad-soft:#2f1f1f;
+    --mk-r:8px;
+    --mk-rb:8px;
+    --mk-rc:8px;
+    --mk-display:'Poppins', system-ui, sans-serif;
+    --mk-body:'Poppins', system-ui, sans-serif;
+    --mk-mono:'monospace', ui-monospace, monospace;
+    --mk-hw:500;
+    --mk-track:-.01em;
+    --mk-shadow:none;
+    --mk-shadow-lg:0 12px 32px -8px rgba(0,0,0,.6);
+    --mk-btn-hover:#5968de;
+    --mk-btn-active:#4e5cc3;
+    --mk-focus:#8793ff;
+    --mk-focus-soft:#282c48;
+    --mk-ink-hover:#c2c3c6;
+    --mk-hover:#24262b;
+    --mk-press:#323438;
+    --mk-btn-sh:none;
+    --mk-sec-sh:none;
+    --mk-press-y:1px;
+    --mk-bw:1px;
+    --mk-fw:2px;
+    --mk-fdk:transparent;
+    --mk-dk:1;
+    --mk-named-nova-extra-light-grey:#484a50;
+    --mk-named-nova-sky-blue-200:#30627b;
+    --mk-named-nova-sky-blue-400:#3d9ac5;
+    --mk-named-nova-light-green-200:#396e4d;
+    --mk-named-nova-light-green-400:#42a260;
+    --mk-named-nova-chip-cyan:#3d4850;
+    --mk-named-nova-chip-pink:#48434e;
+    --mk-named-nova-chip-orange:#484545;
+    --mk-named-nova-chip-teal:#34484e;
+    --mk-named-nova-chip-purple:#444351;
+    --mk-named-nova-chip-cool:#42454c;
+    --mk-named-nova-chip-blue:#414751;
+    --mk-named-nova-light-green-highlight:#314c40;
+    --mk-own-type:1;
+    --mk-t-md:16px;
+    --mk-t-sm:14px;
+    --mk-t-lb:14px;
+    --mk-t-cp:12px;
+    --mk-btn-fs:14px;
+    --mk-in-fs:16px;
+    --mk-bdg-fs:12px;
+    --mk-btn-h:44px;
+    --mk-btn-fs:14px;
+    --mk-btn-fw:600;
+    --mk-btn-ls:0em;
+    --mk-btn-tt:none;
+    --mk-btn-r:7px;
+    --mk-btn-px:24px;
+    --mk-in-h:48px;
+    --mk-in-fs:16px;
+    --mk-in-r:8px;
+    --mk-in-bw:1px;
+    --mk-rc:8px;
+    --mk-card-p:20px;
+    --mk-card-bw:0px;
+    --mk-card-sh:none;
+    --mk-bdg-r:6px;
+    --mk-bdg-fs:14px;
+    --mk-bdg-fw:400;
+    --mk-bdg-tt:none;
+    --mk-hw:500;
+    --mk-track:-0.02em;
+    --mk-h-lh:1.1;
+    --mk-h-tt:none;
+    --mk-body-fs:16px;
+    --mk-body-lh:1.38;
+    }
+  }
+</style>
+</head>
+<body style="margin:0">
+<div class="mk">
+<div style="background:var(--mk-bg);color:var(--mk-ink);font-family:var(--mk-body);font-size:16px;line-height:1.38"><header style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:16px 32px;border-bottom:1px solid var(--mk-line)"><div style="display:flex;align-items:center;gap:12px"><span style="background:var(--mk-ink);color:var(--mk-bg);font-family:var(--mk-display);font-weight:600;font-size:18px;padding:4px 12px;border-radius:var(--mk-r)">Nova <span style="color:var(--mk-accent)">✦</span> 26</span><span class="mono" style="font-size:12px;color:var(--mk-muted);text-transform:uppercase;letter-spacing:.06em">State of Automation</span></div><nav style="display:flex;flex-wrap:wrap;gap:20px;font-size:14px"><a style="color:var(--mk-ink2);text-decoration:none">01 Tools</a><a style="color:var(--mk-ink2);text-decoration:none">02 Craft</a><a style="color:var(--mk-ink2);text-decoration:none">03 Teams</a><a style="color:var(--mk-ink2);text-decoration:none">04 Outlook</a></nav><a class="btn sm">Get the report</a></header><section style="padding:0 32px"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));grid-auto-rows:200px"><div style="min-width:0;height:200px;background:var(--mk-accent);position:relative"><span class="mono" style="position:absolute;left:0;bottom:0;background:var(--mk-surface);color:var(--mk-ink2);font-size:12px;padding:4px 8px">OPS LEAD</span></div><div style="min-width:0;height:200px;background:var(--mk-accent-soft);position:relative"><span class="mono" style="position:absolute;left:0;bottom:0;background:var(--mk-surface);color:var(--mk-ink2);font-size:12px;padding:4px 8px">FOUNDER</span></div><div style="min-width:0;height:200px;background:var(--mk-band);position:relative"><span class="mono" style="position:absolute;left:0;bottom:0;background:var(--mk-surface);color:var(--mk-ink2);font-size:12px;padding:4px 8px">ANALYST</span></div><div style="min-width:0;height:200px;background:var(--mk-ink);position:relative"><span class="mono" style="position:absolute;left:0;bottom:0;background:var(--mk-surface);color:var(--mk-ink2);font-size:12px;padding:4px 8px">SUPPORT MANAGER</span></div><div style="min-width:0;height:200px;background:var(--mk-accent-soft);position:relative"><span class="mono" style="position:absolute;left:0;bottom:0;background:var(--mk-surface);color:var(--mk-ink2);font-size:12px;padding:4px 8px">FREELANCER</span></div></div><div style="display:flex;flex-wrap:wrap;gap:32px;padding:48px 0 32px;align-items:flex-end"><div style="flex:1 1 220px"><p class="mono" style="margin:0;font-size:12px;color:var(--mk-muted);text-transform:uppercase;letter-spacing:.06em">By Nova Research<br>Survey of 1,840 teams</p></div><div style="flex:3 1 520px"><h1 style="margin:0;font-family:var(--mk-display);font-weight:500;font-size:clamp(44px,7vw,92px);line-height:1.05;letter-spacing:-0.02em">State of Automation Report 2026</h1><div style="display:flex;justify-content:space-between;margin-top:32px;font-size:14px;color:var(--mk-ink2)"><span>Scroll to read</span><span>↓</span></div></div></div></section><section style="padding:0 32px 56px"><div style="display:flex;flex-wrap:wrap;gap:16px"><div style="flex:1 1 220px;border-top:2px solid var(--mk-line-strong);padding-top:12px"><div class="mono" style="font-size:12px;color:var(--mk-accent-text)">01</div><div style="font-family:var(--mk-display);font-weight:500;font-size:20px">Tools</div><div style="font-size:14px;color:var(--mk-muted)">Where teams start automating</div></div><div style="flex:1 1 220px;border-top:2px solid var(--mk-line);padding-top:12px"><div class="mono" style="font-size:12px;color:var(--mk-muted)">02</div><div style="font-family:var(--mk-display);font-weight:500;font-size:20px">Craft</div><div style="font-size:14px;color:var(--mk-muted)">How the work itself is changing</div></div><div style="flex:1 1 220px;border-top:2px solid var(--mk-line);padding-top:12px"><div class="mono" style="font-size:12px;color:var(--mk-muted)">03</div><div style="font-family:var(--mk-display);font-weight:500;font-size:20px">Teams</div><div style="font-size:14px;color:var(--mk-muted)">Who owns the workflows</div></div><div style="flex:1 1 220px;border-top:2px solid var(--mk-line);padding-top:12px"><div class="mono" style="font-size:12px;color:var(--mk-muted)">04</div><div style="font-family:var(--mk-display);font-weight:500;font-size:20px">Outlook</div><div style="font-size:14px;color:var(--mk-muted)">What teams plan for next year</div></div></div></section><section style="background:var(--mk-band);padding:56px 32px"><p class="mono" style="margin:0 0 8px;font-size:12px;color:var(--mk-muted);text-transform:uppercase;letter-spacing:.06em">00 — Key findings</p><h2 style="margin:0 0 32px;font-family:var(--mk-display);font-weight:500;font-size:40px;line-height:1.1;letter-spacing:-0.02em;max-width:640px">Automation moved from side project to how work gets done.</h2><div style="display:flex;flex-wrap:wrap;gap:16px"><div class="mcard" style="flex:1 1 220px"><div style="font-family:var(--mk-display);font-weight:500;font-size:56px;line-height:1;color:var(--mk-accent-text)">72%</div><p style="margin:12px 0 0;font-size:14px;color:var(--mk-ink2)">of teams run at least one workflow with no manual handoff.</p></div><div class="mcard" style="flex:1 1 220px"><div style="font-family:var(--mk-display);font-weight:500;font-size:56px;line-height:1;color:var(--mk-accent-text)">3.1×</div><p style="margin:12px 0 0;font-size:14px;color:var(--mk-ink2)">more automations ship when teams write the steps down first.</p></div><div class="mcard" style="flex:1 1 220px"><div style="font-family:var(--mk-display);font-weight:500;font-size:56px;line-height:1;color:var(--mk-accent-text)">41%</div><p style="margin:12px 0 0;font-size:14px;color:var(--mk-ink2)">say reviewing output, not building it, is now the bottleneck.</p></div><div class="mcard" style="flex:1 1 220px"><div style="font-family:var(--mk-display);font-weight:500;font-size:56px;line-height:1;color:var(--mk-accent-text)">1 in 5</div><p style="margin:12px 0 0;font-size:14px;color:var(--mk-ink2)">teams now have a named owner for their automations.</p></div></div></section><section style="display:flex;flex-wrap:wrap;gap:48px;padding:64px 32px"><div style="flex:1 1 300px"><p class="mono" style="margin:0 0 8px;font-size:12px;color:var(--mk-accent-text)">01 — TOOLS</p><h2 style="margin:0 0 16px;font-family:var(--mk-display);font-weight:500;font-size:36px;line-height:1.1;letter-spacing:-0.02em">Teams start with the reports nobody wants to build.</h2><p style="margin:0;color:var(--mk-ink2)">Recurring reporting is the most common first automation. Approvals and billing follow once teams trust the output.</p></div><div class="mcard" style="flex:1.4 1 380px"><div style="display:flex;justify-content:space-between;margin-bottom:16px"><span style="font-weight:600;font-size:14px">Where teams automate first</span><span class="badge">n = 1,840</span></div><div style="display:flex;flex-direction:column;gap:14px;font-size:14px"><div><div style="display:flex;justify-content:space-between"><span>Reporting</span><span class="mono">64%</span></div><div style="height:10px;background:var(--mk-band);border-radius:var(--mk-r);margin-top:6px"><div style="width:64%;height:100%;background:var(--mk-accent);border-radius:var(--mk-r)"></div></div></div><div><div style="display:flex;justify-content:space-between"><span>Onboarding</span><span class="mono">52%</span></div><div style="height:10px;background:var(--mk-band);border-radius:var(--mk-r);margin-top:6px"><div style="width:52%;height:100%;background:var(--mk-accent);border-radius:var(--mk-r)"></div></div></div><div><div style="display:flex;justify-content:space-between"><span>Approvals</span><span class="mono">47%</span></div><div style="height:10px;background:var(--mk-band);border-radius:var(--mk-r);margin-top:6px"><div style="width:47%;height:100%;background:var(--mk-accent);border-radius:var(--mk-r)"></div></div></div><div><div style="display:flex;justify-content:space-between"><span>Billing</span><span class="mono">33%</span></div><div style="height:10px;background:var(--mk-band);border-radius:var(--mk-r);margin-top:6px"><div style="width:33%;height:100%;background:var(--mk-accent);border-radius:var(--mk-r)"></div></div></div><div><div style="display:flex;justify-content:space-between"><span>Support triage</span><span class="mono">29%</span></div><div style="height:10px;background:var(--mk-band);border-radius:var(--mk-r);margin-top:6px"><div style="width:29%;height:100%;background:var(--mk-accent);border-radius:var(--mk-r)"></div></div></div></div></div></section><section style="padding:64px 32px;border-top:1px solid var(--mk-line);border-bottom:1px solid var(--mk-line)"><p class="mono" style="margin:0 0 16px;font-size:12px;color:var(--mk-accent-text)">02 — CRAFT</p><blockquote style="margin:0;max-width:860px;font-family:var(--mk-display);font-weight:500;font-size:clamp(26px,3.4vw,40px);line-height:1.15;letter-spacing:-0.02em">“We stopped asking what we could automate. Now we ask what still deserves a second pair of eyes.”</blockquote><p class="mono" style="margin:20px 0 0;font-size:12px;color:var(--mk-muted);text-transform:uppercase">Operations lead · Logistics team of 60</p></section><section style="display:flex;flex-wrap:wrap;gap:48px;padding:64px 32px"><div class="mcard" style="flex:1.4 1 380px;order:2"><span style="font-weight:600;font-size:14px">Who owns automation</span><div style="display:flex;height:40px;margin:16px 0;border-radius:var(--mk-r);overflow:hidden"><div style="width:21%;background:var(--mk-accent)"></div><div style="width:46%;background:var(--mk-accent-soft)"></div><div style="width:33%;background:var(--mk-line-strong)"></div></div><div style="display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mk-ink2)"><span><span style="display:inline-block;width:12px;height:12px;background:var(--mk-accent);border-radius:3px"></span> Named owner 21%</span><span><span style="display:inline-block;width:12px;height:12px;background:var(--mk-accent-soft);border-radius:3px"></span> Shared by ops 46%</span><span><span style="display:inline-block;width:12px;height:12px;background:var(--mk-line-strong);border-radius:3px"></span> No clear owner 33%</span></div></div><div style="flex:1 1 300px;order:1"><p class="mono" style="margin:0 0 8px;font-size:12px;color:var(--mk-accent-text)">03 — TEAMS</p><h2 style="margin:0 0 16px;font-family:var(--mk-display);font-weight:500;font-size:36px;line-height:1.1;letter-spacing:-0.02em">Ownership is the quiet multiplier.</h2><p style="margin:0 0 20px;color:var(--mk-ink2)">Teams with a named owner retire broken workflows faster and ship more new ones each quarter.</p><div style="font-family:var(--mk-display);font-weight:500;font-size:48px;line-height:1">3.4×</div><p style="margin:4px 0 0;font-size:14px;color:var(--mk-muted)">more workflows maintained per owner</p></div></section><section style="background:var(--mk-band);padding:64px 32px"><p class="mono" style="margin:0 0 8px;font-size:12px;color:var(--mk-accent-text)">04 — OUTLOOK</p><h2 style="margin:0 0 24px;font-family:var(--mk-display);font-weight:500;font-size:36px;line-height:1.1;letter-spacing:-0.02em">Next year’s plans</h2><div style="display:flex;flex-wrap:wrap;gap:16px"><div class="mcard" style="flex:1 1 280px"><span class="badge">58% planning</span><p style="margin:12px 0 0">Hand routine approvals to rules and keep people on the exceptions.</p></div><div class="mcard" style="flex:1 1 280px"><span class="badge">44% planning</span><p style="margin:12px 0 0">Connect support, billing and CRM into one shared workflow.</p></div><div class="mcard" style="flex:1 1 280px"><span class="badge">37% planning</span><p style="margin:12px 0 0">Train every team lead to build and review their own automations.</p></div></div><p style="margin:32px 0 0;font-size:12px;color:var(--mk-muted)">Methodology: online survey of 1,840 operations, finance and support teams across 22 countries, fielded January–February 2026.</p></section><section style="padding:32px"><div style="background:var(--mk-ink);color:var(--mk-bg);border-radius:var(--mk-rc);padding:56px 40px;display:flex;flex-wrap:wrap;gap:32px;align-items:flex-end;justify-content:space-between"><div style="flex:1 1 420px"><div style="font-size:32px;color:var(--mk-accent);line-height:1">✦</div><h2 style="margin:16px 0 12px;font-family:var(--mk-display);font-weight:500;font-size:44px;line-height:1.1;letter-spacing:-0.02em">Read all four chapters.</h2><p style="margin:0;opacity:.8">Get the full data, charts and team playbooks in one free download.</p></div><div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn lg">Download the report</a><a class="btn sec lg">Share with your team</a></div></div></section><footer style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:24px 32px;border-top:1px solid var(--mk-line);font-size:12px;color:var(--mk-muted)"><span class="mono">NOVA RESEARCH · 2026</span><span>Data may be reused with credit to Nova.</span></footer></div>
+</div>
+</body>
+</html>
