@@ -3892,7 +3892,7 @@
         },
         "alt-hover": {
           "$type": "color",
-          "$value": "#ba312c"
+          "$value": "#b50909"
         },
         "alt-active": {
           "$type": "color",
