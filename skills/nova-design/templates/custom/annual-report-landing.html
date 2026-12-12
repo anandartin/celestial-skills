@@ -231,6 +231,9 @@
     --mk-body-lh:1.38;
     }
   }
+  /* the brand's logo, light and dark versions (assets/logo.svg, assets/logo-dark.svg) */
+  .mk .logo svg { display: block; } .logo-d { display: none; }
+  @media (prefers-color-scheme: dark) { .logo-l { display: none; } .logo-d { display: contents; } }
 </style>
 </head>
 <body style="margin:0">
