@@ -116,5 +116,5 @@ Print and digital documents as token-driven HTML. The site's Templates tab also 
 Templates added for Nova beside the standard set. Each is drawn from the skill's tokens (`var(--mk-*)`) and ships as a starter file.
 
 **Annual report landing** (Marketing page) — `templates/custom/annual-report-landing.html`
-A long-form survey-results page for a yearly report, with a black hero with star, chapter stepper, key-finding stat tiles, chart blocks, a pull quote, outlook cards and a closing download call to action. Use it when publishing research or annual benchmark data.
-Built from: buttons, cards, badges, stepper, stat-tile, chart-block, pull-quote.
+A long-form annual report page. It runs from a black hero with star through a contributor row, statement, quote band, numbered chapters, team stories, a featured film and a sign-up band, and closes with a wordmark footer. Use it to publish yearly research or benchmark data.
+Built from: buttons, inputs, badges, cards, stat-tile, pull-quote, media-frame, contributor-row, case-card, quote-band, chapter-section, case-carousel, signup-band, wordmark-footer.

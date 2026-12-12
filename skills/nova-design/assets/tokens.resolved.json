@@ -4366,6 +4366,77 @@
         "$value": "#3c4eee",
         "$description": "Pull quote: the selected or active fill"
       }
+    },
+    "media-frame": {
+      "surface": {
+        "$type": "color",
+        "$value": "#ffffff",
+        "$description": "Media frame: its surface"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#0a0908",
+        "$description": "Media frame: primary text and icons"
+      },
+      "border-strong": {
+        "$type": "color",
+        "$value": "#181d21",
+        "$description": "Media frame: control borders (3:1)"
+      }
+    },
+    "contributor-row": {
+      "text-body": {
+        "$type": "color",
+        "$value": "#4a4a68",
+        "$description": "Contributor row: running text"
+      },
+      "text-secondary": {
+        "$type": "color",
+        "$value": "#66666e",
+        "$description": "Contributor row: secondary text"
+      },
+      "border-strong": {
+        "$type": "color",
+        "$value": "#181d21",
+        "$description": "Contributor row: control borders (3:1)"
+      }
+    },
+    "case-card": {
+      "surface": {
+        "$type": "color",
+        "$value": "#ffffff",
+        "$description": "Case card: its surface"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#0a0908",
+        "$description": "Case card: primary text and icons"
+      },
+      "text-body": {
+        "$type": "color",
+        "$value": "#4a4a68",
+        "$description": "Case card: running text"
+      },
+      "text-secondary": {
+        "$type": "color",
+        "$value": "#66666e",
+        "$description": "Case card: secondary text"
+      },
+      "border-strong": {
+        "$type": "color",
+        "$value": "#181d21",
+        "$description": "Case card: control borders (3:1)"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "#dfe4fc",
+        "$description": "Case card: a selected tint"
+      },
+      "on-selected": {
+        "$type": "color",
+        "$value": "#3c4eee",
+        "$description": "Case card: content on the selected tint"
+      }
     }
   },
   "palette": {

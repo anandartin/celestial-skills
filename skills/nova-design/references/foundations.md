@@ -325,6 +325,19 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `custom.pull-quote.text` | `color.text.primary` | `#0a0908` |
 | `custom.pull-quote.text-secondary` | `color.text.secondary` | `#66666e` |
 | `custom.pull-quote.accent` | `color.action.selected.background` | `#3c4eee` |
+| `custom.media-frame.surface` | `color.surface.default` | `#ffffff` |
+| `custom.media-frame.text` | `color.text.primary` | `#0a0908` |
+| `custom.media-frame.border-strong` | `color.border.strong` | `#181d21` |
+| `custom.contributor-row.text-body` | `color.text.body` | `#4a4a68` |
+| `custom.contributor-row.text-secondary` | `color.text.secondary` | `#66666e` |
+| `custom.contributor-row.border-strong` | `color.border.strong` | `#181d21` |
+| `custom.case-card.surface` | `color.surface.default` | `#ffffff` |
+| `custom.case-card.text` | `color.text.primary` | `#0a0908` |
+| `custom.case-card.text-body` | `color.text.body` | `#4a4a68` |
+| `custom.case-card.text-secondary` | `color.text.secondary` | `#66666e` |
+| `custom.case-card.border-strong` | `color.border.strong` | `#181d21` |
+| `custom.case-card.selected` | `color.surface.selected` | `#dfe4fc` |
+| `custom.case-card.on-selected` | `color.text.on-selected` | `#3c4eee` |
 
 ### Moving from core v1.x names
 Core v2.0 removed the v1.0–v1.6 colour token names. Rename each to its v2.0 token; the values are the same.
