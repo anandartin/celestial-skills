@@ -21,6 +21,7 @@ extension Color {
     static let warningTextAndIcons = Color(red: 0.541, green: 0.310, blue: 0.000)   // #8a4f00
     static let successTextAndIcons = Color(red: 0.227, green: 0.451, blue: 0.231)   // #3a733b
     static let secondaryTintFillOnly = Color(red: 0.953, green: 0.902, blue: 0.918)   // #f3e6ea
+    static let primaryButtonPressedDeepRustTheActiveState = Color(red: 0.533, green: 0.180, blue: 0.031)   // #882e08
 
     // Semantic roles
     static let brandBackground = Color(red: 0.984, green: 0.969, blue: 0.965)

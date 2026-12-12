@@ -4126,6 +4126,11 @@
       "$type": "color",
       "$value": "#f3e6ea",
       "$description": "secondary tint (fill only)"
+    },
+    "primary-button-pressed": {
+      "$type": "color",
+      "$value": "#882e08",
+      "$description": "primary button pressed — deep rust, the active state"
     }
   },
   "$extensions": {

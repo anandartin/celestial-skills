@@ -21,6 +21,7 @@ val ErrorTextAndIcons = Color(0xFFA81B28)
 val WarningTextAndIcons = Color(0xFF8A4F00)
 val SuccessTextAndIcons = Color(0xFF3A733B)
 val SecondaryTintFillOnly = Color(0xFFF3E6EA)
+val PrimaryButtonPressedDeepRustTheActiveState = Color(0xFF882E08)
 
 // Semantic roles
 val BrandBackground = Color(0xFFFBF7F6)

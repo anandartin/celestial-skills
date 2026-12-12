@@ -178,7 +178,7 @@ Rhythm: 64px between sections; left-aligned and ragged-right; dust page with san
 
 ## Components
 
-**Primary button** — `bg #c1440e`, `color #fff`, 1px solid #c1440e, radius 4px, height 40px, padding 0 14px, 14–16px sans. Hover: `bg #9a3409`. Active: `#9a3409` at 85%. Disabled: 45% opacity.
+**Primary button** — `bg #c1440e`, `color #fff`, 1px solid #c1440e, radius 4px, height 40px, padding 0 14px, 14–16px sans. Hover: `bg #9a3409`. Active: `#882e08`. Disabled: 45% opacity.
 
 **Secondary button** — wine `#741630` fill, white label (11.1:1), same geometry. Hover `#641329`, active `#581124` + 1px nudge. Wine is the secondary brand colour: one secondary button beside the rust primary, never two of them.
 
