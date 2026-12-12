@@ -3711,6 +3711,87 @@
         "$value": "{color.surface.hover}",
         "$description": "Stepper: a hovered area"
       }
+    },
+    "stat-tile": {
+      "subtle": {
+        "$type": "color",
+        "$value": "{color.background.subtle}",
+        "$description": "Stat tile: tinted areas"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.primary}",
+        "$description": "Stat tile: primary text and icons"
+      },
+      "text-body": {
+        "$type": "color",
+        "$value": "{color.text.body}",
+        "$description": "Stat tile: running text"
+      },
+      "text-secondary": {
+        "$type": "color",
+        "$value": "{color.text.secondary}",
+        "$description": "Stat tile: secondary text"
+      },
+      "on-selected": {
+        "$type": "color",
+        "$value": "{color.text.on-selected}",
+        "$description": "Stat tile: content on the selected tint"
+      }
+    },
+    "chart-block": {
+      "subtle": {
+        "$type": "color",
+        "$value": "{color.background.subtle}",
+        "$description": "Chart block: tinted areas"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.primary}",
+        "$description": "Chart block: primary text and icons"
+      },
+      "text-body": {
+        "$type": "color",
+        "$value": "{color.text.body}",
+        "$description": "Chart block: running text"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border.default}",
+        "$description": "Chart block: borders and dividers"
+      },
+      "border-strong": {
+        "$type": "color",
+        "$value": "{color.border.strong}",
+        "$description": "Chart block: control borders (3:1)"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{color.action.selected.background}",
+        "$description": "Chart block: the selected or active fill"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "{color.surface.selected}",
+        "$description": "Chart block: a selected tint"
+      }
+    },
+    "pull-quote": {
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.primary}",
+        "$description": "Pull quote: primary text and icons"
+      },
+      "text-secondary": {
+        "$type": "color",
+        "$value": "{color.text.secondary}",
+        "$description": "Pull quote: secondary text"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{color.action.selected.background}",
+        "$description": "Pull quote: the selected or active fill"
+      }
     }
   },
   "palette": {

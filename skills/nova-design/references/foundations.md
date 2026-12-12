@@ -310,6 +310,21 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `custom.stepper.on-selected` | `color.text.on-selected` | `#3c4eee` |
 | `custom.stepper.error` | `color.feedback.error.default` | `#cc3c1d` |
 | `custom.stepper.hover` | `color.surface.hover` | `#ecedef` |
+| `custom.stat-tile.subtle` | `color.background.subtle` | `#f5f5f5` |
+| `custom.stat-tile.text` | `color.text.primary` | `#0a0908` |
+| `custom.stat-tile.text-body` | `color.text.body` | `#4a4a68` |
+| `custom.stat-tile.text-secondary` | `color.text.secondary` | `#66666e` |
+| `custom.stat-tile.on-selected` | `color.text.on-selected` | `#3c4eee` |
+| `custom.chart-block.subtle` | `color.background.subtle` | `#f5f5f5` |
+| `custom.chart-block.text` | `color.text.primary` | `#0a0908` |
+| `custom.chart-block.text-body` | `color.text.body` | `#4a4a68` |
+| `custom.chart-block.border` | `color.border.default` | `#e6e6e9` |
+| `custom.chart-block.border-strong` | `color.border.strong` | `#181d21` |
+| `custom.chart-block.accent` | `color.action.selected.background` | `#3c4eee` |
+| `custom.chart-block.selected` | `color.surface.selected` | `#dfe4fc` |
+| `custom.pull-quote.text` | `color.text.primary` | `#0a0908` |
+| `custom.pull-quote.text-secondary` | `color.text.secondary` | `#66666e` |
+| `custom.pull-quote.accent` | `color.action.selected.background` | `#3c4eee` |
 
 ### Moving from core v1.x names
 Core v2.0 removed the v1.0–v1.6 colour token names. Rename each to its v2.0 token; the values are the same.

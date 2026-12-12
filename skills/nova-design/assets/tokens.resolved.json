@@ -4285,6 +4285,87 @@
         "$value": "#ecedef",
         "$description": "Stepper: a hovered area"
       }
+    },
+    "stat-tile": {
+      "subtle": {
+        "$type": "color",
+        "$value": "#f5f5f5",
+        "$description": "Stat tile: tinted areas"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#0a0908",
+        "$description": "Stat tile: primary text and icons"
+      },
+      "text-body": {
+        "$type": "color",
+        "$value": "#4a4a68",
+        "$description": "Stat tile: running text"
+      },
+      "text-secondary": {
+        "$type": "color",
+        "$value": "#66666e",
+        "$description": "Stat tile: secondary text"
+      },
+      "on-selected": {
+        "$type": "color",
+        "$value": "#3c4eee",
+        "$description": "Stat tile: content on the selected tint"
+      }
+    },
+    "chart-block": {
+      "subtle": {
+        "$type": "color",
+        "$value": "#f5f5f5",
+        "$description": "Chart block: tinted areas"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#0a0908",
+        "$description": "Chart block: primary text and icons"
+      },
+      "text-body": {
+        "$type": "color",
+        "$value": "#4a4a68",
+        "$description": "Chart block: running text"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#e6e6e9",
+        "$description": "Chart block: borders and dividers"
+      },
+      "border-strong": {
+        "$type": "color",
+        "$value": "#181d21",
+        "$description": "Chart block: control borders (3:1)"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#3c4eee",
+        "$description": "Chart block: the selected or active fill"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "#dfe4fc",
+        "$description": "Chart block: a selected tint"
+      }
+    },
+    "pull-quote": {
+      "text": {
+        "$type": "color",
+        "$value": "#0a0908",
+        "$description": "Pull quote: primary text and icons"
+      },
+      "text-secondary": {
+        "$type": "color",
+        "$value": "#66666e",
+        "$description": "Pull quote: secondary text"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#3c4eee",
+        "$description": "Pull quote: the selected or active fill"
+      }
     }
   },
   "palette": {
