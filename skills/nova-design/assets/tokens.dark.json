@@ -3863,6 +3863,121 @@
         "$value": "{color.text.on-selected}",
         "$description": "Case card: content on the selected tint"
       }
+    },
+    "quote-band": {
+      "canvas": {
+        "$type": "color",
+        "$value": "{color.background.canvas}",
+        "$description": "Quote band: the page behind it"
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "{color.surface.default}",
+        "$description": "Quote band: its surface"
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{color.background.subtle}",
+        "$description": "Quote band: tinted areas"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.primary}",
+        "$description": "Quote band: primary text and icons"
+      },
+      "text-secondary": {
+        "$type": "color",
+        "$value": "{color.text.secondary}",
+        "$description": "Quote band: secondary text"
+      },
+      "border-strong": {
+        "$type": "color",
+        "$value": "{color.border.strong}",
+        "$description": "Quote band: control borders (3:1)"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{color.action.selected.background}",
+        "$description": "Quote band: the selected or active fill"
+      }
+    },
+    "chapter-section": {
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.primary}",
+        "$description": "Chapter section: primary text and icons"
+      },
+      "text-body": {
+        "$type": "color",
+        "$value": "{color.text.body}",
+        "$description": "Chapter section: running text"
+      },
+      "text-secondary": {
+        "$type": "color",
+        "$value": "{color.text.secondary}",
+        "$description": "Chapter section: secondary text"
+      },
+      "border-strong": {
+        "$type": "color",
+        "$value": "{color.border.strong}",
+        "$description": "Chapter section: control borders (3:1)"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "{color.surface.selected}",
+        "$description": "Chapter section: a selected tint"
+      }
+    },
+    "case-carousel": {
+      "surface": {
+        "$type": "color",
+        "$value": "{color.surface.default}",
+        "$description": "Case carousel: its surface"
+      },
+      "text-secondary": {
+        "$type": "color",
+        "$value": "{color.text.secondary}",
+        "$description": "Case carousel: secondary text"
+      },
+      "border-strong": {
+        "$type": "color",
+        "$value": "{color.border.strong}",
+        "$description": "Case carousel: control borders (3:1)"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "{color.surface.selected}",
+        "$description": "Case carousel: a selected tint"
+      }
+    },
+    "signup-band": {
+      "canvas": {
+        "$type": "color",
+        "$value": "{color.background.canvas}",
+        "$description": "Sign-up band: the page behind it"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.primary}",
+        "$description": "Sign-up band: primary text and icons"
+      }
+    },
+    "wordmark-footer": {
+      "canvas": {
+        "$type": "color",
+        "$value": "{color.background.canvas}",
+        "$description": "Wordmark footer: the page behind it"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.primary}",
+        "$description": "Wordmark footer: primary text and icons"
+      },
+      "text-body": {
+        "$type": "color",
+        "$value": "{color.text.body}",
+        "$description": "Wordmark footer: running text"
+      }
     }
   },
   "palette": {

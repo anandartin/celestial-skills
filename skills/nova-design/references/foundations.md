@@ -338,6 +338,27 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `custom.case-card.border-strong` | `color.border.strong` | `#181d21` |
 | `custom.case-card.selected` | `color.surface.selected` | `#dfe4fc` |
 | `custom.case-card.on-selected` | `color.text.on-selected` | `#3c4eee` |
+| `custom.quote-band.canvas` | `color.background.canvas` | `#fafcfe` |
+| `custom.quote-band.surface` | `color.surface.default` | `#ffffff` |
+| `custom.quote-band.subtle` | `color.background.subtle` | `#f5f5f5` |
+| `custom.quote-band.text` | `color.text.primary` | `#0a0908` |
+| `custom.quote-band.text-secondary` | `color.text.secondary` | `#66666e` |
+| `custom.quote-band.border-strong` | `color.border.strong` | `#181d21` |
+| `custom.quote-band.accent` | `color.action.selected.background` | `#3c4eee` |
+| `custom.chapter-section.text` | `color.text.primary` | `#0a0908` |
+| `custom.chapter-section.text-body` | `color.text.body` | `#4a4a68` |
+| `custom.chapter-section.text-secondary` | `color.text.secondary` | `#66666e` |
+| `custom.chapter-section.border-strong` | `color.border.strong` | `#181d21` |
+| `custom.chapter-section.selected` | `color.surface.selected` | `#dfe4fc` |
+| `custom.case-carousel.surface` | `color.surface.default` | `#ffffff` |
+| `custom.case-carousel.text-secondary` | `color.text.secondary` | `#66666e` |
+| `custom.case-carousel.border-strong` | `color.border.strong` | `#181d21` |
+| `custom.case-carousel.selected` | `color.surface.selected` | `#dfe4fc` |
+| `custom.signup-band.canvas` | `color.background.canvas` | `#fafcfe` |
+| `custom.signup-band.text` | `color.text.primary` | `#0a0908` |
+| `custom.wordmark-footer.canvas` | `color.background.canvas` | `#fafcfe` |
+| `custom.wordmark-footer.text` | `color.text.primary` | `#0a0908` |
+| `custom.wordmark-footer.text-body` | `color.text.body` | `#4a4a68` |
 
 ### Moving from core v1.x names
 Core v2.0 removed the v1.0–v1.6 colour token names. Rename each to its v2.0 token; the values are the same.
