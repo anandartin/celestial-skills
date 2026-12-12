@@ -298,6 +298,18 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `toast.background` | `color.background.inverse` | `#0a0908` |
 | `toast.text` | `color.text.inverse` | `#fafcfe` |
 | `focus.ring` | `color.focus.ring` | `#3c4eee` |
+| `custom.stepper.surface` | `color.surface.default` | `#ffffff` |
+| `custom.stepper.text` | `color.text.primary` | `#0a0908` |
+| `custom.stepper.text-body` | `color.text.body` | `#4a4a68` |
+| `custom.stepper.text-secondary` | `color.text.secondary` | `#66666e` |
+| `custom.stepper.border` | `color.border.default` | `#e6e6e9` |
+| `custom.stepper.border-strong` | `color.border.strong` | `#181d21` |
+| `custom.stepper.accent` | `color.action.selected.background` | `#3c4eee` |
+| `custom.stepper.on-accent` | `color.action.selected.text` | `#ffffff` |
+| `custom.stepper.selected` | `color.surface.selected` | `#dfe4fc` |
+| `custom.stepper.on-selected` | `color.text.on-selected` | `#3c4eee` |
+| `custom.stepper.error` | `color.feedback.error.default` | `#cc3c1d` |
+| `custom.stepper.hover` | `color.surface.hover` | `#ecedef` |
 
 ### Moving from core v1.x names
 Core v2.0 removed the v1.0–v1.6 colour token names. Rename each to its v2.0 token; the values are the same.

@@ -155,6 +155,16 @@ Poppins SemiBold, `#3C4EEE` (or `#7EE3FF` on dark), underlined in the "Underline
 
 ---
 
+### Stepper
+A progress stepper for multi-step flows such as setting up an automation (Trigger → Conditions → Actions → Review). Two forms: a horizontal bar across a full-width card, and a compact vertical list (about 280px) for side panels.
+- **Steps:** a 28px circle (24px compact) with the step number, a label in weight 600 and an optional one-line description in muted text. Steps sit in an ordered list with an `aria-label` naming the flow.
+- **Completed:** brand-filled circle with a check mark and `aria-label="Completed"`; the connector after it fills in the brand colour.
+- **Current:** brand-soft fill with a 2px brand ring, the label in brand text, and `aria-current="step"` on the step; a "Step 3 of 4" badge repeats the position in words.
+- **Upcoming:** surface fill, 1px strong border, muted number and label; connectors stay the hairline colour.
+- **Error:** a 2px error ring with "!", the label and a short fix ("Add at least one rule") in the error colour, `aria-label="Error"` — never colour alone.
+- **Hover:** a completed step can be revisited; it takes the hover fill behind its label.
+- **Actions:** Back (ghost) and Next (primary) below a hairline divider; Next is disabled (opacity .45) until the current step is valid.
+
 ## Layout
 
 Product-led: a near-white canvas, white cards on a `#F5F5F5` band for grouped content, a 12-column grid with 24px gutters, and generous 48–64px section spacing. Marketing pages open with a black hero carrying the white wordmark and a single Heading 1, then light sections with cards. Keep one primary blue action per view.

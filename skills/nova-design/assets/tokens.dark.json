@@ -3649,6 +3649,70 @@
     "$type": "string",
     "$value": "dark"
   },
+  "custom": {
+    "stepper": {
+      "surface": {
+        "$type": "color",
+        "$value": "{color.surface.default}",
+        "$description": "Stepper: its surface"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.primary}",
+        "$description": "Stepper: primary text and icons"
+      },
+      "text-body": {
+        "$type": "color",
+        "$value": "{color.text.body}",
+        "$description": "Stepper: running text"
+      },
+      "text-secondary": {
+        "$type": "color",
+        "$value": "{color.text.secondary}",
+        "$description": "Stepper: secondary text"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border.default}",
+        "$description": "Stepper: borders and dividers"
+      },
+      "border-strong": {
+        "$type": "color",
+        "$value": "{color.border.strong}",
+        "$description": "Stepper: control borders (3:1)"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{color.action.selected.background}",
+        "$description": "Stepper: the selected or active fill"
+      },
+      "on-accent": {
+        "$type": "color",
+        "$value": "{color.action.selected.text}",
+        "$description": "Stepper: content on the accent"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "{color.surface.selected}",
+        "$description": "Stepper: a selected tint"
+      },
+      "on-selected": {
+        "$type": "color",
+        "$value": "{color.text.on-selected}",
+        "$description": "Stepper: content on the selected tint"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.feedback.error.default}",
+        "$description": "Stepper: error"
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "{color.surface.hover}",
+        "$description": "Stepper: a hovered area"
+      }
+    }
+  },
   "palette": {
     "page-background": {
       "$type": "color",

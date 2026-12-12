@@ -3650,6 +3650,70 @@
     "$type": "string",
     "$value": "dark"
   },
+  "custom": {
+    "stepper": {
+      "surface": {
+        "$type": "color",
+        "$value": "#161920",
+        "$description": "Stepper: its surface"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#f2f4f8",
+        "$description": "Stepper: primary text and icons"
+      },
+      "text-body": {
+        "$type": "color",
+        "$value": "#d5d8e2",
+        "$description": "Stepper: running text"
+      },
+      "text-secondary": {
+        "$type": "color",
+        "$value": "#a2a6b4",
+        "$description": "Stepper: secondary text"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#2a2e3a",
+        "$description": "Stepper: borders and dividers"
+      },
+      "border-strong": {
+        "$type": "color",
+        "$value": "#6c7182",
+        "$description": "Stepper: control borders (3:1)"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#8793ff",
+        "$description": "Stepper: the selected or active fill"
+      },
+      "on-accent": {
+        "$type": "color",
+        "$value": "#111111",
+        "$description": "Stepper: content on the accent"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "#2f3456",
+        "$description": "Stepper: a selected tint"
+      },
+      "on-selected": {
+        "$type": "color",
+        "$value": "#8d98ff",
+        "$description": "Stepper: content on the selected tint"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "#f27a5e",
+        "$description": "Stepper: error"
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "#24262b",
+        "$description": "Stepper: a hovered area"
+      }
+    }
+  },
   "palette": {
     "page-background": {
       "$type": "color",
