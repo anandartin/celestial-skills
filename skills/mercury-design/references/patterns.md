@@ -76,7 +76,7 @@ Compositions of core components for recurring jobs. Each uses only contract toke
 - Long runs show progress; the person's prompt stays editable.
 
 ### Mercury signature patterns
-- **Run timeline** — Show what an agent did, step by step Anatomy: A vertical line with one row per step: status dot → step name → the tool it used in a mono chip → duration on the right; the running step pulses in cobalt. Tokens: accent, line, font-mono, ink-muted.
-- **Approval card** — Ask a person before an agent acts Anatomy: Card with the proposed action in plain words → what it will change → Approve (primary) and Edit (secondary); a timer line shows when it expires. Tokens: surface-card, accent, radius-card, elevation-raised.
-- **Tool chip** — Name a connected tool inline Anatomy: A 24px chip with the tool's icon and name in mono 12px; cobalt outline while in use. Tokens: surface-muted, font-mono, accent.
-- **Agent card** — Summarise one agent at a glance Anatomy: Name and status badge → one-line job description → runs today and success rate → open button. Tokens: surface-card, status-success, elevation-raised.
+- **Run timeline** — Show what an agent did, step by step Anatomy: A vertical line with one row per step: status dot → step name → the tool it used in a mono chip → duration on the right; the running step pulses in cobalt. Tokens: accent, line, font-mono, ink-muted. Built from: pattern:tool-chip.
+- **Approval card** — Ask a person before an agent acts Anatomy: Card with the proposed action in plain words → what it will change → Approve (primary) and Edit (secondary); a timer line shows when it expires. Tokens: surface-card, accent, radius-card, elevation-raised. Built from: core:card, core:button.
+- **Tool chip** — Name a connected tool inline Anatomy: A 24px chip with the tool's icon and name in mono 12px; cobalt outline while in use. Tokens: surface-muted, font-mono, accent. Built from: core:tags.
+- **Agent card** — Summarise one agent at a glance Anatomy: Name and status badge → one-line job description → runs today and success rate → open button. Tokens: surface-card, status-success, elevation-raised. Built from: core:card, core:badge, core:button.
