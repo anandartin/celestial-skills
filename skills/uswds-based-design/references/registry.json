@@ -16,18 +16,20 @@
  "via": {
   "declared": "listed in its dependencies",
   "markup": "placed in its markup with data-component",
+  "slot": "accepted by one of the template's slots",
   "listed": "named in the template's uses list",
+  "example": "fills this template for one case",
   "tokens": "reads these component tokens",
   "detected": "found in its markup (core class names and elements)"
  },
- "note": "Each edge reads \"from is built from to\". Core components carry no atomic level until a core version gives them one. Examples are templates filled with content for one case; this skill has none yet.",
+ "note": "Each edge reads \"from is built from to\" (an example's edge points at the template it fills). Core components carry no atomic level until a core version gives them one. Templates list their region ids; their slots and rules are in SKILL.md.",
  "summary": {
   "tokens": 11,
   "components": 50,
   "patterns": 4,
   "templates": 11,
   "examples": 0,
-  "edges": 33,
+  "edges": 36,
   "errors": 0,
   "warnings": 0,
   "notices": 0
@@ -642,14 +644,25 @@
    "name": "Web starter screen",
    "layer": "template",
    "source": "standard",
-   "file": "templates/screens/web/index.html"
+   "file": "templates/screens/web/index.html",
+   "regions": [
+    "header",
+    "hero",
+    "photo",
+    "features"
+   ]
   },
   {
    "id": "template:screen-mobile",
    "name": "Mobile web starter screen",
    "layer": "template",
    "source": "standard",
-   "file": "templates/screens/mobile/mobile.html"
+   "file": "templates/screens/mobile/mobile.html",
+   "regions": [
+    "header",
+    "content",
+    "tabbar"
+   ]
   },
   {
    "id": "template:document-article-digital",
@@ -792,6 +805,41 @@
    "via": "tokens"
   },
   {
+   "from": "template:screen-web",
+   "to": "core:link",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:button",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:icon-button",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:card",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-mobile",
+   "to": "core:button",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-mobile",
+   "to": "core:icon-button",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-mobile",
+   "to": "core:card",
+   "via": "slot"
+  },
+  {
    "from": "pattern:official-site-banner",
    "to": "core:accordion",
    "via": "declared"
@@ -815,26 +863,6 @@
    "from": "pattern:alert-with-a-left-bar",
    "to": "core:alert",
    "via": "declared"
-  },
-  {
-   "from": "template:screen-web",
-   "to": "core:button",
-   "via": "detected"
-  },
-  {
-   "from": "template:screen-web",
-   "to": "core:card",
-   "via": "detected"
-  },
-  {
-   "from": "template:screen-mobile",
-   "to": "core:button",
-   "via": "detected"
-  },
-  {
-   "from": "template:screen-mobile",
-   "to": "core:card",
-   "via": "detected"
   },
   {
    "from": "template:document-article-digital",

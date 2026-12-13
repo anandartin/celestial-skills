@@ -109,6 +109,49 @@ The same tokens as code for each platform.
 
 - **Android**: Jetpack Compose / Material 3: `Color.kt` holds the palette, `Theme.kt` maps it to a `lightColorScheme`, typography and shapes, and `HomeScreen.kt` is a Scaffold with a top app bar, extended FAB and navigation bar. Register the fonts under `res/font`. Files: `templates/screens/android/Color.kt`, `templates/screens/android/Theme.kt`, `templates/screens/android/HomeScreen.kt`.
 
+**Structure of the web starter** (`template:screen-web`)
+
+Regions, top to bottom:
+- **Header** (`banner`): Logo; Destinations (one or more) ← `core:link`; Main action ← `core:button`; Menu button on small screens ← `core:icon-button`
+- **Hero** (`main`): Eyebrow (optional); Headline; Lead; Actions (one or more) ← `core:button`; Result figure or brand mark (optional)
+- **Brand photo** (`region`), optional: Photo with its credit
+- **Features** (`region`): Feature cards (one or more) ← `core:card`
+
+Constraints:
+- One main action in the header and the hero; the second hero action is secondary.
+- Every value comes from tokens.css; no fixed colours.
+
+Responsive:
+- Mobile: Destinations fold behind the menu button; the hero stacks with its figure after the text; cards run in one column.
+- Desktop: The hero sits centred or split with its figure; cards run three across at the wrap width.
+
+Accessibility:
+- Must have one h1, in the hero.
+- The menu button must have an accessible name and report aria-expanded.
+- The photo must keep its alt text and its credit.
+
+States: Empty — not described; Loading — not described; Error — not described; Partial data — not described; Long content — The headline wraps at about 16 characters per line; cards in a row grow to the tallest.
+
+**Structure of the mobile starter** (`template:screen-mobile`)
+
+Regions, top to bottom:
+- **Header** (`banner`): Logo; Main action ← `core:button`; Menu button ← `core:icon-button`
+- **Content** (`main`): Hero: eyebrow, headline, lead, action ← `core:button`; Cards (one or more) ← `core:card`
+- **Tab bar** (`navigation`): Four or five destinations (one or more)
+
+Constraints:
+- Controls are at least 44px tall to touch.
+- The tab bar marks the current destination with aria-current.
+
+Responsive:
+- Mobile: Built for 390–430px; content scrolls between the fixed header and tab bar.
+
+Accessibility:
+- Must have one h1.
+- The current tab must carry aria-current="page".
+
+States: Empty — not described; Loading — not described; Error — not described; Partial data — not described; Long content — Text wraps; the header and tab bar stay fixed while the content scrolls.
+
 ### Documents
 Print and digital documents as token-driven HTML. The site's Templates tab also builds each one as a real .docx or .pptx.
 
