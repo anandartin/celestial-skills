@@ -40,12 +40,12 @@ Every Material-based output carries the logo — never just the name typed out. 
 
 ### Presentations (PowerPoint, Keynote, Google Slides)
 - 16:9, 13.333 × 7.5 in (1920 × 1080). Margins 0.6 in; a 12-column grid.
-- **Theme** (set it on the master so every slide inherits it): dark 1 = `#1d1b20`, light 1 = `#fef7ff`, dark 2 = `#5c595e`, light 2 = `#f3edf7`, accent 1–6 = `#6750a4`, `#4d3d76`, `#ab9bcd`, `#5c595e`, `#49454f`, `#d8cde8`; heading font = Roboto, body font = Roboto.
+- **Theme** (set it on the master so every slide inherits it): dark 1 = `#1d1b20`, light 1 = `#fef7ff`, dark 2 = `#5c595e`, light 2 = `#f3edf7`, accent 1–6 = `#6750a4`, `#4d3d76`, `#8f81aa`, `#5c595e`, `#49454f`, `#8d8698`; heading font = Roboto, body font = Roboto.
 - **Title slide**: background `#fef7ff`; headline in Roboto 54–64 pt, ink; one-line subtitle in Roboto 20 pt, muted; the logo at the top left with clear space equal to its own height.
 - **Section divider**: full-bleed `#f3edf7` (or `#1d1b20` with `#ffffff` text); section number in Roboto Mono.
 - **Content slide**: title in Roboto 32–40 pt; body Roboto 18–24 pt, max six bullets; one accent highlight at most.
 - **Shapes and cards**: fill `#f7f2fa`, 1 pt `#cac4d0` border, corner radius 12px (about 0.13 in); buttons and tags are pills.
-- **Charts**: series in the accent order above; gridlines `#cac4d0`; labels `#49454f`; no 3-D, no gradients.
+- **Charts**: series in the accent order above; gridlines `#cac4d0`; labels `#49454f`; no 3-D, no gradients. Every series reaches 3:1 on the page; a chart with more than three series, or with two series close in colour, labels each series directly (core v2.1).
 - **Footer**: Roboto Mono 10 pt in `#49454f`: Material-based · title · page number.
 - When generating .pptx with code (e.g. python-pptx), write these colours and fonts into the theme and master first, then add slides from the master.
 

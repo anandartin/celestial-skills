@@ -40,12 +40,12 @@ Every USWDS-based output carries the logo — never just the name typed out. Use
 
 ### Presentations (PowerPoint, Keynote, Google Slides)
 - 16:9, 13.333 × 7.5 in (1920 × 1080). Margins 0.6 in; a 12-column grid.
-- **Theme** (set it on the master so every slide inherits it): dark 1 = `#1b1b1b`, light 1 = `#ffffff`, dark 2 = `#1b1b1b`, light 2 = `#f0f0f0`, accent 1–6 = `#005ea2`, `#094773`, `#73a6cc`, `#1b1b1b`, `#565c65`, `#bfd7e8`; heading font = Merriweather, body font = Source Sans 3.
+- **Theme** (set it on the master so every slide inherits it): dark 1 = `#1b1b1b`, light 1 = `#ffffff`, dark 2 = `#1b1b1b`, light 2 = `#f0f0f0`, accent 1–6 = `#005ea2`, `#d83933`, `#094773`, `#1b1b1b`, `#565c65`, `#8695a0`; heading font = Merriweather, body font = Source Sans 3.
 - **Title slide**: background `#ffffff`; headline in Merriweather 54–64 pt, ink; one-line subtitle in Source Sans 3 20 pt, muted; the logo at the top left with clear space equal to its own height.
 - **Section divider**: full-bleed `#f0f0f0` (or `#1b1b1b` with `#ffffff` text); section number in Roboto Mono.
 - **Content slide**: title in Merriweather 32–40 pt; body Source Sans 3 18–24 pt, max six bullets; one accent highlight at most.
 - **Shapes and cards**: fill `#ffffff`, 1 pt `#dfe1e2` border, corner radius 8px (about 0.08 in).
-- **Charts**: series in the accent order above; gridlines `#dfe1e2`; labels `#565c65`; no 3-D, no gradients.
+- **Charts**: series in the accent order above; gridlines `#dfe1e2`; labels `#565c65`; no 3-D, no gradients. Every series reaches 3:1 on the page; a chart with more than three series, or with two series close in colour, labels each series directly (core v2.1).
 - **Footer**: Roboto Mono 10 pt in `#565c65`: USWDS-based · title · page number.
 - When generating .pptx with code (e.g. python-pptx), write these colours and fonts into the theme and master first, then add slides from the master.
 

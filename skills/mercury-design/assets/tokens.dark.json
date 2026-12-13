@@ -1,7 +1,7 @@
 {
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "Mercury",
-  "core": "2.0",
+  "core": "2.1",
   "dials": {
     "density": "Default",
     "shape": "Soft",
@@ -19,18 +19,6 @@
         "$type": "color",
         "$value": "#e8edfd"
       },
-      "150": {
-        "$type": "color",
-        "$value": "#d3d7df",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.4"
-            ]
-          }
-        }
-      },
       "200": {
         "$type": "color",
         "$value": "#cad3fb"
@@ -46,7 +34,7 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.chart.2"
+              "color.chart.3"
             ]
           }
         }
@@ -58,19 +46,8 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.text.link-visited"
-            ]
-          }
-        }
-      },
-      "375": {
-        "$type": "color",
-        "$value": "#9aa1af",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.5"
+              "color.text.link-visited",
+              "color.chart.2"
             ]
           }
         }
@@ -96,18 +73,6 @@
         "$type": "color",
         "$value": "#5364a4"
       },
-      "650": {
-        "$type": "color",
-        "$value": "#4c5a90",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.3"
-            ]
-          }
-        }
-      },
       "700": {
         "$type": "color",
         "$value": "#434f82"
@@ -115,18 +80,6 @@
       "800": {
         "$type": "color",
         "$value": "#323c63"
-      },
-      "850": {
-        "$type": "color",
-        "$value": "#2b324d",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.6"
-            ]
-          }
-        }
       },
       "900": {
         "$type": "color",
@@ -398,7 +351,8 @@
             "between": true,
             "pinned": [
               "color.text.body",
-              "color.border.hover"
+              "color.border.hover",
+              "color.chart.4"
             ]
           }
         }
@@ -419,7 +373,8 @@
             "between": true,
             "pinned": [
               "color.text.secondary",
-              "color.icon.secondary"
+              "color.icon.secondary",
+              "color.chart.5"
             ]
           }
         }
@@ -459,6 +414,18 @@
             "between": true,
             "pinned": [
               "color.border.strong"
+            ]
+          }
+        }
+      },
+      "575": {
+        "$type": "color",
+        "$value": "#6b7082",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.chart.6"
             ]
           }
         }
@@ -1307,27 +1274,27 @@
       },
       "2": {
         "$type": "color",
-        "$value": "{color.brand.325}",
+        "$value": "{color.brand.350}",
         "$description": "Data series 2, in order"
       },
       "3": {
         "$type": "color",
-        "$value": "{color.brand.650}",
+        "$value": "{color.brand.325}",
         "$description": "Data series 3, in order"
       },
       "4": {
         "$type": "color",
-        "$value": "{color.brand.150}",
+        "$value": "{color.neutral.150}",
         "$description": "Data series 4, in order"
       },
       "5": {
         "$type": "color",
-        "$value": "{color.brand.375}",
+        "$value": "{color.neutral.350}",
         "$description": "Data series 5, in order"
       },
       "6": {
         "$type": "color",
-        "$value": "{color.brand.850}",
+        "$value": "{color.neutral.575}",
         "$description": "Data series 6, in order"
       }
     }

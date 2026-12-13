@@ -40,12 +40,12 @@ Every Mercury output carries the logo — never just the name typed out. Use the
 
 ### Presentations (PowerPoint, Keynote, Google Slides)
 - 16:9, 13.333 × 7.5 in (1920 × 1080). Margins 0.6 in; a 12-column grid.
-- **Theme** (set it on the master so every slide inherits it): dark 1 = `#14161b`, light 1 = `#fbfbfc`, dark 2 = `#33373f`, light 2 = `#f1f2f5`, accent 1–6 = `#2547d0`, `#1f3691`, `#8598e4`, `#33373f`, `#5c6270`, `#c6cef1`; heading font = Manrope, body font = Manrope.
+- **Theme** (set it on the master so every slide inherits it): dark 1 = `#14161b`, light 1 = `#fbfbfc`, dark 2 = `#33373f`, light 2 = `#f1f2f5`, accent 1–6 = `#2547d0`, `#0e7a83`, `#1f3691`, `#33373f`, `#5c6270`, `#888ea6`; heading font = Manrope, body font = Manrope.
 - **Title slide**: background `#fbfbfc`; headline in Manrope 54–64 pt, ink; one-line subtitle in Manrope 20 pt, muted; the logo at the top left with clear space equal to its own height.
 - **Section divider**: full-bleed `#f1f2f5` (or `#14161b` with `#ffffff` text); section number in DM Mono.
 - **Content slide**: title in Manrope 32–40 pt; body Manrope 18–24 pt, max six bullets; one accent highlight at most.
 - **Shapes and cards**: fill `#ffffff`, 1 pt `#dcdfe6` border, corner radius 16px (about 0.17 in).
-- **Charts**: series in the accent order above; gridlines `#dcdfe6`; labels `#5c6270`; no 3-D, no gradients.
+- **Charts**: series in the accent order above; gridlines `#dcdfe6`; labels `#5c6270`; no 3-D, no gradients. Every series reaches 3:1 on the page; a chart with more than three series, or with two series close in colour, labels each series directly (core v2.1).
 - **Footer**: DM Mono 10 pt in `#5c6270`: Mercury · title · page number.
 - When generating .pptx with code (e.g. python-pptx), write these colours and fonts into the theme and master first, then add slides from the master.
 

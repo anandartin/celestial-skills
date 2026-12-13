@@ -2,7 +2,7 @@
 name: material-based-design
 description: "Use when designing or building product UI in the style of Material Design 3 — baseline purple primary, tonal surfaces, Roboto type scale, pill buttons, 56px text fields, 12px cards and state layers. Adapted from the open-source Material Web token set. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
 metadata:
-  core: "2.0"
+  core: "2.1"
   dials: "density: Comfortable; shape: Round; depth: Layered; contrast: Standard"
   accent-scope: "primary actions, selection, links and the active indicator"
   icons: "lucide"
@@ -18,7 +18,7 @@ This skill describes an interface language adapted from Material Design 3 and it
 ## Where these values come from
 - **From the references:** exact colours, fonts, corner radii, sizes and the main button are taken from the website https://m3.material.io/ (Material Design 3 (Material Web tokens), Apache License 2.0).
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
-- **Celestial core v2.0:** spacing, grid, motion and the accessibility minimums.
+- **Celestial core v2.1:** spacing, grid, motion and the accessibility minimums.
 - **Off the core ladders:** 5 values (listed under `overrides` in the frontmatter, each with its reason).
 
 ## Brand Personality
@@ -327,8 +327,8 @@ How an AI agent should build anything with Material-based:
 ## AI generation rules
 These apply at every level: tokens, components, patterns and templates. Celestial AI follows the same list when it drafts for Material-based.
 
-1. **Resolve the brand and the core first.** This is Material-based, on Celestial core v2.0. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
-2. **Reuse before you add.** Core components (50, in `references/components.md`) come first. This skill's own components: `component:fab`, `component:icon-buttons`, `component:segmented-buttons`, `component:chips`, `component:switch`, `component:slider`, `component:lists`, `component:top-app-bars`, `component:navigation-bar`, `component:navigation-rail`, `component:navigation-drawer`, `component:search-bar`, `component:tabs-m3`, `component:dialog-m3`, `component:sheets`, `component:snackbar-tooltips`, `component:pickers`, `component:carousel`, `component:badges-progress`, `component:bottom-app-bar`. Patterns: `pattern:top-app-bar-and-navigation-bar`, `pattern:fab-for-the-primary-action`, `pattern:list-detail`, `pattern:dialog-and-snackbar`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
+1. **Resolve the brand and the core first.** This is Material-based, on Celestial core v2.1. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
+2. **Reuse before you add.** Core components (52, in `references/components.md`) come first. This skill's own components: `component:fab`, `component:icon-buttons`, `component:segmented-buttons`, `component:chips`, `component:switch`, `component:slider`, `component:lists`, `component:top-app-bars`, `component:navigation-bar`, `component:navigation-rail`, `component:navigation-drawer`, `component:search-bar`, `component:tabs-m3`, `component:dialog-m3`, `component:sheets`, `component:snackbar-tooltips`, `component:pickers`, `component:carousel`, `component:badges-progress`, `component:bottom-app-bar`. Patterns: `pattern:top-app-bar-and-navigation-bar`, `pattern:fab-for-the-primary-action`, `pattern:list-detail`, `pattern:dialog-and-snackbar`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
 3. **Semantic tokens only.** Inside a component use its component tokens (`button.primary.background.default`); elsewhere semantic roles (`color.text.primary`). Never type a colour, size or font, and never use a palette-only step (listed under *Colour tokens*) for an interface role.
 4. **Respect locked values and overrides.** 14 values are locked by core (spacing grid, motion, accessibility, the size ladders). Documented overrides: `control-height-field` = 56px (Matches the reference: Material text fields are 56px (16px top + 24px line + 16px bottom)); `radius-field` = 4px (Matches the reference: text fields use the extra-small corner while buttons are full pills); `focus-ring-width` = 3px, 2px outside (Matches the reference: the Material focus ring is 3px in the secondary colour, offset 2px); `state-layers` = hover 8%, focus 12%, pressed 12%, dragged 16% (Matches the reference: interaction is shown with on-colour state layers, not darker fills); `radius-overlay` = 28px (Matches the reference: dialogs and sheets use the extra-large 28px corner). Don't change them; if one seems wrong, say so.
 5. **Flag what is missing.** If you need a token, component, pattern or template Material-based doesn't have, say so and propose it as an extension (a new component with its atomic level and dependencies, a named colour with its job, or an override with a reason). Don't invent it inline.

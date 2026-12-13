@@ -2,7 +2,7 @@
   "$description": "assets/tokens.dark.json with every {reference} replaced by its value, for tools that can't follow references. assets/tokens.dark.json is the source: change that, not this copy.",
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "Mars",
-  "core": "2.0",
+  "core": "2.1",
   "dials": {
     "density": "Comfortable",
     "shape": "Sharp",
@@ -24,18 +24,6 @@
         "$type": "color",
         "$value": "#f8cebc"
       },
-      "250": {
-        "$type": "color",
-        "$value": "#ddd0cc",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.4"
-            ]
-          }
-        }
-      },
       "300": {
         "$type": "color",
         "$value": "#f4ab8d"
@@ -47,19 +35,7 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.chart.2"
-            ]
-          }
-        }
-      },
-      "375": {
-        "$type": "color",
-        "$value": "#b39c98",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.5"
+              "color.chart.3"
             ]
           }
         }
@@ -97,18 +73,6 @@
         "$type": "color",
         "$value": "#9f5537"
       },
-      "650": {
-        "$type": "color",
-        "$value": "#8e4e39",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.3"
-            ]
-          }
-        }
-      },
       "700": {
         "$type": "color",
         "$value": "#7f442c"
@@ -116,18 +80,6 @@
       "800": {
         "$type": "color",
         "$value": "#603321"
-      },
-      "850": {
-        "$type": "color",
-        "$value": "#4e2d28",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.6"
-            ]
-          }
-        }
       },
       "900": {
         "$type": "color",
@@ -300,7 +252,8 @@
           "celestial": {
             "base": true,
             "pinned": [
-              "color.action.secondary.background.default"
+              "color.action.secondary.background.default",
+              "color.chart.2"
             ]
           }
         }
@@ -394,7 +347,8 @@
             "between": true,
             "pinned": [
               "color.text.body",
-              "color.border.hover"
+              "color.border.hover",
+              "color.chart.4"
             ]
           }
         }
@@ -411,7 +365,8 @@
             "between": true,
             "pinned": [
               "color.text.secondary",
-              "color.icon.secondary"
+              "color.icon.secondary",
+              "color.chart.5"
             ]
           }
         }
@@ -450,6 +405,18 @@
             "between": true,
             "pinned": [
               "color.border.strong"
+            ]
+          }
+        }
+      },
+      "575": {
+        "$type": "color",
+        "$value": "#7a625e",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.chart.6"
             ]
           }
         }
@@ -1378,12 +1345,12 @@
       },
       "2": {
         "$type": "color",
-        "$value": "#efa586",
+        "$value": "#e0718f",
         "$description": "Data series 2, in order"
       },
       "3": {
         "$type": "color",
-        "$value": "#8e4e39",
+        "$value": "#efa586",
         "$description": "Data series 3, in order"
       },
       "4": {
@@ -1398,7 +1365,7 @@
       },
       "6": {
         "$type": "color",
-        "$value": "#4e2d28",
+        "$value": "#7a625e",
         "$description": "Data series 6, in order"
       }
     }

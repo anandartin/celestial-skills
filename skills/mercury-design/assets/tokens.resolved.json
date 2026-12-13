@@ -2,7 +2,7 @@
   "$description": "tokens.json with every {reference} replaced by its value, for tools that can't follow references. tokens.json is the source: change that, not this copy.",
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "Mercury",
-  "core": "2.0",
+  "core": "2.1",
   "dials": {
     "density": "Default",
     "shape": "Soft",
@@ -48,18 +48,6 @@
           }
         }
       },
-      "275": {
-        "$type": "color",
-        "$value": "#c6cef1",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.6"
-            ]
-          }
-        }
-      },
       "300": {
         "$type": "color",
         "$value": "#b1bdee"
@@ -67,18 +55,6 @@
       "400": {
         "$type": "color",
         "$value": "#8d9ee6"
-      },
-      "450": {
-        "$type": "color",
-        "$value": "#8598e4",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.3"
-            ]
-          }
-        }
       },
       "500": {
         "$type": "color",
@@ -96,18 +72,6 @@
             "between": true,
             "pinned": [
               "color.text.link-visited"
-            ]
-          }
-        }
-      },
-      "675": {
-        "$type": "color",
-        "$value": "#5c6270",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.5"
             ]
           }
         }
@@ -153,7 +117,7 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.chart.2"
+              "color.chart.3"
             ]
           }
         }
@@ -166,18 +130,6 @@
             "between": true,
             "pinned": [
               "color.action.primary.background.pressed"
-            ]
-          }
-        }
-      },
-      "875": {
-        "$type": "color",
-        "$value": "#33373f",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.4"
             ]
           }
         }
@@ -250,7 +202,10 @@
         "$value": "#0e7a83",
         "$extensions": {
           "celestial": {
-            "base": true
+            "base": true,
+            "pinned": [
+              "color.chart.2"
+            ]
           }
         }
       },
@@ -410,6 +365,18 @@
         "$type": "color",
         "$value": "#a4a5a7"
       },
+      "425": {
+        "$type": "color",
+        "$value": "#888ea6",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.chart.6"
+            ]
+          }
+        }
+      },
       "450": {
         "$type": "color",
         "$value": "#868c99",
@@ -443,7 +410,8 @@
             "between": true,
             "pinned": [
               "color.text.secondary",
-              "color.icon.secondary"
+              "color.icon.secondary",
+              "color.chart.5"
             ]
           }
         }
@@ -478,7 +446,8 @@
             "between": true,
             "pinned": [
               "color.text.body",
-              "color.border.hover"
+              "color.border.hover",
+              "color.chart.4"
             ]
           }
         }
@@ -803,7 +772,18 @@
           "celestial": {
             "base": true,
             "pinned": [
-              "color.feedback.info.default",
+              "color.feedback.info.default"
+            ]
+          }
+        }
+      },
+      "650": {
+        "$type": "color",
+        "$value": "#2d5dc6",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
               "color.feedback.info.text"
             ]
           }
@@ -1176,7 +1156,7 @@
         },
         "text": {
           "$type": "color",
-          "$value": "#2f62d0",
+          "$value": "#2d5dc6",
           "$description": "Info text on the page or on the info tint"
         }
       }
@@ -1208,12 +1188,12 @@
       },
       "2": {
         "$type": "color",
-        "$value": "#1f3691",
+        "$value": "#0e7a83",
         "$description": "Data series 2, in order"
       },
       "3": {
         "$type": "color",
-        "$value": "#8598e4",
+        "$value": "#1f3691",
         "$description": "Data series 3, in order"
       },
       "4": {
@@ -1228,7 +1208,7 @@
       },
       "6": {
         "$type": "color",
-        "$value": "#c6cef1",
+        "$value": "#888ea6",
         "$description": "Data series 6, in order"
       }
     }
@@ -3055,7 +3035,7 @@
       },
       "text": {
         "$type": "color",
-        "$value": "#2f62d0"
+        "$value": "#2d5dc6"
       }
     }
   },
@@ -3626,12 +3606,12 @@
           },
           "2": {
             "$type": "color",
-            "$value": "#a4b4f4",
+            "$value": "#3fc6cf",
             "$description": "Data series 2, in order"
           },
           "3": {
             "$type": "color",
-            "$value": "#4c5a90",
+            "$value": "#a4b4f4",
             "$description": "Data series 3, in order"
           },
           "4": {
@@ -3646,7 +3626,7 @@
           },
           "6": {
             "$type": "color",
-            "$value": "#2b324d",
+            "$value": "#6b7082",
             "$description": "Data series 6, in order"
           }
         },

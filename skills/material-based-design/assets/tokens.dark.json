@@ -1,7 +1,7 @@
 {
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "Material-based",
-  "core": "2.0",
+  "core": "2.1",
   "dials": {
     "density": "Comfortable",
     "shape": "Round",
@@ -52,18 +52,6 @@
           }
         }
       },
-      "325": {
-        "$type": "color",
-        "$value": "#cac4d0",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.5"
-            ]
-          }
-        }
-      },
       "350": {
         "$type": "color",
         "$value": "#ccc2dc",
@@ -85,18 +73,6 @@
             "between": true,
             "pinned": [
               "color.action.primary.background.hover"
-            ]
-          }
-        }
-      },
-      "388": {
-        "$type": "color",
-        "$value": "#aba6ae",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.4"
             ]
           }
         }
@@ -156,18 +132,6 @@
       "800": {
         "$type": "color",
         "$value": "#453e55"
-      },
-      "825": {
-        "$type": "color",
-        "$value": "#433d52",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.6"
-            ]
-          }
-        }
       },
       "850": {
         "$type": "color",
@@ -254,7 +218,14 @@
       },
       "600": {
         "$type": "color",
-        "$value": "#726d7b"
+        "$value": "#726e7d",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.chart.6"
+            ]
+          }
+        }
       },
       "700": {
         "$type": "color",
@@ -370,7 +341,8 @@
             "between": true,
             "pinned": [
               "color.text.secondary",
-              "color.icon.secondary"
+              "color.icon.secondary",
+              "color.chart.5"
             ]
           }
         }
@@ -387,7 +359,8 @@
             "between": true,
             "pinned": [
               "color.text.body",
-              "color.border.hover"
+              "color.border.hover",
+              "color.chart.4"
             ]
           }
         }
@@ -1274,17 +1247,17 @@
       },
       "4": {
         "$type": "color",
-        "$value": "{color.brand.388}",
+        "$value": "{color.neutral.350}",
         "$description": "Data series 4, in order"
       },
       "5": {
         "$type": "color",
-        "$value": "{color.brand.325}",
+        "$value": "{color.neutral.250}",
         "$description": "Data series 5, in order"
       },
       "6": {
         "$type": "color",
-        "$value": "{color.brand.825}",
+        "$value": "{color.secondary.600}",
         "$description": "Data series 6, in order"
       }
     }

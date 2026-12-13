@@ -60,15 +60,14 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 
 | Level | Item | Contrast | Focus visibility | Target size | Keyboard behaviour | Accessible names |
 |---|---|---|---|---|---|---|
-| token | Data colours (chart.1–6) (`token:color.chart`) | Failed | Not applicable | Not applicable | Not applicable | Not applicable |
-| atom | Core components (50) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
+| token | Data colours (chart.1–6) (`token:color.chart`) | Automated pass | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Core components (52) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
 | pattern | Navbar that collapses (`pattern:navbar-that-collapses`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Card group with header and footer (`pattern:card-group-with-header-and-footer`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | List group with counts (`pattern:list-group-with-counts`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Input group with feedback (`pattern:input-group-with-feedback`) | Manual testing required | Not tested | Not tested | Not tested | Not tested |
 | template | Starter screens and documents (`template:starters`) | Automated pass | Not tested | Not tested | Not tested | Not tested |
 
-- **Data colours (chart.1–6) — Contrast:** Failed. 4 of 12 below their need: chart.3 (light, 2.24:1), chart.6 (light, 1.41:1), chart.3 (dark, 2.92:1), chart.6 (dark, 1.60:1); give those series a direct label or a pattern as well.
 - **List group with counts — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
 - **Input group with feedback — Focus visibility:** Not tested. It draws fields as pictures (labels without real fields), so there is nothing to check until they are built as fields.
 - **Input group with feedback — Target size:** Not tested. It draws fields as pictures (labels without real fields), so there is nothing to check until they are built as fields.
@@ -80,11 +79,4 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 - **Starter screens and documents — Accessible names:** Not tested. Generated pages are not checked as pages yet.
 
 ### Colour roles by use
-Each interface role is checked for its use against the surfaces it sits on, in light and dark: 66 of 70 uses pass; the rest are below (the hardest pair shown). The Foundations tab lists every use.
-
-| Mode | Role | Points at | Use | Against | Ratio | Needs | Status |
-|---|---|---|---|---|---|---|---|
-| light | `color.chart.3` | `color.brand.350` | graphic | `color.background.canvas` | 2.24:1 | 3:1 | Failed |
-| light | `color.chart.6` | `color.brand.200` | graphic | `color.background.canvas` | 1.41:1 | 3:1 | Failed |
-| dark | `color.chart.3` | `color.brand.650` | graphic | `color.background.canvas` | 2.92:1 | 3:1 | Failed |
-| dark | `color.chart.6` | `color.brand.750` | graphic | `color.background.canvas` | 1.60:1 | 3:1 | Failed |
+Each interface role is checked for its use against the surfaces it sits on, in light and dark: 70 of 70 uses pass.

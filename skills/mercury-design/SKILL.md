@@ -2,7 +2,7 @@
 name: mercury-design
 description: "Design-system skill for Mercury. Use whenever creating any UI, landing page, dashboard, app screen, document, deck, report, prototype, or graphic that should look like Mercury — A bright workspace for AI agents: Manrope at weight 500–700, graphite ink on cool white, soft-shadow cards with 16px corners, and one cobalt for actions and agent states. Fonts: Manrope, DM Mono. Icons: Lucide. Triggers on 'Mercury style', 'Mercury look', or any request to design something for a Mercury-branded product. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
 metadata:
-  core: "2.0"
+  core: "2.1"
   dials: "{ density: default, shape: soft, depth: layered, contrast: standard }"
   accent-scope: "actions, links and agent states"
   icons: "lucide"
@@ -21,7 +21,7 @@ Original brand created for Celestial. Cobalt is for actions, links and agent sta
 ## Where these values come from
 - **No reference link recorded:** the values come from this skill's own brief or design source (see the introduction), not from a linked website.
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
-- **Celestial core v2.0:** spacing, grid, motion and the accessibility minimums.
+- **Celestial core v2.1:** spacing, grid, motion and the accessibility minimums.
 
 ## Brand Personality
 
@@ -125,7 +125,7 @@ Load from Google Fonts: `https://fonts.googleapis.com/css2?family=Manrope&family
 
 ## Shape and density — dials on the core ladders
 
-Everything structural follows **Celestial core v2.0** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Mercury sits on each ladder.
+Everything structural follows **Celestial core v2.1** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Mercury sits on each ladder.
 
 | Dial | Mercury | Sets |
 |---|---|---|
@@ -312,8 +312,8 @@ How an AI agent should build anything with Mercury:
 ## AI generation rules
 These apply at every level: tokens, components, patterns and templates. Celestial AI follows the same list when it drafts for Mercury.
 
-1. **Resolve the brand and the core first.** This is Mercury, on Celestial core v2.0. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
-2. **Reuse before you add.** Core components (50, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:run-timeline`, `pattern:approval-card`, `pattern:tool-chip`, `pattern:agent-card`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
+1. **Resolve the brand and the core first.** This is Mercury, on Celestial core v2.1. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
+2. **Reuse before you add.** Core components (52, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:run-timeline`, `pattern:approval-card`, `pattern:tool-chip`, `pattern:agent-card`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
 3. **Semantic tokens only.** Inside a component use its component tokens (`button.primary.background.default`); elsewhere semantic roles (`color.text.primary`). Never type a colour, size or font, and never use a palette-only step (listed under *Colour tokens*) for an interface role.
 4. **Respect locked values and overrides.** 14 values are locked by core (spacing grid, motion, accessibility, the size ladders). This skill declares no overrides. Don't change them; if one seems wrong, say so.
 5. **Flag what is missing.** If you need a token, component, pattern or template Mercury doesn't have, say so and propose it as an extension (a new component with its atomic level and dependencies, a named colour with its job, or an override with a reason). Don't invent it inline.

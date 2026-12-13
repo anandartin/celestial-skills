@@ -40,12 +40,12 @@ Every Jupiter Admin Kit output carries the logo — never just the name typed ou
 
 ### Presentations (PowerPoint, Keynote, Google Slides)
 - 16:9, 13.333 × 7.5 in (1920 × 1080). Margins 0.6 in; a 12-column grid.
-- **Theme** (set it on the master so every slide inherits it): dark 1 = `#1c2830`, light 1 = `#ffffff`, dark 2 = `#34434d`, light 2 = `#f3f6f8`, accent 1–6 = `#507992`, `#3e5d70`, `#9fb5c3`, `#34434d`, `#586873`, `#d3dee4`; heading font = Public Sans, body font = Public Sans.
+- **Theme** (set it on the master so every slide inherits it): dark 1 = `#1c2830`, light 1 = `#ffffff`, dark 2 = `#34434d`, light 2 = `#f3f6f8`, accent 1–6 = `#507992`, `#a8562f`, `#3e5d70`, `#34434d`, `#586873`, `#8a959c`; heading font = Public Sans, body font = Public Sans.
 - **Title slide**: background `#ffffff`; headline in Public Sans 54–64 pt, ink; one-line subtitle in Public Sans 20 pt, muted; the logo at the top left with clear space equal to its own height.
 - **Section divider**: full-bleed `#f3f6f8` (or `#1c2830` with `#ffffff` text); section number in JetBrains Mono.
 - **Content slide**: title in Public Sans 32–40 pt; body Public Sans 18–24 pt, max six bullets; one accent highlight at most.
 - **Shapes and cards**: fill `#ffffff`, 1 pt `#dbe3e9` border, corner radius 12px (about 0.13 in).
-- **Charts**: series in the accent order above; gridlines `#dbe3e9`; labels `#586873`; no 3-D, no gradients.
+- **Charts**: series in the accent order above; gridlines `#dbe3e9`; labels `#586873`; no 3-D, no gradients. Every series reaches 3:1 on the page; a chart with more than three series, or with two series close in colour, labels each series directly (core v2.1).
 - **Footer**: JetBrains Mono 10 pt in `#586873`: Jupiter Admin Kit · title · page number.
 - When generating .pptx with code (e.g. python-pptx), write these colours and fonts into the theme and master first, then add slides from the master.
 

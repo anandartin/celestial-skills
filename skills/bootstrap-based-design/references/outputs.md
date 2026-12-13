@@ -40,12 +40,12 @@ Every Bootstrap-based output carries the logo — never just the name typed out.
 
 ### Presentations (PowerPoint, Keynote, Google Slides)
 - 16:9, 13.333 × 7.5 in (1920 × 1080). Margins 0.6 in; a 12-column grid.
-- **Theme** (set it on the master so every slide inherits it): dark 1 = `#212529`, light 1 = `#ffffff`, dark 2 = `#212529`, light 2 = `#f8f9fa`, accent 1–6 = `#0d6efd`, `#1454b3`, `#7aaffe`, `#212529`, `#595c5f`, `#c3dbff`; heading font = system-ui, body font = system-ui.
+- **Theme** (set it on the master so every slide inherits it): dark 1 = `#212529`, light 1 = `#ffffff`, dark 2 = `#212529`, light 2 = `#f8f9fa`, accent 1–6 = `#0d6efd`, `#1454b3`, `#6893d3`, `#212529`, `#595c5f`, `#8292a9`; heading font = system-ui, body font = system-ui.
 - **Title slide**: background `#ffffff`; headline in system-ui 54–64 pt, ink; one-line subtitle in system-ui 20 pt, muted; the logo at the top left with clear space equal to its own height.
 - **Section divider**: full-bleed `#f8f9fa` (or `#212529` with `#ffffff` text); section number in ui-monospace.
 - **Content slide**: title in system-ui 32–40 pt; body system-ui 18–24 pt, max six bullets; one accent highlight at most.
 - **Shapes and cards**: fill `#ffffff`, 1 pt `#dee2e6` border, corner radius 6px (about 0.06 in).
-- **Charts**: series in the accent order above; gridlines `#dee2e6`; labels `#595c5f`; no 3-D, no gradients.
+- **Charts**: series in the accent order above; gridlines `#dee2e6`; labels `#595c5f`; no 3-D, no gradients. Every series reaches 3:1 on the page; a chart with more than three series, or with two series close in colour, labels each series directly (core v2.1).
 - **Footer**: ui-monospace 10 pt in `#595c5f`: Bootstrap-based · title · page number.
 - When generating .pptx with code (e.g. python-pptx), write these colours and fonts into the theme and master first, then add slides from the master.
 

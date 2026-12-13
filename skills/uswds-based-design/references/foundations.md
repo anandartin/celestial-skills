@@ -213,11 +213,11 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.focus.halo` | `color.brand.175` | `#c7e1f6` | A soft halo around focused fields |
 | `color.overlay.scrim` | `color.alpha.scrim` | `rgba(27,27,27,0.48)` | Behind dialogs and drawers |
 | `color.chart.1` | `color.brand.700` | `#005ea2` | Data series 1, in order |
-| `color.chart.2` | `color.brand.775` | `#094773` | Data series 2, in order |
-| `color.chart.3` | `color.brand.450` | `#73a6cc` | Data series 3, in order |
-| `color.chart.4` | `color.brand.975` | `#1b1b1b` | Data series 4, in order |
-| `color.chart.5` | `color.brand.725` | `#565c65` | Data series 5, in order |
-| `color.chart.6` | `color.brand.250` | `#bfd7e8` | Data series 6, in order |
+| `color.chart.2` | `color.secondary.600` | `#d83933` | Data series 2, in order |
+| `color.chart.3` | `color.brand.775` | `#094773` | Data series 3, in order |
+| `color.chart.4` | `color.neutral.975` | `#1b1b1b` | Data series 4, in order |
+| `color.chart.5` | `color.neutral.650` | `#565c65` | Data series 5, in order |
+| `color.chart.6` | `color.info.450` | `#8695a0` | Data series 6, in order |
 
 ### Component tokens
 | Token | Points at | Value |
@@ -299,7 +299,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 No interface role in light mode points at these steps of `tokens.json` (the dark files have palettes of their own), and none has been checked for any use: use them for illustration, charts with direct labels and tints, never for text, icons, borders or controls.
 
 - `color.brand`: 50, 100, 200, 300, 400, 500, 600, 800, 900, 950
-- `color.secondary`: 50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950
+- `color.secondary`: 50, 100, 200, 300, 400, 500, 700, 800, 900, 950
 - `color.neutral`: 50, 200, 300, 400, 500, 600, 700, 800, 900, 950
 - `color.success`: 50, 100, 200, 300, 400, 500, 700, 800, 900, 950
 - `color.warning`: 50, 100, 200, 300, 400, 500, 700, 800, 900, 950

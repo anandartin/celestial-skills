@@ -127,7 +127,7 @@ The tonal ramps behind Nova's colour roles (`color.<ramp>.50–950`; each colour
 
 | Ramp | 50 | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 950 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `brand` | `#f5f5fe` | `#ebecfd` | `#cbd1fa` | `#afb7f8` | `#8994f5` | `#6270f1` | `#3c4eee` | `#303cbd` | `#252f91` | `#1b236c` | `#13184b` |
+| `brand` | `#f5f5fe` | `#ebecfd` | `#ced2fb` | `#afb7f8` | `#8994f5` | `#6270f1` | `#3c4eee` | `#303cbd` | `#252f91` | `#1b236c` | `#13184b` |
 | `secondary` | `#e6f9ff` | `#cbf4ff` | `#7ee3ff` | `#6fc8e1` | `#5eaabe` | `#4d8b9d` | `#3e707e` | `#325a65` | `#25434c` | `#1b3138` | `#132226` |
 | `neutral` | `#f5f5f5` | `#ededed` | `#d6d7d7` | `#bdbebe` | `#9fa0a0` | `#828383` | `#6a6a6a` | `#545555` | `#3f3f3f` | `#2e2e2e` | `#1f2020` |
 | `success` | `#f2f9f6` | `#e4f2ec` | `#c0e0d2` | `#99ccb6` | `#69b493` | `#379a6f` | `#06824c` | `#05683d` | `#044e2d` | `#033921` | `#022717` |
@@ -212,16 +212,16 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.feedback.error.text` | `color.error.675` | `#ad3319` | Error text on the page or on the error tint |
 | `color.feedback.info.default` | `color.info.600` | `#2f62d0` | The info colour: icons, borders and short text |
 | `color.feedback.info.subtle` | `color.info.150` | `#dce5f7` | A tinted info background (alerts, badges) |
-| `color.feedback.info.text` | `color.info.600` | `#2f62d0` | Info text on the page or on the info tint |
+| `color.feedback.info.text` | `color.info.650` | `#2d5dc6` | Info text on the page or on the info tint |
 | `color.focus.ring` | `color.brand.600` | `#3c4eee` | The focus ring on every interactive element |
 | `color.focus.halo` | `color.brand.175` | `#d0d6fa` | A soft halo around focused fields |
 | `color.overlay.scrim` | `color.alpha.scrim` | `rgba(10,9,8,0.48)` | Behind dialogs and drawers |
 | `color.chart.1` | `color.brand.600` | `#3c4eee` | Data series 1, in order |
-| `color.chart.2` | `color.brand.750` | `#2b369e` | Data series 2, in order |
-| `color.chart.3` | `color.brand.350` | `#929cf5` | Data series 3, in order |
-| `color.chart.4` | `color.brand.725` | `#4a4a68` | Data series 4, in order |
-| `color.chart.5` | `color.brand.575` | `#66666e` | Data series 5, in order |
-| `color.chart.6` | `color.brand.200` | `#cbd1fa` | Data series 6, in order |
+| `color.chart.2` | `color.secondary.450` | `#5597a9` | Data series 2, in order |
+| `color.chart.3` | `color.brand.750` | `#2b369e` | Data series 3, in order |
+| `color.chart.4` | `color.neutral.750` | `#4a4a68` | Data series 4, in order |
+| `color.chart.5` | `color.neutral.650` | `#66666e` | Data series 5, in order |
+| `color.chart.6` | `color.neutral.450` | `#878ba5` | Data series 6, in order |
 
 ### Component tokens
 | Token | Points at | Value |
@@ -276,7 +276,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `badge.error.background` | `color.feedback.error.subtle` | `#f3dfdc` |
 | `badge.error.text` | `color.feedback.error.text` | `#ad3319` |
 | `badge.info.background` | `color.feedback.info.subtle` | `#dce5f7` |
-| `badge.info.text` | `color.feedback.info.text` | `#2f62d0` |
+| `badge.info.text` | `color.feedback.info.text` | `#2d5dc6` |
 | `link.text.default` | `color.text.link` | `#3c4eee` |
 | `link.text.visited` | `color.text.link-visited` | `#3f7280` |
 | `nav.item.text` | `color.text.body` | `#4a4a68` |
@@ -363,7 +363,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 ### Palette only
 No interface role in light mode points at these steps of `tokens.json` (the dark files have palettes of their own), and none has been checked for any use: use them for illustration, charts with direct labels and tints, never for text, icons, borders or controls.
 
-- `color.brand`: 50, 100, 300, 400, 500, 800, 900, 950
+- `color.brand`: 50, 100, 200, 300, 400, 500, 800, 900, 950
 - `color.secondary`: 50, 100, 300, 400, 500, 600, 700, 800, 900, 950
 - `color.neutral`: 100, 200, 300, 400, 500, 600, 700, 800, 900, 950
 - `color.success`: 50, 100, 200, 300, 400, 500, 700, 800, 900, 950

@@ -76,8 +76,8 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 
 | Level | Item | Contrast | Focus visibility | Target size | Keyboard behaviour | Accessible names |
 |---|---|---|---|---|---|---|
-| token | Data colours (chart.1–6) (`token:color.chart`) | Failed | Not applicable | Not applicable | Not applicable | Not applicable |
-| atom | Core components (50) (`core:*`) | Failed | Automated pass | Automated pass | Manual testing required | Manual testing required |
+| token | Data colours (chart.1–6) (`token:color.chart`) | Automated pass | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Core components (52) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
 | molecule | Stepper (`component:stepper`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
 | molecule | Stat tile (`component:stat-tile`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | molecule | Chart block (`component:chart-block`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
@@ -101,10 +101,8 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 | pattern | Sign-up band (`pattern:signup-band`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Wordmark footer (`pattern:wordmark-footer`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | template | Annual report landing (`template:annual-report-landing`) | Manual testing required | Manual testing required | Manual testing required | Failed | Failed |
-| template | Starter screens and documents (`template:starters`) | Failed | Not tested | Not tested | Not tested | Not tested |
+| template | Starter screens and documents (`template:starters`) | Automated pass | Not tested | Not tested | Not tested | Not tested |
 
-- **Data colours (chart.1–6) — Contrast:** Failed. 4 of 12 below their need: chart.3 (light, 2.46:1), chart.6 (light, 1.45:1), chart.3 (dark, 2.89:1), chart.6 (dark, 1.50:1); give those series a direct label or a pattern as well.
-- **Core components (50) — Contrast:** Failed. 1 of 64 below their need: feedback.info.text (light, 4.39:1).
 - **Media frame — Keyboard behaviour:** Failed. 1 element looks like a button or control but isn't a real button, field or link with an address, so the keyboard can't reach it.
 - **Case card — Keyboard behaviour:** Failed. 1 element looks like a button or control but isn't a real button, field or link with an address, so the keyboard can't reach it.
 - **Chapter section — Keyboard behaviour:** Failed. 1 element looks like a button or control but isn't a real button, field or link with an address, so the keyboard can't reach it.
@@ -120,19 +118,10 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 - **Labelled form field — Accessible names:** Not tested. It draws fields as pictures (labels without real fields), so there is nothing to check until they are built as fields.
 - **Annual report landing — Keyboard behaviour:** Failed. 7 elements look like a button or control but aren't a real button, field or link with an address, so the keyboard can't reach them.
 - **Annual report landing — Accessible names:** Failed. 1 of 8 controls or images has no accessible name (input).
-- **Starter screens and documents — Contrast:** Failed. Drawn from the checked colour roles.
 - **Starter screens and documents — Focus visibility:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Target size:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Keyboard behaviour:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Accessible names:** Not tested. Generated pages are not checked as pages yet.
 
 ### Colour roles by use
-Each interface role is checked for its use against the surfaces it sits on, in light and dark: 65 of 70 uses pass; the rest are below (the hardest pair shown). The Foundations tab lists every use.
-
-| Mode | Role | Points at | Use | Against | Ratio | Needs | Status |
-|---|---|---|---|---|---|---|---|
-| light | `color.feedback.info.text` | `color.info.600` | text | `color.feedback.info.subtle` | 4.39:1 | 4.5:1 | Failed |
-| light | `color.chart.3` | `color.brand.350` | graphic | `color.background.canvas` | 2.46:1 | 3:1 | Failed |
-| light | `color.chart.6` | `color.brand.200` | graphic | `color.background.canvas` | 1.45:1 | 3:1 | Failed |
-| dark | `color.chart.3` | `color.brand.650` | graphic | `color.background.canvas` | 2.89:1 | 3:1 | Failed |
-| dark | `color.chart.6` | `color.brand.850` | graphic | `color.background.canvas` | 1.50:1 | 3:1 | Failed |
+Each interface role is checked for its use against the surfaces it sits on, in light and dark: 70 of 70 uses pass.

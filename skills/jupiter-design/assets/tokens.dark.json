@@ -1,7 +1,7 @@
 {
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "Jupiter Admin Kit",
-  "core": "2.0",
+  "core": "2.1",
   "dials": {
     "density": "Compact",
     "shape": "Soft",
@@ -23,18 +23,6 @@
         "$type": "color",
         "$value": "#ccdce5"
       },
-      "250": {
-        "$type": "color",
-        "$value": "#cdd7dd",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.4"
-            ]
-          }
-        }
-      },
       "300": {
         "$type": "color",
         "$value": "#acc6d5"
@@ -46,7 +34,7 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.chart.2"
+              "color.chart.3"
             ]
           }
         }
@@ -64,18 +52,6 @@
           }
         }
       },
-      "425": {
-        "$type": "color",
-        "$value": "#98a8b3",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.5"
-            ]
-          }
-        }
-      },
       "450": {
         "$type": "color",
         "$value": "#d98a63",
@@ -83,7 +59,8 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.text.link-visited"
+              "color.text.link-visited",
+              "color.chart.2"
             ]
           }
         }
@@ -96,18 +73,6 @@
         "$type": "color",
         "$value": "#597181"
       },
-      "650": {
-        "$type": "color",
-        "$value": "#506776",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.3"
-            ]
-          }
-        }
-      },
       "700": {
         "$type": "color",
         "$value": "#465a66"
@@ -115,18 +80,6 @@
       "800": {
         "$type": "color",
         "$value": "#35444d"
-      },
-      "850": {
-        "$type": "color",
-        "$value": "#2d3a43",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.6"
-            ]
-          }
-        }
       },
       "900": {
         "$type": "color",
@@ -393,7 +346,8 @@
             "between": true,
             "pinned": [
               "color.text.body",
-              "color.border.hover"
+              "color.border.hover",
+              "color.chart.4"
             ]
           }
         }
@@ -423,7 +377,8 @@
             "between": true,
             "pinned": [
               "color.text.secondary",
-              "color.icon.secondary"
+              "color.icon.secondary",
+              "color.chart.5"
             ]
           }
         }
@@ -449,6 +404,18 @@
             "between": true,
             "pinned": [
               "color.border.strong"
+            ]
+          }
+        }
+      },
+      "575": {
+        "$type": "color",
+        "$value": "#626b72",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.chart.6"
             ]
           }
         }
@@ -1298,27 +1265,27 @@
       },
       "2": {
         "$type": "color",
-        "$value": "{color.brand.350}",
+        "$value": "{color.brand.450}",
         "$description": "Data series 2, in order"
       },
       "3": {
         "$type": "color",
-        "$value": "{color.brand.650}",
+        "$value": "{color.brand.350}",
         "$description": "Data series 3, in order"
       },
       "4": {
         "$type": "color",
-        "$value": "{color.brand.250}",
+        "$value": "{color.neutral.250}",
         "$description": "Data series 4, in order"
       },
       "5": {
         "$type": "color",
-        "$value": "{color.brand.425}",
+        "$value": "{color.neutral.350}",
         "$description": "Data series 5, in order"
       },
       "6": {
         "$type": "color",
-        "$value": "{color.brand.850}",
+        "$value": "{color.neutral.575}",
         "$description": "Data series 6, in order"
       }
     }

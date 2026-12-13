@@ -57,31 +57,21 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 
 | Level | Item | Contrast | Focus visibility | Target size | Keyboard behaviour | Accessible names |
 |---|---|---|---|---|---|---|
-| token | Data colours (chart.1–6) (`token:color.chart`) | Failed | Not applicable | Not applicable | Not applicable | Not applicable |
-| atom | Core components (50) (`core:*`) | Failed | Automated pass | Automated pass | Manual testing required | Manual testing required |
+| token | Data colours (chart.1–6) (`token:color.chart`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Core components (52) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
 | pattern | Metric strip (`pattern:metric-strip`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Filter bar (`pattern:filter-bar`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
 | pattern | Detail sheet (`pattern:detail-sheet`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
 | pattern | Empty state with a next step (`pattern:empty-state-with-a-next-step`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
-| template | Starter screens and documents (`template:starters`) | Failed | Not tested | Not tested | Not tested | Not tested |
+| template | Starter screens and documents (`template:starters`) | Automated pass | Not tested | Not tested | Not tested | Not tested |
 
-- **Data colours (chart.1–6) — Contrast:** Failed. 3 of 12 below their need: chart.3 (light, 2.13:1), chart.6 (light, 1.37:1), chart.6 (dark, 1.59:1); give those series a direct label or a pattern as well.
-- **Core components (50) — Contrast:** Failed. 1 of 64 below their need: feedback.info.text (light, 4.49:1).
 - **Filter bar — Keyboard behaviour:** Failed. 1 element looks like a button or control but isn't a real button, field or link with an address, so the keyboard can't reach it.
 - **Detail sheet — Keyboard behaviour:** Failed. 2 elements look like a button or control but aren't a real button, field or link with an address, so the keyboard can't reach them.
 - **Empty state with a next step — Keyboard behaviour:** Failed. 1 element looks like a button or control but isn't a real button, field or link with an address, so the keyboard can't reach it.
-- **Starter screens and documents — Contrast:** Failed. Drawn from the checked colour roles.
 - **Starter screens and documents — Focus visibility:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Target size:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Keyboard behaviour:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Accessible names:** Not tested. Generated pages are not checked as pages yet.
 
 ### Colour roles by use
-Each interface role is checked for its use against the surfaces it sits on, in light and dark: 66 of 70 uses pass; the rest are below (the hardest pair shown). The Foundations tab lists every use.
-
-| Mode | Role | Points at | Use | Against | Ratio | Needs | Status |
-|---|---|---|---|---|---|---|---|
-| light | `color.feedback.info.text` | `color.info.600` | text | `color.feedback.info.subtle` | 4.49:1 | 4.5:1 | Failed |
-| light | `color.chart.3` | `color.brand.350` | graphic | `color.background.canvas` | 2.13:1 | 3:1 | Failed |
-| light | `color.chart.6` | `color.brand.200` | graphic | `color.background.canvas` | 1.37:1 | 3:1 | Failed |
-| dark | `color.chart.6` | `color.brand.850` | graphic | `color.background.canvas` | 1.59:1 | 3:1 | Failed |
+Each interface role is checked for its use against the surfaces it sits on, in light and dark: 70 of 70 uses pass.

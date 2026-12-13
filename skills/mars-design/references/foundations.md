@@ -211,16 +211,16 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.feedback.error.text` | `color.error.700` | `#a81b28` | Error text on the page or on the error tint |
 | `color.feedback.info.default` | `color.info.600` | `#2f62d0` | The info colour: icons, borders and short text |
 | `color.feedback.info.subtle` | `color.info.150` | `#dce1f0` | A tinted info background (alerts, badges) |
-| `color.feedback.info.text` | `color.info.600` | `#2f62d0` | Info text on the page or on the info tint |
+| `color.feedback.info.text` | `color.info.650` | `#2d5dc6` | Info text on the page or on the info tint |
 | `color.focus.ring` | `color.brand.600` | `#c1440e` | The focus ring on every interactive element |
 | `color.focus.halo` | `color.brand.200` | `#eed0c3` | A soft halo around focused fields |
 | `color.overlay.scrim` | `color.alpha.scrim` | `rgba(36,23,33,0.48)` | Behind dialogs and drawers |
 | `color.chart.1` | `color.brand.600` | `#c1440e` | Data series 1, in order |
-| `color.chart.2` | `color.brand.725` | `#8a3415` | Data series 2, in order |
-| `color.chart.3` | `color.brand.350` | `#db9576` | Data series 3, in order |
-| `color.chart.4` | `color.brand.925` | `#451804` | Data series 4, in order |
-| `color.chart.5` | `color.brand.675` | `#735650` | Data series 5, in order |
-| `color.chart.6` | `color.brand.250` | `#edcabc` | Data series 6, in order |
+| `color.chart.2` | `color.brand.850` | `#741630` | Data series 2, in order |
+| `color.chart.3` | `color.brand.725` | `#8a3415` | Data series 3, in order |
+| `color.chart.4` | `color.neutral.925` | `#451804` | Data series 4, in order |
+| `color.chart.5` | `color.neutral.650` | `#735650` | Data series 5, in order |
+| `color.chart.6` | `color.neutral.525` | `#9d827e` | Data series 6, in order |
 
 ### Component tokens
 | Token | Points at | Value |
@@ -275,7 +275,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `badge.error.background` | `color.feedback.error.subtle` | `#efd6d7` |
 | `badge.error.text` | `color.feedback.error.text` | `#a81b28` |
 | `badge.info.background` | `color.feedback.info.subtle` | `#dce1f0` |
-| `badge.info.text` | `color.feedback.info.text` | `#2f62d0` |
+| `badge.info.text` | `color.feedback.info.text` | `#2d5dc6` |
 | `link.text.default` | `color.text.link` | `#ae3d0d` |
 | `link.text.visited` | `color.text.link-visited` | `#741630` |
 | `nav.item.text` | `color.text.body` | `#451804` |

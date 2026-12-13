@@ -126,7 +126,7 @@ The tonal ramps behind Bootstrap-based's colour roles (`color.<ramp>.50–950`; 
 
 | Ramp | 50 | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 950 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `brand` | `#f2f8ff` | `#e6f0ff` | `#c3dbff` | `#9fc6fe` | `#70a9fe` | `#408dfd` | `#0d6efd` | `#0a58ca` | `#084297` | `#062f6d` | `#04204a` |
+| `brand` | `#f2f8ff` | `#e6f0ff` | `#c5dcff` | `#9fc6fe` | `#70a9fe` | `#408dfd` | `#0d6efd` | `#0a58ca` | `#084297` | `#062f6d` | `#04204a` |
 | `secondary` | `#f6f7f7` | `#eeeff0` | `#d8dadc` | `#bfc2c6` | `#a2a8ad` | `#858d93` | `#6c757d` | `#555c63` | `#40464a` | `#2e3235` | `#1f2224` |
 | `neutral` | `#f8f9fa` | `#f2f2f2` | `#dbdcdc` | `#c4c6c7` | `#aaacad` | `#909294` | `#747577` | `#5b5d5e` | `#454546` | `#313232` | `#212122` |
 | `success` | `#f3f8f6` | `#e6f2ec` | `#c5e0d4` | `#a0cdb8` | `#72b596` | `#449d74` | `#198754` | `#146a42` | `#0f5032` | `#0b3924` | `#072718` |
@@ -217,10 +217,10 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.overlay.scrim` | `color.alpha.scrim` | `rgba(33,37,41,0.48)` | Behind dialogs and drawers |
 | `color.chart.1` | `color.brand.600` | `#0d6efd` | Data series 1, in order |
 | `color.chart.2` | `color.brand.750` | `#1454b3` | Data series 2, in order |
-| `color.chart.3` | `color.brand.350` | `#7aaffe` | Data series 3, in order |
-| `color.chart.4` | `color.brand.925` | `#212529` | Data series 4, in order |
-| `color.chart.5` | `color.brand.725` | `#595c5f` | Data series 5, in order |
-| `color.chart.6` | `color.brand.200` | `#c3dbff` | Data series 6, in order |
+| `color.chart.3` | `color.brand.450` | `#6893d3` | Data series 3, in order |
+| `color.chart.4` | `color.neutral.925` | `#212529` | Data series 4, in order |
+| `color.chart.5` | `color.neutral.750` | `#595c5f` | Data series 5, in order |
+| `color.chart.6` | `color.secondary.450` | `#8292a9` | Data series 6, in order |
 
 ### Component tokens
 | Token | Points at | Value |
@@ -301,7 +301,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 ### Palette only
 No interface role in light mode points at these steps of `tokens.json` (the dark files have palettes of their own), and none has been checked for any use: use them for illustration, charts with direct labels and tints, never for text, icons, borders or controls.
 
-- `color.brand`: 50, 100, 300, 400, 500, 800, 900, 950
+- `color.brand`: 50, 100, 200, 300, 400, 500, 800, 900, 950
 - `color.secondary`: 50, 100, 200, 300, 400, 500, 700, 800, 900, 950
 - `color.neutral`: 200, 300, 400, 500, 600, 700, 800, 900, 950
 - `color.success`: 50, 100, 200, 300, 400, 500, 700, 800, 900, 950

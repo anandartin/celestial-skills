@@ -64,8 +64,8 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 
 | Level | Item | Contrast | Focus visibility | Target size | Keyboard behaviour | Accessible names |
 |---|---|---|---|---|---|---|
-| token | Data colours (chart.1–6) (`token:color.chart`) | Failed | Not applicable | Not applicable | Not applicable | Not applicable |
-| atom | Core components (50) (`core:*`) | Failed | Automated pass | Automated pass | Manual testing required | Manual testing required |
+| token | Data colours (chart.1–6) (`token:color.chart`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Core components (52) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
 | atom | Floating action buttons (`component:fab`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
 | atom | Icon buttons (`component:icon-buttons`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
 | molecule | Segmented buttons (`component:segmented-buttons`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
@@ -90,10 +90,8 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 | pattern | FAB for the primary action (`pattern:fab-for-the-primary-action`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | List–detail (`pattern:list-detail`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
 | pattern | Dialog and snackbar (`pattern:dialog-and-snackbar`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
-| template | Starter screens and documents (`template:starters`) | Failed | Not tested | Not tested | Not tested | Not tested |
+| template | Starter screens and documents (`template:starters`) | Automated pass | Not tested | Not tested | Not tested | Not tested |
 
-- **Data colours (chart.1–6) — Contrast:** Failed. 3 of 12 below their need: chart.3 (light, 2.40:1), chart.6 (light, 1.44:1), chart.6 (dark, 1.80:1); give those series a direct label or a pattern as well.
-- **Core components (50) — Contrast:** Failed. 1 of 64 below their need: feedback.info.text (light, 4.30:1).
 - **Floating action buttons — Contrast:** Not tested. 16 fixed colours in the markup, not checked.
 - **Icon buttons — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
 - **Chips — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
@@ -115,18 +113,10 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 - **FAB for the primary action — Contrast:** Not tested. 4 fixed colours in the markup, not checked.
 - **List–detail — Keyboard behaviour:** Failed. 2 elements look like a button or control but aren't a real button, field or link with an address, so the keyboard can't reach them.
 - **Dialog and snackbar — Contrast:** Not tested. 5 fixed colours in the markup, not checked.
-- **Starter screens and documents — Contrast:** Failed. Drawn from the checked colour roles.
 - **Starter screens and documents — Focus visibility:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Target size:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Keyboard behaviour:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Accessible names:** Not tested. Generated pages are not checked as pages yet.
 
 ### Colour roles by use
-Each interface role is checked for its use against the surfaces it sits on, in light and dark: 66 of 70 uses pass; the rest are below (the hardest pair shown). The Foundations tab lists every use.
-
-| Mode | Role | Points at | Use | Against | Ratio | Needs | Status |
-|---|---|---|---|---|---|---|---|
-| light | `color.feedback.info.text` | `color.info.600` | text | `color.feedback.info.subtle` | 4.30:1 | 4.5:1 | Failed |
-| light | `color.chart.3` | `color.brand.450` | graphic | `color.background.canvas` | 2.40:1 | 3:1 | Failed |
-| light | `color.chart.6` | `color.brand.275` | graphic | `color.background.canvas` | 1.44:1 | 3:1 | Failed |
-| dark | `color.chart.6` | `color.brand.825` | graphic | `color.background.canvas` | 1.80:1 | 3:1 | Failed |
+Each interface role is checked for its use against the surfaces it sits on, in light and dark: 70 of 70 uses pass.

@@ -5,7 +5,7 @@
   "id": "mars-design",
   "name": "Mars"
  },
- "core": "2.0",
+ "core": "2.1",
  "layers": [
   "token",
   "component",
@@ -15,6 +15,7 @@
  ],
  "via": {
   "declared": "listed in its dependencies",
+  "variant": "a version of this core component, restyled for the brand",
   "markup": "placed in its markup with data-component",
   "slot": "accepted by one of the template's slots",
   "listed": "named in the template's uses list",
@@ -22,14 +23,14 @@
   "tokens": "reads these component tokens",
   "detected": "found in its markup (core class names and elements)"
  },
- "note": "Each edge reads \"from is built from to\" (an example's edge points at the template it fills). Core components carry no atomic level until a core version gives them one. Templates list their region ids; their slots and rules are in SKILL.md.",
+ "note": "Each edge reads \"from is built from to\" (an example's edge points at the template it fills; a variant's edge points at the core component it restyles). Core components carry the atomic level Celestial core gives them; an alias node stands for an id that core split into others. Templates list their region ids; their slots and rules are in SKILL.md.",
  "summary": {
   "tokens": 11,
-  "components": 50,
+  "components": 53,
   "patterns": 4,
   "templates": 11,
   "examples": 0,
-  "edges": 32,
+  "edges": 85,
   "errors": 0,
   "warnings": 0,
   "notices": 0
@@ -217,6 +218,7 @@
    "name": "Button",
    "source": "core",
    "category": "Actions",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -225,6 +227,7 @@
    "name": "Icon button",
    "source": "core",
    "category": "Actions",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -233,6 +236,7 @@
    "name": "Button group",
    "source": "core",
    "category": "Actions",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -241,6 +245,7 @@
    "name": "Dropdown menu",
    "source": "core",
    "category": "Actions",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -249,6 +254,7 @@
    "name": "Input",
    "source": "core",
    "category": "Forms",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -257,6 +263,7 @@
    "name": "Textarea",
    "source": "core",
    "category": "Forms",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -265,6 +272,7 @@
    "name": "Select",
    "source": "core",
    "category": "Forms",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -273,6 +281,7 @@
    "name": "Search",
    "source": "core",
    "category": "Forms",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -281,6 +290,7 @@
    "name": "Multiselect",
    "source": "core",
    "category": "Forms",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -289,6 +299,7 @@
    "name": "Date picker",
    "source": "core",
    "category": "Forms",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -297,6 +308,7 @@
    "name": "File upload",
    "source": "core",
    "category": "Forms",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -305,6 +317,7 @@
    "name": "Range",
    "source": "core",
    "category": "Forms",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -313,6 +326,7 @@
    "name": "Checkbox",
    "source": "core",
    "category": "Selection",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -321,6 +335,7 @@
    "name": "Radio",
    "source": "core",
    "category": "Selection",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -329,6 +344,7 @@
    "name": "Switch",
    "source": "core",
    "category": "Selection",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -337,6 +353,7 @@
    "name": "Tags",
    "source": "core",
    "category": "Selection",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -345,6 +362,7 @@
    "name": "Rating",
    "source": "core",
    "category": "Selection",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -353,6 +371,7 @@
    "name": "Alert",
    "source": "core",
    "category": "Feedback",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -361,14 +380,34 @@
    "name": "Badge",
    "source": "core",
    "category": "Feedback",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
-   "id": "core:progress-and-loading",
+   "id": "core:progress-bar",
    "layer": "component",
-   "name": "Progress and loading",
+   "name": "Progress bar",
    "source": "core",
    "category": "Feedback",
+   "level": "atom",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:spinner",
+   "layer": "component",
+   "name": "Spinner",
+   "source": "core",
+   "category": "Feedback",
+   "level": "atom",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:skeleton",
+   "layer": "component",
+   "name": "Skeleton",
+   "source": "core",
+   "category": "Feedback",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -377,6 +416,7 @@
    "name": "Inline loading",
    "source": "core",
    "category": "Feedback",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -385,6 +425,7 @@
    "name": "Toast notification",
    "source": "core",
    "category": "Feedback",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -393,6 +434,7 @@
    "name": "Popover",
    "source": "core",
    "category": "Feedback",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -401,6 +443,7 @@
    "name": "Tooltip",
    "source": "core",
    "category": "Feedback",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -409,6 +452,7 @@
    "name": "Header and navigation menu",
    "source": "core",
    "category": "Navigation",
+   "level": "organism",
    "file": "references/components.md"
   },
   {
@@ -417,6 +461,7 @@
    "name": "Link",
    "source": "core",
    "category": "Navigation",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -425,6 +470,7 @@
    "name": "Progress indicator",
    "source": "core",
    "category": "Navigation",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -433,6 +479,7 @@
    "name": "Side navigation",
    "source": "core",
    "category": "Navigation",
+   "level": "organism",
    "file": "references/components.md"
   },
   {
@@ -441,6 +488,7 @@
    "name": "Tree view",
    "source": "core",
    "category": "Navigation",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -449,6 +497,7 @@
    "name": "Breadcrumb",
    "source": "core",
    "category": "Navigation",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -457,6 +506,7 @@
    "name": "Tabs",
    "source": "core",
    "category": "Navigation",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -465,6 +515,7 @@
    "name": "Pagination",
    "source": "core",
    "category": "Navigation",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -473,6 +524,7 @@
    "name": "Card",
    "source": "core",
    "category": "Surfaces",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -481,6 +533,7 @@
    "name": "Structured list",
    "source": "core",
    "category": "Surfaces",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -489,6 +542,7 @@
    "name": "Selectable tile",
    "source": "core",
    "category": "Surfaces",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -497,6 +551,7 @@
    "name": "Code snippet",
    "source": "core",
    "category": "Surfaces",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -505,6 +560,7 @@
    "name": "List",
    "source": "core",
    "category": "Surfaces",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -513,6 +569,7 @@
    "name": "Avatar",
    "source": "core",
    "category": "Surfaces",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -521,6 +578,7 @@
    "name": "Accordion",
    "source": "core",
    "category": "Surfaces",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -529,6 +587,7 @@
    "name": "Table",
    "source": "core",
    "category": "Surfaces",
+   "level": "organism",
    "file": "references/components.md"
   },
   {
@@ -537,6 +596,7 @@
    "name": "Modal",
    "source": "core",
    "category": "Overlays",
+   "level": "organism",
    "file": "references/components.md"
   },
   {
@@ -545,6 +605,7 @@
    "name": "AI label",
    "source": "core",
    "category": "AI (HAI)",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -553,6 +614,7 @@
    "name": "Mode indicator",
    "source": "core",
    "category": "AI (HAI)",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -561,6 +623,7 @@
    "name": "Decision card",
    "source": "core",
    "category": "AI (HAI)",
+   "level": "organism",
    "file": "references/components.md"
   },
   {
@@ -569,6 +632,7 @@
    "name": "Activity and undo",
    "source": "core",
    "category": "AI (HAI)",
+   "level": "organism",
    "file": "references/components.md"
   },
   {
@@ -577,6 +641,7 @@
    "name": "Standing rules",
    "source": "core",
    "category": "AI (HAI)",
+   "level": "organism",
    "file": "references/components.md"
   },
   {
@@ -585,6 +650,7 @@
    "name": "AI states",
    "source": "core",
    "category": "AI (HAI)",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -593,6 +659,7 @@
    "name": "Handover",
    "source": "core",
    "category": "AI (HAI)",
+   "level": "organism",
    "file": "references/components.md"
   },
   {
@@ -601,6 +668,7 @@
    "name": "AI receipt",
    "source": "core",
    "category": "AI (HAI)",
+   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -609,6 +677,20 @@
    "name": "Drawer",
    "source": "core",
    "category": "Overlays",
+   "level": "organism",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:progress-and-loading",
+   "layer": "component",
+   "name": "Progress and loading",
+   "source": "core",
+   "alias": true,
+   "aliasOf": [
+    "core:progress-bar",
+    "core:spinner",
+    "core:skeleton"
+   ],
    "file": "references/components.md"
   },
   {
@@ -803,6 +885,271 @@
    "from": "core:toast-notification",
    "to": "token:toast",
    "via": "tokens"
+  },
+  {
+   "from": "core:button-group",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:dropdown-menu",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:search",
+   "to": "core:input",
+   "via": "declared"
+  },
+  {
+   "from": "core:search",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "core:multiselect",
+   "to": "core:input",
+   "via": "declared"
+  },
+  {
+   "from": "core:multiselect",
+   "to": "core:tags",
+   "via": "declared"
+  },
+  {
+   "from": "core:multiselect",
+   "to": "core:checkbox",
+   "via": "declared"
+  },
+  {
+   "from": "core:date-picker",
+   "to": "core:input",
+   "via": "declared"
+  },
+  {
+   "from": "core:date-picker",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "core:file-upload",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:file-upload",
+   "to": "core:progress-bar",
+   "via": "declared"
+  },
+  {
+   "from": "core:alert",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:inline-loading",
+   "to": "core:spinner",
+   "via": "declared"
+  },
+  {
+   "from": "core:inline-loading",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:toast-notification",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:toast-notification",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "core:popover",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "core:header",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "core:header",
+   "to": "core:search",
+   "via": "declared"
+  },
+  {
+   "from": "core:header",
+   "to": "core:avatar",
+   "via": "declared"
+  },
+  {
+   "from": "core:header",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:side-navigation",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "core:breadcrumb",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "core:pagination",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:pagination",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "core:card",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:selectable-tile",
+   "to": "core:card",
+   "via": "declared"
+  },
+  {
+   "from": "core:code-snippet",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "core:list",
+   "to": "core:avatar",
+   "via": "declared"
+  },
+  {
+   "from": "core:list",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "core:table",
+   "to": "core:checkbox",
+   "via": "declared"
+  },
+  {
+   "from": "core:table",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:table",
+   "to": "core:pagination",
+   "via": "declared"
+  },
+  {
+   "from": "core:modal",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:modal",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "core:mode-indicator",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "core:decision-card",
+   "to": "core:ai-label",
+   "via": "declared"
+  },
+  {
+   "from": "core:decision-card",
+   "to": "core:card",
+   "via": "declared"
+  },
+  {
+   "from": "core:decision-card",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:activity-and-undo",
+   "to": "core:list",
+   "via": "declared"
+  },
+  {
+   "from": "core:activity-and-undo",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:standing-rules",
+   "to": "core:structured-list",
+   "via": "declared"
+  },
+  {
+   "from": "core:standing-rules",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:ai-states",
+   "to": "core:alert",
+   "via": "declared"
+  },
+  {
+   "from": "core:handover",
+   "to": "core:progress-bar",
+   "via": "declared"
+  },
+  {
+   "from": "core:handover",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:ai-receipt",
+   "to": "core:structured-list",
+   "via": "declared"
+  },
+  {
+   "from": "core:ai-receipt",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "core:drawer",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:drawer",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "core:progress-and-loading",
+   "to": "core:progress-bar",
+   "via": "declared"
+  },
+  {
+   "from": "core:progress-and-loading",
+   "to": "core:spinner",
+   "via": "declared"
+  },
+  {
+   "from": "core:progress-and-loading",
+   "to": "core:skeleton",
+   "via": "declared"
   },
   {
    "from": "template:screen-web",

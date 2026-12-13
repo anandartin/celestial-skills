@@ -61,15 +61,14 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 
 | Level | Item | Contrast | Focus visibility | Target size | Keyboard behaviour | Accessible names |
 |---|---|---|---|---|---|---|
-| token | Data colours (chart.1–6) (`token:color.chart`) | Failed | Not applicable | Not applicable | Not applicable | Not applicable |
-| atom | Core components (50) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
+| token | Data colours (chart.1–6) (`token:color.chart`) | Automated pass | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Core components (52) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
 | pattern | Official site banner (`pattern:official-site-banner`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Step indicator (`pattern:step-indicator`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Summary box (`pattern:summary-box`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Alert with a left bar (`pattern:alert-with-a-left-bar`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
 | template | Starter screens and documents (`template:starters`) | Automated pass | Not tested | Not tested | Not tested | Not tested |
 
-- **Data colours (chart.1–6) — Contrast:** Failed. 4 of 12 below their need: chart.3 (light, 2.61:1), chart.6 (light, 1.49:1), chart.3 (dark, 2.93:1), chart.6 (dark, 1.53:1); give those series a direct label or a pattern as well.
 - **Official site banner — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
 - **Summary box — Contrast:** Not tested. 3 fixed colours in the markup, not checked.
 - **Alert with a left bar — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
@@ -79,11 +78,4 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 - **Starter screens and documents — Accessible names:** Not tested. Generated pages are not checked as pages yet.
 
 ### Colour roles by use
-Each interface role is checked for its use against the surfaces it sits on, in light and dark: 68 of 72 uses pass; the rest are below (the hardest pair shown). The Foundations tab lists every use.
-
-| Mode | Role | Points at | Use | Against | Ratio | Needs | Status |
-|---|---|---|---|---|---|---|---|
-| light | `color.chart.3` | `color.brand.450` | graphic | `color.background.canvas` | 2.61:1 | 3:1 | Failed |
-| light | `color.chart.6` | `color.brand.250` | graphic | `color.background.canvas` | 1.49:1 | 3:1 | Failed |
-| dark | `color.chart.3` | `color.brand.650` | graphic | `color.background.canvas` | 2.93:1 | 3:1 | Failed |
-| dark | `color.chart.6` | `color.brand.863` | graphic | `color.background.canvas` | 1.53:1 | 3:1 | Failed |
+Each interface role is checked for its use against the surfaces it sits on, in light and dark: 72 of 72 uses pass.

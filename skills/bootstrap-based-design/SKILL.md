@@ -2,7 +2,7 @@
 name: bootstrap-based-design
 description: "Design-system skill for Bootstrap-based (getbootstrap.com). Use whenever creating any UI, landing page, dashboard, app screen, document, deck, report, prototype, or graphic that should look like Bootstrap-based — A familiar, neutral web UI language adapted from Bootstrap 5.3: one confident blue, gray neutrals, the system font, 6px corners and 38px controls — for admin screens, internal tools, documentation and quick product sites. Fonts: system-ui, ui-monospace. Icons: Lucide. Triggers on 'Bootstrap-based style', 'Bootstrap-based look', or any request to design something for a Bootstrap-based-branded product. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
 metadata:
-  core: "2.0"
+  core: "2.1"
   dials: "{ density: default, shape: soft, depth: hairline, contrast: standard }"
   accent-scope: "primary actions, links, active and selected states"
   icons: "lucide"
@@ -24,7 +24,7 @@ Values are Bootstrap 5.3.9's, read from its published CSS. The field border and 
 ## Where these values come from
 - **From the references:** exact colours, fonts, corner radii, sizes and the main button are taken from the website https://getbootstrap.com/ (Bootstrap 5.3.9, MIT License).
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
-- **Celestial core v2.0:** spacing, grid, motion and the accessibility minimums.
+- **Celestial core v2.1:** spacing, grid, motion and the accessibility minimums.
 - **Off the core ladders:** 6 values (listed under `overrides` in the frontmatter, each with its reason).
 
 ## Brand Personality
@@ -131,7 +131,7 @@ Sample copy in the brand voice: eyebrow `Getting started` · headline "Ship the 
 
 ## Shape and density — dials on the core ladders
 
-Everything structural follows **Celestial core v2.0** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Bootstrap-based sits on each ladder.
+Everything structural follows **Celestial core v2.1** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Bootstrap-based sits on each ladder.
 
 | Dial | Bootstrap-based | Sets |
 |---|---|---|
@@ -338,8 +338,8 @@ How an AI agent should build anything with Bootstrap-based:
 ## AI generation rules
 These apply at every level: tokens, components, patterns and templates. Celestial AI follows the same list when it drafts for Bootstrap-based.
 
-1. **Resolve the brand and the core first.** This is Bootstrap-based, on Celestial core v2.0. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
-2. **Reuse before you add.** Core components (50, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:navbar-that-collapses`, `pattern:card-group-with-header-and-footer`, `pattern:list-group-with-counts`, `pattern:input-group-with-feedback`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
+1. **Resolve the brand and the core first.** This is Bootstrap-based, on Celestial core v2.1. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
+2. **Reuse before you add.** Core components (52, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:navbar-that-collapses`, `pattern:card-group-with-header-and-footer`, `pattern:list-group-with-counts`, `pattern:input-group-with-feedback`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
 3. **Semantic tokens only.** Inside a component use its component tokens (`button.primary.background.default`); elsewhere semantic roles (`color.text.primary`). Never type a colour, size or font, and never use a palette-only step (listed under *Colour tokens*) for an interface role.
 4. **Respect locked values and overrides.** 14 values are locked by core (spacing grid, motion, accessibility, the size ladders). Documented overrides: `control-height` = 38px (Matches the reference: Bootstrap buttons and fields are 38px (16px text at 1.5 line height, 6px padding, 1px border)); `input-border` = #6c757d (Accessibility: Bootstrap's default field border #dee2e6 is 1.3:1 on white; gray-600 #6c757d reaches 3:1 (WCAG 1.4.11)); `link-color` = #0a58ca (Accessibility: Bootstrap's link blue #0d6efd is 4.27:1 on its #f8f9fa section background; its own link-hover blue #0a58ca reaches 4.5:1 everywhere); `focus-ring` = 2px solid #0d6efd, 2px outside (Accessibility: Bootstrap's default focus glow is the primary at 25% opacity (about 1.4:1); a solid primary ring reaches 3:1 (WCAG 2.4.13)); `radius-control-sm` = 4px (Matches the reference: Bootstrap small buttons and fields step down to 4px corners); `radius-control-lg` = 8px (Matches the reference: Bootstrap large buttons and fields step up to 8px corners). Don't change them; if one seems wrong, say so.
 5. **Flag what is missing.** If you need a token, component, pattern or template Bootstrap-based doesn't have, say so and propose it as an extension (a new component with its atomic level and dependencies, a named colour with its job, or an override with a reason). Don't invent it inline.

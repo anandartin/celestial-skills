@@ -61,33 +61,22 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 
 | Level | Item | Contrast | Focus visibility | Target size | Keyboard behaviour | Accessible names |
 |---|---|---|---|---|---|---|
-| token | Data colours (chart.1–6) (`token:color.chart`) | Failed | Not applicable | Not applicable | Not applicable | Not applicable |
-| atom | Core components (50) (`core:*`) | Failed | Automated pass | Automated pass | Manual testing required | Manual testing required |
+| token | Data colours (chart.1–6) (`token:color.chart`) | Automated pass | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Core components (52) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
 | pattern | Run timeline (`pattern:run-timeline`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Approval card (`pattern:approval-card`) | Not tested | Manual testing required | Manual testing required | Failed | Automated pass |
 | pattern | Tool chip (`pattern:tool-chip`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Agent card (`pattern:agent-card`) | Not tested | Manual testing required | Manual testing required | Failed | Automated pass |
-| template | Starter screens and documents (`template:starters`) | Failed | Not tested | Not tested | Not tested | Not tested |
+| template | Starter screens and documents (`template:starters`) | Automated pass | Not tested | Not tested | Not tested | Not tested |
 
-- **Data colours (chart.1–6) — Contrast:** Failed. 4 of 12 below their need: chart.3 (light, 2.67:1), chart.6 (light, 1.50:1), chart.3 (dark, 2.85:1), chart.6 (dark, 1.50:1); give those series a direct label or a pattern as well.
-- **Core components (50) — Contrast:** Failed. 1 of 66 below their need: feedback.info.text (light, 4.36:1).
 - **Approval card — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
 - **Approval card — Keyboard behaviour:** Failed. 2 elements look like a button or control but aren't a real button, field or link with an address, so the keyboard can't reach them.
 - **Agent card — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
 - **Agent card — Keyboard behaviour:** Failed. 1 element looks like a button or control but isn't a real button, field or link with an address, so the keyboard can't reach it.
-- **Starter screens and documents — Contrast:** Failed. Drawn from the checked colour roles.
 - **Starter screens and documents — Focus visibility:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Target size:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Keyboard behaviour:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Accessible names:** Not tested. Generated pages are not checked as pages yet.
 
 ### Colour roles by use
-Each interface role is checked for its use against the surfaces it sits on, in light and dark: 67 of 72 uses pass; the rest are below (the hardest pair shown). The Foundations tab lists every use.
-
-| Mode | Role | Points at | Use | Against | Ratio | Needs | Status |
-|---|---|---|---|---|---|---|---|
-| light | `color.feedback.info.text` | `color.info.600` | text | `color.feedback.info.subtle` | 4.36:1 | 4.5:1 | Failed |
-| light | `color.chart.3` | `color.brand.450` | graphic | `color.background.canvas` | 2.67:1 | 3:1 | Failed |
-| light | `color.chart.6` | `color.brand.275` | graphic | `color.background.canvas` | 1.50:1 | 3:1 | Failed |
-| dark | `color.chart.3` | `color.brand.650` | graphic | `color.background.canvas` | 2.85:1 | 3:1 | Failed |
-| dark | `color.chart.6` | `color.brand.850` | graphic | `color.background.canvas` | 1.50:1 | 3:1 | Failed |
+Each interface role is checked for its use against the surfaces it sits on, in light and dark: 72 of 72 uses pass.

@@ -208,16 +208,16 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.feedback.error.text` | `color.error.700` | `#b42318` | Error text on the page or on the error tint |
 | `color.feedback.info.default` | `color.info.600` | `#2f62d0` | The info colour: icons, borders and short text |
 | `color.feedback.info.subtle` | `color.info.150` | `#dce4f5` | A tinted info background (alerts, badges) |
-| `color.feedback.info.text` | `color.info.600` | `#2f62d0` | Info text on the page or on the info tint |
+| `color.feedback.info.text` | `color.info.650` | `#2d5dc6` | Info text on the page or on the info tint |
 | `color.focus.ring` | `color.brand.700` | `#2547d0` | The focus ring on every interactive element |
 | `color.focus.halo` | `color.brand.250` | `#ccd3f2` | A soft halo around focused fields |
 | `color.overlay.scrim` | `color.alpha.scrim` | `rgba(20,22,27,0.48)` | Behind dialogs and drawers |
 | `color.chart.1` | `color.brand.700` | `#2547d0` | Data series 1, in order |
-| `color.chart.2` | `color.brand.825` | `#1f3691` | Data series 2, in order |
-| `color.chart.3` | `color.brand.450` | `#8598e4` | Data series 3, in order |
-| `color.chart.4` | `color.brand.875` | `#33373f` | Data series 4, in order |
-| `color.chart.5` | `color.brand.675` | `#5c6270` | Data series 5, in order |
-| `color.chart.6` | `color.brand.275` | `#c6cef1` | Data series 6, in order |
+| `color.chart.2` | `color.secondary.600` | `#0e7a83` | Data series 2, in order |
+| `color.chart.3` | `color.brand.825` | `#1f3691` | Data series 3, in order |
+| `color.chart.4` | `color.neutral.850` | `#33373f` | Data series 4, in order |
+| `color.chart.5` | `color.neutral.650` | `#5c6270` | Data series 5, in order |
+| `color.chart.6` | `color.neutral.425` | `#888ea6` | Data series 6, in order |
 
 ### Component tokens
 | Token | Points at | Value |
@@ -272,7 +272,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `badge.error.background` | `color.feedback.error.subtle` | `#f0dbda` |
 | `badge.error.text` | `color.feedback.error.text` | `#b42318` |
 | `badge.info.background` | `color.feedback.info.subtle` | `#dce4f5` |
-| `badge.info.text` | `color.feedback.info.text` | `#2f62d0` |
+| `badge.info.text` | `color.feedback.info.text` | `#2d5dc6` |
 | `link.text.default` | `color.text.link` | `#2547d0` |
 | `link.text.visited` | `color.text.link-visited` | `#0d6e76` |
 | `nav.item.text` | `color.text.body` | `#33373f` |
@@ -299,7 +299,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 No interface role in light mode points at these steps of `tokens.json` (the dark files have palettes of their own), and none has been checked for any use: use them for illustration, charts with direct labels and tints, never for text, icons, borders or controls.
 
 - `color.brand`: 50, 100, 200, 300, 400, 500, 600, 800, 900, 950
-- `color.secondary`: 50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950
+- `color.secondary`: 50, 100, 200, 300, 400, 500, 700, 800, 900, 950
 - `color.neutral`: 50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950
 - `color.success`: 50, 100, 200, 300, 400, 500, 700, 800, 900, 950
 - `color.warning`: 50, 100, 200, 300, 400, 500, 700, 800, 900, 950
