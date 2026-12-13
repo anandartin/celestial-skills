@@ -58,3 +58,75 @@ Every WCAG 2.2 Level A and AA success criterion (55 of 55; 4.1.1 Parsing is obso
 | Muted text | `#49454f` on `#fef7ff` | 8.88:1 | 4.5:1 | Pass |
 | Control height | 40px | — | ≥ 24px (WCAG 2.5.8); hit area padded to 44px on touch (core) | Pass — Pad the hit area to 44 × 44px on touch screens. |
 | Smallest component text | 14px | — | ≥ 12px | Pass |
+
+### Status by level
+Five checks at every level, each reported as *Automated pass*, *Manual testing required*, *Failed*, *Not applicable*, *Not tested*. An automated pass covers only what the tokens and the markup show. None of these results says that this skill, or a product built with it, conforms to WCAG 2.2 AA: keyboard, screen-reader, zoom and touch checks need a person.
+
+| Level | Item | Contrast | Focus visibility | Target size | Keyboard behaviour | Accessible names |
+|---|---|---|---|---|---|---|
+| token | Data colours (chart.1–6) (`token:color.chart`) | Failed | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Core components (50) (`core:*`) | Failed | Automated pass | Automated pass | Manual testing required | Manual testing required |
+| atom | Floating action buttons (`component:fab`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Icon buttons (`component:icon-buttons`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| molecule | Segmented buttons (`component:segmented-buttons`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Chips (`component:chips`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Switch (`component:switch`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Slider (`component:slider`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| molecule | Lists (`component:lists`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| organism | Top app bars (`component:top-app-bars`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
+| organism | Navigation bar (`component:navigation-bar`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| organism | Navigation rail (`component:navigation-rail`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| organism | Navigation drawer (`component:navigation-drawer`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| molecule | Search bar (`component:search-bar`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| molecule | Tabs (`component:tabs-m3`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
+| organism | Dialog (`component:dialog-m3`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| organism | Sheets (`component:sheets`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| molecule | Snackbar and tooltips (`component:snackbar-tooltips`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| organism | Date and time pickers (`component:pickers`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| organism | Carousel (`component:carousel`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Badges and progress (`component:badges-progress`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| organism | Bottom app bar (`component:bottom-app-bar`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| pattern | Top app bar and navigation bar (`pattern:top-app-bar-and-navigation-bar`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| pattern | FAB for the primary action (`pattern:fab-for-the-primary-action`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| pattern | List–detail (`pattern:list-detail`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
+| pattern | Dialog and snackbar (`pattern:dialog-and-snackbar`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| template | Starter screens and documents (`template:starters`) | Failed | Not tested | Not tested | Not tested | Not tested |
+
+- **Data colours (chart.1–6) — Contrast:** Failed. 3 of 12 below their need: chart.3 (light, 2.40:1), chart.6 (light, 1.44:1), chart.6 (dark, 1.80:1); give those series a direct label or a pattern as well.
+- **Core components (50) — Contrast:** Failed. 1 of 64 below their need: feedback.info.text (light, 4.30:1).
+- **Floating action buttons — Contrast:** Not tested. 16 fixed colours in the markup, not checked.
+- **Icon buttons — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
+- **Chips — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
+- **Switch — Contrast:** Not tested. 3 fixed colours in the markup, not checked.
+- **Slider — Contrast:** Not tested. 3 fixed colours in the markup, not checked.
+- **Lists — Contrast:** Not tested. 6 fixed colours in the markup, not checked.
+- **Navigation bar — Contrast:** Not tested. 3 fixed colours in the markup, not checked.
+- **Navigation rail — Contrast:** Not tested. 4 fixed colours in the markup, not checked.
+- **Navigation drawer — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
+- **Search bar — Contrast:** Not tested. 5 fixed colours in the markup, not checked.
+- **Dialog — Contrast:** Not tested. 3 fixed colours in the markup, not checked.
+- **Sheets — Contrast:** Not tested. 4 fixed colours in the markup, not checked.
+- **Snackbar and tooltips — Contrast:** Not tested. 9 fixed colours in the markup, not checked.
+- **Date and time pickers — Contrast:** Not tested. 9 fixed colours in the markup, not checked.
+- **Carousel — Contrast:** Not tested. 6 fixed colours in the markup, not checked.
+- **Badges and progress — Contrast:** Not tested. 5 fixed colours in the markup, not checked.
+- **Bottom app bar — Contrast:** Not tested. 4 fixed colours in the markup, not checked.
+- **Top app bar and navigation bar — Contrast:** Not tested. 4 fixed colours in the markup, not checked.
+- **FAB for the primary action — Contrast:** Not tested. 4 fixed colours in the markup, not checked.
+- **List–detail — Keyboard behaviour:** Failed. 2 elements look like a button or control but aren't a real button, field or link with an address, so the keyboard can't reach them.
+- **Dialog and snackbar — Contrast:** Not tested. 5 fixed colours in the markup, not checked.
+- **Starter screens and documents — Contrast:** Failed. Drawn from the checked colour roles.
+- **Starter screens and documents — Focus visibility:** Not tested. Generated pages are not checked as pages yet.
+- **Starter screens and documents — Target size:** Not tested. Generated pages are not checked as pages yet.
+- **Starter screens and documents — Keyboard behaviour:** Not tested. Generated pages are not checked as pages yet.
+- **Starter screens and documents — Accessible names:** Not tested. Generated pages are not checked as pages yet.
+
+### Colour roles by use
+Each interface role is checked for its use against the surfaces it sits on, in light and dark: 66 of 70 uses pass; the rest are below (the hardest pair shown). The Foundations tab lists every use.
+
+| Mode | Role | Points at | Use | Against | Ratio | Needs | Status |
+|---|---|---|---|---|---|---|---|
+| light | `color.feedback.info.text` | `color.info.600` | text | `color.feedback.info.subtle` | 4.30:1 | 4.5:1 | Failed |
+| light | `color.chart.3` | `color.brand.450` | graphic | `color.background.canvas` | 2.40:1 | 3:1 | Failed |
+| light | `color.chart.6` | `color.brand.275` | graphic | `color.background.canvas` | 1.44:1 | 3:1 | Failed |
+| dark | `color.chart.6` | `color.brand.825` | graphic | `color.background.canvas` | 1.80:1 | 3:1 | Failed |

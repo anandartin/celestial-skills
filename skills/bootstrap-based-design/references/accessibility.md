@@ -54,3 +54,37 @@ Every WCAG 2.2 Level A and AA success criterion (55 of 55; 4.1.1 Parsing is obso
 | Muted text | `#595c5f` on `#ffffff` | 6.73:1 | 4.5:1 | Pass |
 | Control height | 38px | — | ≥ 24px (WCAG 2.5.8); hit area padded to 44px on touch (core) | Pass — Pad the hit area to 44 × 44px on touch screens. |
 | Smallest component text | 12px | — | ≥ 12px | Pass |
+
+### Status by level
+Five checks at every level, each reported as *Automated pass*, *Manual testing required*, *Failed*, *Not applicable*, *Not tested*. An automated pass covers only what the tokens and the markup show. None of these results says that this skill, or a product built with it, conforms to WCAG 2.2 AA: keyboard, screen-reader, zoom and touch checks need a person.
+
+| Level | Item | Contrast | Focus visibility | Target size | Keyboard behaviour | Accessible names |
+|---|---|---|---|---|---|---|
+| token | Data colours (chart.1–6) (`token:color.chart`) | Failed | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Core components (50) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
+| pattern | Navbar that collapses (`pattern:navbar-that-collapses`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
+| pattern | Card group with header and footer (`pattern:card-group-with-header-and-footer`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
+| pattern | List group with counts (`pattern:list-group-with-counts`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| pattern | Input group with feedback (`pattern:input-group-with-feedback`) | Manual testing required | Not tested | Not tested | Not tested | Not tested |
+| template | Starter screens and documents (`template:starters`) | Automated pass | Not tested | Not tested | Not tested | Not tested |
+
+- **Data colours (chart.1–6) — Contrast:** Failed. 4 of 12 below their need: chart.3 (light, 2.24:1), chart.6 (light, 1.41:1), chart.3 (dark, 2.92:1), chart.6 (dark, 1.60:1); give those series a direct label or a pattern as well.
+- **List group with counts — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
+- **Input group with feedback — Focus visibility:** Not tested. It draws fields as pictures (labels without real fields), so there is nothing to check until they are built as fields.
+- **Input group with feedback — Target size:** Not tested. It draws fields as pictures (labels without real fields), so there is nothing to check until they are built as fields.
+- **Input group with feedback — Keyboard behaviour:** Not tested. It draws fields as pictures (labels without real fields), so there is nothing to check until they are built as fields.
+- **Input group with feedback — Accessible names:** Not tested. It draws fields as pictures (labels without real fields), so there is nothing to check until they are built as fields.
+- **Starter screens and documents — Focus visibility:** Not tested. Generated pages are not checked as pages yet.
+- **Starter screens and documents — Target size:** Not tested. Generated pages are not checked as pages yet.
+- **Starter screens and documents — Keyboard behaviour:** Not tested. Generated pages are not checked as pages yet.
+- **Starter screens and documents — Accessible names:** Not tested. Generated pages are not checked as pages yet.
+
+### Colour roles by use
+Each interface role is checked for its use against the surfaces it sits on, in light and dark: 66 of 70 uses pass; the rest are below (the hardest pair shown). The Foundations tab lists every use.
+
+| Mode | Role | Points at | Use | Against | Ratio | Needs | Status |
+|---|---|---|---|---|---|---|---|
+| light | `color.chart.3` | `color.brand.350` | graphic | `color.background.canvas` | 2.24:1 | 3:1 | Failed |
+| light | `color.chart.6` | `color.brand.200` | graphic | `color.background.canvas` | 1.41:1 | 3:1 | Failed |
+| dark | `color.chart.3` | `color.brand.650` | graphic | `color.background.canvas` | 2.92:1 | 3:1 | Failed |
+| dark | `color.chart.6` | `color.brand.750` | graphic | `color.background.canvas` | 1.60:1 | 3:1 | Failed |

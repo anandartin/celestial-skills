@@ -335,6 +335,15 @@ How an AI agent should build anything with Bootstrap-based:
 - “Make a 16:9 title slide and a two-column content slide in Bootstrap-based.”
 - “Write a launch email in Bootstrap-based's voice with one call to action.”
 
+## AI generation rules
+These apply at every level: tokens, components, patterns and templates. Celestial AI follows the same list when it drafts for Bootstrap-based.
+
+1. **Resolve the brand and the core first.** This is Bootstrap-based, on Celestial core v2.0. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
+2. **Reuse before you add.** Core components (50, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:navbar-that-collapses`, `pattern:card-group-with-header-and-footer`, `pattern:list-group-with-counts`, `pattern:input-group-with-feedback`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
+3. **Semantic tokens only.** Inside a component use its component tokens (`button.primary.background.default`); elsewhere semantic roles (`color.text.primary`). Never type a colour, size or font, and never use a palette-only step (listed under *Colour tokens*) for an interface role.
+4. **Respect locked values and overrides.** 14 values are locked by core (spacing grid, motion, accessibility, the size ladders). Documented overrides: `control-height` = 38px (Matches the reference: Bootstrap buttons and fields are 38px (16px text at 1.5 line height, 6px padding, 1px border)); `input-border` = #6c757d (Accessibility: Bootstrap's default field border #dee2e6 is 1.3:1 on white; gray-600 #6c757d reaches 3:1 (WCAG 1.4.11)); `link-color` = #0a58ca (Accessibility: Bootstrap's link blue #0d6efd is 4.27:1 on its #f8f9fa section background; its own link-hover blue #0a58ca reaches 4.5:1 everywhere); `focus-ring` = 2px solid #0d6efd, 2px outside (Accessibility: Bootstrap's default focus glow is the primary at 25% opacity (about 1.4:1); a solid primary ring reaches 3:1 (WCAG 2.4.13)); `radius-control-sm` = 4px (Matches the reference: Bootstrap small buttons and fields step down to 4px corners); `radius-control-lg` = 8px (Matches the reference: Bootstrap large buttons and fields step up to 8px corners). Don't change them; if one seems wrong, say so.
+5. **Flag what is missing.** If you need a token, component, pattern or template Bootstrap-based doesn't have, say so and propose it as an extension (a new component with its atomic level and dependencies, a named colour with its job, or an override with a reason). Don't invent it inline.
+
 ## Brand assets
 ### Logo
 **Placeholder.** No logo was supplied, so this skill uses an initial tile on the accent and the brand name in the display face. Don’t invent a symbol; replace the placeholder with the brand’s logo files (including its dark-background version) when you have them. The placeholder is `assets/logo-placeholder.svg`.

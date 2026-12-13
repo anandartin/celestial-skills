@@ -312,6 +312,15 @@ How an AI agent should build anything with Nova:
 - “Make a 16:9 title slide and a two-column content slide in Nova.”
 - “Write a launch email in Nova's voice with one call to action.”
 
+## AI generation rules
+These apply at every level: tokens, components, patterns and templates. Celestial AI follows the same list when it drafts for Nova.
+
+1. **Resolve the brand and the core first.** This is Nova, on Celestial core v2.0. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
+2. **Reuse before you add.** Core components (50, in `references/components.md`) come first. This skill's own components: `component:stepper`, `component:stat-tile`, `component:chart-block`, `component:pull-quote`, `component:media-frame`, `component:contributor-row`, `component:case-card`, `component:quote-band`, `component:chapter-section`, `component:case-carousel`, `component:signup-band`, `component:wordmark-footer`. Patterns: `pattern:black-hero-with-star`, `pattern:automation-card`, `pattern:labelled-form-field`, `pattern:chip-categories`, `pattern:step-by-step-setup`, `pattern:quote-band`, `pattern:chapter-section`, `pattern:case-carousel`, `pattern:signup-band`, `pattern:wordmark-footer`. Templates: `template:annual-report-landing`, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
+3. **Semantic tokens only.** Inside a component use its component tokens (`button.primary.background.default`); elsewhere semantic roles (`color.text.primary`). Never type a colour, size or font, and never use a palette-only step (listed under *Colour tokens*) for an interface role.
+4. **Respect locked values and overrides.** 14 values are locked by core (spacing grid, motion, accessibility, the size ladders). Documented overrides: `radius-control` = 7px (Nova buttons use a 7px corner between the 6px and 8px core steps; inputs and cards use 8px); `letter-spacing-body` = 0.02em–0.07em (Body and small text are tracked open (+1–2px), headings tight (−2%, −0.02em)); `control-height` = 48px inputs, 52px large buttons (From the Nova design file: touch-first forms use 48px fields and 52px large buttons; 32 / 44px stay on the ladder); `control-sm` = 32px (Nova small buttons and icon buttons are 32px, below the 36px core step; they keep a 44px hit area); `disabled-opacity` = 0.4 (Nova disables controls at 40% opacity, a step lighter than the core 45%); `radius-button` = 7px (Matches the reference: buttons use 7px corners); `control-height-field` = 48px (Matches the reference: fields are 48px tall). Don't change them; if one seems wrong, say so.
+5. **Flag what is missing.** If you need a token, component, pattern or template Nova doesn't have, say so and propose it as an extension (a new component with its atomic level and dependencies, a named colour with its job, or an override with a reason). Don't invent it inline.
+
 ## Brand assets
 ### Logo (SVG)
 Use this mark as-is: don't redraw, recolour (except to one solid colour on dark backgrounds), stretch or add effects. File: `assets/logo.svg`.

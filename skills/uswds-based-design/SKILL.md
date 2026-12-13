@@ -339,6 +339,15 @@ How an AI agent should build anything with USWDS-based:
 - “Make a 16:9 title slide and a two-column content slide in USWDS-based.”
 - “Write a launch email in USWDS-based's voice with one call to action.”
 
+## AI generation rules
+These apply at every level: tokens, components, patterns and templates. Celestial AI follows the same list when it drafts for USWDS-based.
+
+1. **Resolve the brand and the core first.** This is USWDS-based, on Celestial core v2.0. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
+2. **Reuse before you add.** Core components (50, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:official-site-banner`, `pattern:step-indicator`, `pattern:summary-box`, `pattern:alert-with-a-left-bar`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
+3. **Semantic tokens only.** Inside a component use its component tokens (`button.primary.background.default`); elsewhere semantic roles (`color.text.primary`). Never type a colour, size or font, and never use a palette-only step (listed under *Colour tokens*) for an interface role.
+4. **Respect locked values and overrides.** 14 values are locked by core (spacing grid, motion, accessibility, the size ladders). Documented overrides: `radius-field` = 0px (Matches the reference: USWDS fields are square while buttons have 4px corners); `card-border` = 2px (Matches the reference: USWDS cards use a 2px light border); `focus-ring` = 4px solid #0076d6, no offset (Accessibility: the USWDS focus outline is 4px with no offset in #2491ff, which is 2.81:1 on the #f0f0f0 band; blue-50v #0076d6 from the USWDS palette reaches 3:1 on every background); `muted-text` = #565c65 (Accessibility: the USWDS hint colour #71767a is 4.03:1 on the #f0f0f0 band; base-dark #565c65 reaches 4.5:1 on every background); `border-error` = 4px (Matches the reference: a USWDS field in error takes a 4px dark red border, so the error never relies on colour alone). Don't change them; if one seems wrong, say so.
+5. **Flag what is missing.** If you need a token, component, pattern or template USWDS-based doesn't have, say so and propose it as an extension (a new component with its atomic level and dependencies, a named colour with its job, or an override with a reason). Don't invent it inline.
+
 ## Brand assets
 ### Logo
 **Placeholder.** No logo was supplied, so this skill uses an initial tile on the accent and the brand name in the display face. Don’t invent a symbol; replace the placeholder with the brand’s logo files (including its dark-background version) when you have them. The placeholder is `assets/logo-placeholder.svg`.

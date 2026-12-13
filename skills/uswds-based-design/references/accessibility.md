@@ -55,3 +55,39 @@ Every WCAG 2.2 Level A and AA success criterion (55 of 55; 4.1.1 Parsing is obso
 | Muted text | `#565c65` on `#ffffff` | 6.74:1 | 4.5:1 | Pass |
 | Control height | 40px | — | ≥ 24px (WCAG 2.5.8); hit area padded to 44px on touch (core) | Pass — Pad the hit area to 44 × 44px on touch screens. |
 | Smallest component text | 15px | — | ≥ 12px | Pass |
+
+### Status by level
+Five checks at every level, each reported as *Automated pass*, *Manual testing required*, *Failed*, *Not applicable*, *Not tested*. An automated pass covers only what the tokens and the markup show. None of these results says that this skill, or a product built with it, conforms to WCAG 2.2 AA: keyboard, screen-reader, zoom and touch checks need a person.
+
+| Level | Item | Contrast | Focus visibility | Target size | Keyboard behaviour | Accessible names |
+|---|---|---|---|---|---|---|
+| token | Data colours (chart.1–6) (`token:color.chart`) | Failed | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Core components (50) (`core:*`) | Failed | Automated pass | Automated pass | Manual testing required | Manual testing required |
+| pattern | Official site banner (`pattern:official-site-banner`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| pattern | Step indicator (`pattern:step-indicator`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
+| pattern | Summary box (`pattern:summary-box`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| pattern | Alert with a left bar (`pattern:alert-with-a-left-bar`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| template | Starter screens and documents (`template:starters`) | Failed | Not tested | Not tested | Not tested | Not tested |
+
+- **Data colours (chart.1–6) — Contrast:** Failed. 4 of 12 below their need: chart.3 (light, 2.61:1), chart.6 (light, 1.49:1), chart.3 (dark, 2.93:1), chart.6 (dark, 1.53:1); give those series a direct label or a pattern as well.
+- **Core components (50) — Contrast:** Failed. 2 of 64 below their need: action.secondary.text (light, 1.00:1), action.secondary.text (dark, 1.00:1).
+- **Official site banner — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
+- **Summary box — Contrast:** Not tested. 3 fixed colours in the markup, not checked.
+- **Alert with a left bar — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
+- **Starter screens and documents — Contrast:** Failed. Drawn from the checked colour roles.
+- **Starter screens and documents — Focus visibility:** Not tested. Generated pages are not checked as pages yet.
+- **Starter screens and documents — Target size:** Not tested. Generated pages are not checked as pages yet.
+- **Starter screens and documents — Keyboard behaviour:** Not tested. Generated pages are not checked as pages yet.
+- **Starter screens and documents — Accessible names:** Not tested. Generated pages are not checked as pages yet.
+
+### Colour roles by use
+Each interface role is checked for its use against the surfaces it sits on, in light and dark: 64 of 70 uses pass; the rest are below (the hardest pair shown). The Foundations tab lists every use.
+
+| Mode | Role | Points at | Use | Against | Ratio | Needs | Status |
+|---|---|---|---|---|---|---|---|
+| light | `color.action.secondary.text` | `color.neutral.625` | label | `color.action.secondary.background.default` | 1.00:1 | 4.5:1 | Failed |
+| light | `color.chart.3` | `color.brand.450` | graphic | `color.background.canvas` | 2.61:1 | 3:1 | Failed |
+| light | `color.chart.6` | `color.brand.250` | graphic | `color.background.canvas` | 1.49:1 | 3:1 | Failed |
+| dark | `color.action.secondary.text` | `color.neutral.375` | label | `color.action.secondary.background.default` | 1.00:1 | 4.5:1 | Failed |
+| dark | `color.chart.3` | `color.brand.650` | graphic | `color.background.canvas` | 2.93:1 | 3:1 | Failed |
+| dark | `color.chart.6` | `color.brand.863` | graphic | `color.background.canvas` | 1.53:1 | 3:1 | Failed |

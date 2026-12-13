@@ -57,3 +57,36 @@ Every WCAG 2.2 Level A and AA success criterion (55 of 55; 4.1.1 Parsing is obso
 | Name on the accent lockup (large text) | `#ffffff` on `#c1440e` | 5.12:1 | 3:1 | Pass |
 | Muted text | `#735650` on `#fbf7f6` | 6.21:1 | 4.5:1 | Pass |
 | Control height | 40px | — | ≥ 24px (WCAG 2.5.8); hit area padded to 44px on touch (core) | Pass — Pad the hit area to 44 × 44px on touch screens. |
+
+### Status by level
+Five checks at every level, each reported as *Automated pass*, *Manual testing required*, *Failed*, *Not applicable*, *Not tested*. An automated pass covers only what the tokens and the markup show. None of these results says that this skill, or a product built with it, conforms to WCAG 2.2 AA: keyboard, screen-reader, zoom and touch checks need a person.
+
+| Level | Item | Contrast | Focus visibility | Target size | Keyboard behaviour | Accessible names |
+|---|---|---|---|---|---|---|
+| token | Data colours (chart.1–6) (`token:color.chart`) | Failed | Not applicable | Not applicable | Not applicable | Not applicable |
+| atom | Core components (50) (`core:*`) | Failed | Automated pass | Automated pass | Manual testing required | Manual testing required |
+| pattern | Field-note step (`pattern:field-note-step`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
+| pattern | Proof band (`pattern:proof-band`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
+| pattern | Stat callout (`pattern:stat-callout`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
+| pattern | Dark media panel (`pattern:dark-media-panel`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
+| template | Starter screens and documents (`template:starters`) | Failed | Not tested | Not tested | Not tested | Not tested |
+
+- **Data colours (chart.1–6) — Contrast:** Failed. 4 of 12 below their need: chart.3 (light, 2.30:1), chart.6 (light, 1.43:1), chart.3 (dark, 2.91:1), chart.6 (dark, 1.53:1); give those series a direct label or a pattern as well.
+- **Core components (50) — Contrast:** Failed. 1 of 64 below their need: feedback.info.text (light, 4.25:1).
+- **Dark media panel — Contrast:** Not tested. 6 fixed colours in the markup, not checked.
+- **Starter screens and documents — Contrast:** Failed. Drawn from the checked colour roles.
+- **Starter screens and documents — Focus visibility:** Not tested. Generated pages are not checked as pages yet.
+- **Starter screens and documents — Target size:** Not tested. Generated pages are not checked as pages yet.
+- **Starter screens and documents — Keyboard behaviour:** Not tested. Generated pages are not checked as pages yet.
+- **Starter screens and documents — Accessible names:** Not tested. Generated pages are not checked as pages yet.
+
+### Colour roles by use
+Each interface role is checked for its use against the surfaces it sits on, in light and dark: 65 of 70 uses pass; the rest are below (the hardest pair shown). The Foundations tab lists every use.
+
+| Mode | Role | Points at | Use | Against | Ratio | Needs | Status |
+|---|---|---|---|---|---|---|---|
+| light | `color.feedback.info.text` | `color.info.600` | text | `color.feedback.info.subtle` | 4.25:1 | 4.5:1 | Failed |
+| light | `color.chart.3` | `color.brand.350` | graphic | `color.background.canvas` | 2.30:1 | 3:1 | Failed |
+| light | `color.chart.6` | `color.brand.250` | graphic | `color.background.canvas` | 1.43:1 | 3:1 | Failed |
+| dark | `color.chart.3` | `color.brand.650` | graphic | `color.background.canvas` | 2.91:1 | 3:1 | Failed |
+| dark | `color.chart.6` | `color.brand.850` | graphic | `color.background.canvas` | 1.53:1 | 3:1 | Failed |

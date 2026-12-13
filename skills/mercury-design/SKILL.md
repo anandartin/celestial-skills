@@ -309,6 +309,15 @@ How an AI agent should build anything with Mercury:
 - “Make a 16:9 title slide and a two-column content slide in Mercury.”
 - “Write a launch email in Mercury's voice with one call to action.”
 
+## AI generation rules
+These apply at every level: tokens, components, patterns and templates. Celestial AI follows the same list when it drafts for Mercury.
+
+1. **Resolve the brand and the core first.** This is Mercury, on Celestial core v2.0. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
+2. **Reuse before you add.** Core components (50, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:run-timeline`, `pattern:approval-card`, `pattern:tool-chip`, `pattern:agent-card`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
+3. **Semantic tokens only.** Inside a component use its component tokens (`button.primary.background.default`); elsewhere semantic roles (`color.text.primary`). Never type a colour, size or font, and never use a palette-only step (listed under *Colour tokens*) for an interface role.
+4. **Respect locked values and overrides.** 14 values are locked by core (spacing grid, motion, accessibility, the size ladders). This skill declares no overrides. Don't change them; if one seems wrong, say so.
+5. **Flag what is missing.** If you need a token, component, pattern or template Mercury doesn't have, say so and propose it as an extension (a new component with its atomic level and dependencies, a named colour with its job, or an override with a reason). Don't invent it inline.
+
 ## Brand assets
 ### Logo (SVG)
 Use this mark as-is: don't redraw, recolour (except to one solid colour on dark backgrounds), stretch or add effects. File: `assets/logo.svg`.

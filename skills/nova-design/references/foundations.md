@@ -360,6 +360,17 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `custom.wordmark-footer.text` | `color.text.primary` | `#0a0908` |
 | `custom.wordmark-footer.text-body` | `color.text.body` | `#4a4a68` |
 
+### Palette only
+No interface role in light mode points at these steps of `tokens.json` (the dark files have palettes of their own), and none has been checked for any use: use them for illustration, charts with direct labels and tints, never for text, icons, borders or controls.
+
+- `color.brand`: 50, 100, 300, 400, 500, 800, 900, 950
+- `color.secondary`: 50, 100, 300, 400, 500, 600, 700, 800, 900, 950
+- `color.neutral`: 100, 200, 300, 400, 500, 600, 700, 800, 900, 950
+- `color.success`: 50, 100, 200, 300, 400, 500, 700, 800, 900, 950
+- `color.warning`: 50, 100, 200, 300, 400, 500, 700, 800, 900, 950
+- `color.error`: 50, 100, 200, 300, 400, 500, 700, 800, 900, 950
+Every step a role does use is checked for that use (text 4.5:1, icons, field edges, focus and graphics 3:1) in light and dark; the results are in *Accessibility*.
+
 ### Moving from core v1.x names
 Core v2.0 removed the v1.0–v1.6 colour token names. Rename each to its v2.0 token; the values are the same.
 
