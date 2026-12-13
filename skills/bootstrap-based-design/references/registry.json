@@ -30,10 +30,10 @@
   "patterns": 32,
   "templates": 11,
   "examples": 0,
-  "edges": 235,
+  "edges": 281,
   "errors": 0,
   "warnings": 0,
-  "notices": 11
+  "notices": 0
  },
  "nodes": [
   {
@@ -2218,6 +2218,16 @@
   },
   {
    "from": "template:screen-web",
+   "to": "pattern:core-global-header",
+   "via": "markup"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:logo",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-web",
    "to": "core:link",
    "via": "slot"
   },
@@ -2233,7 +2243,47 @@
   },
   {
    "from": "template:screen-web",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:heading",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:text",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:stat-card",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:image",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "pattern:core-feature-grid",
+   "via": "markup"
+  },
+  {
+   "from": "template:screen-web",
    "to": "core:card",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-mobile",
+   "to": "pattern:core-global-header",
+   "via": "markup"
+  },
+  {
+   "from": "template:screen-mobile",
+   "to": "core:logo",
    "via": "slot"
   },
   {
@@ -2248,8 +2298,18 @@
   },
   {
    "from": "template:screen-mobile",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "template:screen-mobile",
    "to": "core:card",
    "via": "slot"
+  },
+  {
+   "from": "template:screen-mobile",
+   "to": "pattern:core-navigation",
+   "via": "markup"
   },
   {
    "from": "pattern:navbar-that-collapses",
@@ -2302,19 +2362,59 @@
    "via": "declared"
   },
   {
-   "from": "template:document-article-digital",
+   "from": "pattern:core-global-header",
    "to": "core:button",
    "via": "detected"
   },
   {
    "from": "template:document-article-digital",
+   "to": "pattern:core-page-header",
+   "via": "markup"
+  },
+  {
+   "from": "pattern:core-page-header",
+   "to": "core:logo",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-article-digital",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-article-digital",
+   "to": "pattern:core-article-body",
+   "via": "markup"
+  },
+  {
+   "from": "pattern:core-article-body",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "pattern:core-article-body",
    "to": "core:table",
    "via": "detected"
   },
   {
-   "from": "template:document-article-print",
-   "to": "core:table",
+   "from": "pattern:core-article-body",
+   "to": "core:stat-card",
    "via": "detected"
+  },
+  {
+   "from": "template:document-article-print",
+   "to": "pattern:core-page-header",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-article-print",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-article-print",
+   "to": "pattern:core-article-body",
+   "via": "markup"
   },
   {
    "from": "template:document-whitepaper-a4",
@@ -2322,97 +2422,160 @@
    "via": "detected"
   },
   {
+   "from": "template:document-whitepaper-a4",
+   "to": "core:text",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-a4",
+   "to": "core:logo",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-a4",
+   "to": "core:heading",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-a4",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "pattern:core-hero",
+   "to": "core:logo",
+   "via": "detected"
+  },
+  {
+   "from": "pattern:core-hero",
+   "to": "core:stat-card",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-a4",
+   "to": "pattern:core-article-body",
+   "via": "markup"
+  },
+  {
    "from": "template:document-whitepaper-letter",
    "to": "core:table",
    "via": "detected"
   },
   {
+   "from": "template:document-whitepaper-letter",
+   "to": "core:text",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-letter",
+   "to": "core:logo",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-letter",
+   "to": "core:heading",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-letter",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-whitepaper-letter",
+   "to": "pattern:core-article-body",
+   "via": "markup"
+  },
+  {
    "from": "template:document-presentation-16x9",
-   "to": "core:button",
+   "to": "core:heading",
    "via": "detected"
   },
   {
    "from": "template:document-presentation-16x9",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-presentation-16x9",
+   "to": "pattern:core-footer",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-presentation-16x9",
+   "to": "pattern:core-article-body",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-presentation-16x9",
+   "to": "pattern:core-chart-panel",
+   "via": "markup"
+  },
+  {
+   "from": "pattern:core-chart-panel",
    "to": "core:table",
    "via": "detected"
   },
   {
-   "from": "template:document-banners-digital",
-   "to": "core:button",
+   "from": "pattern:core-chart-panel",
+   "to": "core:logo",
    "via": "detected"
+  },
+  {
+   "from": "template:document-presentation-16x9",
+   "to": "pattern:core-cta-band",
+   "via": "markup"
+  },
+  {
+   "from": "pattern:core-cta-band",
+   "to": "core:logo",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-poster-a3",
+   "to": "core:logo",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-poster-a3",
+   "to": "core:heading",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-poster-a3",
+   "to": "pattern:core-footer",
+   "via": "markup"
+  },
+  {
+   "from": "pattern:core-footer",
+   "to": "core:heading",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-poster-1080x1350",
+   "to": "core:logo",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-poster-1080x1350",
+   "to": "core:heading",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-poster-1080x1350",
+   "to": "pattern:core-footer",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-banners-digital",
+   "to": "pattern:core-cta-band",
+   "via": "markup"
   },
   {
    "from": "template:document-banners-print",
-   "to": "core:button",
-   "via": "detected"
+   "to": "pattern:core-cta-band",
+   "via": "markup"
   }
  ],
- "problems": [
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:screen-web",
-   "message": "Web starter screen: 1 of 23 visible pieces are neither a component nor a pattern (“Getting started”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:screen-mobile",
-   "message": "Mobile web starter screen: 3 of 16 visible pieces are neither a component nor a pattern (“B”, “Bootstrap-based”, “Getting started”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-article-digital",
-   "message": "Article digital: 14 of 50 visible pieces are neither a component nor a pattern (“B”, “Bootstrap-based”, “Journal”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-article-print",
-   "message": "Article print: 14 of 49 visible pieces are neither a component nor a pattern (“B”, “Bootstrap-based”, “Journal · September 2026”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-whitepaper-a4",
-   "message": "Whitepaper A4: 22 of 69 visible pieces are neither a component nor a pattern (“B”, “Bootstrap-based”, “Whitepaper · September 2026”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-whitepaper-letter",
-   "message": "Whitepaper letter: 22 of 69 visible pieces are neither a component nor a pattern (“B”, “Bootstrap-based”, “Whitepaper · September 2026”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-presentation-16x9",
-   "message": "Presentation 16×9: 33 of 66 visible pieces are neither a component nor a pattern (“B”, “Bootstrap-based”, “September 2026”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-poster-a3",
-   "message": "Poster A3: 6 of 9 visible pieces are neither a component nor a pattern (“B”, “Bootstrap-based”, “September 2026”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-poster-1080x1350",
-   "message": "Poster 1080×1350: 6 of 9 visible pieces are neither a component nor a pattern (“B”, “Bootstrap-based”, “September 2026”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-banners-digital",
-   "message": "Banners digital: 8 of 24 visible pieces are neither a component nor a pattern (“B”, “Bootstrap-based”, “B”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-banners-print",
-   "message": "Banners print: 2 of 6 visible pieces are neither a component nor a pattern (“B”, “Bootstrap-based”) — mark each with data-content, data-component or data-pattern"
-  }
- ]
+ "problems": []
 }

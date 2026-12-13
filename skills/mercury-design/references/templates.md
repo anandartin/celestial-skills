@@ -102,10 +102,10 @@ The same tokens as code for each platform.
 **Structure of the web starter** (`template:screen-web`)
 
 Regions, top to bottom:
-- **Header** (`banner`): Logo; Destinations (one or more) ← `core:link`; Main action ← `core:button`; Menu button on small screens ← `core:icon-button`
-- **Hero** (`main`): Eyebrow (optional); Headline; Lead; Actions (one or more) ← `core:button`; Result figure or brand mark (optional)
-- **Brand photo** (`region`), optional: Photo with its credit
-- **Features** (`region`): Feature cards (one or more) ← `core:card`
+- **Header** (`banner`), the pattern `pattern:core-global-header`: Logo ← `core:logo`; Destinations (one or more) ← `core:link`; Main action ← `core:button`; Menu button on small screens ← `core:icon-button`
+- **Hero** (`main`), the pattern `pattern:core-hero`: Eyebrow (optional) ← `core:heading`; Headline ← `core:heading`; Lead ← `core:text`; Actions (one or more) ← `core:button`; Result figure or brand mark (optional) ← `core:stat-card`, `core:logo`
+- **Brand photo** (`region`), optional: Photo with its credit ← `core:image`
+- **Features** (`region`), the pattern `pattern:core-feature-grid`: Feature cards (one or more) ← `core:card`
 
 Constraints:
 - One main action in the header and the hero; the second hero action is secondary.
@@ -125,9 +125,9 @@ States: Empty — not described; Loading — not described; Error — not descri
 **Structure of the mobile starter** (`template:screen-mobile`)
 
 Regions, top to bottom:
-- **Header** (`banner`): Logo; Main action ← `core:button`; Menu button ← `core:icon-button`
-- **Content** (`main`): Hero: eyebrow, headline, lead, action ← `core:button`; Cards (one or more) ← `core:card`
-- **Tab bar** (`navigation`): Four or five destinations (one or more)
+- **Header** (`banner`), the pattern `pattern:core-global-header`: Logo ← `core:logo`; Main action ← `core:button`; Menu button ← `core:icon-button`
+- **Content** (`main`): Hero: eyebrow, headline, lead, action ← `pattern:core-hero`; Cards (one or more) ← `core:card`
+- **Tab bar** (`navigation`), the pattern `pattern:core-navigation`: Four or five destinations (one or more)
 
 Constraints:
 - Controls are at least 44px tall to touch.

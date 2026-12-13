@@ -30,10 +30,10 @@
   "patterns": 32,
   "templates": 11,
   "examples": 0,
-  "edges": 238,
+  "edges": 284,
   "errors": 0,
   "warnings": 0,
-  "notices": 11
+  "notices": 1
  },
  "nodes": [
   {
@@ -2218,6 +2218,16 @@
   },
   {
    "from": "template:screen-web",
+   "to": "pattern:core-global-header",
+   "via": "markup"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:logo",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-web",
    "to": "core:link",
    "via": "slot"
   },
@@ -2233,7 +2243,47 @@
   },
   {
    "from": "template:screen-web",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:heading",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:text",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:stat-card",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:image",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "pattern:core-feature-grid",
+   "via": "markup"
+  },
+  {
+   "from": "template:screen-web",
    "to": "core:card",
+   "via": "slot"
+  },
+  {
+   "from": "template:screen-mobile",
+   "to": "pattern:core-global-header",
+   "via": "markup"
+  },
+  {
+   "from": "template:screen-mobile",
+   "to": "core:logo",
    "via": "slot"
   },
   {
@@ -2248,8 +2298,18 @@
   },
   {
    "from": "template:screen-mobile",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "template:screen-mobile",
    "to": "core:card",
    "via": "slot"
+  },
+  {
+   "from": "template:screen-mobile",
+   "to": "pattern:core-navigation",
+   "via": "markup"
   },
   {
    "from": "pattern:filter-bar",
@@ -2312,24 +2372,64 @@
    "via": "declared"
   },
   {
-   "from": "template:screen-web",
+   "from": "pattern:core-global-header",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "pattern:core-hero",
    "to": "core:badge",
    "via": "detected"
   },
   {
    "from": "template:document-article-digital",
-   "to": "core:button",
+   "to": "pattern:core-page-header",
+   "via": "markup"
+  },
+  {
+   "from": "pattern:core-page-header",
+   "to": "core:logo",
    "via": "detected"
   },
   {
    "from": "template:document-article-digital",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-article-digital",
+   "to": "pattern:core-article-body",
+   "via": "markup"
+  },
+  {
+   "from": "pattern:core-article-body",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "pattern:core-article-body",
    "to": "core:table",
    "via": "detected"
   },
   {
-   "from": "template:document-article-print",
-   "to": "core:table",
+   "from": "pattern:core-article-body",
+   "to": "core:stat-card",
    "via": "detected"
+  },
+  {
+   "from": "template:document-article-print",
+   "to": "pattern:core-page-header",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-article-print",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-article-print",
+   "to": "pattern:core-article-body",
+   "via": "markup"
   },
   {
    "from": "template:document-whitepaper-a4",
@@ -2337,29 +2437,159 @@
    "via": "detected"
   },
   {
+   "from": "template:document-whitepaper-a4",
+   "to": "core:text",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-a4",
+   "to": "core:logo",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-a4",
+   "to": "core:heading",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-a4",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "pattern:core-hero",
+   "to": "core:logo",
+   "via": "detected"
+  },
+  {
+   "from": "pattern:core-hero",
+   "to": "core:stat-card",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-a4",
+   "to": "pattern:core-article-body",
+   "via": "markup"
+  },
+  {
    "from": "template:document-whitepaper-letter",
    "to": "core:table",
    "via": "detected"
   },
   {
+   "from": "template:document-whitepaper-letter",
+   "to": "core:text",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-letter",
+   "to": "core:logo",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-letter",
+   "to": "core:heading",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-letter",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-whitepaper-letter",
+   "to": "pattern:core-article-body",
+   "via": "markup"
+  },
+  {
    "from": "template:document-presentation-16x9",
-   "to": "core:button",
+   "to": "core:heading",
    "via": "detected"
   },
   {
    "from": "template:document-presentation-16x9",
+   "to": "pattern:core-hero",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-presentation-16x9",
+   "to": "pattern:core-footer",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-presentation-16x9",
+   "to": "pattern:core-article-body",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-presentation-16x9",
+   "to": "pattern:core-chart-panel",
+   "via": "markup"
+  },
+  {
+   "from": "pattern:core-chart-panel",
    "to": "core:table",
    "via": "detected"
   },
   {
-   "from": "template:document-banners-digital",
-   "to": "core:button",
+   "from": "pattern:core-chart-panel",
+   "to": "core:logo",
    "via": "detected"
   },
   {
-   "from": "template:document-banners-print",
-   "to": "core:button",
+   "from": "template:document-presentation-16x9",
+   "to": "pattern:core-cta-band",
+   "via": "markup"
+  },
+  {
+   "from": "pattern:core-cta-band",
+   "to": "core:logo",
    "via": "detected"
+  },
+  {
+   "from": "template:document-poster-a3",
+   "to": "core:logo",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-poster-a3",
+   "to": "core:heading",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-poster-a3",
+   "to": "pattern:core-footer",
+   "via": "markup"
+  },
+  {
+   "from": "pattern:core-footer",
+   "to": "core:heading",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-poster-1080x1350",
+   "to": "core:logo",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-poster-1080x1350",
+   "to": "core:heading",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-poster-1080x1350",
+   "to": "pattern:core-footer",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-banners-digital",
+   "to": "pattern:core-cta-band",
+   "via": "markup"
+  },
+  {
+   "from": "template:document-banners-print",
+   "to": "pattern:core-cta-band",
+   "via": "markup"
   }
  ],
  "problems": [
@@ -2368,66 +2598,6 @@
    "code": "pattern-parts",
    "id": "pattern:metric-strip",
    "message": "Metric strip lists no component: a pattern is a combination of components (give it dependencies, or place them in its markup)"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:screen-mobile",
-   "message": "Mobile web starter screen: 2 of 15 visible pieces are neither a component nor a pattern (“Jupiter Admin Kit”, “Operations”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-article-digital",
-   "message": "Article digital: 13 of 49 visible pieces are neither a component nor a pattern (“Jupiter Admin Kit”, “Journal”, “Operations”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-article-print",
-   "message": "Article print: 13 of 48 visible pieces are neither a component nor a pattern (“Jupiter Admin Kit”, “Journal · September 2026”, “Operations”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-whitepaper-a4",
-   "message": "Whitepaper A4: 17 of 64 visible pieces are neither a component nor a pattern (“Jupiter Admin Kit”, “Whitepaper · September 2026”, “Jupiter Admin Kit”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-whitepaper-letter",
-   "message": "Whitepaper letter: 17 of 64 visible pieces are neither a component nor a pattern (“Jupiter Admin Kit”, “Whitepaper · September 2026”, “Jupiter Admin Kit”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-presentation-16x9",
-   "message": "Presentation 16×9: 26 of 59 visible pieces are neither a component nor a pattern (“Jupiter Admin Kit”, “September 2026”, “Grace Okafor · Head of Design”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-poster-a3",
-   "message": "Poster A3: 4 of 7 visible pieces are neither a component nor a pattern (“Jupiter Admin Kit”, “September 2026”, “Jupiter Admin Kit”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-poster-1080x1350",
-   "message": "Poster 1080×1350: 4 of 7 visible pieces are neither a component nor a pattern (“Jupiter Admin Kit”, “September 2026”, “Jupiter Admin Kit”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-banners-digital",
-   "message": "Banners digital: 4 of 20 visible pieces are neither a component nor a pattern (“Jupiter Admin Kit”, “Jupiter Admin Kit”, “Jupiter Admin Kit”) — mark each with data-content, data-component or data-pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:document-banners-print",
-   "message": "Banners print: 1 of 5 visible pieces are neither a component nor a pattern (“Jupiter Admin Kit”) — mark each with data-content, data-component or data-pattern"
   }
  ]
 }
