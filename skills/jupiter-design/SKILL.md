@@ -2,7 +2,7 @@
 name: jupiter-design
 description: "Design-system skill for Jupiter Admin Kit. Use whenever creating any UI, landing page, dashboard, app screen, document, deck, report, prototype, or graphic that should look like Jupiter Admin Kit — An admin kit of 36 ready templates across eight areas — operations, billing, CRM, inventory, support, analytics, team and account — in one calm shell: Public Sans at 14px, blue-grey hairlines, 6px corners, a blue-grey primary and its complement, terracotta, as the secondary brand colour. Fonts: Public Sans, JetBrains Mono. Icons: Lucide. Triggers on 'Jupiter Admin Kit style', 'Jupiter Admin Kit look', or any request to design something for a Jupiter Admin Kit-branded product. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
 metadata:
-  core: "2.1"
+  core: "2.2"
   dials: "{ density: compact, shape: soft, depth: hairline, contrast: standard }"
   accent-scope: "primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights"
   icons: "lucide"
@@ -21,7 +21,7 @@ Original brand created for Celestial. Two brand colours balance each other: pola
 ## Where these values come from
 - **No reference link recorded:** the values come from this skill's own brief or design source (see the introduction), not from a linked website.
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
-- **Celestial core v2.1:** spacing, grid, motion and the accessibility minimums.
+- **Celestial core v2.2:** spacing, grid, motion and the accessibility minimums.
 
 ## Brand Personality
 
@@ -128,7 +128,7 @@ Load from Google Fonts: `https://fonts.googleapis.com/css2?family=Public+Sans&fa
 
 ## Shape and density — dials on the core ladders
 
-Everything structural follows **Celestial core v2.1** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Jupiter Admin Kit sits on each ladder.
+Everything structural follows **Celestial core v2.2** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Jupiter Admin Kit sits on each ladder.
 
 | Dial | Jupiter Admin Kit | Sets |
 |---|---|---|
@@ -334,8 +334,8 @@ How an AI agent should build anything with Jupiter Admin Kit:
 ## AI generation rules
 These apply at every level: tokens, components, patterns and templates. Celestial AI follows the same list when it drafts for Jupiter Admin Kit.
 
-1. **Resolve the brand and the core first.** This is Jupiter Admin Kit, on Celestial core v2.1. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
-2. **Reuse before you add.** Core components (52, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:metric-strip`, `pattern:filter-bar`, `pattern:detail-sheet`, `pattern:empty-state-with-a-next-step`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
+1. **Resolve the brand and the core first.** This is Jupiter Admin Kit, on Celestial core v2.2. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
+2. **Reuse before you add.** Core components (66, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:metric-strip`, `pattern:filter-bar`, `pattern:detail-sheet`, `pattern:empty-state-with-a-next-step`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
 3. **Semantic tokens only.** Inside a component use its component tokens (`button.primary.background.default`); elsewhere semantic roles (`color.text.primary`). Never type a colour, size or font, and never use a palette-only step (listed under *Colour tokens*) for an interface role.
 4. **Respect locked values and overrides.** 14 values are locked by core (spacing grid, motion, accessibility, the size ladders). This skill declares no overrides. Don't change them; if one seems wrong, say so.
 5. **Flag what is missing.** If you need a token, component, pattern or template Jupiter Admin Kit doesn't have, say so and propose it as an extension (a new component with its atomic level and dependencies, a named colour with its job, or an override with a reason). Don't invent it inline.

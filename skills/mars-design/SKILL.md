@@ -2,7 +2,7 @@
 name: mars-design
 description: "Design-system skill for Mars, an original AI customer-agent brand: IBM Plex Serif 300 headlines on warm paper neutrals, Mars rust as the primary and wine as the secondary brand colour, aubergine ink, 4px buttons, numbered mono eyebrows, solid hairlines, Phosphor icons. Use for any Mars-branded UI, page, doc, deck or graphic. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
 metadata:
-  core: "2.1"
+  core: "2.2"
   dials: "{ density: comfortable, shape: sharp, depth: flat, contrast: quiet }"
   accent-scope: "primary action and stat numbers"
   icons: "phosphor"
@@ -18,7 +18,7 @@ Mars is an AI customer agent (an original brand — never reference or copy any 
 ## Where these values come from
 - **No reference link recorded:** the values come from this skill's own brief or design source (see the introduction), not from a linked website.
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
-- **Celestial core v2.1:** spacing, grid, motion and the accessibility minimums.
+- **Celestial core v2.2:** spacing, grid, motion and the accessibility minimums.
 
 ## Brand Personality
 
@@ -136,7 +136,7 @@ Mars's display face is **IBM Plex Serif**; the sans is **Inter** and the mono is
 
 ## Shape and density — dials on the core ladders
 
-Everything structural follows **Celestial core v2.1** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Mars sits on each ladder.
+Everything structural follows **Celestial core v2.2** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where Mars sits on each ladder.
 
 | Dial | Mars | Sets |
 |---|---|---|
@@ -220,7 +220,7 @@ Mars extends core with four patterns, each built from contract tokens only (see 
 
 ## Interaction states and accessibility
 
-Anatomy and states are locked by Celestial core v2.1; this brand supplies only the values. Every component specifies default, hover, focus-visible, active, disabled and loading; fields add error and success.
+Anatomy and states are locked by Celestial core v2.2; this brand supplies only the values. Every component specifies default, hover, focus-visible, active, disabled and loading; fields add error and success.
 
 | State | Primary button | Secondary / ghost | Field |
 |---|---|---|---|
@@ -368,8 +368,8 @@ How an AI agent should build anything with Mars:
 ## AI generation rules
 These apply at every level: tokens, components, patterns and templates. Celestial AI follows the same list when it drafts for Mars.
 
-1. **Resolve the brand and the core first.** This is Mars, on Celestial core v2.1. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
-2. **Reuse before you add.** Core components (52, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:field-note-step`, `pattern:proof-band`, `pattern:stat-callout`, `pattern:dark-media-panel`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
+1. **Resolve the brand and the core first.** This is Mars, on Celestial core v2.2. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
+2. **Reuse before you add.** Core components (66, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:field-note-step`, `pattern:proof-band`, `pattern:stat-callout`, `pattern:dark-media-panel`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
 3. **Semantic tokens only.** Inside a component use its component tokens (`button.primary.background.default`); elsewhere semantic roles (`color.text.primary`). Never type a colour, size or font, and never use a palette-only step (listed under *Colour tokens*) for an interface role.
 4. **Respect locked values and overrides.** 14 values are locked by core (spacing grid, motion, accessibility, the size ladders). This skill declares no overrides. Don't change them; if one seems wrong, say so.
 5. **Flag what is missing.** If you need a token, component, pattern or template Mars doesn't have, say so and propose it as an extension (a new component with its atomic level and dependencies, a named colour with its job, or an override with a reason). Don't invent it inline.

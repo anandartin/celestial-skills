@@ -1,7 +1,7 @@
 {
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "Jupiter Admin Kit",
-  "core": "2.1",
+  "core": "2.2",
   "dials": {
     "density": "Compact",
     "shape": "Soft",

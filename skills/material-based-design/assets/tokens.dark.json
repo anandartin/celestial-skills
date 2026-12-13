@@ -1,7 +1,7 @@
 {
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "$name": "Material-based",
-  "core": "2.1",
+  "core": "2.2",
   "dials": {
     "density": "Comfortable",
     "shape": "Round",

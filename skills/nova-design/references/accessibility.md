@@ -77,7 +77,7 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 | Level | Item | Contrast | Focus visibility | Target size | Keyboard behaviour | Accessible names |
 |---|---|---|---|---|---|---|
 | token | Data colours (chart.1–6) (`token:color.chart`) | Automated pass | Not applicable | Not applicable | Not applicable | Not applicable |
-| atom | Core components (52) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
+| atom | Core components (66) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
 | molecule | Stepper (`component:stepper`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
 | molecule | Stat tile (`component:stat-tile`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | molecule | Chart block (`component:chart-block`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |

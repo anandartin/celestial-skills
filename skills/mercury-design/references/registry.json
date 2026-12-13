@@ -5,7 +5,7 @@
   "id": "mercury-design",
   "name": "Mercury"
  },
- "core": "2.1",
+ "core": "2.2",
  "layers": [
   "token",
   "component",
@@ -26,14 +26,14 @@
  "note": "Each edge reads \"from is built from to\" (an example's edge points at the template it fills; a variant's edge points at the core component it restyles). Core components carry the atomic level Celestial core gives them; an alias node stands for an id that core split into others. Templates list their region ids; their slots and rules are in SKILL.md.",
  "summary": {
   "tokens": 11,
-  "components": 53,
-  "patterns": 4,
+  "components": 67,
+  "patterns": 32,
   "templates": 11,
   "examples": 0,
-  "edges": 93,
+  "edges": 234,
   "errors": 0,
   "warnings": 0,
-  "notices": 0
+  "notices": 11
  },
  "nodes": [
   {
@@ -219,6 +219,7 @@
    "source": "core",
    "category": "Actions",
    "level": "atom",
+   "family": "button",
    "file": "references/components.md"
   },
   {
@@ -228,6 +229,7 @@
    "source": "core",
    "category": "Actions",
    "level": "atom",
+   "family": "button",
    "file": "references/components.md"
   },
   {
@@ -237,6 +239,7 @@
    "source": "core",
    "category": "Actions",
    "level": "molecule",
+   "family": "button",
    "file": "references/components.md"
   },
   {
@@ -249,12 +252,22 @@
    "file": "references/components.md"
   },
   {
+   "id": "core:link",
+   "layer": "component",
+   "name": "Link",
+   "source": "core",
+   "category": "Actions",
+   "level": "atom",
+   "file": "references/components.md"
+  },
+  {
    "id": "core:input",
    "layer": "component",
    "name": "Input",
    "source": "core",
-   "category": "Forms",
+   "category": "Inputs",
    "level": "atom",
+   "family": "text-field",
    "file": "references/components.md"
   },
   {
@@ -262,8 +275,9 @@
    "layer": "component",
    "name": "Textarea",
    "source": "core",
-   "category": "Forms",
+   "category": "Inputs",
    "level": "atom",
+   "family": "text-field",
    "file": "references/components.md"
   },
   {
@@ -271,8 +285,9 @@
    "layer": "component",
    "name": "Select",
    "source": "core",
-   "category": "Forms",
+   "category": "Inputs",
    "level": "atom",
+   "family": "picker",
    "file": "references/components.md"
   },
   {
@@ -280,8 +295,9 @@
    "layer": "component",
    "name": "Search",
    "source": "core",
-   "category": "Forms",
+   "category": "Inputs",
    "level": "molecule",
+   "family": "text-field",
    "file": "references/components.md"
   },
   {
@@ -289,8 +305,9 @@
    "layer": "component",
    "name": "Multiselect",
    "source": "core",
-   "category": "Forms",
+   "category": "Inputs",
    "level": "molecule",
+   "family": "picker",
    "file": "references/components.md"
   },
   {
@@ -298,8 +315,9 @@
    "layer": "component",
    "name": "Date picker",
    "source": "core",
-   "category": "Forms",
+   "category": "Inputs",
    "level": "molecule",
+   "family": "picker",
    "file": "references/components.md"
   },
   {
@@ -307,7 +325,7 @@
    "layer": "component",
    "name": "File upload",
    "source": "core",
-   "category": "Forms",
+   "category": "Inputs",
    "level": "molecule",
    "file": "references/components.md"
   },
@@ -316,7 +334,7 @@
    "layer": "component",
    "name": "Range",
    "source": "core",
-   "category": "Forms",
+   "category": "Inputs",
    "level": "atom",
    "file": "references/components.md"
   },
@@ -325,8 +343,9 @@
    "layer": "component",
    "name": "Checkbox",
    "source": "core",
-   "category": "Selection",
+   "category": "Inputs",
    "level": "atom",
+   "family": "selection-control",
    "file": "references/components.md"
   },
   {
@@ -334,8 +353,9 @@
    "layer": "component",
    "name": "Radio",
    "source": "core",
-   "category": "Selection",
+   "category": "Inputs",
    "level": "atom",
+   "family": "selection-control",
    "file": "references/components.md"
   },
   {
@@ -343,17 +363,9 @@
    "layer": "component",
    "name": "Switch",
    "source": "core",
-   "category": "Selection",
+   "category": "Inputs",
    "level": "atom",
-   "file": "references/components.md"
-  },
-  {
-   "id": "core:tags",
-   "layer": "component",
-   "name": "Tags",
-   "source": "core",
-   "category": "Selection",
-   "level": "atom",
+   "family": "selection-control",
    "file": "references/components.md"
   },
   {
@@ -361,88 +373,7 @@
    "layer": "component",
    "name": "Rating",
    "source": "core",
-   "category": "Selection",
-   "level": "atom",
-   "file": "references/components.md"
-  },
-  {
-   "id": "core:alert",
-   "layer": "component",
-   "name": "Alert",
-   "source": "core",
-   "category": "Feedback",
-   "level": "molecule",
-   "file": "references/components.md"
-  },
-  {
-   "id": "core:badge",
-   "layer": "component",
-   "name": "Badge",
-   "source": "core",
-   "category": "Feedback",
-   "level": "atom",
-   "file": "references/components.md"
-  },
-  {
-   "id": "core:progress-bar",
-   "layer": "component",
-   "name": "Progress bar",
-   "source": "core",
-   "category": "Feedback",
-   "level": "atom",
-   "file": "references/components.md"
-  },
-  {
-   "id": "core:spinner",
-   "layer": "component",
-   "name": "Spinner",
-   "source": "core",
-   "category": "Feedback",
-   "level": "atom",
-   "file": "references/components.md"
-  },
-  {
-   "id": "core:skeleton",
-   "layer": "component",
-   "name": "Skeleton",
-   "source": "core",
-   "category": "Feedback",
-   "level": "atom",
-   "file": "references/components.md"
-  },
-  {
-   "id": "core:inline-loading",
-   "layer": "component",
-   "name": "Inline loading",
-   "source": "core",
-   "category": "Feedback",
-   "level": "molecule",
-   "file": "references/components.md"
-  },
-  {
-   "id": "core:toast-notification",
-   "layer": "component",
-   "name": "Toast notification",
-   "source": "core",
-   "category": "Feedback",
-   "level": "molecule",
-   "file": "references/components.md"
-  },
-  {
-   "id": "core:popover",
-   "layer": "component",
-   "name": "Popover",
-   "source": "core",
-   "category": "Feedback",
-   "level": "molecule",
-   "file": "references/components.md"
-  },
-  {
-   "id": "core:tooltip",
-   "layer": "component",
-   "name": "Tooltip",
-   "source": "core",
-   "category": "Feedback",
+   "category": "Inputs",
    "level": "atom",
    "file": "references/components.md"
   },
@@ -453,15 +384,7 @@
    "source": "core",
    "category": "Navigation",
    "level": "organism",
-   "file": "references/components.md"
-  },
-  {
-   "id": "core:link",
-   "layer": "component",
-   "name": "Link",
-   "source": "core",
-   "category": "Navigation",
-   "level": "atom",
+   "family": "navigation-bar",
    "file": "references/components.md"
   },
   {
@@ -480,6 +403,7 @@
    "source": "core",
    "category": "Navigation",
    "level": "organism",
+   "family": "navigation-bar",
    "file": "references/components.md"
   },
   {
@@ -519,12 +443,81 @@
    "file": "references/components.md"
   },
   {
-   "id": "core:card",
+   "id": "core:alert",
    "layer": "component",
-   "name": "Card",
+   "name": "Alert",
    "source": "core",
-   "category": "Surfaces",
+   "category": "Feedback and status",
    "level": "molecule",
+   "family": "message",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:badge",
+   "layer": "component",
+   "name": "Badge",
+   "source": "core",
+   "category": "Feedback and status",
+   "level": "atom",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:progress-bar",
+   "layer": "component",
+   "name": "Progress bar",
+   "source": "core",
+   "category": "Feedback and status",
+   "level": "atom",
+   "family": "progress",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:spinner",
+   "layer": "component",
+   "name": "Spinner",
+   "source": "core",
+   "category": "Feedback and status",
+   "level": "atom",
+   "family": "progress",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:skeleton",
+   "layer": "component",
+   "name": "Skeleton",
+   "source": "core",
+   "category": "Feedback and status",
+   "level": "atom",
+   "family": "progress",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:inline-loading",
+   "layer": "component",
+   "name": "Inline loading",
+   "source": "core",
+   "category": "Feedback and status",
+   "level": "molecule",
+   "family": "progress",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:toast-notification",
+   "layer": "component",
+   "name": "Toast notification",
+   "source": "core",
+   "category": "Feedback and status",
+   "level": "molecule",
+   "family": "message",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:tags",
+   "layer": "component",
+   "name": "Tags",
+   "source": "core",
+   "category": "Data display",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -532,17 +525,9 @@
    "layer": "component",
    "name": "Structured list",
    "source": "core",
-   "category": "Surfaces",
+   "category": "Data display",
    "level": "molecule",
-   "file": "references/components.md"
-  },
-  {
-   "id": "core:selectable-tile",
-   "layer": "component",
-   "name": "Selectable tile",
-   "source": "core",
-   "category": "Surfaces",
-   "level": "molecule",
+   "family": "list",
    "file": "references/components.md"
   },
   {
@@ -550,7 +535,7 @@
    "layer": "component",
    "name": "Code snippet",
    "source": "core",
-   "category": "Surfaces",
+   "category": "Data display",
    "level": "molecule",
    "file": "references/components.md"
   },
@@ -559,8 +544,9 @@
    "layer": "component",
    "name": "List",
    "source": "core",
-   "category": "Surfaces",
+   "category": "Data display",
    "level": "molecule",
+   "family": "list",
    "file": "references/components.md"
   },
   {
@@ -568,17 +554,8 @@
    "layer": "component",
    "name": "Avatar",
    "source": "core",
-   "category": "Surfaces",
+   "category": "Data display",
    "level": "atom",
-   "file": "references/components.md"
-  },
-  {
-   "id": "core:accordion",
-   "layer": "component",
-   "name": "Accordion",
-   "source": "core",
-   "category": "Surfaces",
-   "level": "molecule",
    "file": "references/components.md"
   },
   {
@@ -586,8 +563,57 @@
    "layer": "component",
    "name": "Table",
    "source": "core",
-   "category": "Surfaces",
+   "category": "Data display",
    "level": "organism",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:card",
+   "layer": "component",
+   "name": "Card",
+   "source": "core",
+   "category": "Containers",
+   "level": "molecule",
+   "family": "card",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:selectable-tile",
+   "layer": "component",
+   "name": "Selectable tile",
+   "source": "core",
+   "category": "Containers",
+   "level": "molecule",
+   "family": "card",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:accordion",
+   "layer": "component",
+   "name": "Accordion",
+   "source": "core",
+   "category": "Containers",
+   "level": "molecule",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:popover",
+   "layer": "component",
+   "name": "Popover",
+   "source": "core",
+   "category": "Overlays",
+   "level": "molecule",
+   "family": "popup",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:tooltip",
+   "layer": "component",
+   "name": "Tooltip",
+   "source": "core",
+   "category": "Overlays",
+   "level": "atom",
+   "family": "popup",
    "file": "references/components.md"
   },
   {
@@ -597,6 +623,151 @@
    "source": "core",
    "category": "Overlays",
    "level": "organism",
+   "family": "dialog",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:drawer",
+   "layer": "component",
+   "name": "Drawer",
+   "source": "core",
+   "category": "Overlays",
+   "level": "organism",
+   "family": "dialog",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:line-chart",
+   "layer": "component",
+   "name": "Line chart",
+   "source": "core",
+   "category": "Data visualisation",
+   "level": "molecule",
+   "family": "chart",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:bar-chart",
+   "layer": "component",
+   "name": "Bar chart",
+   "source": "core",
+   "category": "Data visualisation",
+   "level": "molecule",
+   "family": "chart",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:donut-chart",
+   "layer": "component",
+   "name": "Donut chart",
+   "source": "core",
+   "category": "Data visualisation",
+   "level": "molecule",
+   "family": "chart",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:sparkline",
+   "layer": "component",
+   "name": "Sparkline",
+   "source": "core",
+   "category": "Data visualisation",
+   "level": "atom",
+   "family": "chart",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:legend",
+   "layer": "component",
+   "name": "Legend",
+   "source": "core",
+   "category": "Data visualisation",
+   "level": "atom",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:stat-card",
+   "layer": "component",
+   "name": "Stat card",
+   "source": "core",
+   "category": "Data visualisation",
+   "level": "molecule",
+   "family": "card",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:meter",
+   "layer": "component",
+   "name": "Meter",
+   "source": "core",
+   "category": "Data visualisation",
+   "level": "atom",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:heading",
+   "layer": "component",
+   "name": "Heading",
+   "source": "core",
+   "category": "Content",
+   "level": "atom",
+   "family": "text",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:text",
+   "layer": "component",
+   "name": "Text",
+   "source": "core",
+   "category": "Content",
+   "level": "atom",
+   "family": "text",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:quote",
+   "layer": "component",
+   "name": "Quote",
+   "source": "core",
+   "category": "Content",
+   "level": "atom",
+   "family": "text",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:icon",
+   "layer": "component",
+   "name": "Icon",
+   "source": "core",
+   "category": "Content",
+   "level": "atom",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:image",
+   "layer": "component",
+   "name": "Image",
+   "source": "core",
+   "category": "Content",
+   "level": "atom",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:divider",
+   "layer": "component",
+   "name": "Divider",
+   "source": "core",
+   "category": "Content",
+   "level": "atom",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:logo",
+   "layer": "component",
+   "name": "Logo",
+   "source": "core",
+   "category": "Content",
+   "level": "atom",
    "file": "references/components.md"
   },
   {
@@ -624,6 +795,7 @@
    "source": "core",
    "category": "AI (HAI)",
    "level": "organism",
+   "family": "card",
    "file": "references/components.md"
   },
   {
@@ -651,6 +823,7 @@
    "source": "core",
    "category": "AI (HAI)",
    "level": "molecule",
+   "family": "message",
    "file": "references/components.md"
   },
   {
@@ -672,15 +845,6 @@
    "file": "references/components.md"
   },
   {
-   "id": "core:drawer",
-   "layer": "component",
-   "name": "Drawer",
-   "source": "core",
-   "category": "Overlays",
-   "level": "organism",
-   "file": "references/components.md"
-  },
-  {
    "id": "core:progress-and-loading",
    "layer": "component",
    "name": "Progress and loading",
@@ -692,6 +856,202 @@
     "core:skeleton"
    ],
    "file": "references/components.md"
+  },
+  {
+   "id": "pattern:core-navigation",
+   "layer": "pattern",
+   "name": "Navigation",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-forms",
+   "layer": "pattern",
+   "name": "Forms",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-search",
+   "layer": "pattern",
+   "name": "Search",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-tables",
+   "layer": "pattern",
+   "name": "Tables",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-global-header",
+   "layer": "pattern",
+   "name": "Global header",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-common-actions",
+   "layer": "pattern",
+   "name": "Common actions",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-sign-in",
+   "layer": "pattern",
+   "name": "Sign-in",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-filtering",
+   "layer": "pattern",
+   "name": "Filtering",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-dialogs",
+   "layer": "pattern",
+   "name": "Dialogs",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-disclosures",
+   "layer": "pattern",
+   "name": "Disclosures",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-empty-states",
+   "layer": "pattern",
+   "name": "Empty states",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-loading",
+   "layer": "pattern",
+   "name": "Loading",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-notifications",
+   "layer": "pattern",
+   "name": "Notifications",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-disabled-read-only",
+   "layer": "pattern",
+   "name": "Disabled and read-only",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-text-toolbar",
+   "layer": "pattern",
+   "name": "Text toolbar",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-onboarding",
+   "layer": "pattern",
+   "name": "Onboarding",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-feedback",
+   "layer": "pattern",
+   "name": "Feedback",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-ai-interactions",
+   "layer": "pattern",
+   "name": "AI interactions",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-page-header",
+   "layer": "pattern",
+   "name": "Page header",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-hero",
+   "layer": "pattern",
+   "name": "Hero",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-feature-grid",
+   "layer": "pattern",
+   "name": "Feature grid",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-stats-row",
+   "layer": "pattern",
+   "name": "Stats row",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-chart-panel",
+   "layer": "pattern",
+   "name": "Chart panel",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-data-table",
+   "layer": "pattern",
+   "name": "Data table section",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-form-section",
+   "layer": "pattern",
+   "name": "Form section",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-cta-band",
+   "layer": "pattern",
+   "name": "Call-to-action band",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-article-body",
+   "layer": "pattern",
+   "name": "Article body",
+   "source": "core",
+   "file": "references/patterns.md"
+  },
+  {
+   "id": "pattern:core-footer",
+   "layer": "pattern",
+   "name": "Footer",
+   "source": "core",
+   "file": "references/patterns.md"
   },
   {
    "id": "pattern:run-timeline",
@@ -942,36 +1302,6 @@
    "via": "declared"
   },
   {
-   "from": "core:alert",
-   "to": "core:button",
-   "via": "declared"
-  },
-  {
-   "from": "core:inline-loading",
-   "to": "core:spinner",
-   "via": "declared"
-  },
-  {
-   "from": "core:inline-loading",
-   "to": "core:button",
-   "via": "declared"
-  },
-  {
-   "from": "core:toast-notification",
-   "to": "core:button",
-   "via": "declared"
-  },
-  {
-   "from": "core:toast-notification",
-   "to": "core:icon-button",
-   "via": "declared"
-  },
-  {
-   "from": "core:popover",
-   "to": "core:link",
-   "via": "declared"
-  },
-  {
    "from": "core:header",
    "to": "core:link",
    "via": "declared"
@@ -1012,13 +1342,28 @@
    "via": "declared"
   },
   {
-   "from": "core:card",
+   "from": "core:alert",
    "to": "core:button",
    "via": "declared"
   },
   {
-   "from": "core:selectable-tile",
-   "to": "core:card",
+   "from": "core:inline-loading",
+   "to": "core:spinner",
+   "via": "declared"
+  },
+  {
+   "from": "core:inline-loading",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:toast-notification",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:toast-notification",
+   "to": "core:icon-button",
    "via": "declared"
   },
   {
@@ -1052,6 +1397,21 @@
    "via": "declared"
   },
   {
+   "from": "core:card",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:selectable-tile",
+   "to": "core:card",
+   "via": "declared"
+  },
+  {
+   "from": "core:popover",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
    "from": "core:modal",
    "to": "core:button",
    "via": "declared"
@@ -1059,6 +1419,56 @@
   {
    "from": "core:modal",
    "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "core:drawer",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "core:drawer",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "core:line-chart",
+   "to": "core:legend",
+   "via": "declared"
+  },
+  {
+   "from": "core:bar-chart",
+   "to": "core:legend",
+   "via": "declared"
+  },
+  {
+   "from": "core:donut-chart",
+   "to": "core:legend",
+   "via": "declared"
+  },
+  {
+   "from": "core:stat-card",
+   "to": "core:card",
+   "via": "declared"
+  },
+  {
+   "from": "core:stat-card",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "core:stat-card",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "core:stat-card",
+   "to": "core:sparkline",
+   "via": "declared"
+  },
+  {
+   "from": "core:stat-card",
+   "to": "core:badge",
    "via": "declared"
   },
   {
@@ -1127,16 +1537,6 @@
    "via": "declared"
   },
   {
-   "from": "core:drawer",
-   "to": "core:button",
-   "via": "declared"
-  },
-  {
-   "from": "core:drawer",
-   "to": "core:icon-button",
-   "via": "declared"
-  },
-  {
    "from": "core:progress-and-loading",
    "to": "core:progress-bar",
    "via": "declared"
@@ -1149,6 +1549,671 @@
   {
    "from": "core:progress-and-loading",
    "to": "core:skeleton",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-navigation",
+   "to": "core:side-navigation",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-navigation",
+   "to": "core:header",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-navigation",
+   "to": "core:logo",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-navigation",
+   "to": "core:breadcrumb",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-navigation",
+   "to": "core:tabs",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-navigation",
+   "to": "core:drawer",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-forms",
+   "to": "core:input",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-forms",
+   "to": "core:textarea",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-forms",
+   "to": "core:select",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-forms",
+   "to": "core:checkbox",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-forms",
+   "to": "core:radio",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-forms",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-forms",
+   "to": "core:progress-indicator",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-forms",
+   "to": "core:alert",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-forms",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-search",
+   "to": "core:search",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-search",
+   "to": "core:modal",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-search",
+   "to": "core:list",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-search",
+   "to": "core:tags",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-search",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-tables",
+   "to": "core:table",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-tables",
+   "to": "core:search",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-tables",
+   "to": "core:tags",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-tables",
+   "to": "core:badge",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-tables",
+   "to": "core:dropdown-menu",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-tables",
+   "to": "core:checkbox",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-tables",
+   "to": "core:pagination",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-tables",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-global-header",
+   "to": "core:header",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-global-header",
+   "to": "core:logo",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-global-header",
+   "to": "core:search",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-global-header",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-global-header",
+   "to": "core:avatar",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-global-header",
+   "to": "core:dropdown-menu",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-common-actions",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-common-actions",
+   "to": "core:dropdown-menu",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-common-actions",
+   "to": "core:button-group",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-common-actions",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-sign-in",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-sign-in",
+   "to": "core:input",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-sign-in",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-sign-in",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-sign-in",
+   "to": "core:alert",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-filtering",
+   "to": "core:accordion",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-filtering",
+   "to": "core:checkbox",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-filtering",
+   "to": "core:tags",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-filtering",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-filtering",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-dialogs",
+   "to": "core:modal",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-dialogs",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-dialogs",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-dialogs",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-disclosures",
+   "to": "core:accordion",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-disclosures",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-disclosures",
+   "to": "core:icon",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-empty-states",
+   "to": "core:icon",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-empty-states",
+   "to": "core:image",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-empty-states",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-empty-states",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-empty-states",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-loading",
+   "to": "core:skeleton",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-loading",
+   "to": "core:progress-bar",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-loading",
+   "to": "core:spinner",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-loading",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-notifications",
+   "to": "core:popover",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-notifications",
+   "to": "core:list",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-notifications",
+   "to": "core:badge",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-notifications",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-notifications",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-disabled-read-only",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-disabled-read-only",
+   "to": "core:input",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-disabled-read-only",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-disabled-read-only",
+   "to": "core:tooltip",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-text-toolbar",
+   "to": "core:button-group",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-text-toolbar",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-text-toolbar",
+   "to": "core:tooltip",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-onboarding",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-onboarding",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-onboarding",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-onboarding",
+   "to": "core:progress-indicator",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-onboarding",
+   "to": "core:list",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-onboarding",
+   "to": "core:card",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-feedback",
+   "to": "core:toast-notification",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-feedback",
+   "to": "core:alert",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-feedback",
+   "to": "core:modal",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-feedback",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-ai-interactions",
+   "to": "core:textarea",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-ai-interactions",
+   "to": "core:ai-label",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-ai-interactions",
+   "to": "core:ai-states",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-ai-interactions",
+   "to": "core:decision-card",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-ai-interactions",
+   "to": "core:progress-bar",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-ai-interactions",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-page-header",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-page-header",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-page-header",
+   "to": "core:breadcrumb",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-page-header",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-hero",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-hero",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-hero",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-hero",
+   "to": "core:image",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-feature-grid",
+   "to": "core:card",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-feature-grid",
+   "to": "core:icon",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-feature-grid",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-feature-grid",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-stats-row",
+   "to": "core:stat-card",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-chart-panel",
+   "to": "core:card",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-chart-panel",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-chart-panel",
+   "to": "core:line-chart",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-chart-panel",
+   "to": "core:bar-chart",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-chart-panel",
+   "to": "core:donut-chart",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-chart-panel",
+   "to": "core:legend",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-chart-panel",
+   "to": "core:dropdown-menu",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-data-table",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-data-table",
+   "to": "core:search",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-data-table",
+   "to": "core:tags",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-data-table",
+   "to": "core:table",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-data-table",
+   "to": "core:pagination",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-data-table",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-form-section",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-form-section",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-form-section",
+   "to": "pattern:core-forms",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-cta-band",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-cta-band",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-cta-band",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-article-body",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-article-body",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-article-body",
+   "to": "core:quote",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-article-body",
+   "to": "core:image",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-article-body",
+   "to": "core:divider",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-footer",
+   "to": "core:logo",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-footer",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-footer",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:core-footer",
+   "to": "core:divider",
    "via": "declared"
   },
   {
@@ -1277,5 +2342,72 @@
    "via": "detected"
   }
  ],
- "problems": []
+ "problems": [
+  {
+   "severity": "notice",
+   "code": "pattern-parts",
+   "id": "pattern:run-timeline",
+   "message": "Run timeline lists no component: a pattern is a combination of components (give it dependencies, or place them in its markup)"
+  },
+  {
+   "severity": "notice",
+   "code": "loose-piece",
+   "id": "template:screen-mobile",
+   "message": "Mobile web starter screen: 2 of 15 visible pieces are neither a component nor a pattern (“Mercury”, “Agents”) — mark each with data-content, data-component or data-pattern"
+  },
+  {
+   "severity": "notice",
+   "code": "loose-piece",
+   "id": "template:document-article-digital",
+   "message": "Article digital: 13 of 49 visible pieces are neither a component nor a pattern (“Mercury”, “Journal”, “Agents”) — mark each with data-content, data-component or data-pattern"
+  },
+  {
+   "severity": "notice",
+   "code": "loose-piece",
+   "id": "template:document-article-print",
+   "message": "Article print: 13 of 48 visible pieces are neither a component nor a pattern (“Mercury”, “Journal · September 2026”, “Agents”) — mark each with data-content, data-component or data-pattern"
+  },
+  {
+   "severity": "notice",
+   "code": "loose-piece",
+   "id": "template:document-whitepaper-a4",
+   "message": "Whitepaper A4: 17 of 64 visible pieces are neither a component nor a pattern (“Mercury”, “Whitepaper · September 2026”, “Mercury”) — mark each with data-content, data-component or data-pattern"
+  },
+  {
+   "severity": "notice",
+   "code": "loose-piece",
+   "id": "template:document-whitepaper-letter",
+   "message": "Whitepaper letter: 17 of 64 visible pieces are neither a component nor a pattern (“Mercury”, “Whitepaper · September 2026”, “Mercury”) — mark each with data-content, data-component or data-pattern"
+  },
+  {
+   "severity": "notice",
+   "code": "loose-piece",
+   "id": "template:document-presentation-16x9",
+   "message": "Presentation 16×9: 26 of 59 visible pieces are neither a component nor a pattern (“Mercury”, “September 2026”, “Grace Okafor · Head of Design”) — mark each with data-content, data-component or data-pattern"
+  },
+  {
+   "severity": "notice",
+   "code": "loose-piece",
+   "id": "template:document-poster-a3",
+   "message": "Poster A3: 4 of 7 visible pieces are neither a component nor a pattern (“Mercury”, “September 2026”, “Mercury”) — mark each with data-content, data-component or data-pattern"
+  },
+  {
+   "severity": "notice",
+   "code": "loose-piece",
+   "id": "template:document-poster-1080x1350",
+   "message": "Poster 1080×1350: 4 of 7 visible pieces are neither a component nor a pattern (“Mercury”, “September 2026”, “Mercury”) — mark each with data-content, data-component or data-pattern"
+  },
+  {
+   "severity": "notice",
+   "code": "loose-piece",
+   "id": "template:document-banners-digital",
+   "message": "Banners digital: 4 of 20 visible pieces are neither a component nor a pattern (“Mercury”, “Mercury”, “Mercury”) — mark each with data-content, data-component or data-pattern"
+  },
+  {
+   "severity": "notice",
+   "code": "loose-piece",
+   "id": "template:document-banners-print",
+   "message": "Banners print: 1 of 5 visible pieces are neither a component nor a pattern (“Mercury”) — mark each with data-content, data-component or data-pattern"
+  }
+ ]
 }

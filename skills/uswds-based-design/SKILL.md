@@ -2,7 +2,7 @@
 name: uswds-based-design
 description: "Design-system skill for USWDS-based (designsystem.digital.gov). Use whenever creating any UI, landing page, dashboard, app screen, document, deck, report, prototype, or graphic that should look like USWDS-based — A clear, plain public-service UI language adapted from the U.S. Web Design System 3.14: a strong blue primary, a red secondary, Source Sans at 17px, bold Merriweather headings, square fields and a bright focus ring — for forms, services and information sites. Fonts: Merriweather, Source Sans 3, Roboto Mono. Icons: Lucide. Triggers on 'USWDS-based style', 'USWDS-based look', or any request to design something for a USWDS-based-branded product. Use it for every kind of output, not only web UI: PowerPoint / Keynote / Google Slides decks, Word and Google Docs documents, PDF reports, emails, social posts, charts and diagrams."
 metadata:
-  core: "2.1"
+  core: "2.2"
   dials: "{ density: comfortable, shape: soft, depth: hairline, contrast: bold }"
   accent-scope: "primary actions, links and selected states"
   icons: "lucide"
@@ -24,7 +24,7 @@ Values are USWDS 3.14.0's, read from its compiled CSS. USWDS ships its own build
 ## Where these values come from
 - **From the references:** exact colours, fonts, corner radii, sizes and the main button are taken from the website https://designsystem.digital.gov/ (U.S. Web Design System (USWDS) 3.14.0, CC0 1.0 for GSA's modifications; Source Sans, Merriweather and Public Sans under the SIL Open Font License 1.1).
 - **Interpreted:** colour roles, voice, personality, imagery, patterns and the do / don't rules are a reading of those sources, not measurements.
-- **Celestial core v2.1:** spacing, grid, motion and the accessibility minimums.
+- **Celestial core v2.2:** spacing, grid, motion and the accessibility minimums.
 - **Off the core ladders:** 5 values (listed under `overrides` in the frontmatter, each with its reason).
 
 ## Brand Personality
@@ -136,7 +136,7 @@ Load from Google Fonts: `https://fonts.googleapis.com/css2?family=Merriweather:w
 
 ## Shape and density — dials on the core ladders
 
-Everything structural follows **Celestial core v2.1** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where USWDS-based sits on each ladder.
+Everything structural follows **Celestial core v2.2** (`references/core.md`): the 4px spacing scale, the 12-column grid and breakpoints, control and radius ladders, elevation levels, motion durations, accessibility minimums, component anatomy and states. This file never restates core; it records only where USWDS-based sits on each ladder.
 
 | Dial | USWDS-based | Sets |
 |---|---|---|
@@ -342,8 +342,8 @@ How an AI agent should build anything with USWDS-based:
 ## AI generation rules
 These apply at every level: tokens, components, patterns and templates. Celestial AI follows the same list when it drafts for USWDS-based.
 
-1. **Resolve the brand and the core first.** This is USWDS-based, on Celestial core v2.1. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
-2. **Reuse before you add.** Core components (52, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:official-site-banner`, `pattern:step-indicator`, `pattern:summary-box`, `pattern:alert-with-a-left-bar`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
+1. **Resolve the brand and the core first.** This is USWDS-based, on Celestial core v2.2. Read `tokens.json` and this file before you build, and don't mix in another brand's values.
+2. **Reuse before you add.** Core components (66, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:official-site-banner`, `pattern:step-indicator`, `pattern:summary-box`, `pattern:alert-with-a-left-bar`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
 3. **Semantic tokens only.** Inside a component use its component tokens (`button.primary.background.default`); elsewhere semantic roles (`color.text.primary`). Never type a colour, size or font, and never use a palette-only step (listed under *Colour tokens*) for an interface role.
 4. **Respect locked values and overrides.** 14 values are locked by core (spacing grid, motion, accessibility, the size ladders). Documented overrides: `radius-field` = 0px (Matches the reference: USWDS fields are square while buttons have 4px corners); `card-border` = 2px (Matches the reference: USWDS cards use a 2px light border); `focus-ring` = 4px solid #0076d6, no offset (Accessibility: the USWDS focus outline is 4px with no offset in #2491ff, which is 2.81:1 on the #f0f0f0 band; blue-50v #0076d6 from the USWDS palette reaches 3:1 on every background); `muted-text` = #565c65 (Accessibility: the USWDS hint colour #71767a is 4.03:1 on the #f0f0f0 band; base-dark #565c65 reaches 4.5:1 on every background); `border-error` = 4px (Matches the reference: a USWDS field in error takes a 4px dark red border, so the error never relies on colour alone). Don't change them; if one seems wrong, say so.
 5. **Flag what is missing.** If you need a token, component, pattern or template USWDS-based doesn't have, say so and propose it as an extension (a new component with its atomic level and dependencies, a named colour with its job, or an override with a reason). Don't invent it inline.
