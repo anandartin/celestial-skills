@@ -30,10 +30,10 @@
   "patterns": 4,
   "templates": 11,
   "examples": 0,
-  "edges": 119,
+  "edges": 134,
   "errors": 0,
   "warnings": 0,
-  "notices": 13
+  "notices": 3
  },
  "nodes": [
   {
@@ -700,6 +700,7 @@
    "source": "skill",
    "level": "atom",
    "levelStatus": "suggested",
+   "variantOf": "core:button",
    "states": [
     "default",
     "hover",
@@ -715,6 +716,7 @@
    "source": "skill",
    "level": "atom",
    "levelStatus": "suggested",
+   "variantOf": "core:icon-button",
    "states": [
     "default",
     "hover",
@@ -732,6 +734,7 @@
    "source": "skill",
    "level": "molecule",
    "levelStatus": "suggested",
+   "variantOf": "core:button-group",
    "states": [
     "default",
     "hover",
@@ -748,6 +751,7 @@
    "source": "skill",
    "level": "atom",
    "levelStatus": "suggested",
+   "variantOf": "core:tags",
    "states": [
     "default",
     "hover",
@@ -764,6 +768,7 @@
    "source": "skill",
    "level": "atom",
    "levelStatus": "suggested",
+   "variantOf": "core:switch",
    "states": [
     "default",
     "hover",
@@ -780,6 +785,7 @@
    "source": "skill",
    "level": "atom",
    "levelStatus": "suggested",
+   "variantOf": "core:range",
    "states": [
     "default",
     "hover",
@@ -796,6 +802,7 @@
    "source": "skill",
    "level": "molecule",
    "levelStatus": "review",
+   "variantOf": "core:list",
    "file": "references/components.md"
   },
   {
@@ -805,6 +812,7 @@
    "source": "skill",
    "level": "organism",
    "levelStatus": "suggested",
+   "variantOf": "core:header",
    "file": "references/components.md"
   },
   {
@@ -823,6 +831,7 @@
    "source": "skill",
    "level": "organism",
    "levelStatus": "suggested",
+   "variantOf": "core:side-navigation",
    "file": "references/components.md"
   },
   {
@@ -832,6 +841,7 @@
    "source": "skill",
    "level": "organism",
    "levelStatus": "suggested",
+   "variantOf": "core:side-navigation",
    "file": "references/components.md"
   },
   {
@@ -841,6 +851,7 @@
    "source": "skill",
    "level": "molecule",
    "levelStatus": "suggested",
+   "variantOf": "core:search",
    "file": "references/components.md"
   },
   {
@@ -850,6 +861,7 @@
    "source": "skill",
    "level": "molecule",
    "levelStatus": "suggested",
+   "variantOf": "core:tabs",
    "file": "references/components.md"
   },
   {
@@ -859,6 +871,7 @@
    "source": "skill",
    "level": "organism",
    "levelStatus": "suggested",
+   "variantOf": "core:modal",
    "file": "references/components.md"
   },
   {
@@ -868,6 +881,7 @@
    "source": "skill",
    "level": "organism",
    "levelStatus": "suggested",
+   "variantOf": "core:drawer",
    "file": "references/components.md"
   },
   {
@@ -886,6 +900,7 @@
    "source": "skill",
    "level": "organism",
    "levelStatus": "review",
+   "variantOf": "core:date-picker",
    "file": "references/components.md"
   },
   {
@@ -1763,14 +1778,54 @@
    "via": "slot"
   },
   {
+   "from": "component:fab",
+   "to": "core:button",
+   "via": "variant"
+  },
+  {
+   "from": "component:icon-buttons",
+   "to": "core:icon-button",
+   "via": "variant"
+  },
+  {
+   "from": "component:segmented-buttons",
+   "to": "core:button-group",
+   "via": "variant"
+  },
+  {
+   "from": "component:chips",
+   "to": "core:tags",
+   "via": "variant"
+  },
+  {
+   "from": "component:switch",
+   "to": "core:switch",
+   "via": "variant"
+  },
+  {
+   "from": "component:slider",
+   "to": "core:range",
+   "via": "variant"
+  },
+  {
    "from": "component:lists",
    "to": "core:avatar",
    "via": "declared"
   },
   {
+   "from": "component:lists",
+   "to": "core:list",
+   "via": "variant"
+  },
+  {
    "from": "component:top-app-bars",
    "to": "component:icon-buttons",
    "via": "declared"
+  },
+  {
+   "from": "component:top-app-bars",
+   "to": "core:header",
+   "via": "variant"
   },
   {
    "from": "component:navigation-bar",
@@ -1783,14 +1838,49 @@
    "via": "declared"
   },
   {
+   "from": "component:navigation-rail",
+   "to": "core:side-navigation",
+   "via": "variant"
+  },
+  {
+   "from": "component:navigation-drawer",
+   "to": "core:side-navigation",
+   "via": "variant"
+  },
+  {
    "from": "component:search-bar",
    "to": "core:avatar",
    "via": "declared"
   },
   {
+   "from": "component:search-bar",
+   "to": "core:search",
+   "via": "variant"
+  },
+  {
+   "from": "component:tabs-m3",
+   "to": "core:tabs",
+   "via": "variant"
+  },
+  {
    "from": "component:dialog-m3",
    "to": "core:button",
    "via": "declared"
+  },
+  {
+   "from": "component:dialog-m3",
+   "to": "core:modal",
+   "via": "variant"
+  },
+  {
+   "from": "component:sheets",
+   "to": "core:drawer",
+   "via": "variant"
+  },
+  {
+   "from": "component:pickers",
+   "to": "core:date-picker",
+   "via": "variant"
   },
   {
    "from": "component:bottom-app-bar",
@@ -1889,66 +1979,6 @@
   }
  ],
  "problems": [
-  {
-   "severity": "notice",
-   "code": "unused",
-   "id": "component:segmented-buttons",
-   "message": "Segmented buttons is not used by any component, pattern or template of this skill yet"
-  },
-  {
-   "severity": "notice",
-   "code": "unused",
-   "id": "component:chips",
-   "message": "Chips is not used by any component, pattern or template of this skill yet"
-  },
-  {
-   "severity": "notice",
-   "code": "unused",
-   "id": "component:switch",
-   "message": "Switch is not used by any component, pattern or template of this skill yet"
-  },
-  {
-   "severity": "notice",
-   "code": "unused",
-   "id": "component:slider",
-   "message": "Slider is not used by any component, pattern or template of this skill yet"
-  },
-  {
-   "severity": "notice",
-   "code": "unused",
-   "id": "component:navigation-rail",
-   "message": "Navigation rail is not used by any component, pattern or template of this skill yet"
-  },
-  {
-   "severity": "notice",
-   "code": "unused",
-   "id": "component:navigation-drawer",
-   "message": "Navigation drawer is not used by any component, pattern or template of this skill yet"
-  },
-  {
-   "severity": "notice",
-   "code": "unused",
-   "id": "component:search-bar",
-   "message": "Search bar is not used by any component, pattern or template of this skill yet"
-  },
-  {
-   "severity": "notice",
-   "code": "unused",
-   "id": "component:tabs-m3",
-   "message": "Tabs is not used by any component, pattern or template of this skill yet"
-  },
-  {
-   "severity": "notice",
-   "code": "unused",
-   "id": "component:sheets",
-   "message": "Sheets is not used by any component, pattern or template of this skill yet"
-  },
-  {
-   "severity": "notice",
-   "code": "unused",
-   "id": "component:pickers",
-   "message": "Date and time pickers is not used by any component, pattern or template of this skill yet"
-  },
   {
    "severity": "notice",
    "code": "unused",
