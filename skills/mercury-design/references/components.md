@@ -1,6 +1,6 @@
 # Mercury — Components
 
-Part of the Mercury design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for building or reviewing a component: anatomy, sizes, variants, every state, and this skill's own custom components. Every value here comes from the same tokens as `tokens.json`.
+Part of the Mercury design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for building or reviewing a component: the ten categories and thirteen families, data visualisation and content components, anatomy, sizes, variants, every state, and this skill's own custom components with their family and what they are built from. Every value here comes from the same tokens as `tokens.json`.
 
 ## Components (core v2.2)
 Every component's anatomy and states are core: Mercury only supplies the token values. Control sizes for Mercury: SM 32px · MD 40px · LG 48px · XL 56px; anything under 44px keeps a 44px hit area on touch. Borders are drawn inside. Disabled is 0.45 opacity with `aria-disabled`.

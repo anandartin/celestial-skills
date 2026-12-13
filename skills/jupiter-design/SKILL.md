@@ -338,7 +338,8 @@ These apply at every level: tokens, components, patterns and templates. Celestia
 2. **Reuse before you add.** Core components (66, in `references/components.md`) come first. This skill's own components: none yet. Patterns: `pattern:metric-strip`, `pattern:filter-bar`, `pattern:detail-sheet`, `pattern:empty-state-with-a-next-step`. Templates: none yet, plus the starter screens and documents. Place a component with `<div data-component="<file stem>">` instead of copying its markup; `references/registry.json` says what uses what.
 3. **Semantic tokens only.** Inside a component use its component tokens (`button.primary.background.default`); elsewhere semantic roles (`color.text.primary`). Never type a colour, size or font, and never use a palette-only step (listed under *Colour tokens*) for an interface role.
 4. **Respect locked values and overrides.** 14 values are locked by core (spacing grid, motion, accessibility, the size ladders). This skill declares no overrides. Don't change them; if one seems wrong, say so.
-5. **Flag what is missing.** If you need a token, component, pattern or template Jupiter Admin Kit doesn't have, say so and propose it as an extension (a new component with its atomic level and dependencies, a named colour with its job, or an override with a reason). Don't invent it inline.
+5. **Compose from components and patterns.** A pattern is made of components and lists every one it uses (content components such as `core:heading`, `core:text` and `core:image` included). A template is made of components and patterns: mark each section that is a pattern with `data-pattern="<pattern id>"` (this skill's patterns above, or the core ones in `references/patterns.md`, such as `pattern:core-hero`), place a component with `data-component`, and mark any other heading, text, image or logo with `data-content="core:<component>"`. Leave no loose piece: the validator refuses a pattern with no components and a template piece that is neither.
+6. **Flag what is missing.** If you need a token, component, pattern or template Jupiter Admin Kit doesn't have, say so and propose it as an extension (a new component with its atomic level and dependencies, a named colour with its job, or an override with a reason). Don't invent it inline.
 
 ## Brand assets
 ### Logo (SVG)
@@ -361,8 +362,8 @@ The logo, its dark version and any supplied font files belong to their owners. U
 
 ## Reference files
 This file holds what every Jupiter Admin Kit task needs. The detail is in files beside it — open one when a task calls for it:
-- [`references/components.md`](references/components.md) — building or reviewing a component: anatomy, sizes, variants, every state, and this skill's own custom components
-- [`references/patterns.md`](references/patterns.md) — common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications and sign-in
+- [`references/components.md`](references/components.md) — building or reviewing a component: the ten categories and thirteen families, data visualisation and content components, anatomy, sizes, variants, every state, and this skill's own custom components with their family and what they are built from
+- [`references/patterns.md`](references/patterns.md) — a section or flow: this skill's signature patterns and what each is built from, and the 28 core patterns with their ids (common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications, sign-in and page sections such as hero, feature grid and footer)
 - [`references/templates.md`](references/templates.md) — a whole page, app screen, journey or starter project: the composition to follow and the starter files
 - [`references/outputs.md`](references/outputs.md) — decks, documents, PDFs, emails, social posts, charts and print
 - [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, and the colour token layers (semantic roles and component tokens)
