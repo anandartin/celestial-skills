@@ -1,0 +1,1615 @@
+{
+ "format": "celestial-registry",
+ "version": "1.0",
+ "skill": {
+  "id": "nova-design",
+  "name": "Nova"
+ },
+ "core": "2.0",
+ "layers": [
+  "token",
+  "component",
+  "pattern",
+  "template",
+  "example"
+ ],
+ "via": {
+  "declared": "listed in its dependencies",
+  "markup": "placed in its markup with data-component",
+  "listed": "named in the template's uses list",
+  "tokens": "reads these component tokens",
+  "detected": "found in its markup (core class names and elements)"
+ },
+ "note": "Each edge reads \"from is built from to\". Core components carry no atomic level until a core version gives them one. Examples are templates filled with content for one case; this skill has none yet.",
+ "summary": {
+  "tokens": 23,
+  "components": 62,
+  "patterns": 10,
+  "templates": 12,
+  "examples": 0,
+  "edges": 96,
+  "errors": 0,
+  "warnings": 5,
+  "notices": 5
+ },
+ "nodes": [
+  {
+   "id": "token:button",
+   "layer": "token",
+   "name": "button.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 20,
+   "roles": [
+    "color.action.primary.background.default",
+    "color.action.primary.background.hover",
+    "color.action.primary.background.pressed",
+    "color.action.primary.text",
+    "color.action.secondary.background.default",
+    "color.action.secondary.background.hover",
+    "color.action.secondary.background.pressed",
+    "color.action.secondary.text",
+    "color.action.destructive.background.default",
+    "color.action.destructive.background.hover",
+    "color.action.destructive.background.pressed",
+    "color.action.destructive.text",
+    "color.action.outline.border",
+    "color.action.outline.text",
+    "color.action.outline.background.hover",
+    "color.action.outline.background.pressed",
+    "color.text.primary",
+    "color.action.ghost.background.hover",
+    "color.action.ghost.background.pressed"
+   ]
+  },
+  {
+   "id": "token:input",
+   "layer": "token",
+   "name": "input.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 8,
+   "roles": [
+    "color.surface.default",
+    "color.background.subtle",
+    "color.text.primary",
+    "color.text.secondary",
+    "color.border.strong",
+    "color.border.hover",
+    "color.focus.ring",
+    "color.border.error"
+   ]
+  },
+  {
+   "id": "token:checkbox",
+   "layer": "token",
+   "name": "checkbox.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 3,
+   "roles": [
+    "color.action.selected.background",
+    "color.border.strong",
+    "color.action.selected.text"
+   ]
+  },
+  {
+   "id": "token:radio",
+   "layer": "token",
+   "name": "radio.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 3,
+   "roles": [
+    "color.border.strong",
+    "color.action.selected.background"
+   ]
+  },
+  {
+   "id": "token:switch",
+   "layer": "token",
+   "name": "switch.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 3,
+   "roles": [
+    "color.border.default",
+    "color.action.selected.background",
+    "color.surface.default"
+   ]
+  },
+  {
+   "id": "token:card",
+   "layer": "token",
+   "name": "card.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 2,
+   "roles": [
+    "color.surface.default",
+    "color.border.default"
+   ]
+  },
+  {
+   "id": "token:badge",
+   "layer": "token",
+   "name": "badge.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 12,
+   "roles": [
+    "color.background.subtle",
+    "color.text.body",
+    "color.surface.selected",
+    "color.text.on-selected",
+    "color.feedback.success.subtle",
+    "color.feedback.success.text",
+    "color.feedback.warning.subtle",
+    "color.feedback.warning.text",
+    "color.feedback.error.subtle",
+    "color.feedback.error.text",
+    "color.feedback.info.subtle",
+    "color.feedback.info.text"
+   ]
+  },
+  {
+   "id": "token:link",
+   "layer": "token",
+   "name": "link.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 2,
+   "roles": [
+    "color.text.link",
+    "color.text.link-visited"
+   ]
+  },
+  {
+   "id": "token:nav",
+   "layer": "token",
+   "name": "nav.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 4,
+   "roles": [
+    "color.text.body",
+    "color.surface.hover",
+    "color.background.subtle",
+    "color.text.primary"
+   ]
+  },
+  {
+   "id": "token:alert",
+   "layer": "token",
+   "name": "alert.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 12,
+   "roles": [
+    "color.feedback.success.subtle",
+    "color.feedback.success.default",
+    "color.text.primary",
+    "color.feedback.warning.subtle",
+    "color.feedback.warning.default",
+    "color.feedback.error.subtle",
+    "color.feedback.error.default",
+    "color.feedback.info.subtle",
+    "color.feedback.info.default"
+   ]
+  },
+  {
+   "id": "token:toast",
+   "layer": "token",
+   "name": "toast.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 2,
+   "roles": [
+    "color.background.inverse",
+    "color.text.inverse"
+   ]
+  },
+  {
+   "id": "core:button",
+   "layer": "component",
+   "name": "Button",
+   "source": "core",
+   "category": "Actions",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:icon-button",
+   "layer": "component",
+   "name": "Icon button",
+   "source": "core",
+   "category": "Actions",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:button-group",
+   "layer": "component",
+   "name": "Button group",
+   "source": "core",
+   "category": "Actions",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:dropdown-menu",
+   "layer": "component",
+   "name": "Dropdown menu",
+   "source": "core",
+   "category": "Actions",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:input",
+   "layer": "component",
+   "name": "Input",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:textarea",
+   "layer": "component",
+   "name": "Textarea",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:select",
+   "layer": "component",
+   "name": "Select",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:search",
+   "layer": "component",
+   "name": "Search",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:multiselect",
+   "layer": "component",
+   "name": "Multiselect",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:date-picker",
+   "layer": "component",
+   "name": "Date picker",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:file-upload",
+   "layer": "component",
+   "name": "File upload",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:range",
+   "layer": "component",
+   "name": "Range",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:checkbox",
+   "layer": "component",
+   "name": "Checkbox",
+   "source": "core",
+   "category": "Selection",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:radio",
+   "layer": "component",
+   "name": "Radio",
+   "source": "core",
+   "category": "Selection",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:switch",
+   "layer": "component",
+   "name": "Switch",
+   "source": "core",
+   "category": "Selection",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:tags",
+   "layer": "component",
+   "name": "Tags",
+   "source": "core",
+   "category": "Selection",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:rating",
+   "layer": "component",
+   "name": "Rating",
+   "source": "core",
+   "category": "Selection",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:alert",
+   "layer": "component",
+   "name": "Alert",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:badge",
+   "layer": "component",
+   "name": "Badge",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:progress-and-loading",
+   "layer": "component",
+   "name": "Progress and loading",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:inline-loading",
+   "layer": "component",
+   "name": "Inline loading",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:toast-notification",
+   "layer": "component",
+   "name": "Toast notification",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:popover",
+   "layer": "component",
+   "name": "Popover",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:tooltip",
+   "layer": "component",
+   "name": "Tooltip",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:header",
+   "layer": "component",
+   "name": "Header and navigation menu",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:link",
+   "layer": "component",
+   "name": "Link",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:progress-indicator",
+   "layer": "component",
+   "name": "Progress indicator",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:side-navigation",
+   "layer": "component",
+   "name": "Side navigation",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:tree-view",
+   "layer": "component",
+   "name": "Tree view",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:breadcrumb",
+   "layer": "component",
+   "name": "Breadcrumb",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:tabs",
+   "layer": "component",
+   "name": "Tabs",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:pagination",
+   "layer": "component",
+   "name": "Pagination",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:card",
+   "layer": "component",
+   "name": "Card",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:structured-list",
+   "layer": "component",
+   "name": "Structured list",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:selectable-tile",
+   "layer": "component",
+   "name": "Selectable tile",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:code-snippet",
+   "layer": "component",
+   "name": "Code snippet",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:list",
+   "layer": "component",
+   "name": "List",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:avatar",
+   "layer": "component",
+   "name": "Avatar",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:accordion",
+   "layer": "component",
+   "name": "Accordion",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:table",
+   "layer": "component",
+   "name": "Table",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:modal",
+   "layer": "component",
+   "name": "Modal",
+   "source": "core",
+   "category": "Overlays",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:ai-label",
+   "layer": "component",
+   "name": "AI label",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:mode-indicator",
+   "layer": "component",
+   "name": "Mode indicator",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:decision-card",
+   "layer": "component",
+   "name": "Decision card",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:activity-and-undo",
+   "layer": "component",
+   "name": "Activity and undo",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:standing-rules",
+   "layer": "component",
+   "name": "Standing rules",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:ai-states",
+   "layer": "component",
+   "name": "AI states",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:handover",
+   "layer": "component",
+   "name": "Handover",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:ai-receipt",
+   "layer": "component",
+   "name": "AI receipt",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:drawer",
+   "layer": "component",
+   "name": "Drawer",
+   "source": "core",
+   "category": "Overlays",
+   "file": "references/components.md"
+  },
+  {
+   "id": "component:stepper",
+   "layer": "component",
+   "name": "Stepper",
+   "source": "skill",
+   "level": "molecule",
+   "levelStatus": "suggested",
+   "states": [
+    "default",
+    "error",
+    "disabled"
+   ],
+   "file": "references/components.md"
+  },
+  {
+   "id": "component:stat-tile",
+   "layer": "component",
+   "name": "Stat tile",
+   "source": "skill",
+   "level": "molecule",
+   "levelStatus": "suggested",
+   "file": "references/components.md"
+  },
+  {
+   "id": "component:chart-block",
+   "layer": "component",
+   "name": "Chart block",
+   "source": "skill",
+   "level": "molecule",
+   "levelStatus": "review",
+   "file": "references/components.md"
+  },
+  {
+   "id": "component:pull-quote",
+   "layer": "component",
+   "name": "Pull quote",
+   "source": "skill",
+   "level": "molecule",
+   "levelStatus": "suggested",
+   "file": "references/components.md"
+  },
+  {
+   "id": "component:media-frame",
+   "layer": "component",
+   "name": "Media frame",
+   "source": "skill",
+   "level": "atom",
+   "levelStatus": "suggested",
+   "file": "references/components.md"
+  },
+  {
+   "id": "component:contributor-row",
+   "layer": "component",
+   "name": "Contributor row",
+   "source": "skill",
+   "level": "molecule",
+   "levelStatus": "suggested",
+   "file": "references/components.md"
+  },
+  {
+   "id": "component:case-card",
+   "layer": "component",
+   "name": "Case card",
+   "source": "skill",
+   "level": "molecule",
+   "levelStatus": "suggested",
+   "states": [
+    "default",
+    "hover",
+    "focus-visible"
+   ],
+   "file": "references/components.md"
+  },
+  {
+   "id": "component:quote-band",
+   "layer": "component",
+   "name": "Quote band",
+   "source": "skill",
+   "level": "organism",
+   "levelStatus": "suggested",
+   "file": "references/components.md"
+  },
+  {
+   "id": "component:chapter-section",
+   "layer": "component",
+   "name": "Chapter section",
+   "source": "skill",
+   "level": "organism",
+   "levelStatus": "suggested",
+   "file": "references/components.md"
+  },
+  {
+   "id": "component:case-carousel",
+   "layer": "component",
+   "name": "Case carousel",
+   "source": "skill",
+   "level": "organism",
+   "levelStatus": "suggested",
+   "file": "references/components.md"
+  },
+  {
+   "id": "component:signup-band",
+   "layer": "component",
+   "name": "Sign-up band",
+   "source": "skill",
+   "level": "organism",
+   "levelStatus": "suggested",
+   "states": [
+    "default",
+    "error",
+    "success"
+   ],
+   "file": "references/components.md"
+  },
+  {
+   "id": "component:wordmark-footer",
+   "layer": "component",
+   "name": "Wordmark footer",
+   "source": "skill",
+   "level": "organism",
+   "levelStatus": "suggested",
+   "file": "references/components.md"
+  },
+  {
+   "id": "token:custom.stepper",
+   "layer": "token",
+   "name": "custom.stepper.*",
+   "source": "skill",
+   "file": "tokens.json",
+   "tokens": 12,
+   "roles": [
+    "color.surface.default",
+    "color.text.primary",
+    "color.text.body",
+    "color.text.secondary",
+    "color.border.default",
+    "color.border.strong",
+    "color.action.selected.background",
+    "color.action.selected.text",
+    "color.surface.selected",
+    "color.text.on-selected",
+    "color.feedback.error.default",
+    "color.surface.hover"
+   ]
+  },
+  {
+   "id": "token:custom.stat-tile",
+   "layer": "token",
+   "name": "custom.stat-tile.*",
+   "source": "skill",
+   "file": "tokens.json",
+   "tokens": 5,
+   "roles": [
+    "color.background.subtle",
+    "color.text.primary",
+    "color.text.body",
+    "color.text.secondary",
+    "color.text.on-selected"
+   ]
+  },
+  {
+   "id": "token:custom.chart-block",
+   "layer": "token",
+   "name": "custom.chart-block.*",
+   "source": "skill",
+   "file": "tokens.json",
+   "tokens": 7,
+   "roles": [
+    "color.background.subtle",
+    "color.text.primary",
+    "color.text.body",
+    "color.border.default",
+    "color.border.strong",
+    "color.action.selected.background",
+    "color.surface.selected"
+   ]
+  },
+  {
+   "id": "token:custom.pull-quote",
+   "layer": "token",
+   "name": "custom.pull-quote.*",
+   "source": "skill",
+   "file": "tokens.json",
+   "tokens": 3,
+   "roles": [
+    "color.text.primary",
+    "color.text.secondary",
+    "color.action.selected.background"
+   ]
+  },
+  {
+   "id": "token:custom.media-frame",
+   "layer": "token",
+   "name": "custom.media-frame.*",
+   "source": "skill",
+   "file": "tokens.json",
+   "tokens": 3,
+   "roles": [
+    "color.surface.default",
+    "color.text.primary",
+    "color.border.strong"
+   ]
+  },
+  {
+   "id": "token:custom.contributor-row",
+   "layer": "token",
+   "name": "custom.contributor-row.*",
+   "source": "skill",
+   "file": "tokens.json",
+   "tokens": 3,
+   "roles": [
+    "color.text.body",
+    "color.text.secondary",
+    "color.border.strong"
+   ]
+  },
+  {
+   "id": "token:custom.case-card",
+   "layer": "token",
+   "name": "custom.case-card.*",
+   "source": "skill",
+   "file": "tokens.json",
+   "tokens": 7,
+   "roles": [
+    "color.surface.default",
+    "color.text.primary",
+    "color.text.body",
+    "color.text.secondary",
+    "color.border.strong",
+    "color.surface.selected",
+    "color.text.on-selected"
+   ]
+  },
+  {
+   "id": "token:custom.quote-band",
+   "layer": "token",
+   "name": "custom.quote-band.*",
+   "source": "skill",
+   "file": "tokens.json",
+   "tokens": 7,
+   "roles": [
+    "color.background.canvas",
+    "color.surface.default",
+    "color.background.subtle",
+    "color.text.primary",
+    "color.text.secondary",
+    "color.border.strong",
+    "color.action.selected.background"
+   ]
+  },
+  {
+   "id": "token:custom.chapter-section",
+   "layer": "token",
+   "name": "custom.chapter-section.*",
+   "source": "skill",
+   "file": "tokens.json",
+   "tokens": 5,
+   "roles": [
+    "color.text.primary",
+    "color.text.body",
+    "color.text.secondary",
+    "color.border.strong",
+    "color.surface.selected"
+   ]
+  },
+  {
+   "id": "token:custom.case-carousel",
+   "layer": "token",
+   "name": "custom.case-carousel.*",
+   "source": "skill",
+   "file": "tokens.json",
+   "tokens": 4,
+   "roles": [
+    "color.surface.default",
+    "color.text.secondary",
+    "color.border.strong",
+    "color.surface.selected"
+   ]
+  },
+  {
+   "id": "token:custom.signup-band",
+   "layer": "token",
+   "name": "custom.signup-band.*",
+   "source": "skill",
+   "file": "tokens.json",
+   "tokens": 2,
+   "roles": [
+    "color.background.canvas",
+    "color.text.primary"
+   ]
+  },
+  {
+   "id": "token:custom.wordmark-footer",
+   "layer": "token",
+   "name": "custom.wordmark-footer.*",
+   "source": "skill",
+   "file": "tokens.json",
+   "tokens": 3,
+   "roles": [
+    "color.background.canvas",
+    "color.text.primary",
+    "color.text.body"
+   ]
+  },
+  {
+   "id": "pattern:black-hero-with-star",
+   "layer": "pattern",
+   "name": "Black hero with star",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "pattern:automation-card",
+   "layer": "pattern",
+   "name": "Automation card",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "pattern:labelled-form-field",
+   "layer": "pattern",
+   "name": "Labelled form field",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "pattern:chip-categories",
+   "layer": "pattern",
+   "name": "Chip categories",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "pattern:step-by-step-setup",
+   "layer": "pattern",
+   "name": "Step-by-step setup",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "pattern:quote-band",
+   "layer": "pattern",
+   "name": "Quote band",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "pattern:chapter-section",
+   "layer": "pattern",
+   "name": "Chapter section",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "pattern:case-carousel",
+   "layer": "pattern",
+   "name": "Case carousel",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "pattern:signup-band",
+   "layer": "pattern",
+   "name": "Sign-up band",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "pattern:wordmark-footer",
+   "layer": "pattern",
+   "name": "Wordmark footer",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "template:annual-report-landing",
+   "layer": "template",
+   "name": "Annual report landing",
+   "source": "skill",
+   "file": "templates/custom/annual-report-landing.html"
+  },
+  {
+   "id": "template:screen-web",
+   "name": "Web starter screen",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/screens/web/index.html"
+  },
+  {
+   "id": "template:screen-mobile",
+   "name": "Mobile web starter screen",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/screens/mobile/mobile.html"
+  },
+  {
+   "id": "template:document-article-digital",
+   "name": "Article digital",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/article-digital.html"
+  },
+  {
+   "id": "template:document-article-print",
+   "name": "Article print",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/article-print.html"
+  },
+  {
+   "id": "template:document-whitepaper-a4",
+   "name": "Whitepaper A4",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/whitepaper-a4.html"
+  },
+  {
+   "id": "template:document-whitepaper-letter",
+   "name": "Whitepaper letter",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/whitepaper-letter.html"
+  },
+  {
+   "id": "template:document-presentation-16x9",
+   "name": "Presentation 16×9",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/presentation-16x9.html"
+  },
+  {
+   "id": "template:document-poster-a3",
+   "name": "Poster A3",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/poster-a3.html"
+  },
+  {
+   "id": "template:document-poster-1080x1350",
+   "name": "Poster 1080×1350",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/poster-1080x1350.html"
+  },
+  {
+   "id": "template:document-banners-digital",
+   "name": "Banners digital",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/banners-digital.html"
+  },
+  {
+   "id": "template:document-banners-print",
+   "name": "Banners print",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/banners-print.html"
+  }
+ ],
+ "edges": [
+  {
+   "from": "core:button",
+   "to": "token:button",
+   "via": "tokens"
+  },
+  {
+   "from": "core:icon-button",
+   "to": "token:button",
+   "via": "tokens"
+  },
+  {
+   "from": "core:input",
+   "to": "token:input",
+   "via": "tokens"
+  },
+  {
+   "from": "core:textarea",
+   "to": "token:input",
+   "via": "tokens"
+  },
+  {
+   "from": "core:select",
+   "to": "token:input",
+   "via": "tokens"
+  },
+  {
+   "from": "core:checkbox",
+   "to": "token:checkbox",
+   "via": "tokens"
+  },
+  {
+   "from": "core:radio",
+   "to": "token:radio",
+   "via": "tokens"
+  },
+  {
+   "from": "core:switch",
+   "to": "token:switch",
+   "via": "tokens"
+  },
+  {
+   "from": "core:card",
+   "to": "token:card",
+   "via": "tokens"
+  },
+  {
+   "from": "core:badge",
+   "to": "token:badge",
+   "via": "tokens"
+  },
+  {
+   "from": "core:link",
+   "to": "token:link",
+   "via": "tokens"
+  },
+  {
+   "from": "core:header",
+   "to": "token:nav",
+   "via": "tokens"
+  },
+  {
+   "from": "core:side-navigation",
+   "to": "token:nav",
+   "via": "tokens"
+  },
+  {
+   "from": "core:alert",
+   "to": "token:alert",
+   "via": "tokens"
+  },
+  {
+   "from": "core:toast-notification",
+   "to": "token:toast",
+   "via": "tokens"
+  },
+  {
+   "from": "component:stepper",
+   "to": "token:custom.stepper",
+   "via": "tokens"
+  },
+  {
+   "from": "component:stat-tile",
+   "to": "token:custom.stat-tile",
+   "via": "tokens"
+  },
+  {
+   "from": "component:chart-block",
+   "to": "token:custom.chart-block",
+   "via": "tokens"
+  },
+  {
+   "from": "component:pull-quote",
+   "to": "token:custom.pull-quote",
+   "via": "tokens"
+  },
+  {
+   "from": "component:media-frame",
+   "to": "token:custom.media-frame",
+   "via": "tokens"
+  },
+  {
+   "from": "component:contributor-row",
+   "to": "token:custom.contributor-row",
+   "via": "tokens"
+  },
+  {
+   "from": "component:case-card",
+   "to": "token:custom.case-card",
+   "via": "tokens"
+  },
+  {
+   "from": "component:quote-band",
+   "to": "token:custom.quote-band",
+   "via": "tokens"
+  },
+  {
+   "from": "component:chapter-section",
+   "to": "token:custom.chapter-section",
+   "via": "tokens"
+  },
+  {
+   "from": "component:case-carousel",
+   "to": "token:custom.case-carousel",
+   "via": "tokens"
+  },
+  {
+   "from": "component:signup-band",
+   "to": "token:custom.signup-band",
+   "via": "tokens"
+  },
+  {
+   "from": "component:wordmark-footer",
+   "to": "token:custom.wordmark-footer",
+   "via": "tokens"
+  },
+  {
+   "from": "component:stepper",
+   "to": "core:card",
+   "via": "detected"
+  },
+  {
+   "from": "component:stepper",
+   "to": "core:badge",
+   "via": "detected"
+  },
+  {
+   "from": "component:stepper",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "component:stepper",
+   "to": "core:input",
+   "via": "detected"
+  },
+  {
+   "from": "component:stat-tile",
+   "to": "core:card",
+   "via": "detected"
+  },
+  {
+   "from": "component:chart-block",
+   "to": "core:card",
+   "via": "declared"
+  },
+  {
+   "from": "component:chart-block",
+   "to": "core:badge",
+   "via": "declared"
+  },
+  {
+   "from": "component:media-frame",
+   "to": "core:icon-button",
+   "via": "detected"
+  },
+  {
+   "from": "component:case-card",
+   "to": "component:media-frame",
+   "via": "declared"
+  },
+  {
+   "from": "component:case-card",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "component:case-card",
+   "to": "core:icon-button",
+   "via": "detected"
+  },
+  {
+   "from": "component:quote-band",
+   "to": "component:pull-quote",
+   "via": "declared"
+  },
+  {
+   "from": "component:quote-band",
+   "to": "component:media-frame",
+   "via": "declared"
+  },
+  {
+   "from": "component:chapter-section",
+   "to": "component:media-frame",
+   "via": "declared"
+  },
+  {
+   "from": "component:chapter-section",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "component:chapter-section",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "component:case-carousel",
+   "to": "component:case-card",
+   "via": "declared"
+  },
+  {
+   "from": "component:case-carousel",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "component:signup-band",
+   "to": "core:input",
+   "via": "declared"
+  },
+  {
+   "from": "component:signup-band",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "component:signup-band",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "component:wordmark-footer",
+   "to": "component:stat-tile",
+   "via": "declared"
+  },
+  {
+   "from": "component:wordmark-footer",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:automation-card",
+   "to": "core:card",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:automation-card",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:automation-card",
+   "to": "core:icon-button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:automation-card",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:labelled-form-field",
+   "to": "core:input",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:chip-categories",
+   "to": "core:tags",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:step-by-step-setup",
+   "to": "component:stepper",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:step-by-step-setup",
+   "to": "core:breadcrumb",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:step-by-step-setup",
+   "to": "core:badge",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:step-by-step-setup",
+   "to": "core:card",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:step-by-step-setup",
+   "to": "core:input",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:step-by-step-setup",
+   "to": "core:button",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:step-by-step-setup",
+   "to": "core:link",
+   "via": "detected"
+  },
+  {
+   "from": "pattern:quote-band",
+   "to": "component:quote-band",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:chapter-section",
+   "to": "component:chapter-section",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:case-carousel",
+   "to": "component:case-carousel",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:signup-band",
+   "to": "component:signup-band",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:wordmark-footer",
+   "to": "component:wordmark-footer",
+   "via": "declared"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "core:button",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "core:badge",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "core:card",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "core:icon-button",
+   "via": "detected"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "core:input",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:stat-tile",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:pull-quote",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:media-frame",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:contributor-row",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:case-card",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:quote-band",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:chapter-section",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:case-carousel",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:signup-band",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:wordmark-footer",
+   "via": "listed"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:card",
+   "via": "detected"
+  },
+  {
+   "from": "template:screen-mobile",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "template:screen-mobile",
+   "to": "core:card",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-article-digital",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-article-digital",
+   "to": "core:table",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-article-print",
+   "to": "core:table",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-a4",
+   "to": "core:table",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-letter",
+   "to": "core:table",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-presentation-16x9",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-presentation-16x9",
+   "to": "core:table",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-banners-digital",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-banners-print",
+   "to": "core:button",
+   "via": "detected"
+  }
+ ],
+ "problems": [
+  {
+   "severity": "warning",
+   "code": "direct",
+   "id": "template:annual-report-landing",
+   "message": "Annual report landing uses the molecule Stat tile directly — allowed; it usually sits inside an organism or pattern"
+  },
+  {
+   "severity": "warning",
+   "code": "direct",
+   "id": "template:annual-report-landing",
+   "message": "Annual report landing uses the molecule Pull quote directly — allowed; it usually sits inside an organism or pattern"
+  },
+  {
+   "severity": "warning",
+   "code": "direct",
+   "id": "template:annual-report-landing",
+   "message": "Annual report landing uses the atom Media frame directly — allowed; it usually sits inside an organism or pattern"
+  },
+  {
+   "severity": "warning",
+   "code": "direct",
+   "id": "template:annual-report-landing",
+   "message": "Annual report landing uses the molecule Contributor row directly — allowed; it usually sits inside an organism or pattern"
+  },
+  {
+   "severity": "warning",
+   "code": "direct",
+   "id": "template:annual-report-landing",
+   "message": "Annual report landing uses the molecule Case card directly — allowed; it usually sits inside an organism or pattern"
+  },
+  {
+   "severity": "notice",
+   "code": "legacy-name",
+   "id": "template:annual-report-landing",
+   "message": "Annual report landing lists \"buttons.md\" in its uses; read as core:button — write the id itself"
+  },
+  {
+   "severity": "notice",
+   "code": "legacy-name",
+   "id": "template:annual-report-landing",
+   "message": "Annual report landing lists \"inputs.md\" in its uses; read as core:input — write the id itself"
+  },
+  {
+   "severity": "notice",
+   "code": "legacy-name",
+   "id": "template:annual-report-landing",
+   "message": "Annual report landing lists \"badges.md\" in its uses; read as core:badge — write the id itself"
+  },
+  {
+   "severity": "notice",
+   "code": "legacy-name",
+   "id": "template:annual-report-landing",
+   "message": "Annual report landing lists \"cards.md\" in its uses; read as core:card — write the id itself"
+  },
+  {
+   "severity": "notice",
+   "code": "unused",
+   "id": "component:chart-block",
+   "message": "Chart block is not used by any component, pattern or template of this skill yet"
+  }
+ ]
+}

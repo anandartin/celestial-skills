@@ -15,6 +15,7 @@ A Celestial design skill — how the brand looks, on web, in decks, documents an
 - `references/accessibility.md`
 - `references/tailwind.md`
 - `references/core.md`
+- `references/registry.json`
 - `assets/preview.svg`
 - `assets/preview-dark.svg`
 - `tokens.json`

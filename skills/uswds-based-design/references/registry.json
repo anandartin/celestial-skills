@@ -1,0 +1,886 @@
+{
+ "format": "celestial-registry",
+ "version": "1.0",
+ "skill": {
+  "id": "uswds-based-design",
+  "name": "USWDS-based"
+ },
+ "core": "2.0",
+ "layers": [
+  "token",
+  "component",
+  "pattern",
+  "template",
+  "example"
+ ],
+ "via": {
+  "declared": "listed in its dependencies",
+  "markup": "placed in its markup with data-component",
+  "listed": "named in the template's uses list",
+  "tokens": "reads these component tokens",
+  "detected": "found in its markup (core class names and elements)"
+ },
+ "note": "Each edge reads \"from is built from to\". Core components carry no atomic level until a core version gives them one. Examples are templates filled with content for one case; this skill has none yet.",
+ "summary": {
+  "tokens": 11,
+  "components": 50,
+  "patterns": 4,
+  "templates": 11,
+  "examples": 0,
+  "edges": 33,
+  "errors": 0,
+  "warnings": 0,
+  "notices": 0
+ },
+ "nodes": [
+  {
+   "id": "token:button",
+   "layer": "token",
+   "name": "button.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 20,
+   "roles": [
+    "color.action.primary.background.default",
+    "color.action.primary.background.hover",
+    "color.action.primary.background.pressed",
+    "color.action.primary.text",
+    "color.action.secondary.background.default",
+    "color.action.secondary.background.hover",
+    "color.action.secondary.background.pressed",
+    "color.action.secondary.text",
+    "color.action.destructive.background.default",
+    "color.action.destructive.background.hover",
+    "color.action.destructive.background.pressed",
+    "color.action.destructive.text",
+    "color.action.outline.border",
+    "color.action.outline.text",
+    "color.action.outline.background.hover",
+    "color.action.outline.background.pressed",
+    "color.text.primary",
+    "color.action.ghost.background.hover",
+    "color.action.ghost.background.pressed"
+   ]
+  },
+  {
+   "id": "token:input",
+   "layer": "token",
+   "name": "input.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 8,
+   "roles": [
+    "color.surface.default",
+    "color.background.subtle",
+    "color.text.primary",
+    "color.text.secondary",
+    "color.border.strong",
+    "color.border.hover",
+    "color.focus.ring",
+    "color.border.error"
+   ]
+  },
+  {
+   "id": "token:checkbox",
+   "layer": "token",
+   "name": "checkbox.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 3,
+   "roles": [
+    "color.action.selected.background",
+    "color.border.strong",
+    "color.action.selected.text"
+   ]
+  },
+  {
+   "id": "token:radio",
+   "layer": "token",
+   "name": "radio.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 3,
+   "roles": [
+    "color.border.strong",
+    "color.action.selected.background"
+   ]
+  },
+  {
+   "id": "token:switch",
+   "layer": "token",
+   "name": "switch.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 3,
+   "roles": [
+    "color.border.default",
+    "color.action.selected.background",
+    "color.surface.default"
+   ]
+  },
+  {
+   "id": "token:card",
+   "layer": "token",
+   "name": "card.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 2,
+   "roles": [
+    "color.surface.default",
+    "color.border.default"
+   ]
+  },
+  {
+   "id": "token:badge",
+   "layer": "token",
+   "name": "badge.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 12,
+   "roles": [
+    "color.background.subtle",
+    "color.text.body",
+    "color.surface.selected",
+    "color.text.on-selected",
+    "color.feedback.success.subtle",
+    "color.feedback.success.text",
+    "color.feedback.warning.subtle",
+    "color.feedback.warning.text",
+    "color.feedback.error.subtle",
+    "color.feedback.error.text",
+    "color.feedback.info.subtle",
+    "color.feedback.info.text"
+   ]
+  },
+  {
+   "id": "token:link",
+   "layer": "token",
+   "name": "link.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 2,
+   "roles": [
+    "color.text.link",
+    "color.text.link-visited"
+   ]
+  },
+  {
+   "id": "token:nav",
+   "layer": "token",
+   "name": "nav.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 4,
+   "roles": [
+    "color.text.body",
+    "color.surface.hover",
+    "color.background.subtle",
+    "color.text.primary"
+   ]
+  },
+  {
+   "id": "token:alert",
+   "layer": "token",
+   "name": "alert.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 12,
+   "roles": [
+    "color.feedback.success.subtle",
+    "color.feedback.success.default",
+    "color.text.primary",
+    "color.feedback.warning.subtle",
+    "color.feedback.warning.default",
+    "color.feedback.error.subtle",
+    "color.feedback.error.default",
+    "color.feedback.info.subtle",
+    "color.feedback.info.default"
+   ]
+  },
+  {
+   "id": "token:toast",
+   "layer": "token",
+   "name": "toast.*",
+   "source": "core",
+   "file": "tokens.json",
+   "tokens": 2,
+   "roles": [
+    "color.background.inverse",
+    "color.text.inverse"
+   ]
+  },
+  {
+   "id": "core:button",
+   "layer": "component",
+   "name": "Button",
+   "source": "core",
+   "category": "Actions",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:icon-button",
+   "layer": "component",
+   "name": "Icon button",
+   "source": "core",
+   "category": "Actions",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:button-group",
+   "layer": "component",
+   "name": "Button group",
+   "source": "core",
+   "category": "Actions",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:dropdown-menu",
+   "layer": "component",
+   "name": "Dropdown menu",
+   "source": "core",
+   "category": "Actions",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:input",
+   "layer": "component",
+   "name": "Input",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:textarea",
+   "layer": "component",
+   "name": "Textarea",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:select",
+   "layer": "component",
+   "name": "Select",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:search",
+   "layer": "component",
+   "name": "Search",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:multiselect",
+   "layer": "component",
+   "name": "Multiselect",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:date-picker",
+   "layer": "component",
+   "name": "Date picker",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:file-upload",
+   "layer": "component",
+   "name": "File upload",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:range",
+   "layer": "component",
+   "name": "Range",
+   "source": "core",
+   "category": "Forms",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:checkbox",
+   "layer": "component",
+   "name": "Checkbox",
+   "source": "core",
+   "category": "Selection",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:radio",
+   "layer": "component",
+   "name": "Radio",
+   "source": "core",
+   "category": "Selection",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:switch",
+   "layer": "component",
+   "name": "Switch",
+   "source": "core",
+   "category": "Selection",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:tags",
+   "layer": "component",
+   "name": "Tags",
+   "source": "core",
+   "category": "Selection",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:rating",
+   "layer": "component",
+   "name": "Rating",
+   "source": "core",
+   "category": "Selection",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:alert",
+   "layer": "component",
+   "name": "Alert",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:badge",
+   "layer": "component",
+   "name": "Badge",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:progress-and-loading",
+   "layer": "component",
+   "name": "Progress and loading",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:inline-loading",
+   "layer": "component",
+   "name": "Inline loading",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:toast-notification",
+   "layer": "component",
+   "name": "Toast notification",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:popover",
+   "layer": "component",
+   "name": "Popover",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:tooltip",
+   "layer": "component",
+   "name": "Tooltip",
+   "source": "core",
+   "category": "Feedback",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:header",
+   "layer": "component",
+   "name": "Header and navigation menu",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:link",
+   "layer": "component",
+   "name": "Link",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:progress-indicator",
+   "layer": "component",
+   "name": "Progress indicator",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:side-navigation",
+   "layer": "component",
+   "name": "Side navigation",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:tree-view",
+   "layer": "component",
+   "name": "Tree view",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:breadcrumb",
+   "layer": "component",
+   "name": "Breadcrumb",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:tabs",
+   "layer": "component",
+   "name": "Tabs",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:pagination",
+   "layer": "component",
+   "name": "Pagination",
+   "source": "core",
+   "category": "Navigation",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:card",
+   "layer": "component",
+   "name": "Card",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:structured-list",
+   "layer": "component",
+   "name": "Structured list",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:selectable-tile",
+   "layer": "component",
+   "name": "Selectable tile",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:code-snippet",
+   "layer": "component",
+   "name": "Code snippet",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:list",
+   "layer": "component",
+   "name": "List",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:avatar",
+   "layer": "component",
+   "name": "Avatar",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:accordion",
+   "layer": "component",
+   "name": "Accordion",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:table",
+   "layer": "component",
+   "name": "Table",
+   "source": "core",
+   "category": "Surfaces",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:modal",
+   "layer": "component",
+   "name": "Modal",
+   "source": "core",
+   "category": "Overlays",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:ai-label",
+   "layer": "component",
+   "name": "AI label",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:mode-indicator",
+   "layer": "component",
+   "name": "Mode indicator",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:decision-card",
+   "layer": "component",
+   "name": "Decision card",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:activity-and-undo",
+   "layer": "component",
+   "name": "Activity and undo",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:standing-rules",
+   "layer": "component",
+   "name": "Standing rules",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:ai-states",
+   "layer": "component",
+   "name": "AI states",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:handover",
+   "layer": "component",
+   "name": "Handover",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:ai-receipt",
+   "layer": "component",
+   "name": "AI receipt",
+   "source": "core",
+   "category": "AI (HAI)",
+   "file": "references/components.md"
+  },
+  {
+   "id": "core:drawer",
+   "layer": "component",
+   "name": "Drawer",
+   "source": "core",
+   "category": "Overlays",
+   "file": "references/components.md"
+  },
+  {
+   "id": "pattern:official-site-banner",
+   "layer": "pattern",
+   "name": "Official site banner",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "pattern:step-indicator",
+   "layer": "pattern",
+   "name": "Step indicator",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "pattern:summary-box",
+   "layer": "pattern",
+   "name": "Summary box",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "pattern:alert-with-a-left-bar",
+   "layer": "pattern",
+   "name": "Alert with a left bar",
+   "source": "skill",
+   "file": "SKILL.md"
+  },
+  {
+   "id": "template:screen-web",
+   "name": "Web starter screen",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/screens/web/index.html"
+  },
+  {
+   "id": "template:screen-mobile",
+   "name": "Mobile web starter screen",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/screens/mobile/mobile.html"
+  },
+  {
+   "id": "template:document-article-digital",
+   "name": "Article digital",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/article-digital.html"
+  },
+  {
+   "id": "template:document-article-print",
+   "name": "Article print",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/article-print.html"
+  },
+  {
+   "id": "template:document-whitepaper-a4",
+   "name": "Whitepaper A4",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/whitepaper-a4.html"
+  },
+  {
+   "id": "template:document-whitepaper-letter",
+   "name": "Whitepaper letter",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/whitepaper-letter.html"
+  },
+  {
+   "id": "template:document-presentation-16x9",
+   "name": "Presentation 16×9",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/presentation-16x9.html"
+  },
+  {
+   "id": "template:document-poster-a3",
+   "name": "Poster A3",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/poster-a3.html"
+  },
+  {
+   "id": "template:document-poster-1080x1350",
+   "name": "Poster 1080×1350",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/poster-1080x1350.html"
+  },
+  {
+   "id": "template:document-banners-digital",
+   "name": "Banners digital",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/banners-digital.html"
+  },
+  {
+   "id": "template:document-banners-print",
+   "name": "Banners print",
+   "layer": "template",
+   "source": "standard",
+   "file": "templates/documents/banners-print.html"
+  }
+ ],
+ "edges": [
+  {
+   "from": "core:button",
+   "to": "token:button",
+   "via": "tokens"
+  },
+  {
+   "from": "core:icon-button",
+   "to": "token:button",
+   "via": "tokens"
+  },
+  {
+   "from": "core:input",
+   "to": "token:input",
+   "via": "tokens"
+  },
+  {
+   "from": "core:textarea",
+   "to": "token:input",
+   "via": "tokens"
+  },
+  {
+   "from": "core:select",
+   "to": "token:input",
+   "via": "tokens"
+  },
+  {
+   "from": "core:checkbox",
+   "to": "token:checkbox",
+   "via": "tokens"
+  },
+  {
+   "from": "core:radio",
+   "to": "token:radio",
+   "via": "tokens"
+  },
+  {
+   "from": "core:switch",
+   "to": "token:switch",
+   "via": "tokens"
+  },
+  {
+   "from": "core:card",
+   "to": "token:card",
+   "via": "tokens"
+  },
+  {
+   "from": "core:badge",
+   "to": "token:badge",
+   "via": "tokens"
+  },
+  {
+   "from": "core:link",
+   "to": "token:link",
+   "via": "tokens"
+  },
+  {
+   "from": "core:header",
+   "to": "token:nav",
+   "via": "tokens"
+  },
+  {
+   "from": "core:side-navigation",
+   "to": "token:nav",
+   "via": "tokens"
+  },
+  {
+   "from": "core:alert",
+   "to": "token:alert",
+   "via": "tokens"
+  },
+  {
+   "from": "core:toast-notification",
+   "to": "token:toast",
+   "via": "tokens"
+  },
+  {
+   "from": "pattern:official-site-banner",
+   "to": "core:accordion",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:official-site-banner",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:step-indicator",
+   "to": "core:progress-indicator",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:summary-box",
+   "to": "core:link",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:alert-with-a-left-bar",
+   "to": "core:alert",
+   "via": "declared"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "template:screen-web",
+   "to": "core:card",
+   "via": "detected"
+  },
+  {
+   "from": "template:screen-mobile",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "template:screen-mobile",
+   "to": "core:card",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-article-digital",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-article-digital",
+   "to": "core:table",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-article-print",
+   "to": "core:table",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-a4",
+   "to": "core:table",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-whitepaper-letter",
+   "to": "core:table",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-presentation-16x9",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-presentation-16x9",
+   "to": "core:table",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-banners-digital",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "template:document-banners-print",
+   "to": "core:button",
+   "via": "detected"
+  }
+ ],
+ "problems": []
+}
