@@ -28,11 +28,11 @@
   "components": 62,
   "patterns": 10,
   "templates": 12,
-  "examples": 0,
-  "edges": 99,
+  "examples": 3,
+  "edges": 103,
   "errors": 0,
   "warnings": 5,
-  "notices": 5
+  "notices": 1
  },
  "nodes": [
   {
@@ -990,7 +990,19 @@
    "layer": "template",
    "name": "Annual report landing",
    "source": "skill",
-   "file": "templates/custom/annual-report-landing.html"
+   "file": "templates/custom/annual-report-landing.html",
+   "regions": [
+    "header",
+    "hero",
+    "sectors",
+    "statement",
+    "quote",
+    "chapters",
+    "stories",
+    "film",
+    "signup",
+    "footer"
+   ]
   },
   {
    "id": "template:screen-web",
@@ -1079,6 +1091,30 @@
    "layer": "template",
    "source": "standard",
    "file": "templates/documents/banners-print.html"
+  },
+  {
+   "id": "example:annual-report-landing-the-2026-report",
+   "layer": "example",
+   "name": "The 2026 report",
+   "source": "skill",
+   "state": "default",
+   "template": "template:annual-report-landing"
+  },
+  {
+   "id": "example:annual-report-landing-a-long-chapter-finding",
+   "layer": "example",
+   "name": "A long chapter finding",
+   "source": "skill",
+   "state": "long-content",
+   "template": "template:annual-report-landing"
+  },
+  {
+   "id": "example:annual-report-landing-sign-up-with-a-mistyped-email",
+   "layer": "example",
+   "name": "Sign-up with a mistyped email",
+   "source": "skill",
+   "state": "error",
+   "template": "template:annual-report-landing"
   }
  ],
  "edges": [
@@ -1216,6 +1252,76 @@
    "from": "component:wordmark-footer",
    "to": "token:custom.wordmark-footer",
    "via": "tokens"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "core:link",
+   "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "core:button",
+   "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:contributor-row",
+   "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "core:badge",
+   "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:stat-tile",
+   "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:quote-band",
+   "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:chapter-section",
+   "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:case-carousel",
+   "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:media-frame",
+   "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:signup-band",
+   "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "component:wordmark-footer",
+   "via": "slot"
+  },
+  {
+   "from": "example:annual-report-landing-the-2026-report",
+   "to": "template:annual-report-landing",
+   "via": "example"
+  },
+  {
+   "from": "example:annual-report-landing-a-long-chapter-finding",
+   "to": "template:annual-report-landing",
+   "via": "example"
+  },
+  {
+   "from": "example:annual-report-landing-sign-up-with-a-mistyped-email",
+   "to": "template:annual-report-landing",
+   "via": "example"
   },
   {
    "from": "template:screen-web",
@@ -1459,16 +1565,6 @@
   },
   {
    "from": "template:annual-report-landing",
-   "to": "core:button",
-   "via": "listed"
-  },
-  {
-   "from": "template:annual-report-landing",
-   "to": "core:badge",
-   "via": "listed"
-  },
-  {
-   "from": "template:annual-report-landing",
    "to": "core:card",
    "via": "listed"
   },
@@ -1484,52 +1580,12 @@
   },
   {
    "from": "template:annual-report-landing",
-   "to": "component:stat-tile",
-   "via": "listed"
-  },
-  {
-   "from": "template:annual-report-landing",
    "to": "component:pull-quote",
    "via": "listed"
   },
   {
    "from": "template:annual-report-landing",
-   "to": "component:media-frame",
-   "via": "listed"
-  },
-  {
-   "from": "template:annual-report-landing",
-   "to": "component:contributor-row",
-   "via": "listed"
-  },
-  {
-   "from": "template:annual-report-landing",
    "to": "component:case-card",
-   "via": "listed"
-  },
-  {
-   "from": "template:annual-report-landing",
-   "to": "component:quote-band",
-   "via": "listed"
-  },
-  {
-   "from": "template:annual-report-landing",
-   "to": "component:chapter-section",
-   "via": "listed"
-  },
-  {
-   "from": "template:annual-report-landing",
-   "to": "component:case-carousel",
-   "via": "listed"
-  },
-  {
-   "from": "template:annual-report-landing",
-   "to": "component:signup-band",
-   "via": "listed"
-  },
-  {
-   "from": "template:annual-report-landing",
-   "to": "component:wordmark-footer",
    "via": "listed"
   },
   {
@@ -1583,13 +1639,13 @@
    "severity": "warning",
    "code": "direct",
    "id": "template:annual-report-landing",
-   "message": "Annual report landing uses the molecule Stat tile directly — allowed; it usually sits inside an organism or pattern"
+   "message": "Annual report landing uses the molecule Contributor row directly — allowed; it usually sits inside an organism or pattern"
   },
   {
    "severity": "warning",
    "code": "direct",
    "id": "template:annual-report-landing",
-   "message": "Annual report landing uses the molecule Pull quote directly — allowed; it usually sits inside an organism or pattern"
+   "message": "Annual report landing uses the molecule Stat tile directly — allowed; it usually sits inside an organism or pattern"
   },
   {
    "severity": "warning",
@@ -1601,37 +1657,13 @@
    "severity": "warning",
    "code": "direct",
    "id": "template:annual-report-landing",
-   "message": "Annual report landing uses the molecule Contributor row directly — allowed; it usually sits inside an organism or pattern"
+   "message": "Annual report landing uses the molecule Pull quote directly — allowed; it usually sits inside an organism or pattern"
   },
   {
    "severity": "warning",
    "code": "direct",
    "id": "template:annual-report-landing",
    "message": "Annual report landing uses the molecule Case card directly — allowed; it usually sits inside an organism or pattern"
-  },
-  {
-   "severity": "notice",
-   "code": "legacy-name",
-   "id": "template:annual-report-landing",
-   "message": "Annual report landing lists \"buttons.md\" in its uses; read as core:button — write the id itself"
-  },
-  {
-   "severity": "notice",
-   "code": "legacy-name",
-   "id": "template:annual-report-landing",
-   "message": "Annual report landing lists \"inputs.md\" in its uses; read as core:input — write the id itself"
-  },
-  {
-   "severity": "notice",
-   "code": "legacy-name",
-   "id": "template:annual-report-landing",
-   "message": "Annual report landing lists \"badges.md\" in its uses; read as core:badge — write the id itself"
-  },
-  {
-   "severity": "notice",
-   "code": "legacy-name",
-   "id": "template:annual-report-landing",
-   "message": "Annual report landing lists \"cards.md\" in its uses; read as core:card — write the id itself"
   },
   {
    "severity": "notice",

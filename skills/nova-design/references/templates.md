@@ -160,4 +160,39 @@ Templates added for Nova beside the standard set. Each is drawn from the skill's
 
 **Annual report landing** (Marketing page) — `templates/custom/annual-report-landing.html`
 A long-form annual report page. It runs from a black hero with star through a contributor row, statement, quote band, numbered chapters, team stories, a featured film and a sign-up band, and closes with a wordmark footer. Use it to publish yearly research or benchmark data.
-Built from: buttons, inputs, badges, cards, stat-tile, pull-quote, media-frame, contributor-row, case-card, quote-band, chapter-section, case-carousel, signup-band, wordmark-footer.
+Built from: core:button, core:input, core:badge, core:card, core:link, component:contributor-row, component:stat-tile, component:pull-quote, component:media-frame, component:case-card, component:quote-band, component:chapter-section, component:case-carousel, component:signup-band, component:wordmark-footer.
+
+Regions, top to bottom:
+- **Header** (`banner`): Logo; Chapter links (one or more) ← `core:link` (Link); Get the report ← `core:button` (Button)
+- **Report hero** (`main`) — The main landmark starts here and runs to the sign-up band: Report title; Byline and response count; Who answered ← `component:contributor-row` (Contributor row)
+- **Sectors** (`region`), optional: Sector names (one or more) ← `core:badge` (Badge)
+- **Statement** (`region`): Statement headline; Headline figures (one or more) ← `component:stat-tile` (Stat tile)
+- **Quote band** (`region`): Quote ← `component:quote-band` (Quote band)
+- **Chapters** (`region`): Chapter (one or more) ← `component:chapter-section` (Chapter section)
+- **Team stories** (`region`): Story carousel ← `component:case-carousel` (Case carousel)
+- **Featured film** (`region`), optional: Film card ← `component:media-frame` (Media frame)
+- **Sign-up band** (`region`): Sign-up ← `component:signup-band` (Sign-up band)
+- **Footer** (`contentinfo`): Wordmark footer ← `component:wordmark-footer` (Wordmark footer)
+
+Constraints:
+- Chapters run in numbered order, each with its number, its name and one finding as the heading.
+- Every figure names what it counts (teams surveyed, interviews, sources).
+- One main action per region; the header and the sign-up band carry the only filled buttons.
+
+Responsive:
+- Mobile: Chapter links fold away and the header keeps the logo and the main action; figures, stories and chapter media run one per row.
+- Tablet: Figures run two across; chapter sections keep text above their media.
+- Desktop: Regions run at the page width with 32px side padding; chapter sections put text and media side by side.
+
+Accessibility:
+- Must have one h1: the report title in the hero.
+- The story carousel's previous and next buttons must have accessible names and work from the keyboard.
+- The film card must say it is coming soon in text, not by colour alone.
+- The sign-up field must have a visible label, and an error must be shown beside it in text.
+
+States: Empty — not covered (A report is published complete; the page has no empty state); Loading — not covered (A static page; images keep their space while they load); Error — The sign-up field shows what went wrong beside it and keeps what was typed; Partial data — not described; Long content — Chapter headings wrap to at most three lines; long team names in the stories wrap rather than cut off.
+
+Examples:
+- **The 2026 report** (Default) — The page as published: title: “State of Automation Report 2026”; byline: “By Nova Research · 1,840 teams answered”; headline: “Last year automation was a pilot. This year it runs the week.”
+- **A long chapter finding** (Long content) — A chapter whose finding runs long: chapter: “03 Governance — Who signs off when an agent changes a customer's account, and how do teams check it afterwards?”
+- **Sign-up with a mistyped email** (Error) — The error shown beside the field: signup: “Enter an email address in the form name@example.com”
