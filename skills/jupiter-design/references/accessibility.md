@@ -60,14 +60,11 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 | token | Data colours (chart.1–6) (`token:color.chart`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | atom | Core components (66) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
 | pattern | Metric strip (`pattern:metric-strip`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
-| pattern | Filter bar (`pattern:filter-bar`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
-| pattern | Detail sheet (`pattern:detail-sheet`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
-| pattern | Empty state with a next step (`pattern:empty-state-with-a-next-step`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
+| pattern | Filter bar (`pattern:filter-bar`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
+| pattern | Detail sheet (`pattern:detail-sheet`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
+| pattern | Empty state with a next step (`pattern:empty-state-with-a-next-step`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
 | template | Starter screens and documents (`template:starters`) | Automated pass | Not tested | Not tested | Not tested | Not tested |
 
-- **Filter bar — Keyboard behaviour:** Failed. 1 element looks like a button or control but isn't a real button, field or link with an address, so the keyboard can't reach it.
-- **Detail sheet — Keyboard behaviour:** Failed. 2 elements look like a button or control but aren't a real button, field or link with an address, so the keyboard can't reach them.
-- **Empty state with a next step — Keyboard behaviour:** Failed. 1 element looks like a button or control but isn't a real button, field or link with an address, so the keyboard can't reach it.
 - **Starter screens and documents — Focus visibility:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Target size:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Keyboard behaviour:** Not tested. Generated pages are not checked as pages yet.

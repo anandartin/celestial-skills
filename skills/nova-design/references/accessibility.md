@@ -82,16 +82,16 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 | molecule | Stat tile (`component:stat-tile`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | molecule | Chart block (`component:chart-block`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | molecule | Pull quote (`component:pull-quote`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
-| atom | Media frame (`component:media-frame`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
+| atom | Media frame (`component:media-frame`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
 | molecule | Contributor row (`component:contributor-row`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
-| molecule | Case card (`component:case-card`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
+| molecule | Case card (`component:case-card`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
 | organism | Quote band (`component:quote-band`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
-| organism | Chapter section (`component:chapter-section`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
-| organism | Case carousel (`component:case-carousel`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
-| organism | Sign-up band (`component:signup-band`) | Manual testing required | Manual testing required | Manual testing required | Failed | Failed |
+| organism | Chapter section (`component:chapter-section`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
+| organism | Case carousel (`component:case-carousel`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
+| organism | Sign-up band (`component:signup-band`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
 | organism | Wordmark footer (`component:wordmark-footer`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Black hero with star (`pattern:black-hero-with-star`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
-| pattern | Automation card (`pattern:automation-card`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
+| pattern | Automation card (`pattern:automation-card`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
 | pattern | Labelled form field (`pattern:labelled-form-field`) | Not tested | Not tested | Not tested | Not tested | Not tested |
 | pattern | Chip categories (`pattern:chip-categories`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Step-by-step setup (`pattern:step-by-step-setup`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
@@ -100,24 +100,15 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 | pattern | Case carousel (`pattern:case-carousel`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Sign-up band (`pattern:signup-band`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Wordmark footer (`pattern:wordmark-footer`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
-| template | Annual report landing (`template:annual-report-landing`) | Manual testing required | Manual testing required | Manual testing required | Failed | Failed |
+| template | Annual report landing (`template:annual-report-landing`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
 | template | Starter screens and documents (`template:starters`) | Automated pass | Not tested | Not tested | Not tested | Not tested |
 
-- **Media frame — Keyboard behaviour:** Failed. 1 element looks like a button or control but isn't a real button, field or link with an address, so the keyboard can't reach it.
-- **Case card — Keyboard behaviour:** Failed. 1 element looks like a button or control but isn't a real button, field or link with an address, so the keyboard can't reach it.
-- **Chapter section — Keyboard behaviour:** Failed. 1 element looks like a button or control but isn't a real button, field or link with an address, so the keyboard can't reach it.
-- **Case carousel — Keyboard behaviour:** Failed. 2 elements look like a button or control but aren't a real button, field or link with an address, so the keyboard can't reach them.
-- **Sign-up band — Keyboard behaviour:** Failed. 1 element looks like a button or control but isn't a real button, field or link with an address, so the keyboard can't reach it.
-- **Sign-up band — Accessible names:** Failed. 1 of 2 controls or images has no accessible name (input).
 - **Black hero with star — Contrast:** Not tested. 33 fixed colours in the markup, not checked.
-- **Automation card — Keyboard behaviour:** Failed. 2 elements look like a button or control but aren't a real button, field or link with an address, so the keyboard can't reach them.
 - **Labelled form field — Contrast:** Not tested. 3 fixed colours in the markup, not checked.
 - **Labelled form field — Focus visibility:** Not tested. It draws fields as pictures (labels without real fields), so there is nothing to check until they are built as fields.
 - **Labelled form field — Target size:** Not tested. It draws fields as pictures (labels without real fields), so there is nothing to check until they are built as fields.
 - **Labelled form field — Keyboard behaviour:** Not tested. It draws fields as pictures (labels without real fields), so there is nothing to check until they are built as fields.
 - **Labelled form field — Accessible names:** Not tested. It draws fields as pictures (labels without real fields), so there is nothing to check until they are built as fields.
-- **Annual report landing — Keyboard behaviour:** Failed. 7 elements look like a button or control but aren't a real button, field or link with an address, so the keyboard can't reach them.
-- **Annual report landing — Accessible names:** Failed. 1 of 8 controls or images has no accessible name (input).
 - **Starter screens and documents — Focus visibility:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Target size:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Keyboard behaviour:** Not tested. Generated pages are not checked as pages yet.

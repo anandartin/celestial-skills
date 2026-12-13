@@ -88,7 +88,7 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 | organism | Bottom app bar (`component:bottom-app-bar`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Top app bar and navigation bar (`pattern:top-app-bar-and-navigation-bar`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | FAB for the primary action (`pattern:fab-for-the-primary-action`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
-| pattern | List–detail (`pattern:list-detail`) | Manual testing required | Manual testing required | Manual testing required | Failed | Automated pass |
+| pattern | List–detail (`pattern:list-detail`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
 | pattern | Dialog and snackbar (`pattern:dialog-and-snackbar`) | Not tested | Not applicable | Not applicable | Not applicable | Not applicable |
 | template | Starter screens and documents (`template:starters`) | Automated pass | Not tested | Not tested | Not tested | Not tested |
 
@@ -111,7 +111,6 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 - **Bottom app bar — Contrast:** Not tested. 4 fixed colours in the markup, not checked.
 - **Top app bar and navigation bar — Contrast:** Not tested. 4 fixed colours in the markup, not checked.
 - **FAB for the primary action — Contrast:** Not tested. 4 fixed colours in the markup, not checked.
-- **List–detail — Keyboard behaviour:** Failed. 2 elements look like a button or control but aren't a real button, field or link with an address, so the keyboard can't reach them.
 - **Dialog and snackbar — Contrast:** Not tested. 5 fixed colours in the markup, not checked.
 - **Starter screens and documents — Focus visibility:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Target size:** Not tested. Generated pages are not checked as pages yet.

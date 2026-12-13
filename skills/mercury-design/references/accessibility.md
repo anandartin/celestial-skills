@@ -64,15 +64,13 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 | token | Data colours (chart.1–6) (`token:color.chart`) | Automated pass | Not applicable | Not applicable | Not applicable | Not applicable |
 | atom | Core components (66) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
 | pattern | Run timeline (`pattern:run-timeline`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
-| pattern | Approval card (`pattern:approval-card`) | Not tested | Manual testing required | Manual testing required | Failed | Automated pass |
+| pattern | Approval card (`pattern:approval-card`) | Not tested | Manual testing required | Manual testing required | Manual testing required | Automated pass |
 | pattern | Tool chip (`pattern:tool-chip`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
-| pattern | Agent card (`pattern:agent-card`) | Not tested | Manual testing required | Manual testing required | Failed | Automated pass |
+| pattern | Agent card (`pattern:agent-card`) | Not tested | Manual testing required | Manual testing required | Manual testing required | Automated pass |
 | template | Starter screens and documents (`template:starters`) | Automated pass | Not tested | Not tested | Not tested | Not tested |
 
 - **Approval card — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
-- **Approval card — Keyboard behaviour:** Failed. 2 elements look like a button or control but aren't a real button, field or link with an address, so the keyboard can't reach them.
 - **Agent card — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
-- **Agent card — Keyboard behaviour:** Failed. 1 element looks like a button or control but isn't a real button, field or link with an address, so the keyboard can't reach it.
 - **Starter screens and documents — Focus visibility:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Target size:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Keyboard behaviour:** Not tested. Generated pages are not checked as pages yet.
