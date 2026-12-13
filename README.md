@@ -1,14 +1,14 @@
-<p align="center"><img src=".github/assets/social-preview.png" alt="Celestial skills — 125 open skills for AI agents" width="100%"></p>
+<p align="center"><img src=".github/assets/social-preview.png" alt="Celestial skills — 126 open skills for AI agents" width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img alt="Licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-blue"></a>
-  <img alt="125 skills" src="https://img.shields.io/badge/skills-125-7c5cff">
+  <img alt="126 skills" src="https://img.shields.io/badge/skills-126-7c5cff">
   <a href="https://celestialskill.com"><img alt="Browse on celestialskill.com" src="https://img.shields.io/badge/browse-celestialskill.com-111"></a>
 </p>
 
 # Celestial skills
 
-**125 open skills that teach AI agents how your product should look, work and be built** — 7 design skills (how a brand looks), 55 experience skills (how a journey works) and 63 engineering skills (how it's built and shipped), all written on one shared core so they work together.
+**126 open skills that teach AI agents how your product should look, work and be built** — 8 design skills (how a brand looks), 55 experience skills (how a journey works) and 63 engineering skills (how it's built and shipped), all written on one shared core so they work together.
 
 Each folder in [`skills/`](skills/) is one skill: a `SKILL.md` your agent reads first, with its files beside it. A design skill's `SKILL.md` holds what every task needs — the brand, colour and type, components, icons, the do and don't rules, dark mode and brand assets — and lists its `references/` files (components, patterns, templates, decks and documents, accessibility, foundations, Tailwind and the core foundations), so an agent opens only the detail a task needs; beside it sit `tokens.json`, `assets/` (the logo or a placeholder, a dark logo when there is one, and `fonts/fonts.css` with each font's source and licence) and `templates/` (starter code for web, mobile web, iOS and Android, and document templates). Engineering skills add `AGENTS.md` and editor rules; practice skills add `references/`. The same files come with each skill's download and link on [celestialskill.com](https://celestialskill.com); licensed font files are published only there, never in this repository.
 
@@ -68,20 +68,20 @@ Each picture is drawn from the skill's own tokens — the same values an agent r
 <td width="50%" valign="top"><a href="skills/jupiter-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/jupiter-design/assets/preview-dark.png"><img src="skills/jupiter-design/assets/preview.png" alt="Jupiter Admin Kit — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/jupiter-design/">Jupiter Admin Kit</a></b></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="skills/kiln-studio-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/kiln-studio-design/assets/preview-dark.png"><img src="skills/kiln-studio-design/assets/preview.png" alt="Kiln Studio — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/kiln-studio-design/">Kiln Studio</a></b></td>
 <td width="50%" valign="top"><a href="skills/mars-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/mars-design/assets/preview-dark.png"><img src="skills/mars-design/assets/preview.png" alt="Mars — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/mars-design/">Mars</a></b></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="skills/material-based-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/material-based-design/assets/preview-dark.png"><img src="skills/material-based-design/assets/preview.png" alt="Material-based — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/material-based-design/">Material-based</a></b></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="skills/mercury-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/mercury-design/assets/preview-dark.png"><img src="skills/mercury-design/assets/preview.png" alt="Mercury — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/mercury-design/">Mercury</a></b></td>
-<td width="50%" valign="top"><a href="skills/nova-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/nova-design/assets/preview-dark.png"><img src="skills/nova-design/assets/preview.png" alt="Nova — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/nova-design/">Nova</a></b></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="skills/nova-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/nova-design/assets/preview-dark.png"><img src="skills/nova-design/assets/preview.png" alt="Nova — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/nova-design/">Nova</a></b></td>
 <td width="50%" valign="top"><a href="skills/uswds-based-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/uswds-based-design/assets/preview-dark.png"><img src="skills/uswds-based-design/assets/preview.png" alt="USWDS-based — colours, type, buttons, a field, a card and status colours drawn from its tokens" width="100%"></picture></a><br><b><a href="skills/uswds-based-design/">USWDS-based</a></b></td>
-<td width="50%"></td>
 </tr>
 </table>
 
-## Design skills (7)
+## Design skills (8)
 
 How a brand looks.
 
@@ -89,6 +89,7 @@ How a brand looks.
 |---|---|
 | [Bootstrap-based](skills/bootstrap-based-design/) | A familiar, neutral web UI language adapted from Bootstrap 5.3: one confident blue, gray neutrals, the system font, 6px corners and 38px controls — for admin screens, internal tools, documentation and quick product sites. |
 | [Jupiter Admin Kit](skills/jupiter-design/) | An admin kit of 36 ready templates across eight areas — operations, billing, CRM, inventory, support, analytics, team and account — in one calm shell: Public Sans at 14px, blue-grey hairlines, 6px corners, a blue-grey primary and its complement, terracotta, as the secondary brand colour. |
+| [Kiln Studio](skills/kiln-studio-design/) | A paper-and-ink studio system: very large tight Space Grotesk headlines on off-white paper, hairline rules, 2px corners, mono project credits and one signal orange-red kept for the primary action, links and focus. Use it for a design studio's site, case studies, journal and pitch decks. |
 | [Mars](skills/mars-design/) | Editorial serif headlines on dusty Mars-red neutrals, deep aubergine ink, Mars rust as the primary and wine as the secondary brand colour, and numbered mono labels. |
 | [Material-based](skills/material-based-design/) | An adaptable product UI language adapted from Material Design 3: baseline purple primary, tonal surfaces, Roboto type scale, pill buttons, 56px fields, 12px cards and state layers. |
 | [Mercury](skills/mercury-design/) | A bright workspace for AI agents: Manrope at weight 500–700, graphite ink on cool white, soft-shadow cards with 16px corners, and one cobalt for actions and agent states. |
