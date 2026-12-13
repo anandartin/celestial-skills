@@ -160,19 +160,19 @@ Templates added for Nova beside the standard set. Each is drawn from the skill's
 
 **Annual report landing** (Marketing page) — `templates/custom/annual-report-landing.html`
 A long-form annual report page. It runs from a black hero with star through a contributor row, statement, quote band, numbered chapters, team stories, a featured film and a sign-up band, and closes with a wordmark footer. Use it to publish yearly research or benchmark data.
-Built from: core:button, core:input, core:badge, core:card, core:link, component:contributor-row, component:stat-tile, component:pull-quote, component:media-frame, component:case-card, component:quote-band, component:chapter-section, component:case-carousel, component:signup-band, component:wordmark-footer.
+Built from: core:button, core:input, core:badge, core:card, core:link, component:contributor-row, component:stat-tile, component:pull-quote, component:media-frame, component:case-card, component:quote-band, component:chapter-section, component:case-carousel, component:signup-band, component:wordmark-footer, pattern:core-global-header, pattern:black-hero-with-star, pattern:chip-categories, pattern:core-article-body, pattern:quote-band, pattern:chapter-section, pattern:case-carousel, pattern:core-cta-band, pattern:signup-band, pattern:wordmark-footer.
 
 Regions, top to bottom:
-- **Header** (`banner`): Logo; Chapter links (one or more) ← `core:link` (Link); Get the report ← `core:button` (Button)
-- **Report hero** (`main`) — The main landmark starts here and runs to the sign-up band: Report title; Byline and response count; Who answered ← `component:contributor-row` (Contributor row)
-- **Sectors** (`region`), optional: Sector names (one or more) ← `core:badge` (Badge)
-- **Statement** (`region`): Statement headline; Headline figures (one or more) ← `component:stat-tile` (Stat tile)
-- **Quote band** (`region`): Quote ← `component:quote-band` (Quote band)
-- **Chapters** (`region`): Chapter (one or more) ← `component:chapter-section` (Chapter section)
-- **Team stories** (`region`): Story carousel ← `component:case-carousel` (Case carousel)
-- **Featured film** (`region`), optional: Film card ← `component:media-frame` (Media frame)
-- **Sign-up band** (`region`): Sign-up ← `component:signup-band` (Sign-up band)
-- **Footer** (`contentinfo`): Wordmark footer ← `component:wordmark-footer` (Wordmark footer)
+- **Header** (`banner`), the pattern `pattern:core-global-header`: Logo; Chapter links (one or more) ← `core:link` (Link); Get the report ← `core:button` (Button)
+- **Report hero** (`main`), the pattern `pattern:black-hero-with-star` (Black hero with star) — The main landmark starts here and runs to the sign-up band: Report title; Byline and response count; Who answered ← `component:contributor-row` (Contributor row)
+- **Sectors** (`region`), the pattern `pattern:chip-categories` (Chip categories), optional: Sector names (one or more) ← `core:badge` (Badge)
+- **Statement** (`region`), the pattern `pattern:core-article-body`: Statement headline; Headline figures (one or more) ← `component:stat-tile` (Stat tile)
+- **Quote band** (`region`), the pattern `pattern:quote-band` (Quote band): Quote ← `component:quote-band` (Quote band)
+- **Chapters** (`region`), the pattern `pattern:chapter-section` (Chapter section): Chapter (one or more) ← `component:chapter-section` (Chapter section)
+- **Team stories** (`region`), the pattern `pattern:case-carousel` (Case carousel): Story carousel ← `component:case-carousel` (Case carousel)
+- **Featured film** (`region`), the pattern `pattern:core-cta-band`, optional: Film card ← `component:media-frame` (Media frame)
+- **Sign-up band** (`region`), the pattern `pattern:signup-band` (Sign-up band): Sign-up ← `component:signup-band` (Sign-up band)
+- **Footer** (`contentinfo`), the pattern `pattern:wordmark-footer` (Wordmark footer): Wordmark footer ← `component:wordmark-footer` (Wordmark footer)
 
 Constraints:
 - Chapters run in numbered order, each with its number, its name and one finding as the heading.

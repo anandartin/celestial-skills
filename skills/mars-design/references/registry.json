@@ -30,10 +30,10 @@
   "patterns": 32,
   "templates": 11,
   "examples": 0,
-  "edges": 272,
+  "edges": 280,
   "errors": 0,
   "warnings": 0,
-  "notices": 3
+  "notices": 0
  },
  "nodes": [
   {
@@ -2312,6 +2312,46 @@
    "via": "markup"
   },
   {
+   "from": "pattern:field-note-step",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:field-note-step",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:field-note-step",
+   "to": "core:divider",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:proof-band",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:proof-band",
+   "to": "core:quote",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:stat-callout",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:stat-callout",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:stat-callout",
+   "to": "core:divider",
+   "via": "declared"
+  },
+  {
    "from": "pattern:dark-media-panel",
    "to": "core:button",
    "via": "declared"
@@ -2532,24 +2572,5 @@
    "via": "markup"
   }
  ],
- "problems": [
-  {
-   "severity": "notice",
-   "code": "pattern-parts",
-   "id": "pattern:field-note-step",
-   "message": "Field-note step lists no component: a pattern is a combination of components (give it dependencies, or place them in its markup)"
-  },
-  {
-   "severity": "notice",
-   "code": "pattern-parts",
-   "id": "pattern:proof-band",
-   "message": "Proof band lists no component: a pattern is a combination of components (give it dependencies, or place them in its markup)"
-  },
-  {
-   "severity": "notice",
-   "code": "pattern-parts",
-   "id": "pattern:stat-callout",
-   "message": "Stat callout lists no component: a pattern is a combination of components (give it dependencies, or place them in its markup)"
-  }
- ]
+ "problems": []
 }

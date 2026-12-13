@@ -30,10 +30,10 @@
   "patterns": 38,
   "templates": 12,
   "examples": 3,
-  "edges": 343,
+  "edges": 362,
   "errors": 0,
   "warnings": 0,
-  "notices": 3
+  "notices": 1
  },
  "nodes": [
   {
@@ -1060,6 +1060,7 @@
    "source": "skill",
    "level": "molecule",
    "levelStatus": "suggested",
+   "family": "progress-indicator",
    "states": [
     "default",
     "error",
@@ -1074,6 +1075,7 @@
    "source": "skill",
    "level": "molecule",
    "levelStatus": "suggested",
+   "family": "card",
    "file": "references/components.md"
   },
   {
@@ -1083,6 +1085,7 @@
    "source": "skill",
    "level": "molecule",
    "levelStatus": "review",
+   "family": "chart",
    "file": "references/components.md"
   },
   {
@@ -1092,6 +1095,7 @@
    "source": "skill",
    "level": "molecule",
    "levelStatus": "suggested",
+   "family": "text",
    "file": "references/components.md"
   },
   {
@@ -1101,6 +1105,7 @@
    "source": "skill",
    "level": "atom",
    "levelStatus": "suggested",
+   "family": "image",
    "file": "references/components.md"
   },
   {
@@ -1110,6 +1115,7 @@
    "source": "skill",
    "level": "molecule",
    "levelStatus": "suggested",
+   "family": "list",
    "file": "references/components.md"
   },
   {
@@ -1119,6 +1125,7 @@
    "source": "skill",
    "level": "molecule",
    "levelStatus": "suggested",
+   "family": "card",
    "states": [
     "default",
     "hover",
@@ -2667,6 +2674,11 @@
   },
   {
    "from": "template:annual-report-landing",
+   "to": "pattern:core-global-header",
+   "via": "markup"
+  },
+  {
+   "from": "template:annual-report-landing",
    "to": "core:link",
    "via": "slot"
   },
@@ -2677,8 +2689,18 @@
   },
   {
    "from": "template:annual-report-landing",
+   "to": "pattern:black-hero-with-star",
+   "via": "markup"
+  },
+  {
+   "from": "template:annual-report-landing",
    "to": "component:contributor-row",
    "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "pattern:chip-categories",
+   "via": "markup"
   },
   {
    "from": "template:annual-report-landing",
@@ -2687,8 +2709,18 @@
   },
   {
    "from": "template:annual-report-landing",
+   "to": "pattern:core-article-body",
+   "via": "markup"
+  },
+  {
+   "from": "template:annual-report-landing",
    "to": "component:stat-tile",
    "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "pattern:quote-band",
+   "via": "markup"
   },
   {
    "from": "template:annual-report-landing",
@@ -2697,8 +2729,18 @@
   },
   {
    "from": "template:annual-report-landing",
+   "to": "pattern:chapter-section",
+   "via": "markup"
+  },
+  {
+   "from": "template:annual-report-landing",
    "to": "component:chapter-section",
    "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "pattern:case-carousel",
+   "via": "markup"
   },
   {
    "from": "template:annual-report-landing",
@@ -2707,13 +2749,28 @@
   },
   {
    "from": "template:annual-report-landing",
+   "to": "pattern:core-cta-band",
+   "via": "markup"
+  },
+  {
+   "from": "template:annual-report-landing",
    "to": "component:media-frame",
    "via": "slot"
   },
   {
    "from": "template:annual-report-landing",
+   "to": "pattern:signup-band",
+   "via": "markup"
+  },
+  {
+   "from": "template:annual-report-landing",
    "to": "component:signup-band",
    "via": "slot"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "pattern:wordmark-footer",
+   "via": "markup"
   },
   {
    "from": "template:annual-report-landing",
@@ -2946,6 +3003,21 @@
    "via": "declared"
   },
   {
+   "from": "pattern:black-hero-with-star",
+   "to": "core:logo",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:black-hero-with-star",
+   "to": "core:heading",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:black-hero-with-star",
+   "to": "core:icon",
+   "via": "declared"
+  },
+  {
    "from": "pattern:automation-card",
    "to": "core:card",
    "via": "declared"
@@ -3036,18 +3108,53 @@
    "via": "declared"
   },
   {
-   "from": "template:annual-report-landing",
-   "to": "core:card",
-   "via": "listed"
+   "from": "pattern:core-global-header",
+   "to": "core:button",
+   "via": "detected"
   },
   {
-   "from": "template:annual-report-landing",
+   "from": "pattern:black-hero-with-star",
+   "to": "core:badge",
+   "via": "detected"
+  },
+  {
+   "from": "pattern:core-article-body",
+   "to": "core:card",
+   "via": "detected"
+  },
+  {
+   "from": "pattern:chapter-section",
+   "to": "core:button",
+   "via": "detected"
+  },
+  {
+   "from": "pattern:case-carousel",
    "to": "core:icon-button",
+   "via": "detected"
+  },
+  {
+   "from": "pattern:core-cta-band",
+   "to": "core:icon-button",
+   "via": "detected"
+  },
+  {
+   "from": "pattern:signup-band",
+   "to": "core:input",
+   "via": "detected"
+  },
+  {
+   "from": "pattern:signup-band",
+   "to": "core:button",
    "via": "detected"
   },
   {
    "from": "template:annual-report-landing",
    "to": "core:input",
+   "via": "listed"
+  },
+  {
+   "from": "template:annual-report-landing",
+   "to": "core:card",
    "via": "listed"
   },
   {
@@ -3059,11 +3166,6 @@
    "from": "template:annual-report-landing",
    "to": "component:case-card",
    "via": "listed"
-  },
-  {
-   "from": "pattern:core-global-header",
-   "to": "core:button",
-   "via": "detected"
   },
   {
    "from": "template:document-article-digital",
@@ -3282,18 +3384,6 @@
    "code": "unused",
    "id": "component:chart-block",
    "message": "Chart block is not used by any component, pattern or template of this skill yet"
-  },
-  {
-   "severity": "notice",
-   "code": "pattern-parts",
-   "id": "pattern:black-hero-with-star",
-   "message": "Black hero with star lists no component: a pattern is a combination of components (give it dependencies, or place them in its markup)"
-  },
-  {
-   "severity": "notice",
-   "code": "loose-piece",
-   "id": "template:annual-report-landing",
-   "message": "Annual report landing: 22 of 93 visible pieces are neither a component nor a pattern (“✦”, “✦ Logistics”, “✦ Fintech”) — mark each with data-content, data-component or data-pattern"
   }
  ]
 }

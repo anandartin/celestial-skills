@@ -30,10 +30,10 @@
   "patterns": 32,
   "templates": 11,
   "examples": 0,
-  "edges": 284,
+  "edges": 287,
   "errors": 0,
   "warnings": 0,
-  "notices": 1
+  "notices": 0
  },
  "nodes": [
   {
@@ -2312,6 +2312,21 @@
    "via": "markup"
   },
   {
+   "from": "pattern:metric-strip",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:metric-strip",
+   "to": "core:icon",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:metric-strip",
+   "to": "core:divider",
+   "via": "declared"
+  },
+  {
    "from": "pattern:filter-bar",
    "to": "core:search",
    "via": "declared"
@@ -2592,12 +2607,5 @@
    "via": "markup"
   }
  ],
- "problems": [
-  {
-   "severity": "notice",
-   "code": "pattern-parts",
-   "id": "pattern:metric-strip",
-   "message": "Metric strip lists no component: a pattern is a combination of components (give it dependencies, or place them in its markup)"
-  }
- ]
+ "problems": []
 }

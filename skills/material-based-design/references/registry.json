@@ -1190,6 +1190,7 @@
    "source": "skill",
    "level": "organism",
    "levelStatus": "suggested",
+   "family": "navigation-bar",
    "file": "references/components.md"
   },
   {
@@ -1265,6 +1266,7 @@
    "source": "skill",
    "level": "molecule",
    "levelStatus": "review",
+   "family": "message",
    "file": "references/components.md"
   },
   {
@@ -1294,6 +1296,7 @@
    "source": "skill",
    "level": "atom",
    "levelStatus": "review",
+   "family": "progress",
    "file": "references/components.md"
   },
   {
@@ -1303,6 +1306,7 @@
    "source": "skill",
    "level": "organism",
    "levelStatus": "suggested",
+   "family": "navigation-bar",
    "file": "references/components.md"
   },
   {

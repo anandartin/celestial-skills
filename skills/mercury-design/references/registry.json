@@ -30,10 +30,10 @@
   "patterns": 32,
   "templates": 11,
   "examples": 0,
-  "edges": 280,
+  "edges": 283,
   "errors": 0,
   "warnings": 0,
-  "notices": 1
+  "notices": 0
  },
  "nodes": [
   {
@@ -2313,7 +2313,22 @@
   },
   {
    "from": "pattern:run-timeline",
-   "to": "pattern:tool-chip",
+   "to": "core:list",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:run-timeline",
+   "to": "core:tags",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:run-timeline",
+   "to": "core:text",
+   "via": "declared"
+  },
+  {
+   "from": "pattern:run-timeline",
+   "to": "core:icon",
    "via": "declared"
   },
   {
@@ -2572,12 +2587,5 @@
    "via": "markup"
   }
  ],
- "problems": [
-  {
-   "severity": "notice",
-   "code": "pattern-parts",
-   "id": "pattern:run-timeline",
-   "message": "Run timeline lists no component: a pattern is a combination of components (give it dependencies, or place them in its markup)"
-  }
- ]
+ "problems": []
 }

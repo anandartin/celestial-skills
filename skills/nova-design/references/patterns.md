@@ -107,7 +107,7 @@ Core patterns templates are made of. A template places them (`data-pattern="patt
 - **Footer** (`pattern:core-footer`): The end of a page: the logo, links and the small print. Made of logo, link, text, divider. Used in web screen, marketing layouts, documents.
 
 ### Nova signature patterns
-- **Black hero with star** — Open marketing pages and decks Anatomy: #0A0908 panel → white wordmark → thin grey rules radiating from the star → Heading 1 in white. Tokens: ink, on-ink, line-strong.
+- **Black hero with star** — Open marketing pages and decks Anatomy: #0A0908 panel → white wordmark → thin grey rules radiating from the star → Heading 1 in white. Tokens: ink, on-ink, line-strong. Built from: core:logo, core:heading, core:icon.
 - **Automation card** — Present an automation or capability Anatomy: 24px line icon → Heading 6 → two-line Body Small → outline button → icon button → link with arrow. Tokens: surface-card, ink, accent, line. Built from: core:card, core:button, core:icon-button, core:link.
 - **Labelled form field** — Collect input clearly Anatomy: Body Medium Bold label → 48px field with inner shadow → helper text. Tokens: surface-card, ink, line-strong, danger, success. Built from: core:input.
 - **Chip categories** — Tag automations by type Anatomy: 6px tags in pastel chip fills with black text. Tokens: chip palette, ink. Built from: core:tags.
