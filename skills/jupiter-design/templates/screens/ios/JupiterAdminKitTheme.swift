@@ -3,26 +3,26 @@ import SwiftUI
 
 extension Color {
     // Palette
-    static let pageBackground = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff
-    static let cardSurface = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff
-    static let sidebarNavRaised = Color(red: 0.933, green: 0.953, blue: 0.965)   // #eef3f6
-    static let mutedSurfaceTableHeadersWells = Color(red: 0.953, green: 0.965, blue: 0.973)   // #f3f6f8
-    static let borderDecorativeHairlinesAndDividers = Color(red: 0.859, green: 0.890, blue: 0.914)   // #dbe3e9
-    static let inkHeadings = Color(red: 0.110, green: 0.157, blue: 0.188)   // #1c2830
-    static let bodyText = Color(red: 0.204, green: 0.263, blue: 0.302)   // #34434d
-    static let mutedTextCaptionsHelperPlaceholder = Color(red: 0.345, green: 0.408, blue: 0.451)   // #586873
-    static let inputBorderFieldsCheckboxesRadios-3-1 = Color(red: 0.529, green: 0.588, blue: 0.631)   // #8796a1
-    static let primaryButtonBrandBlueGrey = Color(red: 0.314, green: 0.475, blue: 0.573)   // #507992
-    static let primaryButtonHover = Color(red: 0.243, green: 0.376, blue: 0.467)   // #3e6077
-    static let focusRing = Color(red: 0.314, green: 0.475, blue: 0.573)   // #507992
-    static let accentDataSeries-1AndLinks = Color(red: 0.314, green: 0.475, blue: 0.573)   // #507992
-    static let secondaryBrandColourTerracottaDataSeries-2HighlightsS = Color(red: 0.659, green: 0.337, blue: 0.184)   // #a8562f
-    static let dataSeries-3LightBlueGreyGraphicsOnly = Color(red: 0.435, green: 0.561, blue: 0.647)   // #6f8fa5
-    static let dataSeries-4DeepBlueGreyGraphicsOnly = Color(red: 0.184, green: 0.310, blue: 0.388)   // #2f4f63
-    static let secondaryTintFillOnly = Color(red: 0.965, green: 0.914, blue: 0.890)   // #f6e9e3
-    static let successTextAndIcons = Color(red: 0.118, green: 0.478, blue: 0.243)   // #1e7a3e
-    static let warningTextAndIcons = Color(red: 0.541, green: 0.353, blue: 0.000)   // #8a5a00
-    static let errorTextAndIcons = Color(red: 0.706, green: 0.137, blue: 0.094)   // #b42318
+    static let pageBackground = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff page background
+    static let cardSurface = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff card surface
+    static let sidebarNav = Color(red: 0.933, green: 0.953, blue: 0.965)   // #eef3f6 sidebar / nav (raised)
+    static let mutedSurface = Color(red: 0.953, green: 0.965, blue: 0.973)   // #f3f6f8 muted surface — table headers, wells
+    static let border = Color(red: 0.859, green: 0.890, blue: 0.914)   // #dbe3e9 border — decorative hairlines and dividers
+    static let ink = Color(red: 0.110, green: 0.157, blue: 0.188)   // #1c2830 ink (headings)
+    static let bodyText = Color(red: 0.204, green: 0.263, blue: 0.302)   // #34434d body text
+    static let mutedText = Color(red: 0.345, green: 0.408, blue: 0.451)   // #586873 muted text — captions, helper, placeholder
+    static let inputBorder = Color(red: 0.529, green: 0.588, blue: 0.631)   // #8796a1 input border — fields, checkboxes, radios (3:1)
+    static let primaryButton = Color(red: 0.314, green: 0.475, blue: 0.573)   // #507992 primary button (brand blue-grey)
+    static let primaryButtonHover = Color(red: 0.243, green: 0.376, blue: 0.467)   // #3e6077 primary button hover
+    static let focusRing = Color(red: 0.314, green: 0.475, blue: 0.573)   // #507992 focus ring
+    static let accent = Color(red: 0.314, green: 0.475, blue: 0.573)   // #507992 accent — data series 1 and links
+    static let secondaryBrandColour = Color(red: 0.659, green: 0.337, blue: 0.184)   // #a8562f secondary brand colour (terracotta) — data series 2, highlights, secondary badge
+    static let dataSeries3 = Color(red: 0.435, green: 0.561, blue: 0.647)   // #6f8fa5 data series 3 (light blue-grey, graphics only)
+    static let dataSeries4 = Color(red: 0.184, green: 0.310, blue: 0.388)   // #2f4f63 data series 4 (deep blue-grey, graphics only)
+    static let secondaryTint = Color(red: 0.965, green: 0.914, blue: 0.890)   // #f6e9e3 secondary tint (fill only)
+    static let success = Color(red: 0.118, green: 0.478, blue: 0.243)   // #1e7a3e success — text and icons
+    static let warning = Color(red: 0.541, green: 0.353, blue: 0.000)   // #8a5a00 warning — text and icons
+    static let error = Color(red: 0.706, green: 0.137, blue: 0.094)   // #b42318 error — text and icons
 
     // Semantic roles
     static let brandBackground = Color(red: 1.000, green: 1.000, blue: 1.000)

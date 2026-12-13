@@ -192,6 +192,7 @@
             "base": true,
             "pinned": [
               "color.action.secondary.background.default",
+              "color.action.secondary.border",
               "color.chart.2"
             ]
           }
@@ -1018,6 +1019,11 @@
           "$type": "color",
           "$value": "#ffffff",
           "$description": "The label on the secondary button"
+        },
+        "border": {
+          "$type": "color",
+          "$value": "#a8562f",
+          "$description": "The secondary button's edge (its own fill)"
         }
       },
       "destructive": {
@@ -3428,6 +3434,11 @@
               "$type": "color",
               "$value": "#111111",
               "$description": "The label on the secondary button"
+            },
+            "border": {
+              "$type": "color",
+              "$value": "#d98a63",
+              "$description": "The secondary button's edge (its own fill)"
             }
           },
           "destructive": {

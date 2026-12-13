@@ -3,26 +3,26 @@ package com.jupiterdesign.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val PageBackground = Color(0xFFFFFFFF)
-val CardSurface = Color(0xFFFFFFFF)
-val SidebarNavRaised = Color(0xFFEEF3F6)
-val MutedSurfaceTableHeadersWells = Color(0xFFF3F6F8)
-val BorderDecorativeHairlinesAndDividers = Color(0xFFDBE3E9)
-val InkHeadings = Color(0xFF1C2830)
-val BodyText = Color(0xFF34434D)
-val MutedTextCaptionsHelperPlaceholder = Color(0xFF586873)
-val InputBorderFieldsCheckboxesRadios31 = Color(0xFF8796A1)
-val PrimaryButtonBrandBlueGrey = Color(0xFF507992)
-val PrimaryButtonHover = Color(0xFF3E6077)
-val FocusRing = Color(0xFF507992)
-val AccentDataSeries1AndLinks = Color(0xFF507992)
-val SecondaryBrandColourTerracottaDataSeries2HighlightsS = Color(0xFFA8562F)
-val DataSeries3LightBlueGreyGraphicsOnly = Color(0xFF6F8FA5)
-val DataSeries4DeepBlueGreyGraphicsOnly = Color(0xFF2F4F63)
-val SecondaryTintFillOnly = Color(0xFFF6E9E3)
-val SuccessTextAndIcons = Color(0xFF1E7A3E)
-val WarningTextAndIcons = Color(0xFF8A5A00)
-val ErrorTextAndIcons = Color(0xFFB42318)
+val PageBackground = Color(0xFFFFFFFF)   // page background
+val CardSurface = Color(0xFFFFFFFF)   // card surface
+val SidebarNav = Color(0xFFEEF3F6)   // sidebar / nav (raised)
+val MutedSurface = Color(0xFFF3F6F8)   // muted surface — table headers, wells
+val Border = Color(0xFFDBE3E9)   // border — decorative hairlines and dividers
+val Ink = Color(0xFF1C2830)   // ink (headings)
+val BodyText = Color(0xFF34434D)   // body text
+val MutedText = Color(0xFF586873)   // muted text — captions, helper, placeholder
+val InputBorder = Color(0xFF8796A1)   // input border — fields, checkboxes, radios (3:1)
+val PrimaryButton = Color(0xFF507992)   // primary button (brand blue-grey)
+val PrimaryButtonHover = Color(0xFF3E6077)   // primary button hover
+val FocusRing = Color(0xFF507992)   // focus ring
+val Accent = Color(0xFF507992)   // accent — data series 1 and links
+val SecondaryBrandColour = Color(0xFFA8562F)   // secondary brand colour (terracotta) — data series 2, highlights, secondary badge
+val DataSeries3 = Color(0xFF6F8FA5)   // data series 3 (light blue-grey, graphics only)
+val DataSeries4 = Color(0xFF2F4F63)   // data series 4 (deep blue-grey, graphics only)
+val SecondaryTint = Color(0xFFF6E9E3)   // secondary tint (fill only)
+val Success = Color(0xFF1E7A3E)   // success — text and icons
+val Warning = Color(0xFF8A5A00)   // warning — text and icons
+val Error = Color(0xFFB42318)   // error — text and icons
 
 // Semantic roles
 val BrandBackground = Color(0xFFFFFFFF)

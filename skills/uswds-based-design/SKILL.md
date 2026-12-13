@@ -257,19 +257,24 @@ Application forms, step-by-step services, eligibility checkers, account areas an
 ## Quick-start CSS
 
 ```css
-:root{--bg:#ffffff;--surface:#ffffff;--band:#f0f0f0;--ink:#1b1b1b;--ink-2:#1b1b1b;--muted:#565c65;--line:#dfe1e2;--line-strong:#565c65;--accent:#005ea2;--on-accent:#ffffff;--button:#005ea2;--on-button:#ffffff;
---display:'Merriweather', system-ui, sans-serif;--body:'Source Sans 3', system-ui, sans-serif;--mono:'Roboto Mono', ui-monospace, monospace;--r:4px;--rc:8px;}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--body);-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.02em;line-height:1.1;margin:0}
+:root{--bg:#ffffff;--surface:#ffffff;--band:#f0f0f0;--ink:#1b1b1b;--ink-2:#1b1b1b;--muted:#565c65;--line:#dfe1e2;--line-strong:#565c65;--field-border:#565c65;--accent:#005ea2;--on-accent:#ffffff;--accent-text:#005ea2;--accent-soft:#dbe8f2;--secondary:#d83933;--on-secondary:#ffffff;--secondary-text:#b8302b;--button:#005ea2;--on-button:#ffffff;--button-hover:#1a4480;--button-active:#162e51;--secondary-bg:transparent;--secondary-label:#005ea2;--secondary-border:#005ea2;--secondary-hover:#e6eff6;--focus:#0076d6;--focus-ink:#0076d6;--focus-width:4px;--focus-offset:0px;--ok:#216e1f;--warn:#936f38;--bad:#b50909;--ok-text:#216e1f;--warn-text:#7d5e30;--bad-text:#b50909;--on-bad:#ffffff;--font-display:'Merriweather', system-ui, sans-serif;--font-body:'Source Sans 3', system-ui, sans-serif;--font-mono:'Roboto Mono', ui-monospace, monospace;--display:var(--font-display);--body:var(--font-body);--mono:var(--font-mono);--heading-weight:700;--radius:4px;--r:var(--radius);--radius-card:8px;--rc:var(--radius-card);--shadow:none;--control-height:40px;--input-height:40px;--border-width:1px;--rule-style:solid 1px}
+body { margin:0; background:var(--bg); color:var(--ink); font:400 15px/1.55 var(--font-body); -webkit-font-smoothing:antialiased; }
+h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:-.02em; line-height:1.1; margin:0; }
+p { color:var(--ink-2); margin:0; }
+/* focus: the skill's own ring, on every interactive element */
+:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
+.btn { display:inline-flex; align-items:center; height:var(--control-height); padding:0 18px; border-radius:var(--radius); background:var(--button); color:var(--on-button); font:500 14px/1 var(--font-body); border:var(--border-width) solid transparent; cursor:pointer; text-decoration:none; }
+.btn:hover { background:var(--button-hover); } .btn:active { background:var(--button-active); }
+.btn.secondary { background:var(--secondary-bg); color:var(--secondary-label); border-color:var(--secondary-border); }
+.btn.secondary:hover { background:var(--secondary-hover); }
+.card { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-card); padding:20px; box-shadow:var(--shadow); }
+.input { height:var(--input-height); border:var(--border-width) solid var(--field-border); border-radius:var(--radius); background:var(--surface); padding:0 12px; font:inherit; color:var(--ink); }   /* the input border reads 3:1 on the page */
+.input::placeholder { color:var(--muted); }
+.input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
+.eyebrow { font:500 12px/1 var(--font-mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+.badge { display:inline-flex; align-items:center; height:24px; padding:0 10px; border-radius:999px; font-size:12px; font-weight:500; background:var(--accent-soft); color:var(--accent-text); }
 h1{font-size:clamp(36px,5vw,64px)} h2{font-size:clamp(28px,3.4vw,40px)} h3{font-size:22px}
-p{color:var(--ink-2);margin:0}
-.eyebrow{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:var(--r);background:var(--button);color:var(--on-button);font:500 14px/1 var(--body);border:1px solid transparent;text-decoration:none;cursor:pointer}
-.btn.secondary{background:transparent;color:var(--ink);border-color:var(--line-strong)}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--rc);padding:24px;box-shadow:none}
-.input{height:40px;border:1px solid var(--line-strong);border-radius:var(--r);background:var(--surface);padding:0 12px;font:inherit;color:var(--ink)}
-.input:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px #dbe8f2}
-.badge{display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:var(--r);font-size:12px;font-weight:500;background:#dbe8f2;color:#005ea2}
+.card{padding:24px}
 .logo{display:inline-flex;align-items:center;gap:8px;font:700 19px/1 var(--display)}
 ```
 
@@ -298,9 +303,12 @@ USWDS-based's dark palette is built from its light colours to dark-mode practice
 | Button label | `#ffffff` | `#111111` |
 | Secondary | `#d83933` | `#e26965` |
 | Focus | `#0076d6` | `#49a1e9` |
-| Success | `#216e1f` | `#63d260` |
-| Warning | `#936f38` | `#c7a36b` |
-| Error | `#b50909` | `#ee6363` |
+| Success (fills and icons) | `#216e1f` | `#63d260` |
+| Success text | `#216e1f` | `#63d260` |
+| Warning (fills and icons) | `#936f38` | `#c7a36b` |
+| Warning text | `#7d5e30` | `#c7a36b` |
+| Error (fills and icons) | `#b50909` | `#ee6363` |
+| Error text | `#b50909` | `#ee6363` |
 
 Rules: follow the user's system setting unless they choose a mode, and remember the choice; on dark, lift with a lighter surface step, not a darker shadow; the same contrast minimums apply (text 4.5:1, UI parts and focus 3:1); use the dark-background logo, and never invert a photo or a full-colour logo.
 
@@ -330,7 +338,7 @@ How an AI agent should build anything with USWDS-based:
 2. **Actions.** One primary action per view: `#005ea2` with a `#ffffff` label, 4px corners, 40px tall. Next most important: an outline button (`#005ea2` border, `#005ea2` label). Everything else: outline or ghost.
 3. **Type.** Headings in Merriweather at weight 700; body in Source Sans 3 at 17px; labels in Sentence case.
 4. **Surfaces.** Page `#ffffff`, cards `#ffffff` with 8px corners, hairlines `#dfe1e2`, field borders `#565c65`.
-5. **Brand colour scope.** `#005ea2` is for primary actions, links and selected states; success `#216e1f`, warning `#936f38` and error `#b50909` mean state only, always with words or an icon.
+5. **Brand colour scope.** `#005ea2` is for primary actions, links and selected states; success `#216e1f`, warning `#936f38` and error `#b50909` mean state only, always with words or an icon; as text use their text colours (`#216e1f`, `#7d5e30`, `#b50909`), which read 4.5:1 on the page, the cards and their own tints.
 6. **States.** Hover `#1a4480`, pressed `#162e51`, focus a 2px `#0076d6` ring, disabled at 45%.
 7. **Check before you finish.** Text at 4.5:1, every control reachable and labelled, targets at least 24px (44px on touch), nothing shown by colour alone, and empty, loading and error states drawn.
 

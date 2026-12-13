@@ -3,23 +3,23 @@ package com.mercurydesign.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val PageBackground = Color(0xFFFBFBFC)
-val CardSurface = Color(0xFFFFFFFF)
-val BandMutedSurface = Color(0xFFF1F2F5)
-val BorderDecorativeHairlinesAndDividers = Color(0xFFDCDFE6)
-val InkHeadingsAndDarkPanels = Color(0xFF14161B)
-val BodyText = Color(0xFF33373F)
-val MutedTextCaptionsHelperPlaceholder = Color(0xFF5C6270)
-val InputBorderFieldsCheckboxesRadios31 = Color(0xFF868C99)
-val PrimaryButtonBrandCobalt = Color(0xFF2547D0)
-val SecondaryBrandColourTealSecondDataSeriesSecondaryHig = Color(0xFF0E7A83)
-val PrimaryButtonHover = Color(0xFF1B37A6)
-val FocusRing = Color(0xFF2547D0)
-val AccentActionsLinksAndAgentStates = Color(0xFF2547D0)
-val CobaltTintSelectedRowsAndRunningStatesFillOnly = Color(0xFFE8EDFC)
-val SuccessTextAndIcons = Color(0xFF1D7A4C)
-val WarningTextAndIcons = Color(0xFF8A5A00)
-val ErrorTextAndIcons = Color(0xFFB42318)
+val PageBackground = Color(0xFFFBFBFC)   // page background
+val CardSurface = Color(0xFFFFFFFF)   // card surface
+val BandMutedSurface = Color(0xFFF1F2F5)   // band / muted surface
+val Border = Color(0xFFDCDFE6)   // border — decorative hairlines and dividers
+val Ink = Color(0xFF14161B)   // ink (headings) and dark panels
+val BodyText = Color(0xFF33373F)   // body text
+val MutedText = Color(0xFF5C6270)   // muted text — captions, helper, placeholder
+val InputBorder = Color(0xFF868C99)   // input border — fields, checkboxes, radios (3:1)
+val PrimaryButton = Color(0xFF2547D0)   // primary button (brand cobalt)
+val SecondaryBrandColour = Color(0xFF0E7A83)   // secondary brand colour (teal) — second data series, secondary highlights and age
+val PrimaryButtonHover = Color(0xFF1B37A6)   // primary button hover
+val FocusRing = Color(0xFF2547D0)   // focus ring
+val Accent = Color(0xFF2547D0)   // accent — actions, links and agent states
+val CobaltTint = Color(0xFFE8EDFC)   // cobalt tint — selected rows and running states (fill only)
+val Success = Color(0xFF1D7A4C)   // success — text and icons
+val Warning = Color(0xFF8A5A00)   // warning — text and icons
+val Error = Color(0xFFB42318)   // error — text and icons
 
 // Semantic roles
 val BrandBackground = Color(0xFFFBFBFC)

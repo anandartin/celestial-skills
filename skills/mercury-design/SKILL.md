@@ -267,9 +267,12 @@ Mercury's dark palette was designed for this skill and checked against the same 
 | Button label | `#ffffff` | `#ffffff` |
 | Secondary | `#0e7a83` | `#3fc6cf` |
 | Focus | `#2547d0` | `#7d95f5` |
-| Success | `#1d7a4c` | `#4fca8c` |
-| Warning | `#8a5a00` | `#e2ad4e` |
-| Error | `#b42318` | `#f0766b` |
+| Success (fills and icons) | `#1d7a4c` | `#4fca8c` |
+| Success text | `#1a6e44` | `#4fca8c` |
+| Warning (fills and icons) | `#8a5a00` | `#e2ad4e` |
+| Warning text | `#8a5a00` | `#e2ad4e` |
+| Error (fills and icons) | `#b42318` | `#f0766b` |
+| Error text | `#b42318` | `#f0766b` |
 
 Rules: follow the user's system setting unless they choose a mode, and remember the choice; on dark, lift with a lighter surface step, not a darker shadow; the same contrast minimums apply (text 4.5:1, UI parts and focus 3:1); use the dark-background logo, and never invert a photo or a full-colour logo.
 
@@ -300,7 +303,7 @@ How an AI agent should build anything with Mercury:
 2. **Actions.** One primary action per view: `#2547d0` with a `#ffffff` label, 8px corners, 40px tall. Next most important: an outline button (`#2547d0` border, `#2547d0` label). Everything else: outline or ghost.
 3. **Type.** Headings in Manrope at weight 700; body in Manrope at 16px; labels in Sentence case.
 4. **Surfaces.** Page `#fbfbfc`, cards `#ffffff` with 16px corners, hairlines `#dcdfe6`, field borders `#868c99`.
-5. **Brand colour scope.** `#2547d0` is for actions, links and agent states; success `#1d7a4c`, warning `#8a5a00` and error `#b42318` mean state only, always with words or an icon.
+5. **Brand colour scope.** `#2547d0` is for actions, links and agent states; success `#1d7a4c`, warning `#8a5a00` and error `#b42318` mean state only, always with words or an icon; as text use their text colours (`#1a6e44`, `#8a5a00`, `#b42318`), which read 4.5:1 on the page, the cards and their own tints.
 6. **States.** Hover `#1b37a6`, pressed `#183092`, focus a 2px `#2547d0` ring, disabled at 45%.
 7. **Check before you finish.** Text at 4.5:1, every control reachable and labelled, targets at least 24px (44px on touch), nothing shown by colour alone, and empty, loading and error states drawn.
 

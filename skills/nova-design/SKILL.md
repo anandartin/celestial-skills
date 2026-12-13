@@ -270,9 +270,12 @@ Nova's dark palette was designed for this skill and checked against the same con
 | Button label | `#ffffff` | `#ffffff` |
 | Secondary | `#7ee3ff` | `#7ee3ff` |
 | Focus | `#3c4eee` | `#8793ff` |
-| Success | `#06824c` | `#45c98b` |
-| Warning | `#a66100` | `#e8a94a` |
-| Error | `#cc3c1d` | `#f27a5e` |
+| Success (fills and icons) | `#06824c` | `#45c98b` |
+| Success text | `#056f41` | `#45c98b` |
+| Warning (fills and icons) | `#a66100` | `#e8a94a` |
+| Warning text | `#955700` | `#e8a94a` |
+| Error (fills and icons) | `#cc3c1d` | `#f27a5e` |
+| Error text | `#ad3319` | `#f27a5e` |
 
 Rules: follow the user's system setting unless they choose a mode, and remember the choice; on dark, lift with a lighter surface step, not a darker shadow; the same contrast minimums apply (text 4.5:1, UI parts and focus 3:1); use the dark-background logo, and never invert a photo or a full-colour logo.
 
@@ -303,7 +306,7 @@ How an AI agent should build anything with Nova:
 2. **Actions.** One primary action per view: `#3c4eee` with a `#ffffff` label, 7px corners, 44px tall. Next most important: the secondary button (`#7ee3ff` fill, `#232c8c` label). Everything else: outline or ghost.
 3. **Type.** Headings in Poppins at weight 500; body in Poppins at 16px; labels in Sentence case.
 4. **Surfaces.** Page `#fafcfe`, cards `#ffffff` with 8px corners, hairlines `#e6e6e9`, field borders `#181d21`.
-5. **Brand colour scope.** `#3c4eee` is for primary actions, links and selected states; success `#06824c`, warning `#a66100` and error `#cc3c1d` mean state only, always with words or an icon.
+5. **Brand colour scope.** `#3c4eee` is for primary actions, links and selected states; success `#06824c`, warning `#a66100` and error `#cc3c1d` mean state only, always with words or an icon; as text use their text colours (`#056f41`, `#955700`, `#ad3319`), which read 4.5:1 on the page, the cards and their own tints.
 6. **States.** Hover `#303cbd`, pressed `#232c8c`, focus a 2px `#3c4eee` ring, disabled at 40%.
 7. **Check before you finish.** Text at 4.5:1, every control reachable and labelled, targets at least 24px (44px on touch), nothing shown by colour alone, and empty, loading and error states drawn.
 

@@ -3,30 +3,30 @@ package com.uswdsbaseddesign.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val PageBackground = Color(0xFFFFFFFF)
-val CardSurfaceCardsFieldsAndMenus = Color(0xFFFFFFFF)
-val SectionBandBaseLightestAlternatingSectionsAlertsAndW = Color(0xFFF0F0F0)
-val InkTextHeadings = Color(0xFF1B1B1B)
-val BodyText = Color(0xFF1B1B1B)
-val MutedTextBaseDarkHintsCaptionsAndSecondaryText = Color(0xFF565C65)
-val BorderBaseLighterHairlinesCardBordersAndDividers = Color(0xFFDFE1E2)
-val InputBorderBaseDarkFieldsSelectsCheckboxesAndRadios = Color(0xFF565C65)
-val BrandAccentPrimaryPrimaryButtonsLinksAndSelectedStat = Color(0xFF005EA2)
-val PrimaryButtonHoverPrimaryDark = Color(0xFF1A4480)
-val PrimaryButtonPressedPrimaryDarker = Color(0xFF162E51)
-val PrimaryTintPrimaryLighterSelectedRowsAndHighlightedP = Color(0xFFD9E8F6)
-val SecondaryBrandColourSecondaryTheRedSecondaryButtonFi = Color(0xFFD83933)
-val SecondaryButtonHoverSecondaryDark = Color(0xFFB50909)
-val VisitedLink = Color(0xFF54278F)
-val FocusRing4pxOutlineNoOffset = Color(0xFF0076D6)
-val SuccessSuccessDarkerTextAndIcons = Color(0xFF216E1F)
-val SuccessAccentTheSuccessBorderOnAlertsAndFieldsGraph = Color(0xFF00A91C)
-val WarningWarningDarkerTextAndIcons = Color(0xFF936F38)
-val WarningAccentTheWarningBorderOnAlertsGraphics = Color(0xFFFFBE2E)
-val ErrorErrorDarkErrorMessagesTextAndIcons = Color(0xFFB50909)
-val ErrorAccentTheErrorBorderOnAlertsGraphics = Color(0xFFD54309)
-val InfoInfoDarkerTextAndIcons = Color(0xFF2E6276)
-val InfoAccentTheInfoBorderOnAlertsGraphics = Color(0xFF00BDE3)
+val PageBackground = Color(0xFFFFFFFF)   // page background
+val CardSurface = Color(0xFFFFFFFF)   // card surface — cards, fields and menus
+val SectionBand = Color(0xFFF0F0F0)   // section band — base-lightest: alternating sections, alerts and wells
+val InkText = Color(0xFF1B1B1B)   // ink text — headings
+val BodyText = Color(0xFF1B1B1B)   // body text
+val MutedText = Color(0xFF565C65)   // muted text — base-dark: hints, captions and secondary text
+val Border = Color(0xFFDFE1E2)   // border — base-lighter: hairlines, card borders and dividers
+val InputBorder = Color(0xFF565C65)   // input border — base-dark: fields, selects, checkboxes and radios (3:1)
+val BrandAccent2 = Color(0xFF005EA2)   // brand accent — primary: primary buttons, links and selected states
+val PrimaryButtonHover = Color(0xFF1A4480)   // primary button hover — primary-dark
+val PrimaryButtonPressed = Color(0xFF162E51)   // primary button pressed — primary-darker
+val PrimaryTint = Color(0xFFD9E8F6)   // primary tint — primary-lighter: selected rows and highlighted panels (fill only)
+val SecondaryBrandColour = Color(0xFFD83933)   // secondary brand colour — secondary: the red secondary button fill with a white l
+val SecondaryButtonHover = Color(0xFFB50909)   // secondary button hover — secondary-dark
+val VisitedLink = Color(0xFF54278F)   // visited link
+val FocusRing = Color(0xFF0076D6)   // focus ring — 4px outline, no offset
+val Success = Color(0xFF216E1F)   // success — success-darker: text and icons
+val SuccessAccent = Color(0xFF00A91C)   // success accent — the success border on alerts and fields (graphics)
+val Warning = Color(0xFF936F38)   // warning — warning-darker: text and icons
+val WarningAccent = Color(0xFFFFBE2E)   // warning accent — the warning border on alerts (graphics)
+val Error = Color(0xFFB50909)   // error — error-dark: error messages, text and icons
+val ErrorAccent = Color(0xFFD54309)   // error accent — the error border on alerts (graphics)
+val Info = Color(0xFF2E6276)   // info — info-darker: text and icons
+val InfoAccent = Color(0xFF00BDE3)   // info accent — the info border on alerts (graphics)
 
 // Semantic roles
 val BrandBackground = Color(0xFFFFFFFF)

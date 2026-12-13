@@ -197,7 +197,7 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.action.secondary.background.default"
+              "color.action.secondary.border"
             ]
           }
         }
@@ -257,6 +257,18 @@
       "950": {
         "$type": "color",
         "$value": "#351818"
+      },
+      "975": {
+        "$type": "color",
+        "$value": "#121314",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.secondary.background.default"
+            ]
+          }
+        }
       },
       "base": {
         "$type": "color",
@@ -1027,8 +1039,8 @@
         "background": {
           "default": {
             "$type": "color",
-            "$value": "{color.secondary.450}",
-            "$description": "The secondary button (outline: its border and label)"
+            "$value": "{color.secondary.975}",
+            "$description": "The secondary button's fill (outline: the page)"
           },
           "hover": {
             "$type": "color",
@@ -1045,6 +1057,11 @@
           "$type": "color",
           "$value": "{color.neutral.375}",
           "$description": "The label on the secondary button"
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.secondary.450}",
+          "$description": "The outline secondary button's border"
         }
       },
       "destructive": {
@@ -2773,7 +2790,7 @@
       },
       "border": {
         "$type": "color",
-        "$value": "{color.action.secondary.background.default}"
+        "$value": "{color.action.secondary.border}"
       }
     },
     "destructive": {

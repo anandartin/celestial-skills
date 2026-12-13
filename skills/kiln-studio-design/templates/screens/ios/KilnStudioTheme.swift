@@ -3,20 +3,20 @@ import SwiftUI
 
 extension Color {
     // Palette
-    static let brandAccentPrimaryTheSignalOrangeForGraphicsTheActi = Color(red: 1.000, green: 0.310, blue: 0.122)   // #ff4f1f
-    static let primaryButtonSignalOrangeFillWithAnInk-111111Label = Color(red: 1.000, green: 0.310, blue: 0.122)   // #ff4f1f
-    static let linkOrangeRedForInlineLinks-4-5-1 = Color(red: 0.749, green: 0.231, blue: 0.090)   // #bf3b17
-    static let focusRing-2pxWithA-2pxOffset = Color(red: 0.749, green: 0.231, blue: 0.090)   // #bf3b17
-    static let secondaryBrandColourSecondDataSeriesAndSecondaryHigh = Color(red: 0.122, green: 0.239, blue: 0.169)   // #1f3d2b
-    static let inkText = Color(red: 0.067, green: 0.067, blue: 0.067)   // #111111
-    static let pageBackground = Color(red: 0.965, green: 0.961, blue: 0.945)   // #f6f5f1
-    static let cardSurfaceCardsInputsMenus = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff
-    static let mutedTextCaptionsCreditsProjectMetadataWarmGrey = Color(red: 0.420, green: 0.408, blue: 0.384)   // #6b6862
-    static let borderDecorativeHairlineRulesAndDividers = Color(red: 0.863, green: 0.851, blue: 0.820)   // #dcd9d1
-    static let inputBorderFieldsCheckboxesAndRadios-3-1 = Color(red: 0.549, green: 0.533, blue: 0.498)   // #8c887f
-    static let successTextAndIcons = Color(red: 0.180, green: 0.420, blue: 0.227)   // #2e6b3a
-    static let warningTextAndIcons = Color(red: 0.541, green: 0.353, blue: 0.000)   // #8a5a00
-    static let errorTextAndIcons = Color(red: 0.659, green: 0.082, blue: 0.180)   // #a8152e
+    static let brandAccentPrimary = Color(red: 1.000, green: 0.310, blue: 0.122)   // #ff4f1f brand accent primary — the signal orange for graphics, the active marker and the
+    static let primaryButton = Color(red: 1.000, green: 0.310, blue: 0.122)   // #ff4f1f primary button — signal orange fill with an ink #111111 label
+    static let link = Color(red: 0.749, green: 0.231, blue: 0.090)   // #bf3b17 link — orange-red for inline links (4.5:1)
+    static let focusRing = Color(red: 0.749, green: 0.231, blue: 0.090)   // #bf3b17 focus ring — 2px with a 2px offset
+    static let secondaryBrandColour = Color(red: 0.122, green: 0.239, blue: 0.169)   // #1f3d2b secondary brand colour — second data series and secondary highlights
+    static let inkText = Color(red: 0.067, green: 0.067, blue: 0.067)   // #111111 ink text
+    static let pageBackground = Color(red: 0.965, green: 0.961, blue: 0.945)   // #f6f5f1 page background
+    static let cardSurface = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff card surface — cards, inputs, menus
+    static let mutedText = Color(red: 0.420, green: 0.408, blue: 0.384)   // #6b6862 muted text — captions, credits, project metadata (warm grey)
+    static let border = Color(red: 0.863, green: 0.851, blue: 0.820)   // #dcd9d1 border — decorative hairline rules and dividers
+    static let inputBorder = Color(red: 0.549, green: 0.533, blue: 0.498)   // #8c887f input border — fields, checkboxes and radios (3:1)
+    static let success = Color(red: 0.180, green: 0.420, blue: 0.227)   // #2e6b3a success — text and icons
+    static let warning = Color(red: 0.541, green: 0.353, blue: 0.000)   // #8a5a00 warning — text and icons
+    static let error = Color(red: 0.659, green: 0.082, blue: 0.180)   // #a8152e error — text and icons
 
     // Semantic roles
     static let brandBackground = Color(red: 0.965, green: 0.961, blue: 0.945)

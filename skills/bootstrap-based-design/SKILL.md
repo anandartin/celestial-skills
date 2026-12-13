@@ -253,19 +253,24 @@ Admin and internal tools, dashboards with tables and forms, documentation sites 
 ## Quick-start CSS
 
 ```css
-:root{--bg:#ffffff;--surface:#ffffff;--band:#f8f9fa;--ink:#212529;--ink-2:#212529;--muted:#595c5f;--line:#dee2e6;--line-strong:#6c757d;--accent:#0d6efd;--on-accent:#ffffff;--button:#0d6efd;--on-button:#ffffff;
---display:'system-ui', system-ui, sans-serif;--body:'system-ui', system-ui, sans-serif;--mono:'ui-monospace', ui-monospace, monospace;--r:6px;--rc:6px;}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--body);-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:-.01em;line-height:1.1;margin:0}
+:root{--bg:#ffffff;--surface:#ffffff;--band:#f8f9fa;--ink:#212529;--ink-2:#212529;--muted:#595c5f;--line:#dee2e6;--line-strong:#6c757d;--field-border:#6c757d;--accent:#0d6efd;--on-accent:#ffffff;--accent-text:#0b5ed7;--accent-soft:#ddebff;--secondary:#6c757d;--on-secondary:#ffffff;--secondary-text:#5c636a;--button:#0d6efd;--on-button:#ffffff;--button-hover:#0b5ed7;--button-active:#0a58ca;--secondary-bg:transparent;--secondary-label:#212529;--secondary-border:#6c757d;--secondary-hover:#f8f9fa;--focus:#0d6efd;--focus-ink:#0d6efd;--focus-width:2px;--focus-offset:2px;--ok:#198754;--warn:#664d03;--bad:#dc3545;--ok-text:#157347;--warn-text:#664d03;--bad-text:#bb2d3b;--on-bad:#ffffff;--font-display:'system-ui', system-ui, sans-serif;--font-body:'system-ui', system-ui, sans-serif;--font-mono:'ui-monospace', ui-monospace, monospace;--display:var(--font-display);--body:var(--font-body);--mono:var(--font-mono);--heading-weight:500;--radius:6px;--r:var(--radius);--radius-card:6px;--rc:var(--radius-card);--shadow:none;--control-height:38px;--input-height:38px;--border-width:1px;--rule-style:solid 1px}
+body { margin:0; background:var(--bg); color:var(--ink); font:400 15px/1.55 var(--font-body); -webkit-font-smoothing:antialiased; }
+h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:-.01em; line-height:1.1; margin:0; }
+p { color:var(--ink-2); margin:0; }
+/* focus: the skill's own ring, on every interactive element */
+:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
+.btn { display:inline-flex; align-items:center; height:var(--control-height); padding:0 18px; border-radius:var(--radius); background:var(--button); color:var(--on-button); font:500 14px/1 var(--font-body); border:var(--border-width) solid transparent; cursor:pointer; text-decoration:none; }
+.btn:hover { background:var(--button-hover); } .btn:active { background:var(--button-active); }
+.btn.secondary { background:var(--secondary-bg); color:var(--secondary-label); border-color:var(--secondary-border); }
+.btn.secondary:hover { background:var(--secondary-hover); }
+.card { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-card); padding:20px; box-shadow:var(--shadow); }
+.input { height:var(--input-height); border:var(--border-width) solid var(--field-border); border-radius:var(--radius); background:var(--surface); padding:0 12px; font:inherit; color:var(--ink); }   /* the input border reads 3:1 on the page */
+.input::placeholder { color:var(--muted); }
+.input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
+.eyebrow { font:500 12px/1 var(--font-mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+.badge { display:inline-flex; align-items:center; height:24px; padding:0 10px; border-radius:999px; font-size:12px; font-weight:500; background:var(--accent-soft); color:var(--accent-text); }
 h1{font-size:clamp(36px,5vw,64px)} h2{font-size:clamp(28px,3.4vw,40px)} h3{font-size:22px}
-p{color:var(--ink-2);margin:0}
-.eyebrow{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:var(--r);background:var(--button);color:var(--on-button);font:500 14px/1 var(--body);border:1px solid transparent;text-decoration:none;cursor:pointer}
-.btn.secondary{background:transparent;color:var(--ink);border-color:var(--line-strong)}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--rc);padding:16px;box-shadow:none}
-.input{height:40px;border:1px solid var(--line-strong);border-radius:var(--r);background:var(--surface);padding:0 12px;font:inherit;color:var(--ink)}
-.input:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px #ddebff}
-.badge{display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:var(--r);font-size:12px;font-weight:500;background:#ddebff;color:#0b5ed7}
+.card{padding:16px}
 .logo{display:inline-flex;align-items:center;gap:8px;font:700 19px/1 var(--body);letter-spacing:-.03em}
 ```
 
@@ -294,9 +299,12 @@ Bootstrap-based's dark palette comes from its references. The roles are the same
 | Button label | `#ffffff` | `#ffffff` |
 | Secondary | `#6c757d` | `#a7acb1` |
 | Focus | `#0d6efd` | `#6ea8fe` |
-| Success | `#198754` | `#75b798` |
-| Warning | `#664d03` | `#ffda6a` |
-| Error | `#dc3545` | `#ea868f` |
+| Success (fills and icons) | `#198754` | `#75b798` |
+| Success text | `#157347` | `#75b798` |
+| Warning (fills and icons) | `#664d03` | `#ffda6a` |
+| Warning text | `#664d03` | `#ffda6a` |
+| Error (fills and icons) | `#dc3545` | `#ea868f` |
+| Error text | `#bb2d3b` | `#ea868f` |
 
 Rules: follow the user's system setting unless they choose a mode, and remember the choice; on dark, lift with a lighter surface step, not a darker shadow; the same contrast minimums apply (text 4.5:1, UI parts and focus 3:1); use the dark-background logo, and never invert a photo or a full-colour logo.
 
@@ -326,7 +334,7 @@ How an AI agent should build anything with Bootstrap-based:
 2. **Actions.** One primary action per view: `#0d6efd` with a `#ffffff` label, 6px corners, 38px tall. Next most important: the secondary button (`#6c757d` fill, `#ffffff` label). Everything else: outline or ghost.
 3. **Type.** Headings in system-ui at weight 500; body in system-ui at 16px; labels in Sentence case.
 4. **Surfaces.** Page `#ffffff`, cards `#ffffff` with 6px corners, hairlines `#dee2e6`, field borders `#6c757d`.
-5. **Brand colour scope.** `#0d6efd` is for primary actions, links, active and selected states; success `#198754`, warning `#664d03` and error `#dc3545` mean state only, always with words or an icon.
+5. **Brand colour scope.** `#0d6efd` is for primary actions, links, active and selected states; success `#198754`, warning `#664d03` and error `#dc3545` mean state only, always with words or an icon; as text use their text colours (`#157347`, `#664d03`, `#bb2d3b`), which read 4.5:1 on the page, the cards and their own tints.
 6. **States.** Hover `#0b5ed7`, pressed `#0a58ca`, focus a 2px `#0d6efd` ring, disabled at 45%.
 7. **Check before you finish.** Text at 4.5:1, every control reachable and labelled, targets at least 24px (44px on touch), nothing shown by colour alone, and empty, loading and error states drawn.
 

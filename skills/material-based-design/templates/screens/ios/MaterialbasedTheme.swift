@@ -3,32 +3,32 @@ import SwiftUI
 
 extension Color {
     // Palette
-    static let brandAccentPrimaryFilledButtonsLinksSelectedStatesPr = Color(red: 0.404, green: 0.314, blue: 0.643)   // #6750a4
-    static let pageBackgroundSurface = Color(red: 0.996, green: 0.969, blue: 1.000)   // #fef7ff
-    static let cardSurfaceSurfaceContainerLowElevatedCardsMenus = Color(red: 0.969, green: 0.949, blue: 0.980)   // #f7f2fa
-    static let sectionBandSurfaceContainerNavigationBarsSheetsRails = Color(red: 0.953, green: 0.929, blue: 0.969)   // #f3edf7
-    static let inkTextOnSurfaceHeadingsAndBody = Color(red: 0.114, green: 0.106, blue: 0.125)   // #1d1b20
-    static let mutedTextOnSurfaceVariantSupportingTextLabelsIcons = Color(red: 0.286, green: 0.271, blue: 0.310)   // #49454f
-    static let inputBorderOutlineTextFieldsOutlinedButtonsCheckboxes = Color(red: 0.475, green: 0.455, blue: 0.494)   // #79747e
-    static let borderOutlineVariantDividersAndOutlinedCards = Color(red: 0.792, green: 0.769, blue: 0.816)   // #cac4d0
-    static let secondaryBrandColourSecondarySecondDataSeriesQuieter- = Color(red: 0.384, green: 0.357, blue: 0.443)   // #625b71
-    static let focusRingSecondary-3px-2pxOutsideTheElement = Color(red: 0.384, green: 0.357, blue: 0.443)   // #625b71
-    static let tertiaryContrastingAccentsForChartsBadgesAndHighlight = Color(red: 0.490, green: 0.322, blue: 0.376)   // #7d5260
-    static let primaryContainerTintFillForTheFabSelectedChipsAndH = Color(red: 0.918, green: 0.867, blue: 1.000)   // #eaddff
-    static let secondaryContainerTintFillForTonalButtonsAndTheNavi = Color(red: 0.910, green: 0.871, blue: 0.973)   // #e8def8
-    static let tertiaryContainerTintFillForContrastingChipsAndCallo = Color(red: 1.000, green: 0.847, blue: 0.894)   // #ffd8e4
-    static let errorErrorTextIconsAndFieldOutlines = Color(red: 0.702, green: 0.149, blue: 0.118)   // #b3261e
-    static let errorContainerTintFillForErrorBannersContent-410e0bO = Color(red: 0.976, green: 0.871, blue: 0.863)   // #f9dedc
-    static let darkSurfaceInverseSurfaceSnackbarsAndTooltips = Color(red: 0.196, green: 0.184, blue: 0.208)   // #322f35
-    static let linkOnDarkInversePrimaryActionsOnDarkSurfaces = Color(red: 0.816, green: 0.737, blue: 1.000)   // #d0bcff
-    static let surfaceContainerHighestFillForFilledFieldsInactiveTr = Color(red: 0.902, green: 0.878, blue: 0.914)   // #e6e0e9
-    static let surfaceContainerHighFillForDialogsTheSearchBarAndP = Color(red: 0.925, green: 0.902, blue: 0.941)   // #ece6f0
-    static let contentOnDarkSurfaceSnackbarAndTooltipTypeInverseOn = Color(red: 0.961, green: 0.937, blue: 0.969)   // #f5eff7
-    static let contentOnPrimaryContainerFabIconsAndLabels = Color(red: 0.129, green: 0.000, blue: 0.365)   // #21005d
-    static let contentOnSecondaryContainerTonalButtonsChipsAndIndic = Color(red: 0.114, green: 0.098, blue: 0.169)   // #1d192b
-    static let contentOnTertiaryContainerContrastingChips = Color(red: 0.192, green: 0.067, blue: 0.114)   // #31111d
-    static let outlineButtonLabelPrimaryOnThe-79747eOutline = Color(red: 0.404, green: 0.314, blue: 0.643)   // #6750a4
-    static let textButtonLabelPrimaryNoContainer = Color(red: 0.404, green: 0.314, blue: 0.643)   // #6750a4
+    static let brandAccent2 = Color(red: 0.404, green: 0.314, blue: 0.643)   // #6750a4 brand accent — primary: filled buttons, links, selected states, progress and the
+    static let pageBackground = Color(red: 0.996, green: 0.969, blue: 1.000)   // #fef7ff page background — surface
+    static let cardSurface = Color(red: 0.969, green: 0.949, blue: 0.980)   // #f7f2fa card surface — surface container low: elevated cards, menus
+    static let sectionBand = Color(red: 0.953, green: 0.929, blue: 0.969)   // #f3edf7 section band — surface container: navigation bars, sheets, rails
+    static let inkText = Color(red: 0.114, green: 0.106, blue: 0.125)   // #1d1b20 ink text — on surface: headings and body
+    static let mutedText = Color(red: 0.286, green: 0.271, blue: 0.310)   // #49454f muted text — on surface variant: supporting text, labels, icons
+    static let inputBorder = Color(red: 0.475, green: 0.455, blue: 0.494)   // #79747e input border — outline: text fields, outlined buttons, checkboxes and radios (3:
+    static let border = Color(red: 0.792, green: 0.769, blue: 0.816)   // #cac4d0 border — outline variant: dividers and outlined cards
+    static let secondaryBrandColour = Color(red: 0.384, green: 0.357, blue: 0.443)   // #625b71 secondary brand colour — secondary: second data series, quieter accents; also th
+    static let focusRing = Color(red: 0.384, green: 0.357, blue: 0.443)   // #625b71 focus ring — secondary, 3px, 2px outside the element
+    static let tertiary = Color(red: 0.490, green: 0.322, blue: 0.376)   // #7d5260 tertiary — contrasting accents for charts, badges and highlights (graphics)
+    static let primaryContainerTint = Color(red: 0.918, green: 0.867, blue: 1.000)   // #eaddff primary container tint — fill for the FAB, selected chips and highlighted cards 
+    static let secondaryContainerTint = Color(red: 0.910, green: 0.871, blue: 0.973)   // #e8def8 secondary container tint — fill for tonal buttons and the navigation indicator (
+    static let tertiaryContainerTint = Color(red: 1.000, green: 0.847, blue: 0.894)   // #ffd8e4 tertiary container tint — fill for contrasting chips and callouts (content #3111
+    static let error = Color(red: 0.702, green: 0.149, blue: 0.118)   // #b3261e error — error text, icons and field outlines
+    static let errorContainerTint = Color(red: 0.976, green: 0.871, blue: 0.863)   // #f9dedc error container tint — fill for error banners (content #410e0b on it)
+    static let darkSurface = Color(red: 0.196, green: 0.184, blue: 0.208)   // #322f35 dark surface — inverse surface: snackbars and tooltips
+    static let linkOnDark = Color(red: 0.816, green: 0.737, blue: 1.000)   // #d0bcff link on dark — inverse primary: actions on dark surfaces
+    static let surfaceContainerHighest = Color(red: 0.902, green: 0.878, blue: 0.914)   // #e6e0e9 surface container highest — fill for filled fields, inactive tracks and the time
+    static let surfaceContainerHigh = Color(red: 0.925, green: 0.902, blue: 0.941)   // #ece6f0 surface container high — fill for dialogs, the search bar and pickers
+    static let contentOnDarkSurface = Color(red: 0.961, green: 0.937, blue: 0.969)   // #f5eff7 content on dark surface — snackbar and tooltip type (inverse on surface)
+    static let contentOnPrimaryContainer = Color(red: 0.129, green: 0.000, blue: 0.365)   // #21005d content on primary container — FAB icons and labels
+    static let contentOnSecondary = Color(red: 0.114, green: 0.098, blue: 0.169)   // #1d192b content on secondary container — tonal buttons, chips and indicators
+    static let contentOnTertiary = Color(red: 0.192, green: 0.067, blue: 0.114)   // #31111d content on tertiary container — contrasting chips
+    static let outlineButtonLabel = Color(red: 0.404, green: 0.314, blue: 0.643)   // #6750a4 outline button label — primary, on the #79747e outline
+    static let textButtonLabel = Color(red: 0.404, green: 0.314, blue: 0.643)   // #6750a4 text button label — primary, no container
 
     // Semantic roles
     static let brandBackground = Color(red: 0.996, green: 0.969, blue: 1.000)

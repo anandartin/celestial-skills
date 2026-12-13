@@ -3,24 +3,24 @@ import SwiftUI
 
 extension Color {
     // Palette
-    static let pageBackgroundNovaLight = Color(red: 0.980, green: 0.988, blue: 0.996)   // #fafcfe
-    static let cardSurfaceNovaWhite = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff
-    static let sectionBandNovaLightGrey = Color(red: 0.961, green: 0.961, blue: 0.961)   // #f5f5f5
-    static let inkTextNovaPrimaryBlack = Color(red: 0.039, green: 0.035, blue: 0.031)   // #0a0908
-    static let secondaryBrandColourSkyBlueFillOnlySecondaryButtons- = Color(red: 0.494, green: 0.890, blue: 1.000)   // #7ee3ff
-    static let mutedTextSecondaryTextNovaMediumDarkGrey = Color(red: 0.400, green: 0.400, blue: 0.431)   // #66666e
-    static let placeholderAndHelperNovaMediumGrey = Color(red: 0.420, green: 0.420, blue: 0.443)   // #6b6b71
-    static let borderHairlineNovaMediumLightGrey = Color(red: 0.902, green: 0.902, blue: 0.914)   // #e6e6e9
-    static let brandAccentPrimaryActionsAndLinksNovaPrimaryBlue = Color(red: 0.235, green: 0.306, blue: 0.933)   // #3c4eee
-    static let buttonHoverNovaPrimaryBlue-200 = Color(red: 0.188, green: 0.235, blue: 0.741)   // #303cbd
-    static let primaryButtonPressedNovaPrimaryBlue-400 = Color(red: 0.137, green: 0.173, blue: 0.549)   // #232c8c
-    static let secondaryButtonLabelOnSkyBlueNovaPrimaryBlue-400 = Color(red: 0.137, green: 0.173, blue: 0.549)   // #232c8c
-    static let outlineButtonLabelNovaPrimaryBlue-400 = Color(red: 0.137, green: 0.173, blue: 0.549)   // #232c8c
-    static let darkSurfaceAndInputBorderNovaDarkGrey = Color(red: 0.094, green: 0.114, blue: 0.129)   // #181d21
-    static let success = Color(red: 0.024, green: 0.510, blue: 0.298)   // #06824c
-    static let warningAmber = Color(red: 0.651, green: 0.380, blue: 0.000)   // #a66100
-    static let error = Color(red: 0.800, green: 0.235, blue: 0.114)   // #cc3c1d
-    static let bodyTextLongFormCopy = Color(red: 0.290, green: 0.290, blue: 0.408)   // #4a4a68
+    static let pageBackground = Color(red: 0.980, green: 0.988, blue: 0.996)   // #fafcfe page background (Nova Light)
+    static let cardSurface = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff card surface (Nova White)
+    static let sectionBand = Color(red: 0.961, green: 0.961, blue: 0.961)   // #f5f5f5 section band (Nova Light Grey)
+    static let inkText = Color(red: 0.039, green: 0.035, blue: 0.031)   // #0a0908 ink text (Nova Primary Black)
+    static let secondaryBrandColour = Color(red: 0.494, green: 0.890, blue: 1.000)   // #7ee3ff secondary brand colour (sky blue, fill only) — secondary buttons and highlights 
+    static let mutedText = Color(red: 0.400, green: 0.400, blue: 0.431)   // #66666e muted text — secondary text (Nova Medium Dark Grey)
+    static let placeholderAndHelper = Color(red: 0.420, green: 0.420, blue: 0.443)   // #6b6b71 placeholder and helper (Nova Medium Grey)
+    static let borderHairline = Color(red: 0.902, green: 0.902, blue: 0.914)   // #e6e6e9 border hairline (Nova Medium Light Grey)
+    static let brandAccent2 = Color(red: 0.235, green: 0.306, blue: 0.933)   // #3c4eee brand accent — primary actions and links (Nova Primary Blue)
+    static let buttonHover = Color(red: 0.188, green: 0.235, blue: 0.741)   // #303cbd button hover (Nova Primary Blue 200)
+    static let primaryButtonPressed = Color(red: 0.137, green: 0.173, blue: 0.549)   // #232c8c primary button pressed (Nova Primary Blue 400)
+    static let secondaryButtonLabel = Color(red: 0.137, green: 0.173, blue: 0.549)   // #232c8c secondary button label — on sky blue (Nova Primary Blue 400)
+    static let outlineButtonLabel = Color(red: 0.137, green: 0.173, blue: 0.549)   // #232c8c outline button label (Nova Primary Blue 400)
+    static let darkSurfaceAndInput = Color(red: 0.094, green: 0.114, blue: 0.129)   // #181d21 dark surface and input border (Nova Dark Grey)
+    static let success = Color(red: 0.024, green: 0.510, blue: 0.298)   // #06824c success
+    static let warningAmber = Color(red: 0.651, green: 0.380, blue: 0.000)   // #a66100 warning amber
+    static let error = Color(red: 0.800, green: 0.235, blue: 0.114)   // #cc3c1d error
+    static let bodyText = Color(red: 0.290, green: 0.290, blue: 0.408)   // #4a4a68 body text — long-form copy
 
     // Semantic roles
     static let brandBackground = Color(red: 0.980, green: 0.988, blue: 0.996)

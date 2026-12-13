@@ -3,27 +3,27 @@ package com.bootstrapbaseddesign.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val PageBackground = Color(0xFFFFFFFF)
-val CardSurfaceCardsInputsAndMenusOutlinedNotFilled = Color(0xFFFFFFFF)
-val SectionBandTertiaryBackgroundAlternatingSectionsTable = Color(0xFFF8F9FA)
-val SecondarySurfaceWellsDisabledFieldsProgressTracks = Color(0xFFE9ECEF)
-val InkTextHeadings = Color(0xFF212529)
-val BodyText = Color(0xFF212529)
-val MutedTextSecondaryTextHelpTextAndCaptionsTheBodyCo = Color(0xFF595C5F)
-val BorderHairlinesCardTableAndDividerBorders = Color(0xFFDEE2E6)
-val InputBorderFieldsSelectsCheckboxesAndRadios31 = Color(0xFF6C757D)
-val BrandAccentPrimaryButtonsActiveAndSelectedFillsTheL = Color(0xFF0D6EFD)
-val PrimaryButtonTheMainActionWithAWhiteLabel = Color(0xFF0D6EFD)
-val LinkTextLinksAndSelectedTextBootstrapSLinkHoverBlu = Color(0xFF0A58CA)
-val PrimaryButtonHover = Color(0xFF0B5ED7)
-val PrimaryButtonPressedAndLinkHover = Color(0xFF0A58CA)
-val SecondaryBrandColourSecondaryButtonsAndQuieterActions = Color(0xFF6C757D)
-val FocusRingSolid2pxOutsideTheControl = Color(0xFF0D6EFD)
-val SuccessTextIconsAndSuccessButtons = Color(0xFF198754)
-val WarningTextAndIcons = Color(0xFF664D03)
-val WarningFillWarningBadgesAndAlertAccentsAlwaysWithDa = Color(0xFFFFC107)
-val ErrorTextIconsFieldBordersAndDestructiveButtons = Color(0xFFDC3545)
-val InfoTextAndIcons = Color(0xFF055160)
+val PageBackground = Color(0xFFFFFFFF)   // page background
+val CardSurface = Color(0xFFFFFFFF)   // card surface — cards, inputs and menus (outlined, not filled)
+val SectionBand = Color(0xFFF8F9FA)   // section band — tertiary background: alternating sections, table stripes
+val SecondarySurface = Color(0xFFE9ECEF)   // secondary surface — wells, disabled fields, progress tracks
+val InkText = Color(0xFF212529)   // ink text — headings
+val BodyText = Color(0xFF212529)   // body text
+val MutedText = Color(0xFF595C5F)   // muted text — secondary text, help text and captions (the body colour at 75%)
+val Border = Color(0xFFDEE2E6)   // border — hairlines, card, table and divider borders
+val InputBorder = Color(0xFF6C757D)   // input border — fields, selects, checkboxes and radios (3:1)
+val BrandAccent2 = Color(0xFF0D6EFD)   // brand accent — primary buttons, active and selected fills, the logo tile
+val PrimaryButton = Color(0xFF0D6EFD)   // primary button — the main action, with a white label
+val Link = Color(0xFF0A58CA)   // link — text links and selected text (Bootstrap's link-hover blue, 4.5:1 on every
+val PrimaryButtonHover = Color(0xFF0B5ED7)   // primary button hover
+val PrimaryButtonPressed = Color(0xFF0A58CA)   // primary button pressed — and link hover
+val SecondaryBrandColour = Color(0xFF6C757D)   // secondary brand colour — secondary buttons and quieter actions
+val FocusRing = Color(0xFF0D6EFD)   // focus ring — solid, 2px outside the control
+val Success = Color(0xFF198754)   // success — text, icons and success buttons
+val Warning = Color(0xFF664D03)   // warning — text and icons
+val WarningFill = Color(0xFFFFC107)   // warning fill — warning badges and alert accents, always with dark text (graphics
+val Error = Color(0xFFDC3545)   // error — text, icons, field borders and destructive buttons
+val Info = Color(0xFF055160)   // info — text and icons
 
 // Semantic roles
 val BrandBackground = Color(0xFFFFFFFF)

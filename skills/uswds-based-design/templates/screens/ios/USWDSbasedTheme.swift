@@ -3,30 +3,30 @@ import SwiftUI
 
 extension Color {
     // Palette
-    static let pageBackground = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff
-    static let cardSurfaceCardsFieldsAndMenus = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff
-    static let sectionBandBaseLightestAlternatingSectionsAlertsAndW = Color(red: 0.941, green: 0.941, blue: 0.941)   // #f0f0f0
-    static let inkTextHeadings = Color(red: 0.106, green: 0.106, blue: 0.106)   // #1b1b1b
-    static let bodyText = Color(red: 0.106, green: 0.106, blue: 0.106)   // #1b1b1b
-    static let mutedTextBaseDarkHintsCaptionsAndSecondaryText = Color(red: 0.337, green: 0.361, blue: 0.396)   // #565c65
-    static let borderBaseLighterHairlinesCardBordersAndDividers = Color(red: 0.875, green: 0.882, blue: 0.886)   // #dfe1e2
-    static let inputBorderBaseDarkFieldsSelectsCheckboxesAndRadios- = Color(red: 0.337, green: 0.361, blue: 0.396)   // #565c65
-    static let brandAccentPrimaryPrimaryButtonsLinksAndSelectedStat = Color(red: 0.000, green: 0.369, blue: 0.635)   // #005ea2
-    static let primaryButtonHoverPrimaryDark = Color(red: 0.102, green: 0.267, blue: 0.502)   // #1a4480
-    static let primaryButtonPressedPrimaryDarker = Color(red: 0.086, green: 0.180, blue: 0.318)   // #162e51
-    static let primaryTintPrimaryLighterSelectedRowsAndHighlightedP = Color(red: 0.851, green: 0.910, blue: 0.965)   // #d9e8f6
-    static let secondaryBrandColourSecondaryTheRedSecondaryButtonFi = Color(red: 0.847, green: 0.224, blue: 0.200)   // #d83933
-    static let secondaryButtonHoverSecondaryDark = Color(red: 0.710, green: 0.035, blue: 0.035)   // #b50909
-    static let visitedLink = Color(red: 0.329, green: 0.153, blue: 0.561)   // #54278f
-    static let focusRing-4pxOutlineNoOffset = Color(red: 0.000, green: 0.463, blue: 0.839)   // #0076d6
-    static let successSuccessDarkerTextAndIcons = Color(red: 0.129, green: 0.431, blue: 0.122)   // #216e1f
-    static let successAccentTheSuccessBorderOnAlertsAndFieldsGraph = Color(red: 0.000, green: 0.663, blue: 0.110)   // #00a91c
-    static let warningWarningDarkerTextAndIcons = Color(red: 0.576, green: 0.435, blue: 0.220)   // #936f38
-    static let warningAccentTheWarningBorderOnAlertsGraphics = Color(red: 1.000, green: 0.745, blue: 0.180)   // #ffbe2e
-    static let errorErrorDarkErrorMessagesTextAndIcons = Color(red: 0.710, green: 0.035, blue: 0.035)   // #b50909
-    static let errorAccentTheErrorBorderOnAlertsGraphics = Color(red: 0.835, green: 0.263, blue: 0.035)   // #d54309
-    static let infoInfoDarkerTextAndIcons = Color(red: 0.180, green: 0.384, blue: 0.463)   // #2e6276
-    static let infoAccentTheInfoBorderOnAlertsGraphics = Color(red: 0.000, green: 0.741, blue: 0.890)   // #00bde3
+    static let pageBackground = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff page background
+    static let cardSurface = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff card surface — cards, fields and menus
+    static let sectionBand = Color(red: 0.941, green: 0.941, blue: 0.941)   // #f0f0f0 section band — base-lightest: alternating sections, alerts and wells
+    static let inkText = Color(red: 0.106, green: 0.106, blue: 0.106)   // #1b1b1b ink text — headings
+    static let bodyText = Color(red: 0.106, green: 0.106, blue: 0.106)   // #1b1b1b body text
+    static let mutedText = Color(red: 0.337, green: 0.361, blue: 0.396)   // #565c65 muted text — base-dark: hints, captions and secondary text
+    static let border = Color(red: 0.875, green: 0.882, blue: 0.886)   // #dfe1e2 border — base-lighter: hairlines, card borders and dividers
+    static let inputBorder = Color(red: 0.337, green: 0.361, blue: 0.396)   // #565c65 input border — base-dark: fields, selects, checkboxes and radios (3:1)
+    static let brandAccent2 = Color(red: 0.000, green: 0.369, blue: 0.635)   // #005ea2 brand accent — primary: primary buttons, links and selected states
+    static let primaryButtonHover = Color(red: 0.102, green: 0.267, blue: 0.502)   // #1a4480 primary button hover — primary-dark
+    static let primaryButtonPressed = Color(red: 0.086, green: 0.180, blue: 0.318)   // #162e51 primary button pressed — primary-darker
+    static let primaryTint = Color(red: 0.851, green: 0.910, blue: 0.965)   // #d9e8f6 primary tint — primary-lighter: selected rows and highlighted panels (fill only)
+    static let secondaryBrandColour = Color(red: 0.847, green: 0.224, blue: 0.200)   // #d83933 secondary brand colour — secondary: the red secondary button fill with a white l
+    static let secondaryButtonHover = Color(red: 0.710, green: 0.035, blue: 0.035)   // #b50909 secondary button hover — secondary-dark
+    static let visitedLink = Color(red: 0.329, green: 0.153, blue: 0.561)   // #54278f visited link
+    static let focusRing = Color(red: 0.000, green: 0.463, blue: 0.839)   // #0076d6 focus ring — 4px outline, no offset
+    static let success = Color(red: 0.129, green: 0.431, blue: 0.122)   // #216e1f success — success-darker: text and icons
+    static let successAccent = Color(red: 0.000, green: 0.663, blue: 0.110)   // #00a91c success accent — the success border on alerts and fields (graphics)
+    static let warning = Color(red: 0.576, green: 0.435, blue: 0.220)   // #936f38 warning — warning-darker: text and icons
+    static let warningAccent = Color(red: 1.000, green: 0.745, blue: 0.180)   // #ffbe2e warning accent — the warning border on alerts (graphics)
+    static let error = Color(red: 0.710, green: 0.035, blue: 0.035)   // #b50909 error — error-dark: error messages, text and icons
+    static let errorAccent = Color(red: 0.835, green: 0.263, blue: 0.035)   // #d54309 error accent — the error border on alerts (graphics)
+    static let info = Color(red: 0.180, green: 0.384, blue: 0.463)   // #2e6276 info — info-darker: text and icons
+    static let infoAccent = Color(red: 0.000, green: 0.741, blue: 0.890)   // #00bde3 info accent — the info border on alerts (graphics)
 
     // Semantic roles
     static let brandBackground = Color(red: 1.000, green: 1.000, blue: 1.000)

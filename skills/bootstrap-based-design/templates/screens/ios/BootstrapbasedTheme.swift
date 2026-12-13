@@ -3,27 +3,27 @@ import SwiftUI
 
 extension Color {
     // Palette
-    static let pageBackground = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff
-    static let cardSurfaceCardsInputsAndMenusOutlinedNotFilled = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff
-    static let sectionBandTertiaryBackgroundAlternatingSectionsTable- = Color(red: 0.973, green: 0.976, blue: 0.980)   // #f8f9fa
-    static let secondarySurfaceWellsDisabledFieldsProgressTracks = Color(red: 0.914, green: 0.925, blue: 0.937)   // #e9ecef
-    static let inkTextHeadings = Color(red: 0.129, green: 0.145, blue: 0.161)   // #212529
-    static let bodyText = Color(red: 0.129, green: 0.145, blue: 0.161)   // #212529
-    static let mutedTextSecondaryTextHelpTextAndCaptionsTheBodyCo = Color(red: 0.349, green: 0.361, blue: 0.373)   // #595c5f
-    static let borderHairlinesCardTableAndDividerBorders = Color(red: 0.871, green: 0.886, blue: 0.902)   // #dee2e6
-    static let inputBorderFieldsSelectsCheckboxesAndRadios-3-1 = Color(red: 0.424, green: 0.459, blue: 0.490)   // #6c757d
-    static let brandAccentPrimaryButtonsActiveAndSelectedFillsTheL = Color(red: 0.051, green: 0.431, blue: 0.992)   // #0d6efd
-    static let primaryButtonTheMainActionWithAWhiteLabel = Color(red: 0.051, green: 0.431, blue: 0.992)   // #0d6efd
-    static let linkTextLinksAndSelectedTextBootstrapSLinkHoverBlu = Color(red: 0.039, green: 0.345, blue: 0.792)   // #0a58ca
-    static let primaryButtonHover = Color(red: 0.043, green: 0.369, blue: 0.843)   // #0b5ed7
-    static let primaryButtonPressedAndLinkHover = Color(red: 0.039, green: 0.345, blue: 0.792)   // #0a58ca
-    static let secondaryBrandColourSecondaryButtonsAndQuieterActions = Color(red: 0.424, green: 0.459, blue: 0.490)   // #6c757d
-    static let focusRingSolid-2pxOutsideTheControl = Color(red: 0.051, green: 0.431, blue: 0.992)   // #0d6efd
-    static let successTextIconsAndSuccessButtons = Color(red: 0.098, green: 0.529, blue: 0.329)   // #198754
-    static let warningTextAndIcons = Color(red: 0.400, green: 0.302, blue: 0.012)   // #664d03
-    static let warningFillWarningBadgesAndAlertAccentsAlwaysWithDa = Color(red: 1.000, green: 0.757, blue: 0.027)   // #ffc107
-    static let errorTextIconsFieldBordersAndDestructiveButtons = Color(red: 0.863, green: 0.208, blue: 0.271)   // #dc3545
-    static let infoTextAndIcons = Color(red: 0.020, green: 0.318, blue: 0.376)   // #055160
+    static let pageBackground = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff page background
+    static let cardSurface = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff card surface — cards, inputs and menus (outlined, not filled)
+    static let sectionBand = Color(red: 0.973, green: 0.976, blue: 0.980)   // #f8f9fa section band — tertiary background: alternating sections, table stripes
+    static let secondarySurface = Color(red: 0.914, green: 0.925, blue: 0.937)   // #e9ecef secondary surface — wells, disabled fields, progress tracks
+    static let inkText = Color(red: 0.129, green: 0.145, blue: 0.161)   // #212529 ink text — headings
+    static let bodyText = Color(red: 0.129, green: 0.145, blue: 0.161)   // #212529 body text
+    static let mutedText = Color(red: 0.349, green: 0.361, blue: 0.373)   // #595c5f muted text — secondary text, help text and captions (the body colour at 75%)
+    static let border = Color(red: 0.871, green: 0.886, blue: 0.902)   // #dee2e6 border — hairlines, card, table and divider borders
+    static let inputBorder = Color(red: 0.424, green: 0.459, blue: 0.490)   // #6c757d input border — fields, selects, checkboxes and radios (3:1)
+    static let brandAccent2 = Color(red: 0.051, green: 0.431, blue: 0.992)   // #0d6efd brand accent — primary buttons, active and selected fills, the logo tile
+    static let primaryButton = Color(red: 0.051, green: 0.431, blue: 0.992)   // #0d6efd primary button — the main action, with a white label
+    static let link = Color(red: 0.039, green: 0.345, blue: 0.792)   // #0a58ca link — text links and selected text (Bootstrap's link-hover blue, 4.5:1 on every
+    static let primaryButtonHover = Color(red: 0.043, green: 0.369, blue: 0.843)   // #0b5ed7 primary button hover
+    static let primaryButtonPressed = Color(red: 0.039, green: 0.345, blue: 0.792)   // #0a58ca primary button pressed — and link hover
+    static let secondaryBrandColour = Color(red: 0.424, green: 0.459, blue: 0.490)   // #6c757d secondary brand colour — secondary buttons and quieter actions
+    static let focusRing = Color(red: 0.051, green: 0.431, blue: 0.992)   // #0d6efd focus ring — solid, 2px outside the control
+    static let success = Color(red: 0.098, green: 0.529, blue: 0.329)   // #198754 success — text, icons and success buttons
+    static let warning = Color(red: 0.400, green: 0.302, blue: 0.012)   // #664d03 warning — text and icons
+    static let warningFill = Color(red: 1.000, green: 0.757, blue: 0.027)   // #ffc107 warning fill — warning badges and alert accents, always with dark text (graphics
+    static let error = Color(red: 0.863, green: 0.208, blue: 0.271)   // #dc3545 error — text, icons, field borders and destructive buttons
+    static let info = Color(red: 0.020, green: 0.318, blue: 0.376)   // #055160 info — text and icons
 
     // Semantic roles
     static let brandBackground = Color(red: 1.000, green: 1.000, blue: 1.000)

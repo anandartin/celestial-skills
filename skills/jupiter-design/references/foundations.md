@@ -185,6 +185,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.action.secondary.background.hover` | `color.secondary.650` | `#904a28` | The secondary button, hovered |
 | `color.action.secondary.background.pressed` | `color.secondary.750` | `#804124` | The secondary button, pressed |
 | `color.action.secondary.text` | `color.white` | `#ffffff` | The label on the secondary button |
+| `color.action.secondary.border` | `color.secondary.600` | `#a8562f` | The secondary button's edge (its own fill) |
 | `color.action.destructive.background.default` | `color.error.700` | `#b42318` | A button that deletes or cannot be undone |
 | `color.action.destructive.background.hover` | `color.error.750` | `#9b1e15` | The destructive button, hovered |
 | `color.action.destructive.background.pressed` | `color.error.800` | `#891b12` | The destructive button, pressed |
@@ -230,7 +231,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `button.secondary.background.hover` | `color.action.secondary.background.hover` | `#904a28` |
 | `button.secondary.background.pressed` | `color.action.secondary.background.pressed` | `#804124` |
 | `button.secondary.text` | `color.action.secondary.text` | `#ffffff` |
-| `button.secondary.border` | `color.action.secondary.background.default` | `#a8562f` |
+| `button.secondary.border` | `color.action.secondary.border` | `#a8562f` |
 | `button.destructive.background.default` | `color.action.destructive.background.default` | `#b42318` |
 | `button.destructive.background.hover` | `color.action.destructive.background.hover` | `#9b1e15` |
 | `button.destructive.background.pressed` | `color.action.destructive.background.pressed` | `#891b12` |

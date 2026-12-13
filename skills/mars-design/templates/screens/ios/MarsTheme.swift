@@ -3,25 +3,25 @@ import SwiftUI
 
 extension Color {
     // Palette
-    static let pageBackgroundDustPaper = Color(red: 0.984, green: 0.969, blue: 0.965)   // #fbf7f6
-    static let cardSurfaceSand = Color(red: 0.965, green: 0.937, blue: 0.933)   // #f6efee
-    static let sectionSurfaceDune = Color(red: 0.941, green: 0.906, blue: 0.906)   // #f0e7e7
-    static let inkHeadings = Color(red: 0.141, green: 0.090, blue: 0.129)   // #241721
-    static let primaryButtonAndBrandRust = Color(red: 0.757, green: 0.267, blue: 0.055)   // #c1440e
-    static let secondaryBrandColourWineDataSeries-2SecondaryHighligh = Color(red: 0.455, green: 0.086, blue: 0.188)   // #741630
-    static let tertiaryText = Color(red: 0.451, green: 0.337, blue: 0.314)   // #735650
-    static let solidHairlinesBorders = Color(red: 0.863, green: 0.792, blue: 0.780)   // #dccac7
-    static let accentStatHighlightsOnly = Color(red: 0.757, green: 0.267, blue: 0.055)   // #c1440e
-    static let buttonHoverDeepRust = Color(red: 0.604, green: 0.204, blue: 0.035)   // #9a3409
-    static let darkMediaPanel = Color(red: 0.251, green: 0.082, blue: 0.165)   // #40152a
-    static let focusRing = Color(red: 0.757, green: 0.267, blue: 0.055)   // #c1440e
-    static let inputBorderFieldsCheckboxesAndRadios-3-1 = Color(red: 0.627, green: 0.494, blue: 0.463)   // #a07e76
-    static let bodyTextInk-80 = Color(red: 0.271, green: 0.094, blue: 0.016)   // #451804
-    static let errorTextAndIcons = Color(red: 0.659, green: 0.106, blue: 0.157)   // #a81b28
-    static let warningTextAndIcons = Color(red: 0.541, green: 0.310, blue: 0.000)   // #8a4f00
-    static let successTextAndIcons = Color(red: 0.227, green: 0.451, blue: 0.231)   // #3a733b
-    static let secondaryTintFillOnly = Color(red: 0.953, green: 0.902, blue: 0.918)   // #f3e6ea
-    static let primaryButtonPressedDeepRustTheActiveState = Color(red: 0.533, green: 0.180, blue: 0.031)   // #882e08
+    static let pageBackground = Color(red: 0.984, green: 0.969, blue: 0.965)   // #fbf7f6 page background (dust paper)
+    static let cardSurface = Color(red: 0.965, green: 0.937, blue: 0.933)   // #f6efee card surface (sand)
+    static let sectionSurface = Color(red: 0.941, green: 0.906, blue: 0.906)   // #f0e7e7 section surface (dune)
+    static let inkHeadings = Color(red: 0.141, green: 0.090, blue: 0.129)   // #241721 ink / headings
+    static let primaryButtonAndBrand = Color(red: 0.757, green: 0.267, blue: 0.055)   // #c1440e primary button and brand rust
+    static let secondaryBrandColour = Color(red: 0.455, green: 0.086, blue: 0.188)   // #741630 secondary brand colour (wine) — data series 2, secondary highlights
+    static let tertiaryText = Color(red: 0.451, green: 0.337, blue: 0.314)   // #735650 tertiary text
+    static let solidHairlinesBorders = Color(red: 0.863, green: 0.792, blue: 0.780)   // #dccac7 solid hairlines / borders
+    static let accent = Color(red: 0.757, green: 0.267, blue: 0.055)   // #c1440e accent — stat highlights only
+    static let buttonHover = Color(red: 0.604, green: 0.204, blue: 0.035)   // #9a3409 button hover (deep rust)
+    static let darkMediaPanel = Color(red: 0.251, green: 0.082, blue: 0.165)   // #40152a dark media panel
+    static let focusRing = Color(red: 0.757, green: 0.267, blue: 0.055)   // #c1440e focus ring
+    static let inputBorder = Color(red: 0.627, green: 0.494, blue: 0.463)   // #a07e76 input border — fields, checkboxes and radios (3:1)
+    static let bodyText = Color(red: 0.271, green: 0.094, blue: 0.016)   // #451804 body text (ink 80)
+    static let error = Color(red: 0.659, green: 0.106, blue: 0.157)   // #a81b28 error — text and icons
+    static let warning = Color(red: 0.541, green: 0.310, blue: 0.000)   // #8a4f00 warning — text and icons
+    static let success = Color(red: 0.227, green: 0.451, blue: 0.231)   // #3a733b success — text and icons
+    static let secondaryTint = Color(red: 0.953, green: 0.902, blue: 0.918)   // #f3e6ea secondary tint (fill only)
+    static let primaryButtonPressed = Color(red: 0.533, green: 0.180, blue: 0.031)   // #882e08 primary button pressed — deep rust, the active state
 
     // Semantic roles
     static let brandBackground = Color(red: 0.984, green: 0.969, blue: 0.965)

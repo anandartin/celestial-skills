@@ -179,7 +179,8 @@
           "celestial": {
             "base": true,
             "pinned": [
-              "color.action.secondary.background.default"
+              "color.action.secondary.background.default",
+              "color.action.secondary.border"
             ]
           }
         }
@@ -1063,6 +1064,11 @@
           "$type": "color",
           "$value": "{color.neutral.988}",
           "$description": "The label on the secondary button"
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.secondary.300}",
+          "$description": "The secondary button's edge (its own fill)"
         }
       },
       "destructive": {
@@ -3048,7 +3054,7 @@
       },
       "border": {
         "$type": "color",
-        "$value": "{color.action.secondary.background.default}"
+        "$value": "{color.action.secondary.border}"
       }
     },
     "destructive": {

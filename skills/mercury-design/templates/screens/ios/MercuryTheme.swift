@@ -3,23 +3,23 @@ import SwiftUI
 
 extension Color {
     // Palette
-    static let pageBackground = Color(red: 0.984, green: 0.984, blue: 0.988)   // #fbfbfc
-    static let cardSurface = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff
-    static let bandMutedSurface = Color(red: 0.945, green: 0.949, blue: 0.961)   // #f1f2f5
-    static let borderDecorativeHairlinesAndDividers = Color(red: 0.863, green: 0.875, blue: 0.902)   // #dcdfe6
-    static let inkHeadingsAndDarkPanels = Color(red: 0.078, green: 0.086, blue: 0.106)   // #14161b
-    static let bodyText = Color(red: 0.200, green: 0.216, blue: 0.247)   // #33373f
-    static let mutedTextCaptionsHelperPlaceholder = Color(red: 0.361, green: 0.384, blue: 0.439)   // #5c6270
-    static let inputBorderFieldsCheckboxesRadios-3-1 = Color(red: 0.525, green: 0.549, blue: 0.600)   // #868c99
-    static let primaryButtonBrandCobalt = Color(red: 0.145, green: 0.278, blue: 0.816)   // #2547d0
-    static let secondaryBrandColourTealSecondDataSeriesSecondaryHig = Color(red: 0.055, green: 0.478, blue: 0.514)   // #0e7a83
-    static let primaryButtonHover = Color(red: 0.106, green: 0.216, blue: 0.651)   // #1b37a6
-    static let focusRing = Color(red: 0.145, green: 0.278, blue: 0.816)   // #2547d0
-    static let accentActionsLinksAndAgentStates = Color(red: 0.145, green: 0.278, blue: 0.816)   // #2547d0
-    static let cobaltTintSelectedRowsAndRunningStatesFillOnly = Color(red: 0.910, green: 0.929, blue: 0.988)   // #e8edfc
-    static let successTextAndIcons = Color(red: 0.114, green: 0.478, blue: 0.298)   // #1d7a4c
-    static let warningTextAndIcons = Color(red: 0.541, green: 0.353, blue: 0.000)   // #8a5a00
-    static let errorTextAndIcons = Color(red: 0.706, green: 0.137, blue: 0.094)   // #b42318
+    static let pageBackground = Color(red: 0.984, green: 0.984, blue: 0.988)   // #fbfbfc page background
+    static let cardSurface = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff card surface
+    static let bandMutedSurface = Color(red: 0.945, green: 0.949, blue: 0.961)   // #f1f2f5 band / muted surface
+    static let border = Color(red: 0.863, green: 0.875, blue: 0.902)   // #dcdfe6 border — decorative hairlines and dividers
+    static let ink = Color(red: 0.078, green: 0.086, blue: 0.106)   // #14161b ink (headings) and dark panels
+    static let bodyText = Color(red: 0.200, green: 0.216, blue: 0.247)   // #33373f body text
+    static let mutedText = Color(red: 0.361, green: 0.384, blue: 0.439)   // #5c6270 muted text — captions, helper, placeholder
+    static let inputBorder = Color(red: 0.525, green: 0.549, blue: 0.600)   // #868c99 input border — fields, checkboxes, radios (3:1)
+    static let primaryButton = Color(red: 0.145, green: 0.278, blue: 0.816)   // #2547d0 primary button (brand cobalt)
+    static let secondaryBrandColour = Color(red: 0.055, green: 0.478, blue: 0.514)   // #0e7a83 secondary brand colour (teal) — second data series, secondary highlights and age
+    static let primaryButtonHover = Color(red: 0.106, green: 0.216, blue: 0.651)   // #1b37a6 primary button hover
+    static let focusRing = Color(red: 0.145, green: 0.278, blue: 0.816)   // #2547d0 focus ring
+    static let accent = Color(red: 0.145, green: 0.278, blue: 0.816)   // #2547d0 accent — actions, links and agent states
+    static let cobaltTint = Color(red: 0.910, green: 0.929, blue: 0.988)   // #e8edfc cobalt tint — selected rows and running states (fill only)
+    static let success = Color(red: 0.114, green: 0.478, blue: 0.298)   // #1d7a4c success — text and icons
+    static let warning = Color(red: 0.541, green: 0.353, blue: 0.000)   // #8a5a00 warning — text and icons
+    static let error = Color(red: 0.706, green: 0.137, blue: 0.094)   // #b42318 error — text and icons
 
     // Semantic roles
     static let brandBackground = Color(red: 0.984, green: 0.984, blue: 0.988)

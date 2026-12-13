@@ -3,20 +3,20 @@ package com.kilnstudiodesign.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val BrandAccentPrimaryTheSignalOrangeForGraphicsTheActi = Color(0xFFFF4F1F)
-val PrimaryButtonSignalOrangeFillWithAnInk111111Label = Color(0xFFFF4F1F)
-val LinkOrangeRedForInlineLinks451 = Color(0xFFBF3B17)
-val FocusRing2pxWithA2pxOffset = Color(0xFFBF3B17)
-val SecondaryBrandColourSecondDataSeriesAndSecondaryHigh = Color(0xFF1F3D2B)
-val InkText = Color(0xFF111111)
-val PageBackground = Color(0xFFF6F5F1)
-val CardSurfaceCardsInputsMenus = Color(0xFFFFFFFF)
-val MutedTextCaptionsCreditsProjectMetadataWarmGrey = Color(0xFF6B6862)
-val BorderDecorativeHairlineRulesAndDividers = Color(0xFFDCD9D1)
-val InputBorderFieldsCheckboxesAndRadios31 = Color(0xFF8C887F)
-val SuccessTextAndIcons = Color(0xFF2E6B3A)
-val WarningTextAndIcons = Color(0xFF8A5A00)
-val ErrorTextAndIcons = Color(0xFFA8152E)
+val BrandAccentPrimary = Color(0xFFFF4F1F)   // brand accent primary — the signal orange for graphics, the active marker and the
+val PrimaryButton = Color(0xFFFF4F1F)   // primary button — signal orange fill with an ink #111111 label
+val Link = Color(0xFFBF3B17)   // link — orange-red for inline links (4.5:1)
+val FocusRing = Color(0xFFBF3B17)   // focus ring — 2px with a 2px offset
+val SecondaryBrandColour = Color(0xFF1F3D2B)   // secondary brand colour — second data series and secondary highlights
+val InkText = Color(0xFF111111)   // ink text
+val PageBackground = Color(0xFFF6F5F1)   // page background
+val CardSurface = Color(0xFFFFFFFF)   // card surface — cards, inputs, menus
+val MutedText = Color(0xFF6B6862)   // muted text — captions, credits, project metadata (warm grey)
+val Border = Color(0xFFDCD9D1)   // border — decorative hairline rules and dividers
+val InputBorder = Color(0xFF8C887F)   // input border — fields, checkboxes and radios (3:1)
+val Success = Color(0xFF2E6B3A)   // success — text and icons
+val Warning = Color(0xFF8A5A00)   // warning — text and icons
+val Error = Color(0xFFA8152E)   // error — text and icons
 
 // Semantic roles
 val BrandBackground = Color(0xFFF6F5F1)

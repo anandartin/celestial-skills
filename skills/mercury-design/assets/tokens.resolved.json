@@ -149,6 +149,18 @@
       }
     },
     "secondary": {
+      "25": {
+        "$type": "color",
+        "$value": "#fbfbfc",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.secondary.background.default"
+            ]
+          }
+        }
+      },
       "50": {
         "$type": "color",
         "$value": "#f1f8f8"
@@ -220,7 +232,7 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.action.secondary.background.default"
+              "color.action.secondary.border"
             ]
           }
         }
@@ -996,8 +1008,8 @@
         "background": {
           "default": {
             "$type": "color",
-            "$value": "#2547d0",
-            "$description": "The secondary button (outline: its border and label)"
+            "$value": "#fbfbfc",
+            "$description": "The secondary button's fill (outline: the page)"
           },
           "hover": {
             "$type": "color",
@@ -1014,6 +1026,11 @@
           "$type": "color",
           "$value": "#2547d0",
           "$description": "The label on the secondary button"
+        },
+        "border": {
+          "$type": "color",
+          "$value": "#2547d0",
+          "$description": "The outline secondary button's border"
         }
       },
       "destructive": {
@@ -2814,7 +2831,7 @@
       "background": {
         "default": {
           "$type": "color",
-          "$value": "#2547d0"
+          "$value": "#fbfbfc"
         },
         "hover": {
           "$type": "color",
@@ -3414,8 +3431,8 @@
             "background": {
               "default": {
                 "$type": "color",
-                "$value": "#7d95f5",
-                "$description": "The secondary button (outline: its border and label)"
+                "$value": "#0f1115",
+                "$description": "The secondary button's fill (outline: the page)"
               },
               "hover": {
                 "$type": "color",
@@ -3432,6 +3449,11 @@
               "$type": "color",
               "$value": "#7d95f5",
               "$description": "The label on the secondary button"
+            },
+            "border": {
+              "$type": "color",
+              "$value": "#7d95f5",
+              "$description": "The outline secondary button's border"
             }
           },
           "destructive": {

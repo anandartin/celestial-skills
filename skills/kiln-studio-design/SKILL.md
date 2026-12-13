@@ -241,19 +241,24 @@ Design and branding studios that need a portfolio site, case studies and pitch m
 ## Quick-start CSS
 
 ```css
-:root{--bg:#f6f5f1;--surface:#ffffff;--band:#ecebe7;--ink:#111111;--ink-2:#515150;--muted:#6b6862;--line:#dcd9d1;--line-strong:#8c887f;--accent:#ff4f1f;--on-accent:#111111;--button:#ff4f1f;--on-button:#111111;
---display:'Space Grotesk', system-ui, sans-serif;--body:'Inter', system-ui, sans-serif;--mono:'IBM Plex Mono', ui-monospace, monospace;--r:2px;--rc:2px;}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--body);-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0}
+:root{--bg:#f6f5f1;--surface:#ffffff;--band:#ecebe7;--ink:#111111;--ink-2:#515150;--muted:#6b6862;--line:#dcd9d1;--line-strong:#8c887f;--field-border:#8c887f;--accent:#ff4f1f;--on-accent:#111111;--accent-text:#b33716;--accent-soft:#f7ded4;--secondary:#1f3d2b;--on-secondary:#ffffff;--secondary-text:#1f3d2b;--button:#ff4f1f;--on-button:#111111;--button-hover:#df5732;--button-active:#ca5f41;--secondary-bg:#1f3d2b;--secondary-label:#ffffff;--secondary-border:#1f3d2b;--secondary-hover:#1b3425;--focus:#bf3b17;--focus-ink:#bf3b17;--focus-width:2px;--focus-offset:2px;--ok:#2e6b3a;--warn:#8a5a00;--bad:#a8152e;--ok-text:#2e6b3a;--warn-text:#835600;--bad-text:#a8152e;--on-bad:#ffffff;--font-display:'Space Grotesk', system-ui, sans-serif;--font-body:'Inter', system-ui, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, monospace;--display:var(--font-display);--body:var(--font-body);--mono:var(--font-mono);--heading-weight:600;--radius:2px;--r:var(--radius);--radius-card:2px;--rc:var(--radius-card);--shadow:none;--control-height:44px;--input-height:44px;--border-width:1px;--rule-style:solid 1px}
+body { margin:0; background:var(--bg); color:var(--ink); font:400 15px/1.55 var(--font-body); -webkit-font-smoothing:antialiased; }
+h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:-.02em; line-height:1.1; margin:0; }
+p { color:var(--ink-2); margin:0; }
+/* focus: the skill's own ring, on every interactive element */
+:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
+.btn { display:inline-flex; align-items:center; height:var(--control-height); padding:0 18px; border-radius:var(--radius); background:var(--button); color:var(--on-button); font:500 14px/1 var(--font-body); border:var(--border-width) solid transparent; cursor:pointer; text-decoration:none; }
+.btn:hover { background:var(--button-hover); } .btn:active { background:var(--button-active); }
+.btn.secondary { background:var(--secondary-bg); color:var(--secondary-label); border-color:var(--secondary-border); }
+.btn.secondary:hover { background:var(--secondary-hover); }
+.card { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-card); padding:20px; box-shadow:var(--shadow); }
+.input { height:var(--input-height); border:var(--border-width) solid var(--field-border); border-radius:var(--radius); background:var(--surface); padding:0 12px; font:inherit; color:var(--ink); }   /* the input border reads 3:1 on the page */
+.input::placeholder { color:var(--muted); }
+.input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
+.eyebrow { font:500 12px/1 var(--font-mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+.badge { display:inline-flex; align-items:center; height:24px; padding:0 10px; border-radius:999px; font-size:12px; font-weight:500; background:var(--accent-soft); color:var(--accent-text); }
 h1{font-size:clamp(36px,5vw,64px)} h2{font-size:clamp(28px,3.4vw,40px)} h3{font-size:22px}
-p{color:var(--ink-2);margin:0}
-.eyebrow{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:var(--r);background:var(--button);color:var(--on-button);font:500 14px/1 var(--body);border:1px solid transparent;text-decoration:none;cursor:pointer}
-.btn.secondary{background:transparent;color:var(--ink);border-color:var(--line-strong)}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--rc);padding:24px;box-shadow:none}
-.input{height:40px;border:1px solid var(--line-strong);border-radius:var(--r);background:var(--surface);padding:0 12px;font:inherit;color:var(--ink)}
-.input:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px #f7ded4}
-.badge{display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:var(--r);font-size:12px;font-weight:500;background:#f7ded4;color:#b33716}
+.card{padding:24px}
 .logo{display:inline-flex;align-items:center;gap:8px;font:600 19px/1 var(--display)}
 ```
 
@@ -282,9 +287,12 @@ Kiln Studio's dark palette is built from its light colours to dark-mode practice
 | Button label | `#111111` | `#111111` |
 | Secondary | `#1f3d2b` | `#78ba92` |
 | Focus | `#bf3b17` | `#e96c49` |
-| Success | `#2e6b3a` | `#70c280` |
-| Warning | `#8a5a00` | `#e6b04c` |
-| Error | `#a8152e` | `#ec657c` |
+| Success (fills and icons) | `#2e6b3a` | `#70c280` |
+| Success text | `#2e6b3a` | `#70c280` |
+| Warning (fills and icons) | `#8a5a00` | `#e6b04c` |
+| Warning text | `#835600` | `#e6b04c` |
+| Error (fills and icons) | `#a8152e` | `#ec657c` |
+| Error text | `#a8152e` | `#ec657c` |
 
 Rules: follow the user's system setting unless they choose a mode, and remember the choice; on dark, lift with a lighter surface step, not a darker shadow; the same contrast minimums apply (text 4.5:1, UI parts and focus 3:1); use the dark-background logo, and never invert a photo or a full-colour logo.
 
@@ -308,7 +316,7 @@ How an AI agent should build anything with Kiln Studio:
 2. **Actions.** One primary action per view: `#ff4f1f` with a `#111111` label, 2px corners, 44px tall. Next most important: the secondary button (`#1f3d2b` fill, `#ffffff` label). Everything else: outline or ghost.
 3. **Type.** Headings in Space Grotesk at weight 600; body in Inter at 16px; labels in UPPERCASE.
 4. **Surfaces.** Page `#f6f5f1`, cards `#ffffff` with 2px corners, hairlines `#dcd9d1`, field borders `#8c887f`.
-5. **Brand colour scope.** `#ff4f1f` is for links, focus and the primary action; success `#2e6b3a`, warning `#8a5a00` and error `#a8152e` mean state only, always with words or an icon.
+5. **Brand colour scope.** `#ff4f1f` is for links, focus and the primary action; success `#2e6b3a`, warning `#8a5a00` and error `#a8152e` mean state only, always with words or an icon; as text use their text colours (`#2e6b3a`, `#835600`, `#a8152e`), which read 4.5:1 on the page, the cards and their own tints.
 6. **States.** Hover `#df5732`, pressed `#ca5f41`, focus a 2px `#bf3b17` ring, disabled at 45%.
 7. **Check before you finish.** Text at 4.5:1, every control reachable and labelled, targets at least 24px (44px on touch), nothing shown by colour alone, and empty, loading and error states drawn.
 

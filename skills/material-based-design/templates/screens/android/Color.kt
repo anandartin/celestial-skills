@@ -3,32 +3,32 @@ package com.materialbaseddesign.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val BrandAccentPrimaryFilledButtonsLinksSelectedStatesPr = Color(0xFF6750A4)
-val PageBackgroundSurface = Color(0xFFFEF7FF)
-val CardSurfaceSurfaceContainerLowElevatedCardsMenus = Color(0xFFF7F2FA)
-val SectionBandSurfaceContainerNavigationBarsSheetsRails = Color(0xFFF3EDF7)
-val InkTextOnSurfaceHeadingsAndBody = Color(0xFF1D1B20)
-val MutedTextOnSurfaceVariantSupportingTextLabelsIcons = Color(0xFF49454F)
-val InputBorderOutlineTextFieldsOutlinedButtonsCheckboxes = Color(0xFF79747E)
-val BorderOutlineVariantDividersAndOutlinedCards = Color(0xFFCAC4D0)
-val SecondaryBrandColourSecondarySecondDataSeriesQuieter = Color(0xFF625B71)
-val FocusRingSecondary3px2pxOutsideTheElement = Color(0xFF625B71)
-val TertiaryContrastingAccentsForChartsBadgesAndHighlight = Color(0xFF7D5260)
-val PrimaryContainerTintFillForTheFabSelectedChipsAndH = Color(0xFFEADDFF)
-val SecondaryContainerTintFillForTonalButtonsAndTheNavi = Color(0xFFE8DEF8)
-val TertiaryContainerTintFillForContrastingChipsAndCallo = Color(0xFFFFD8E4)
-val ErrorErrorTextIconsAndFieldOutlines = Color(0xFFB3261E)
-val ErrorContainerTintFillForErrorBannersContent410e0bO = Color(0xFFF9DEDC)
-val DarkSurfaceInverseSurfaceSnackbarsAndTooltips = Color(0xFF322F35)
-val LinkOnDarkInversePrimaryActionsOnDarkSurfaces = Color(0xFFD0BCFF)
-val SurfaceContainerHighestFillForFilledFieldsInactiveTr = Color(0xFFE6E0E9)
-val SurfaceContainerHighFillForDialogsTheSearchBarAndP = Color(0xFFECE6F0)
-val ContentOnDarkSurfaceSnackbarAndTooltipTypeInverseOn = Color(0xFFF5EFF7)
-val ContentOnPrimaryContainerFabIconsAndLabels = Color(0xFF21005D)
-val ContentOnSecondaryContainerTonalButtonsChipsAndIndic = Color(0xFF1D192B)
-val ContentOnTertiaryContainerContrastingChips = Color(0xFF31111D)
-val OutlineButtonLabelPrimaryOnThe79747eOutline = Color(0xFF6750A4)
-val TextButtonLabelPrimaryNoContainer = Color(0xFF6750A4)
+val BrandAccent2 = Color(0xFF6750A4)   // brand accent — primary: filled buttons, links, selected states, progress and the
+val PageBackground = Color(0xFFFEF7FF)   // page background — surface
+val CardSurface = Color(0xFFF7F2FA)   // card surface — surface container low: elevated cards, menus
+val SectionBand = Color(0xFFF3EDF7)   // section band — surface container: navigation bars, sheets, rails
+val InkText = Color(0xFF1D1B20)   // ink text — on surface: headings and body
+val MutedText = Color(0xFF49454F)   // muted text — on surface variant: supporting text, labels, icons
+val InputBorder = Color(0xFF79747E)   // input border — outline: text fields, outlined buttons, checkboxes and radios (3:
+val Border = Color(0xFFCAC4D0)   // border — outline variant: dividers and outlined cards
+val SecondaryBrandColour = Color(0xFF625B71)   // secondary brand colour — secondary: second data series, quieter accents; also th
+val FocusRing = Color(0xFF625B71)   // focus ring — secondary, 3px, 2px outside the element
+val Tertiary = Color(0xFF7D5260)   // tertiary — contrasting accents for charts, badges and highlights (graphics)
+val PrimaryContainerTint = Color(0xFFEADDFF)   // primary container tint — fill for the FAB, selected chips and highlighted cards 
+val SecondaryContainerTint = Color(0xFFE8DEF8)   // secondary container tint — fill for tonal buttons and the navigation indicator (
+val TertiaryContainerTint = Color(0xFFFFD8E4)   // tertiary container tint — fill for contrasting chips and callouts (content #3111
+val Error = Color(0xFFB3261E)   // error — error text, icons and field outlines
+val ErrorContainerTint = Color(0xFFF9DEDC)   // error container tint — fill for error banners (content #410e0b on it)
+val DarkSurface = Color(0xFF322F35)   // dark surface — inverse surface: snackbars and tooltips
+val LinkOnDark = Color(0xFFD0BCFF)   // link on dark — inverse primary: actions on dark surfaces
+val SurfaceContainerHighest = Color(0xFFE6E0E9)   // surface container highest — fill for filled fields, inactive tracks and the time
+val SurfaceContainerHigh = Color(0xFFECE6F0)   // surface container high — fill for dialogs, the search bar and pickers
+val ContentOnDarkSurface = Color(0xFFF5EFF7)   // content on dark surface — snackbar and tooltip type (inverse on surface)
+val ContentOnPrimaryContainer = Color(0xFF21005D)   // content on primary container — FAB icons and labels
+val ContentOnSecondary = Color(0xFF1D192B)   // content on secondary container — tonal buttons, chips and indicators
+val ContentOnTertiary = Color(0xFF31111D)   // content on tertiary container — contrasting chips
+val OutlineButtonLabel = Color(0xFF6750A4)   // outline button label — primary, on the #79747e outline
+val TextButtonLabel = Color(0xFF6750A4)   // text button label — primary, no container
 
 // Semantic roles
 val BrandBackground = Color(0xFFFEF7FF)

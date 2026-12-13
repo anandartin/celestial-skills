@@ -206,7 +206,7 @@ Mars's chrome uses very few glyphs (chevrons, a play triangle, the `↑` submit,
 
 - **Weight:** `regular` everywhere (1.5px optical stroke). Use `light` for large 32px+ marks; never `bold`, `fill` or `duotone` — Mars's line work is thin and even.
 - **Size:** 16px inline with text, 20px in buttons and nav, 24px in feature lists. Icons take `currentColor` — black at the same opacity as the text they sit beside, never rust.
-- **Install:** `<script src="https://unpkg.com/@phosphor-icons/web"></script>` then `<i class="ph ph-magnifying-glass"></i>`; or `npm i @phosphor-icons/react` and `<MagnifyingGlass size={16} />`; or inline the SVG from `@phosphor-icons/core/assets/regular/*.svg`.
+- **Install:** `<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>` then `<i class="ph ph-magnifying-glass"></i>`; or `npm i @phosphor-icons/react` and `<MagnifyingGlass size={16} />`; or inline the SVG from `@phosphor-icons/core/assets/regular/*.svg`.
 - **Core set for Mars surfaces:** `magnifying-glass`, `arrow-right`, `arrow-up-right`, `caret-down`, `caret-right`, `play`, `check`, `x`, `plus`, `chat-circle`, `headset`, `phone`, `envelope`, `robot`, `sparkle`, `shield-check`, `lock`, `plugs`, `flow-arrow`, `chart-line-up`, `file-text`, `gear`, `user`, `users`, `globe`, `lightning`, `brain`, `list`, `dots-three`.
 - Pair an icon with a mono eyebrow, not a heading: `CLIP / 01 ▶ Watch a refund handled end to end`.
 
@@ -323,9 +323,12 @@ Mars's dark palette was designed for this skill and checked against the same con
 | Button label | `#ffffff` | `#ffffff` |
 | Secondary | `#741630` | `#e0718f` |
 | Focus | `#c1440e` | `#ee8052` |
-| Success | `#3a733b` | `#7fbf80` |
-| Warning | `#8a4f00` | `#e3a750` |
-| Error | `#a81b28` | `#ef6b74` |
+| Success (fills and icons) | `#3a733b` | `#7fbf80` |
+| Success text | `#376d38` | `#7fbf80` |
+| Warning (fills and icons) | `#8a4f00` | `#e3a750` |
+| Warning text | `#8a4f00` | `#e3a750` |
+| Error (fills and icons) | `#a81b28` | `#ef6b74` |
+| Error text | `#a81b28` | `#ef6b74` |
 
 Rules: follow the user's system setting unless they choose a mode, and remember the choice; on dark, lift with a lighter surface step, not a darker shadow; the same contrast minimums apply (text 4.5:1, UI parts and focus 3:1); use the dark-background logo, and never invert a photo or a full-colour logo.
 
@@ -356,7 +359,7 @@ How an AI agent should build anything with Mars:
 2. **Actions.** One primary action per view: `#c1440e` with a `#ffffff` label, 4px corners, 40px tall. Next most important: the secondary button (`#741630` fill, `#ffffff` label). Everything else: outline or ghost.
 3. **Type.** Headings in IBM Plex Serif at weight 300; body in Inter at 16px; labels in UPPERCASE.
 4. **Surfaces.** Page `#fbf7f6`, cards `#f6efee` with 12px corners, hairlines `#dccac7`, field borders `#a07e76`.
-5. **Brand colour scope.** `#c1440e` is for primary rust for the action and stat numbers; secondary wine for the second series and highlights; success `#3a733b`, warning `#8a4f00` and error `#a81b28` mean state only, always with words or an icon.
+5. **Brand colour scope.** `#c1440e` is for primary rust for the action and stat numbers; secondary wine for the second series and highlights; success `#3a733b`, warning `#8a4f00` and error `#a81b28` mean state only, always with words or an icon; as text use their text colours (`#376d38`, `#8a4f00`, `#a81b28`), which read 4.5:1 on the page, the cards and their own tints.
 6. **States.** Hover `#9a3409`, pressed `#882e08`, focus a 2px `#c1440e` ring, disabled at 45%.
 7. **Check before you finish.** Text at 4.5:1, every control reachable and labelled, targets at least 24px (44px on touch), nothing shown by colour alone, and empty, loading and error states drawn.
 

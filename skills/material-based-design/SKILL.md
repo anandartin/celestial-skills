@@ -282,9 +282,12 @@ Material-based's dark palette comes from its references. The roles are the same 
 | Button label | `#ffffff` | `#111111` |
 | Secondary | `#625b71` | `#ccc2dc` |
 | Focus | `#625b71` | `#ccc2dc` |
-| Success | `#1f8a4c` | `#5fcf8a` |
-| Warning | `#b86e00` | `#f0b35a` |
-| Error | `#b3261e` | `#f2b8b5` |
+| Success (fills and icons) | `#1f8a4c` | `#5fcf8a` |
+| Success text | `#196e3d` | `#5fcf8a` |
+| Warning (fills and icons) | `#b86e00` | `#f0b35a` |
+| Warning text | `#8a5300` | `#f0b35a` |
+| Error (fills and icons) | `#b3261e` | `#f2b8b5` |
+| Error text | `#b3261e` | `#f2b8b5` |
 
 Rules: follow the user's system setting unless they choose a mode, and remember the choice; on dark, lift with a lighter surface step, not a darker shadow; the same contrast minimums apply (text 4.5:1, UI parts and focus 3:1); use the dark-background logo, and never invert a photo or a full-colour logo.
 
@@ -315,7 +318,7 @@ How an AI agent should build anything with Material-based:
 2. **Actions.** One primary action per view: `#6750a4` with a `#ffffff` label, full-pill corners, 40px tall. Next most important: the secondary button (`#625b71` fill, `#ffffff` label). Everything else: outline or ghost.
 3. **Type.** Headings in Roboto at weight 400; body in Roboto at 16px; labels in Sentence case.
 4. **Surfaces.** Page `#fef7ff`, cards `#f7f2fa` with 12px corners, hairlines `#cac4d0`, field borders `#79747e`.
-5. **Brand colour scope.** `#6750a4` is for primary actions, selection, links and the active indicator; success `#1f8a4c`, warning `#b86e00` and error `#b3261e` mean state only, always with words or an icon.
+5. **Brand colour scope.** `#6750a4` is for primary actions, selection, links and the active indicator; success `#1f8a4c`, warning `#b86e00` and error `#b3261e` mean state only, always with words or an icon; as text use their text colours (`#196e3d`, `#8a5300`, `#b3261e`), which read 4.5:1 on the page, the cards and their own tints.
 6. **States.** Hover `#59458d`, pressed `#4e3d7c`, focus a 2px `#625b71` ring, disabled at 45%.
 7. **Check before you finish.** Text at 4.5:1, every control reachable and labelled, targets at least 24px (44px on touch), nothing shown by colour alone, and empty, loading and error states drawn.
 

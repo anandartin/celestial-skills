@@ -257,7 +257,7 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.action.secondary.background.default"
+              "color.action.secondary.border"
             ]
           }
         }
@@ -302,7 +302,7 @@
         "$type": "color",
         "$value": "#0b2224"
       },
-      "975": {
+      "963": {
         "$type": "color",
         "$value": "#1a1e2b",
         "$extensions": {
@@ -310,6 +310,18 @@
             "between": true,
             "pinned": [
               "color.action.secondary.background.hover"
+            ]
+          }
+        }
+      },
+      "975": {
+        "$type": "color",
+        "$value": "#0f1115",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.secondary.background.default"
             ]
           }
         }
@@ -1082,12 +1094,12 @@
         "background": {
           "default": {
             "$type": "color",
-            "$value": "{color.secondary.350}",
-            "$description": "The secondary button (outline: its border and label)"
+            "$value": "{color.secondary.975}",
+            "$description": "The secondary button's fill (outline: the page)"
           },
           "hover": {
             "$type": "color",
-            "$value": "{color.secondary.975}",
+            "$value": "{color.secondary.963}",
             "$description": "The secondary button, hovered"
           },
           "pressed": {
@@ -1100,6 +1112,11 @@
           "$type": "color",
           "$value": "{color.neutral.450}",
           "$description": "The label on the secondary button"
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.secondary.350}",
+          "$description": "The outline secondary button's border"
         }
       },
       "destructive": {
@@ -2909,7 +2926,7 @@
       },
       "border": {
         "$type": "color",
-        "$value": "{color.action.secondary.background.default}"
+        "$value": "{color.action.secondary.border}"
       }
     },
     "destructive": {

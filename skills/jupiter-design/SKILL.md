@@ -289,9 +289,12 @@ Jupiter Admin Kit's dark palette was designed for this skill and checked against
 | Button label | `#ffffff` | `#ffffff` |
 | Secondary | `#a8562f` | `#d98a63` |
 | Focus | `#507992` | `#86abc2` |
-| Success | `#1e7a3e` | `#5ac77f` |
-| Warning | `#8a5a00` | `#e2ad4e` |
-| Error | `#b42318` | `#f0766b` |
+| Success (fills and icons) | `#1e7a3e` | `#5ac77f` |
+| Success text | `#1d743b` | `#5ac77f` |
+| Warning (fills and icons) | `#8a5a00` | `#e2ad4e` |
+| Warning text | `#8a5a00` | `#e2ad4e` |
+| Error (fills and icons) | `#b42318` | `#f0766b` |
+| Error text | `#b42318` | `#f0766b` |
 
 Rules: follow the user's system setting unless they choose a mode, and remember the choice; on dark, lift with a lighter surface step, not a darker shadow; the same contrast minimums apply (text 4.5:1, UI parts and focus 3:1); use the dark-background logo, and never invert a photo or a full-colour logo.
 
@@ -322,7 +325,7 @@ How an AI agent should build anything with Jupiter Admin Kit:
 2. **Actions.** One primary action per view: `#507992` with a `#ffffff` label, 6px corners, 36px tall. Next most important: the secondary button (`#a8562f` fill, `#ffffff` label). Everything else: outline or ghost.
 3. **Type.** Headings in Public Sans at weight 600; body in Public Sans at 16px; labels in Sentence case.
 4. **Surfaces.** Page `#ffffff`, cards `#ffffff` with 12px corners, hairlines `#dbe3e9`, field borders `#8796a1`.
-5. **Brand colour scope.** `#507992` is for primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights; success `#1e7a3e`, warning `#8a5a00` and error `#b42318` mean state only, always with words or an icon.
+5. **Brand colour scope.** `#507992` is for primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights; success `#1e7a3e`, warning `#8a5a00` and error `#b42318` mean state only, always with words or an icon; as text use their text colours (`#1d743b`, `#8a5a00`, `#b42318`), which read 4.5:1 on the page, the cards and their own tints.
 6. **States.** Hover `#3e6077`, pressed `#375469`, focus a 2px `#507992` ring, disabled at 45%.
 7. **Check before you finish.** Text at 4.5:1, every control reachable and labelled, targets at least 24px (44px on touch), nothing shown by colour alone, and empty, loading and error states drawn.
 

@@ -3,25 +3,25 @@ package com.marsdesign.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val PageBackgroundDustPaper = Color(0xFFFBF7F6)
-val CardSurfaceSand = Color(0xFFF6EFEE)
-val SectionSurfaceDune = Color(0xFFF0E7E7)
-val InkHeadings = Color(0xFF241721)
-val PrimaryButtonAndBrandRust = Color(0xFFC1440E)
-val SecondaryBrandColourWineDataSeries2SecondaryHighligh = Color(0xFF741630)
-val TertiaryText = Color(0xFF735650)
-val SolidHairlinesBorders = Color(0xFFDCCAC7)
-val AccentStatHighlightsOnly = Color(0xFFC1440E)
-val ButtonHoverDeepRust = Color(0xFF9A3409)
-val DarkMediaPanel = Color(0xFF40152A)
-val FocusRing = Color(0xFFC1440E)
-val InputBorderFieldsCheckboxesAndRadios31 = Color(0xFFA07E76)
-val BodyTextInk80 = Color(0xFF451804)
-val ErrorTextAndIcons = Color(0xFFA81B28)
-val WarningTextAndIcons = Color(0xFF8A4F00)
-val SuccessTextAndIcons = Color(0xFF3A733B)
-val SecondaryTintFillOnly = Color(0xFFF3E6EA)
-val PrimaryButtonPressedDeepRustTheActiveState = Color(0xFF882E08)
+val PageBackground = Color(0xFFFBF7F6)   // page background (dust paper)
+val CardSurface = Color(0xFFF6EFEE)   // card surface (sand)
+val SectionSurface = Color(0xFFF0E7E7)   // section surface (dune)
+val InkHeadings = Color(0xFF241721)   // ink / headings
+val PrimaryButtonAndBrand = Color(0xFFC1440E)   // primary button and brand rust
+val SecondaryBrandColour = Color(0xFF741630)   // secondary brand colour (wine) — data series 2, secondary highlights
+val TertiaryText = Color(0xFF735650)   // tertiary text
+val SolidHairlinesBorders = Color(0xFFDCCAC7)   // solid hairlines / borders
+val Accent = Color(0xFFC1440E)   // accent — stat highlights only
+val ButtonHover = Color(0xFF9A3409)   // button hover (deep rust)
+val DarkMediaPanel = Color(0xFF40152A)   // dark media panel
+val FocusRing = Color(0xFFC1440E)   // focus ring
+val InputBorder = Color(0xFFA07E76)   // input border — fields, checkboxes and radios (3:1)
+val BodyText = Color(0xFF451804)   // body text (ink 80)
+val Error = Color(0xFFA81B28)   // error — text and icons
+val Warning = Color(0xFF8A4F00)   // warning — text and icons
+val Success = Color(0xFF3A733B)   // success — text and icons
+val SecondaryTint = Color(0xFFF3E6EA)   // secondary tint (fill only)
+val PrimaryButtonPressed = Color(0xFF882E08)   // primary button pressed — deep rust, the active state
 
 // Semantic roles
 val BrandBackground = Color(0xFFFBF7F6)

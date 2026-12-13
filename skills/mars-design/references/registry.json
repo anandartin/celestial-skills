@@ -52,6 +52,7 @@
     "color.action.secondary.background.hover",
     "color.action.secondary.background.pressed",
     "color.action.secondary.text",
+    "color.action.secondary.border",
     "color.action.destructive.background.default",
     "color.action.destructive.background.hover",
     "color.action.destructive.background.pressed",

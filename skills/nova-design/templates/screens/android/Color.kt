@@ -3,24 +3,24 @@ package com.novadesign.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val PageBackgroundNovaLight = Color(0xFFFAFCFE)
-val CardSurfaceNovaWhite = Color(0xFFFFFFFF)
-val SectionBandNovaLightGrey = Color(0xFFF5F5F5)
-val InkTextNovaPrimaryBlack = Color(0xFF0A0908)
-val SecondaryBrandColourSkyBlueFillOnlySecondaryButtons = Color(0xFF7EE3FF)
-val MutedTextSecondaryTextNovaMediumDarkGrey = Color(0xFF66666E)
-val PlaceholderAndHelperNovaMediumGrey = Color(0xFF6B6B71)
-val BorderHairlineNovaMediumLightGrey = Color(0xFFE6E6E9)
-val BrandAccentPrimaryActionsAndLinksNovaPrimaryBlue = Color(0xFF3C4EEE)
-val ButtonHoverNovaPrimaryBlue200 = Color(0xFF303CBD)
-val PrimaryButtonPressedNovaPrimaryBlue400 = Color(0xFF232C8C)
-val SecondaryButtonLabelOnSkyBlueNovaPrimaryBlue400 = Color(0xFF232C8C)
-val OutlineButtonLabelNovaPrimaryBlue400 = Color(0xFF232C8C)
-val DarkSurfaceAndInputBorderNovaDarkGrey = Color(0xFF181D21)
-val Success = Color(0xFF06824C)
-val WarningAmber = Color(0xFFA66100)
-val Error = Color(0xFFCC3C1D)
-val BodyTextLongFormCopy = Color(0xFF4A4A68)
+val PageBackground = Color(0xFFFAFCFE)   // page background (Nova Light)
+val CardSurface = Color(0xFFFFFFFF)   // card surface (Nova White)
+val SectionBand = Color(0xFFF5F5F5)   // section band (Nova Light Grey)
+val InkText = Color(0xFF0A0908)   // ink text (Nova Primary Black)
+val SecondaryBrandColour = Color(0xFF7EE3FF)   // secondary brand colour (sky blue, fill only) — secondary buttons and highlights 
+val MutedText = Color(0xFF66666E)   // muted text — secondary text (Nova Medium Dark Grey)
+val PlaceholderAndHelper = Color(0xFF6B6B71)   // placeholder and helper (Nova Medium Grey)
+val BorderHairline = Color(0xFFE6E6E9)   // border hairline (Nova Medium Light Grey)
+val BrandAccent2 = Color(0xFF3C4EEE)   // brand accent — primary actions and links (Nova Primary Blue)
+val ButtonHover = Color(0xFF303CBD)   // button hover (Nova Primary Blue 200)
+val PrimaryButtonPressed = Color(0xFF232C8C)   // primary button pressed (Nova Primary Blue 400)
+val SecondaryButtonLabel = Color(0xFF232C8C)   // secondary button label — on sky blue (Nova Primary Blue 400)
+val OutlineButtonLabel = Color(0xFF232C8C)   // outline button label (Nova Primary Blue 400)
+val DarkSurfaceAndInput = Color(0xFF181D21)   // dark surface and input border (Nova Dark Grey)
+val Success = Color(0xFF06824C)   // success
+val WarningAmber = Color(0xFFA66100)   // warning amber
+val Error = Color(0xFFCC3C1D)   // error
+val BodyText = Color(0xFF4A4A68)   // body text — long-form copy
 
 // Semantic roles
 val BrandBackground = Color(0xFFFAFCFE)

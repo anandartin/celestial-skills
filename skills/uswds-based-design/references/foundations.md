@@ -181,10 +181,11 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.action.primary.background.hover` | `color.brand.750` | `#1a4480` | The primary button, hovered |
 | `color.action.primary.background.pressed` | `color.brand.925` | `#162e51` | The primary button, pressed |
 | `color.action.primary.text` | `color.white` | `#ffffff` | The label on the primary button |
-| `color.action.secondary.background.default` | `color.secondary.750` | `#005ea2` | The secondary button (outline: its border and label) |
+| `color.action.secondary.background.default` | `color.white` | `#ffffff` | The secondary button's fill (outline: the page) |
 | `color.action.secondary.background.hover` | `color.secondary.150` | `#e6eff6` | The secondary button, hovered |
 | `color.action.secondary.background.pressed` | `color.secondary.175` | `#d1e2ee` | The secondary button, pressed |
 | `color.action.secondary.text` | `color.neutral.625` | `#005ea2` | The label on the secondary button |
+| `color.action.secondary.border` | `color.secondary.750` | `#005ea2` | The outline secondary button's border |
 | `color.action.destructive.background.default` | `color.error.700` | `#b50909` | A button that deletes or cannot be undone |
 | `color.action.destructive.background.hover` | `color.error.750` | `#9c0808` | The destructive button, hovered |
 | `color.action.destructive.background.pressed` | `color.error.800` | `#8a0707` | The destructive button, pressed |
@@ -226,11 +227,11 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `button.primary.background.hover` | `color.action.primary.background.hover` | `#1a4480` |
 | `button.primary.background.pressed` | `color.action.primary.background.pressed` | `#162e51` |
 | `button.primary.text` | `color.action.primary.text` | `#ffffff` |
-| `button.secondary.background.default` | `color.action.secondary.background.default` | `#005ea2` |
+| `button.secondary.background.default` | `color.action.secondary.background.default` | `#ffffff` |
 | `button.secondary.background.hover` | `color.action.secondary.background.hover` | `#e6eff6` |
 | `button.secondary.background.pressed` | `color.action.secondary.background.pressed` | `#d1e2ee` |
 | `button.secondary.text` | `color.action.secondary.text` | `#005ea2` |
-| `button.secondary.border` | `color.action.secondary.background.default` | `#005ea2` |
+| `button.secondary.border` | `color.action.secondary.border` | `#005ea2` |
 | `button.destructive.background.default` | `color.action.destructive.background.default` | `#b50909` |
 | `button.destructive.background.hover` | `color.action.destructive.background.hover` | `#9c0808` |
 | `button.destructive.background.pressed` | `color.action.destructive.background.pressed` | `#8a0707` |
