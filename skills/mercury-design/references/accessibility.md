@@ -70,7 +70,7 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 | template | Starter screens and documents (`template:starters`) | Failed | Not tested | Not tested | Not tested | Not tested |
 
 - **Data colours (chart.1–6) — Contrast:** Failed. 4 of 12 below their need: chart.3 (light, 2.67:1), chart.6 (light, 1.50:1), chart.3 (dark, 2.85:1), chart.6 (dark, 1.50:1); give those series a direct label or a pattern as well.
-- **Core components (50) — Contrast:** Failed. 3 of 64 below their need: action.secondary.text (light, 1.00:1), feedback.info.text (light, 4.36:1), action.secondary.text (dark, 1.00:1).
+- **Core components (50) — Contrast:** Failed. 1 of 66 below their need: feedback.info.text (light, 4.36:1).
 - **Approval card — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
 - **Approval card — Keyboard behaviour:** Failed. 2 elements look like a button or control but aren't a real button, field or link with an address, so the keyboard can't reach them.
 - **Agent card — Contrast:** Not tested. 2 fixed colours in the markup, not checked.
@@ -82,14 +82,12 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 - **Starter screens and documents — Accessible names:** Not tested. Generated pages are not checked as pages yet.
 
 ### Colour roles by use
-Each interface role is checked for its use against the surfaces it sits on, in light and dark: 63 of 70 uses pass; the rest are below (the hardest pair shown). The Foundations tab lists every use.
+Each interface role is checked for its use against the surfaces it sits on, in light and dark: 67 of 72 uses pass; the rest are below (the hardest pair shown). The Foundations tab lists every use.
 
 | Mode | Role | Points at | Use | Against | Ratio | Needs | Status |
 |---|---|---|---|---|---|---|---|
-| light | `color.action.secondary.text` | `color.neutral.750` | label | `color.action.secondary.background.default` | 1.00:1 | 4.5:1 | Failed |
 | light | `color.feedback.info.text` | `color.info.600` | text | `color.feedback.info.subtle` | 4.36:1 | 4.5:1 | Failed |
 | light | `color.chart.3` | `color.brand.450` | graphic | `color.background.canvas` | 2.67:1 | 3:1 | Failed |
 | light | `color.chart.6` | `color.brand.275` | graphic | `color.background.canvas` | 1.50:1 | 3:1 | Failed |
-| dark | `color.action.secondary.text` | `color.neutral.450` | label | `color.action.secondary.background.default` | 1.00:1 | 4.5:1 | Failed |
 | dark | `color.chart.3` | `color.brand.650` | graphic | `color.background.canvas` | 2.85:1 | 3:1 | Failed |
 | dark | `color.chart.6` | `color.brand.850` | graphic | `color.background.canvas` | 1.50:1 | 3:1 | Failed |
