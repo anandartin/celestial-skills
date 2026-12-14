@@ -91,6 +91,9 @@
   --jupiter-warn: var(--warn);
   --jupiter-bad: var(--bad);
 
+  /* the names Jupiter Admin Kit's own SKILL.md text uses in its CSS examples */
+  --radius-control: 6px;
+
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {

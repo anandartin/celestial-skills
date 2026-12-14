@@ -36,10 +36,9 @@ This skill describes an interface language adapted from Material Design 3 and it
 **Logo:** none. This skill uses a placeholder mark. Replace it with your own product's logo; never use Google or Material logos.
 
 ## Brand colours
+Two brand colours balance every Material-based output. **Primary** `#6750a4` — the primary action, outline buttons (border `#79747e`, label `#6750a4`), the logo and the key figure. **Secondary** `#625b71` — the secondary button (`#625b71` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#625b71` where it is text. Never give the two equal weight side by side.
 
-- **Primary — #6750a4.** Filled buttons, links, selected states, progress and the active indicator. Text on it is #ffffff.
-- **Secondary brand colour — #625b71.** Quieter accents, the second data series, and the focus ring. Its container #e8def8 fills tonal buttons and navigation indicators.
-- **Tertiary — #7d5260.** Contrast for charts, badges and highlights; its container #ffd8e4 fills contrasting chips.
+**Button states** — every type has the same six states, each from its own colour: primary `#6750a4` → hover `#59458d` → active `#4e3d7c`; secondary `#625b71` → `#544e61` → `#4a4556`; outline fill → `#f1eaf2` → `#e6dfe8`; ghost → `#f1eaf2` → `#e8e1e9`. Focus-visible is a 2px `#625b71` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 
 ## Color Tokens
 
@@ -89,12 +88,19 @@ Always pair a colour with its on-colour: text on primary is #ffffff, text on a c
 Family: **Roboto** (Google Fonts, Apache 2.0) for every role; **Roboto Mono** for code. Headlines stay at 400 — hierarchy comes from size, not weight. Labels on buttons, chips and tabs use Label large.
 
 ## Brand assets
+### Logo
+**Placeholder.** No logo was supplied, so this skill uses an initial tile on the accent and the brand name in the display face. Don’t invent a symbol; replace the placeholder with the brand’s logo files (including its dark-background version) when you have them. The placeholder is `assets/logo-placeholder.svg`.
 
-| Asset | Detail |
-| --- | --- |
-| Logo | Placeholder mark — supply your own |
-| Display and body font | Roboto 400 and 500 — Google Fonts, Apache License 2.0 |
-| Mono | Roboto Mono 400 — Google Fonts, Apache License 2.0 |
+### Fonts
+| Family | Used for | Weights | Source and licence |
+|---|---|---|---|
+| Roboto | Display, Body | 400, 500, 600, 700 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Roboto |
+| Roboto Mono | Mono | 400 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Roboto+Mono |
+
+Load every family at once with `assets/fonts/fonts.css`. In decks and documents, install the same families (or embed them) before you start; if a family is missing, use the closest system face and say so.
+
+### Using these assets
+The logo, its dark version and any supplied font files belong to their owners. Use them only to make Material-based work, as they are, and keep the font licences. The asset files sit beside this file in `assets/` (in the download and the public repository); a linked copy lists each one's web address under *Files with this skill*.
 
 ## Icons
 
@@ -259,11 +265,6 @@ h1 { font: 400 32px/40px Roboto, sans-serif; letter-spacing: 0; }
 .card { background: #f7f2fa; border-radius: 12px; padding: 16px; box-shadow: 0 1px 2px rgba(0,0,0,.3), 0 1px 3px 1px rgba(0,0,0,.15); }
 ```
 
-## Brand colours
-Two brand colours balance every Material-based output. **Primary** `#6750a4` — the primary action, outline buttons (border `#79747e`, label `#6750a4`), the logo and the key figure. **Secondary** `#625b71` — the secondary button (`#625b71` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#625b71` where it is text. Never give the two equal weight side by side.
-
-**Button states** — every type has the same six states, each from its own colour: primary `#6750a4` → hover `#59458d` → active `#4e3d7c`; secondary `#625b71` → `#544e61` → `#4a4556`; outline fill → `#f1eaf2` → `#e6dfe8`; ghost → `#f1eaf2` → `#e8e1e9`. Focus-visible is a 2px `#625b71` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
-
 ## Dark mode
 Material-based's dark palette comes from its references. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `assets/tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
 
@@ -336,21 +337,6 @@ These apply at every level: tokens, components, patterns and templates. Celestia
 4. **Respect locked values and overrides.** 14 values are locked by core (spacing grid, motion, accessibility, the size ladders). Documented overrides: `control-height-field` = 56px (Matches the reference: Material text fields are 56px (16px top + 24px line + 16px bottom)); `radius-field` = 4px (Matches the reference: text fields use the extra-small corner while buttons are full pills); `focus-ring-width` = 3px, 2px outside (Matches the reference: the Material focus ring is 3px in the secondary colour, offset 2px); `state-layers` = hover 8%, focus 12%, pressed 12%, dragged 16% (Matches the reference: interaction is shown with on-colour state layers, not darker fills); `radius-overlay` = 28px (Matches the reference: dialogs and sheets use the extra-large 28px corner). Don't change them; if one seems wrong, say so.
 5. **Compose from components and patterns.** A pattern is made of components and lists every one it uses (content components such as `core:heading`, `core:text` and `core:image` included). A template is made of components and patterns: mark each section that is a pattern with `data-pattern="<pattern id>"` (this skill's patterns above, or the core ones in `references/patterns.md`, such as `pattern:core-hero`), place a component with `data-component`, and mark any other heading, text, image or logo with `data-content="core:<component>"`. Leave no loose piece: the validator refuses a pattern with no components and a template piece that is neither.
 6. **Flag what is missing.** If you need a token, component, pattern or template Material-based doesn't have, say so and propose it as an extension (a new component with its atomic level and dependencies, a named colour with its job, or an override with a reason). Don't invent it inline.
-
-## Brand assets
-### Logo
-**Placeholder.** No logo was supplied, so this skill uses an initial tile on the accent and the brand name in the display face. Don’t invent a symbol; replace the placeholder with the brand’s logo files (including its dark-background version) when you have them. The placeholder is `assets/logo-placeholder.svg`.
-
-### Fonts
-| Family | Used for | Weights | Source and licence |
-|---|---|---|---|
-| Roboto | Display, Body | 400, 500, 600, 700 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Roboto |
-| Roboto Mono | Mono | 400 | Google Fonts, free under the open licence shown at https://fonts.google.com/specimen/Roboto+Mono |
-
-Load every family at once with `assets/fonts/fonts.css`. In decks and documents, install the same families (or embed them) before you start; if a family is missing, use the closest system face and say so.
-
-### Using these assets
-The logo, its dark version and any supplied font files belong to their owners. Use them only to make Material-based work, as they are, and keep the font licences. The asset files sit beside this file in `assets/` (in the download and the public repository); a linked copy lists each one's web address under *Files with this skill*.
 
 ## Reference files
 This file holds what every Material-based task needs. The detail is in files beside it — open one when a task calls for it:

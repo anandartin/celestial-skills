@@ -269,7 +269,7 @@ p { color:var(--ink-2); margin:0; }
 .input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
 .eyebrow { font:500 12px/1 var(--font-mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
 .badge { display:inline-flex; align-items:center; height:24px; padding:0 10px; border-radius:999px; font-size:12px; font-weight:500; background:var(--accent-soft); color:var(--accent-text); }
-h1{font-size:clamp(36px,5vw,64px)} h2{font-size:clamp(28px,3.4vw,40px)} h3{font-size:22px}
+h1{font-size:clamp(43px,6.25vw,80px)} h2{font-size:clamp(28px,3.13vw,40px)} h3{font-size:clamp(23px,2.19vw,28px)}
 .card{padding:16px}
 .logo{display:inline-flex;align-items:center;gap:8px;font:700 19px/1 var(--body);letter-spacing:-.03em}
 ```

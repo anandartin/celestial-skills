@@ -91,6 +91,42 @@
   --mars-warn: var(--warn);
   --mars-bad: var(--bad);
 
+  /* the names Mars's own SKILL.md text uses in its CSS examples */
+  --mars-ink-80: var(--ink-2);
+  --mars-ink-60: var(--muted);
+  --mars-ink-50: #8d6e67;
+  --mars-ink-20: var(--line);
+  --mars-ink-10: #e6d6d4;
+  --mars-ink-5: #f0e4e3;
+  --mars-white: var(--on-accent);
+  --mars-dust: var(--bg);
+  --mars-dune: var(--band);
+  --mars-sand: var(--surface);
+  --mars-canvas: #ebdcda;
+  --mars-linen: #e3d0cd;
+  --mars-clay: #d9c3bf;
+  --mars-beige: #d6c0bb;
+  --mars-rust: var(--accent);
+  --mars-rust-15: rgba(193, 68, 14, 0.15);
+  --mars-wine: var(--secondary);
+  --mars-wine-10: #f3e6ea;
+  --mars-rust-deep: var(--button-hover);
+  --mars-focus: var(--accent);
+  --mars-deep-wine: #40152a;
+  --mars-deep-wine-dark: var(--ink);
+  --mars-positive: var(--ok);
+  --mars-negative: var(--bad);
+  --font-serif: "IBM Plex Serif", "Newsreader", Georgia, serif;
+  --font-sans: "Inter", "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --radius-control: 4px;
+  --paper: var(--bg);
+  --dune: var(--band);
+  --sand: var(--surface);
+  --rust: var(--accent);
+  --hover: var(--button-hover);
+  --serif: "IBM Plex Serif","Newsreader",Georgia,serif;
+  --sans: "Inter","Hanken Grotesk",system-ui,sans-serif;
+
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {

@@ -91,6 +91,37 @@
   --nova-warn: var(--warn);
   --nova-bad: var(--bad);
 
+  /* the names Nova's own SKILL.md text uses in its CSS examples */
+  --nova-light: var(--bg);
+  --nova-white: var(--surface);
+  --nova-light-grey: var(--band);
+  --nova-extra-light-grey: #F8F8F8;
+  --nova-medium-light-grey: var(--line);
+  --nova-dark-grey: var(--line-strong);
+  --nova-primary-black: var(--ink);
+  --nova-medium-dark-grey: var(--muted);
+  --nova-medium-grey: #6B6B71;
+  --nova-text-body: var(--ink-2);
+  --nova-primary-blue: var(--accent);
+  --nova-primary-blue-200: var(--button-hover);
+  --nova-primary-blue-400: var(--on-secondary);
+  --nova-sky-blue: var(--secondary);
+  --nova-sky-blue-200: #5AC8FA;
+  --nova-sky-blue-400: #3D9AC5;
+  --nova-light-green: #8FFFB1;
+  --nova-light-green-200: #6FE392;
+  --nova-light-green-400: #42A260;
+  --nova-chip-blue: #D9E8FF;
+  --nova-chip-cyan: #C5EEF9;
+  --nova-chip-pink: #FAD8F3;
+  --nova-chip-orange: #F8E3CA;
+  --nova-chip-teal: #9EF0F0;
+  --nova-chip-purple: #E8DAFF;
+  --nova-chip-cool: #DDE1E6;
+  --nova-amber: var(--warn);
+  --nova-font: "Poppins", system-ui, sans-serif;
+  --nova-font-alt: "Work Sans", system-ui, sans-serif;
+
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {

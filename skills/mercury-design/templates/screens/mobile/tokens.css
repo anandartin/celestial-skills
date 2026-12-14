@@ -88,6 +88,9 @@
   --mercury-warn: var(--warn);
   --mercury-bad: var(--bad);
 
+  /* the names Mercury's own SKILL.md text uses in its CSS examples */
+  --radius-control: 8px;
+
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {

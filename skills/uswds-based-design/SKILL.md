@@ -186,7 +186,7 @@ Layout family: **feature landing — hero, feature grid, stats, pricing, FAQ**.
 
 **States** (core anatomy, brand values) — hover `#1a4480` (label 9.6:1), active `#162e51` + 1px nudge, focus-visible 2px `#0076d6` ring offset 2px (4.6:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (`#d83933`) hovers to `#b50909` and presses to `#a42b27`; outline hovers to `#e6eff6` and presses to `#d1e2ee` with its border in `#005ea2`; dark hovers to `#494949`; ghost hovers to `#f1f1f1` and presses to `#e8e8e8`. Focus, disabled and loading are the same for every type. Fields: hover border `#1b1b1b`, focus border + 3px soft ring in the focus colour, error `#b50909` border plus icon and written fix, success `#216e1f`, disabled on `#f0f0f0`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
 
-**Secondary button** — outline: transparent, 1px `#005ea2` border, text `#005ea2`, same geometry. **Accent button** — bg `#d83933`, text `#ffffff`. **Outline** — transparent, 1px `#005ea2` border, text `#b8302b`; hover bg `#f0f0f0`. **Ghost** — no border, hover bg `#f0f0f0`.
+**Secondary button** — outline: transparent, 1px `#005ea2` border, text `#005ea2`, same geometry. **Accent button** — bg `#d83933`, text `#ffffff`. **Outline** — transparent, 1px `#005ea2` border, text `#005ea2`; hover bg `#f0f0f0`. **Ghost** — no border, hover bg `#f0f0f0`.
 
 *As the reference shows it — In USWDS: a square white 40px field with a 1px dark gray border, the label and hint above it; errors add a 4px dark red border.*
 
@@ -273,7 +273,7 @@ p { color:var(--ink-2); margin:0; }
 .input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
 .eyebrow { font:500 12px/1 var(--font-mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
 .badge { display:inline-flex; align-items:center; height:24px; padding:0 10px; border-radius:999px; font-size:12px; font-weight:500; background:var(--accent-soft); color:var(--accent-text); }
-h1{font-size:clamp(36px,5vw,64px)} h2{font-size:clamp(28px,3.4vw,40px)} h3{font-size:22px}
+h1{font-size:39px} h2{font-size:39px} h3{font-size:21px}
 .card{padding:24px}
 .logo{display:inline-flex;align-items:center;gap:8px;font:700 19px/1 var(--display)}
 ```
