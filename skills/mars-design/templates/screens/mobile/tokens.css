@@ -124,6 +124,9 @@
   --sand: var(--surface);
   --rust: var(--accent);
   --hover: var(--button-hover);
+  --wine: var(--secondary);
+  --wine-hover: var(--secondary-hover);
+  --on-brand: var(--on-accent);
   --serif: "IBM Plex Serif","Newsreader",Georgia,serif;
   --sans: "Inter","Hanken Grotesk",system-ui,sans-serif;
 

@@ -165,9 +165,9 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.text.secondary` | `color.neutral.550` | `#586873` | Captions, hints and help text |
 | `color.text.disabled` | `color.neutral.250` | `#b4bbc0` | Disabled text: secondary text at 45% over the canvas. Exempt from contrast; components still draw disabled with opacity |
 | `color.text.inverse` | `color.white` | `#ffffff` | Text on the inverse background |
-| `color.text.link` | `color.brand.600` | `#507992` | Text links |
-| `color.text.link-visited` | `color.brand.650` | `#974d2a` | Visited links |
-| `color.text.on-selected` | `color.brand.625` | `#486d83` | Text and icons on the selected surface |
+| `color.text.link` | `color.brand.650` | `#3e6077` | Text links |
+| `color.text.link-visited` | `color.brand.625` | `#974d2a` | Visited links |
+| `color.text.on-selected` | `color.brand.613` | `#486d83` | Text and icons on the selected surface |
 | `color.icon.primary` | `color.neutral.925` | `#1c2830` | Icons beside primary text and on their own |
 | `color.icon.secondary` | `color.neutral.550` | `#586873` | Icons beside secondary text |
 | `color.icon.disabled` | `color.neutral.250` | `#b4bbc0` | Disabled icons. Exempt from contrast |
@@ -178,7 +178,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.border.selected` | `color.brand.600` | `#507992` | The selected item, tab or tile |
 | `color.border.error` | `color.error.700` | `#b42318` | A field with an error, always with a message |
 | `color.action.primary.background.default` | `color.brand.600` | `#507992` | The primary button |
-| `color.action.primary.background.hover` | `color.brand.675` | `#3e6077` | The primary button, hovered |
+| `color.action.primary.background.hover` | `color.brand.650` | `#3e6077` | The primary button, hovered |
 | `color.action.primary.background.pressed` | `color.brand.750` | `#375469` | The primary button, pressed |
 | `color.action.primary.text` | `color.white` | `#ffffff` | The label on the primary button |
 | `color.action.secondary.background.default` | `color.secondary.600` | `#a8562f` | The secondary button |
@@ -274,7 +274,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `badge.error.text` | `color.feedback.error.text` | `#b42318` |
 | `badge.info.background` | `color.feedback.info.subtle` | `#e0e7f8` |
 | `badge.info.text` | `color.feedback.info.text` | `#2d5dc6` |
-| `link.text.default` | `color.text.link` | `#507992` |
+| `link.text.default` | `color.text.link` | `#3e6077` |
 | `link.text.visited` | `color.text.link-visited` | `#974d2a` |
 | `nav.item.text` | `color.text.body` | `#34434d` |
 | `nav.item.hover.background` | `color.surface.hover` | `#f1f2f3` |

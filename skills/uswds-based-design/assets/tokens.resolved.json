@@ -3671,12 +3671,12 @@
     "secondary-brand-colour": {
       "$type": "color",
       "$value": "#d83933",
-      "$description": "secondary brand colour — secondary: the red secondary button fill with a white label, chart series and highlight shapes (graphics; never text)"
+      "$description": "secondary brand colour — secondary: chart series, highlight shapes and the accent button fill with a white label (graphics; never text). The secondary button is"
     },
-    "secondary-button-hover": {
+    "secondary-hover": {
       "$type": "color",
       "$value": "#b50909",
-      "$description": "secondary button hover — secondary-dark"
+      "$description": "secondary hover — the accent button, hovered (secondary-dark)"
     },
     "visited-link": {
       "$type": "color",

@@ -16,7 +16,7 @@ Jupiter Admin Kit applies to every output. When asked for a deck, a document, a 
 | Ink 2 | `#34434d` | Secondary text |
 | Muted | `#586873` | Captions, footers, axis labels |
 | Line | `#dbe3e9` | Rules, borders, chart gridlines |
-| Accent | `#507992` | One highlight per slide or page (primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights) |
+| Accent | `#507992` | One highlight per slide or page (primary blue-grey for actions and data (links in its deeper shade); secondary terracotta for the second series and highlights) |
 | On accent | `#ffffff` | Text on the accent |
 | Secondary | `#a8562f` | Second brand colour: the second data series and secondary highlights, about one part to four of the primary |
 | Success / warning / error | `#1e7a3e / #8a5a00 / #b42318` | Status only, never decoration |

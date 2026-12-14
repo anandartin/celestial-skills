@@ -61,8 +61,8 @@ Sample copy in the brand voice: eyebrow `Apply online` · headline "Check if you
   --uswds-primary-button-hover: #1a4480;   /* primary button hover — primary-dark */
   --uswds-primary-button-pressed: #162e51;   /* primary button pressed — primary-darker */
   --uswds-primary-tint: #d9e8f6;   /* primary tint — primary-lighter: selected rows and highlighted panels (fill only) */
-  --uswds-secondary-brand-colour: #d83933;   /* secondary brand colour — secondary: the red secondary button fill with a white label, chart series and highlight shapes (graphics; never text) */
-  --uswds-secondary-button-hover: #b50909;   /* secondary button hover — secondary-dark */
+  --uswds-secondary-brand-colour: #d83933;   /* secondary brand colour — secondary: chart series, highlight shapes and the accent button fill with a white label (graphics; never text). The secondary button is the blue outline */
+  --uswds-secondary-hover: #b50909;   /* secondary hover — the accent button, hovered (secondary-dark) */
   --uswds-visited-link: #54278f;   /* visited link */
   --uswds-focus-ring: #0076d6;   /* focus ring — 4px outline, no offset */
   --uswds-success: #216e1f;   /* success — success-darker: text and icons */

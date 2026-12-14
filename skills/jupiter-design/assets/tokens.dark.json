@@ -8,7 +8,7 @@
     "depth": "Hairline",
     "contrast": "Standard"
   },
-  "accent-scope": "primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights",
+  "accent-scope": "primary blue-grey for actions and data (links in its deeper shade); secondary terracotta for the second series and highlights",
   "color": {
     "brand": {
       "50": {

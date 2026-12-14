@@ -29,6 +29,7 @@ Every WCAG 2.2 Level A and AA success criterion (55 of 55; 4.1.1 Parsing is obso
 | ink / headings | `#241721` on `#fbf7f6` | 16.18:1 | 4.5:1 | Pass |
 | ink / headings | `#241721` on `#f6efee` | 15.17:1 | 4.5:1 | Pass |
 | ink / headings | `#241721` on `#f0e7e7` | 14.18:1 | 4.5:1 | Pass |
+| secondary brand colour · chart | `#741630` on `#fbf7f6` | 10.39:1 | 3:1 | Pass |
 | tertiary text | `#735650` on `#fbf7f6` | 6.21:1 | 4.5:1 | Pass |
 | tertiary text | `#735650` on `#f6efee` | 5.83:1 | 4.5:1 | Pass |
 | tertiary text | `#735650` on `#f0e7e7` | 5.44:1 | 4.5:1 | Pass |

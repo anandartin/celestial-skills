@@ -59,7 +59,7 @@ Tone of voice: plain, declarative, first-person plural ("Mars reads the whole th
   --mars-clay:         #d9c3bf;   /* muted UI, disabled, logo-wall grey */
   --mars-beige:        #d6c0bb;
 
-  /* Accent — the only saturated colour on a page */
+  /* Brand colours — rust is the primary; wine, the secondary, is used about one part to four */
   --mars-rust:         #c1440e;   /* stat figures, progress bars, 8px marker squares */
   --mars-rust-15:      rgba(193, 68, 14, 0.15);  /* soft tint behind rust figures */
   --mars-wine:         #741630;   /* secondary brand colour: second data series, secondary highlights, quote marks */
@@ -94,13 +94,13 @@ Tone of voice: plain, declarative, first-person plural ("Mars reads the whole th
 
 ## Typography
 
-Mars's display face is **IBM Plex Serif**; the sans is **Inter** and the mono is **Geist Mono** — all on Google Fonts (`https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@300;400&family=Inter:wght@400;500&family=Geist+Mono:wght@300;400&display=swap`). Use IBM Plex Serif at **weight 300 (Light)** for every display size to keep the light, editorial feel; its slab-ish, slightly technical drawing pairs naturally with the mono eyebrows. Track H1 at −0.035em to −0.045em because Plex Serif runs wide.
+Mars's display face is **IBM Plex Serif**; the sans is **Inter** and the mono is **Geist Mono** — all on Google Fonts (`https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@300;400&family=Inter:wght@400;500;700&family=Geist+Mono:wght@400&display=swap`). Use IBM Plex Serif at **weight 300 (Light)** for every display size to keep the light, editorial feel; its slab-ish, slightly technical drawing pairs naturally with the mono eyebrows. Track H1 at −0.035em to −0.045em because Plex Serif runs wide.
 
 | Role | Font | Fallback (Google Fonts) | Weight | Notes |
 |---|---|---|---|---|
 | **Display / H1–H4** | IBM Plex Serif | Newsreader 300 → Georgia | 300 | Light, tight, editorial |
 | **UI / Body / H5–H6** | Inter | Hanken Grotesk → system-ui | 400 (500 for emphasis) | Never bold headlines |
-| **Labels / Eyebrows / Captions** | Geist Mono | JetBrains Mono → IBM Plex Mono | 300–400 | Uppercase, tracked |
+| **Labels / Eyebrows / Captions** | Geist Mono | JetBrains Mono → IBM Plex Mono | 400 | Uppercase, tracked |
 
 ```css
 --font-serif: "IBM Plex Serif", "Newsreader", Georgia, serif;
@@ -130,7 +130,7 @@ Mars's display face is **IBM Plex Serif**; the sans is **Inter** and the mono is
 - Headlines are **light serif with negative tracking** (≈ −2.5% to −4% of font size). Never bold, never all-caps.
 - Steps carry a small mono number above the heading (`03 / MEASURE`), never a large serif index.
 - Eyebrows and metadata use mono uppercase with a number and a slash, no brackets: `01 / SUPPORT`, `CASE / NORTHWIND`. Footnotes use a superscript number.
-- Body paragraphs are short (1–2 sentences), 18px on desktop, `#451804`. Inline links are underlined, same colour.
+- Body paragraphs are short (1–2 sentences), 18px on desktop, `#451804`. Inline links in long text are wine `#741630`, underlined.
 
 ---
 
@@ -165,14 +165,14 @@ Everything structural follows **Celestial core v2.2** (`references/core.md`): th
 The Mars landing page structure, in this order (all copy below is original sample copy — vary it freely in the same voice):
 
 1. **Nav, 56px** — the Mars mark + wordmark; links (Platform ⌄, How it works, Customers, Pricing, Docs); right: `Sign in` as a plain link, then a **rust `Try Mars`** and an **outlined `Book a demo`** button (4px radius).
-2. **Hero** — two columns. Left: a light serif H1 at 72–96px (“Support that answers, not deflects.”), one sentence beneath and the two buttons. Right: a sand panel holding one large figure in rust (`81%`) with its mono label. No illustration.
+2. **Hero** — two columns. Left: a light serif H1 at the heading-1 size (100px desktop, 80px tablet, 48px mobile) (“Support that answers, not deflects.”), one sentence beneath and the two buttons. Right: a sand panel holding one large figure in rust (`81%`) with its mono label. No illustration.
 3. **How Mars works** — four steps in a row on desktop (stacked on mobile), each a mono number (`01 / CONNECT`), a serif H3 and one short paragraph, separated by solid hairlines.
 4. **Proof band** — a full-width dune band with three figures (number in rust, label in body ink) and a customer quote.
 5. **Detail sections** — alternating text and product frames: a **dark media panel** (`#40152a`, mono label, bordered ▶ Play), a use-case list (Support, Sales, Onboarding), a fictional logo row in clay, and security chips.
 6. **Closing section** repeats the two CTAs.
 7. **Footer** — sand, five mono-uppercase group labels with plain 14px links, a solid rule, `© 2026 Mars` and a plain status line.
 
-Rhythm: 64px between sections; left-aligned and ragged-right; dust page with sand and dune bands; the only colour on the page is the rust figures.
+Rhythm: 64px between sections; left-aligned and ragged-right; dust page with sand and dune bands; rust carries the figures and wine the second series, about four to one.
 
 ---
 
@@ -205,7 +205,7 @@ Rhythm: 64px between sections; left-aligned and ragged-right; dust page with san
 Mars's chrome uses very few glyphs (chevrons, a play triangle, the `↑` submit, `→` arrows). Where a real icon set is needed, use **[Phosphor Icons](https://phosphoricons.com/)** — MIT licensed, free for commercial use, no attribution required.
 
 - **Weight:** `regular` everywhere (1.5px optical stroke). Use `light` for large 32px+ marks; never `bold`, `fill` or `duotone` — Mars's line work is thin and even.
-- **Size:** 16px inline with text, 20px in buttons and nav, 24px in feature lists. Icons take `currentColor` — black at the same opacity as the text they sit beside, never rust.
+- **Size:** 16px inline with text, 20px in buttons and nav, 24px in feature lists. Icons take `currentColor` — the same ink token as the text they sit beside (ink, body or tertiary), never black at an opacity and never rust.
 - **Install:** `<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>` then `<i class="ph ph-magnifying-glass"></i>`; or `npm i @phosphor-icons/react` and `<MagnifyingGlass size={16} />`; or inline the SVG from `@phosphor-icons/core/assets/regular/*.svg`.
 - **Core set for Mars surfaces:** `magnifying-glass`, `arrow-right`, `arrow-up-right`, `caret-down`, `caret-right`, `play`, `check`, `x`, `plus`, `chat-circle`, `headset`, `phone`, `envelope`, `robot`, `sparkle`, `shield-check`, `lock`, `plugs`, `flow-arrow`, `chart-line-up`, `file-text`, `gear`, `user`, `users`, `globe`, `lightning`, `brain`, `list`, `dots-three`.
 - Pair an icon with a mono eyebrow, not a heading: `CLIP / 01 ▶ Watch a refund handled end to end`.
@@ -246,7 +246,7 @@ Labels stay at 4.5:1 or better on every fill, focus rings at 3:1 or better again
 ## Quick-start CSS
 
 ```css
-:root{--ink:#241721;--paper:#fbf7f6;--dune:#f0e7e7;--sand:#f6efee;--rust:#c1440e;--hover:#9a3409;
+:root{--ink:#241721;--paper:#fbf7f6;--dune:#f0e7e7;--sand:#f6efee;--rust:#c1440e;--hover:#9a3409;--muted:#735650;--wine:#741630;--wine-hover:#641329;--line:#dccac7;--on-brand:#ffffff;
 --serif:"IBM Plex Serif","Newsreader",Georgia,serif;
 --sans:"Inter","Hanken Grotesk",system-ui,sans-serif;
 --mono:"Geist Mono","JetBrains Mono",ui-monospace,monospace;}
@@ -254,11 +254,11 @@ body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 var(--s
 h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1;margin:0}
 h1{font-size:clamp(48px,8vw,100px);letter-spacing:-.04em;line-height:.9}
 h2{font-size:clamp(40px,6vw,80px);letter-spacing:-.03em}
-.eyebrow{font:400 12px/1 var(--mono);letter-spacing:.6px;text-transform:uppercase;color:#735650}
-.btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:4px;font:400 14px/1.1 var(--sans);border:1px solid var(--rust);background:var(--rust);color:#fff;text-decoration:none;transition:background .15s}
+.eyebrow{font:400 12px/1 var(--mono);letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:4px;font:400 14px/1.1 var(--sans);border:1px solid var(--rust);background:var(--rust);color:var(--on-brand);text-decoration:none;transition:background .15s}
 .btn:hover{background:var(--hover);border-color:var(--hover)}
-.btn.secondary{background:#741630;color:#fff;border-color:#741630}.btn.secondary:hover{background:#641329}
-.rule{border:0;border-top:1px solid #dccac7;margin:0}
+.btn.secondary{background:var(--wine);color:var(--on-brand);border-color:var(--wine)}.btn.secondary:hover{background:var(--wine-hover)}
+.rule{border:0;border-top:1px solid var(--line);margin:0}
 .stat{font-family:var(--serif);font-weight:300;font-size:28px;letter-spacing:-1px}
 .stat b{font-weight:300;color:var(--rust)}
 .panel{background:var(--sand);border-radius:12px;padding:24px}

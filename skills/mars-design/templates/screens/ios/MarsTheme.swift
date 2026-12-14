@@ -8,7 +8,7 @@ extension Color {
     static let sectionSurface = Color(red: 0.941, green: 0.906, blue: 0.906)   // #f0e7e7 section surface (dune)
     static let inkHeadings = Color(red: 0.141, green: 0.090, blue: 0.129)   // #241721 ink / headings
     static let primaryButtonAndBrand = Color(red: 0.757, green: 0.267, blue: 0.055)   // #c1440e primary button and brand rust
-    static let secondaryBrandColour = Color(red: 0.455, green: 0.086, blue: 0.188)   // #741630 secondary brand colour (wine) — data series 2, secondary highlights
+    static let secondaryBrandColour = Color(red: 0.455, green: 0.086, blue: 0.188)   // #741630 secondary brand colour (wine) — data series 2, inline links in long text, second
     static let tertiaryText = Color(red: 0.451, green: 0.337, blue: 0.314)   // #735650 tertiary text
     static let solidHairlinesBorders = Color(red: 0.863, green: 0.792, blue: 0.780)   // #dccac7 solid hairlines / borders
     static let accent = Color(red: 0.757, green: 0.267, blue: 0.055)   // #c1440e accent — stat highlights only

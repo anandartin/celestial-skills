@@ -9,7 +9,7 @@
     "depth": "Hairline",
     "contrast": "Standard"
   },
-  "accent-scope": "primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights",
+  "accent-scope": "primary blue-grey for actions and data (links in its deeper shade); secondary terracotta for the second series and highlights",
   "color": {
     "brand": {
       "50": {
@@ -67,7 +67,6 @@
           "celestial": {
             "base": true,
             "pinned": [
-              "color.text.link",
               "color.border.selected",
               "color.action.primary.background.default",
               "color.action.selected.background",
@@ -77,7 +76,7 @@
           }
         }
       },
-      "625": {
+      "613": {
         "$type": "color",
         "$value": "#486d83",
         "$extensions": {
@@ -89,7 +88,7 @@
           }
         }
       },
-      "650": {
+      "625": {
         "$type": "color",
         "$value": "#974d2a",
         "$extensions": {
@@ -101,13 +100,14 @@
           }
         }
       },
-      "675": {
+      "650": {
         "$type": "color",
         "$value": "#3e6077",
         "$extensions": {
           "celestial": {
             "between": true,
             "pinned": [
+              "color.text.link",
               "color.action.primary.background.hover"
             ]
           }
@@ -909,7 +909,7 @@
       },
       "link": {
         "$type": "color",
-        "$value": "#507992",
+        "$value": "#3e6077",
         "$description": "Text links"
       },
       "link-visited": {
@@ -1237,7 +1237,7 @@
     "text": {
       "default": {
         "$type": "color",
-        "$value": "#507992"
+        "$value": "#3e6077"
       },
       "visited": {
         "$type": "color",
@@ -3822,7 +3822,12 @@
     "accent": {
       "$type": "color",
       "$value": "#507992",
-      "$description": "accent — data series 1 and links"
+      "$description": "accent — data series 1"
+    },
+    "link": {
+      "$type": "color",
+      "$value": "#3e6077",
+      "$description": "link — inline text links (the deep blue-grey, 4.5:1 wherever text sits)"
     },
     "secondary-brand-colour": {
       "$type": "color",

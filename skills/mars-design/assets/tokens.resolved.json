@@ -78,7 +78,6 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.text.link",
               "color.text.on-selected"
             ]
           }
@@ -130,6 +129,7 @@
           "celestial": {
             "between": true,
             "pinned": [
+              "color.text.link",
               "color.text.link-visited",
               "color.chart.2"
             ]
@@ -992,7 +992,7 @@
       },
       "link": {
         "$type": "color",
-        "$value": "#ae3d0d",
+        "$value": "#741630",
         "$description": "Text links"
       },
       "link-visited": {
@@ -1320,7 +1320,7 @@
     "text": {
       "default": {
         "$type": "color",
-        "$value": "#ae3d0d"
+        "$value": "#741630"
       },
       "visited": {
         "$type": "color",
@@ -4054,7 +4054,7 @@
     "secondary-brand-colour": {
       "$type": "color",
       "$value": "#741630",
-      "$description": "secondary brand colour (wine) — data series 2, secondary highlights"
+      "$description": "secondary brand colour (wine) — data series 2, inline links in long text, secondary highlights"
     },
     "tertiary-text": {
       "$type": "color",

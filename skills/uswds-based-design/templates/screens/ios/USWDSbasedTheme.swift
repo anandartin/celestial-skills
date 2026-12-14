@@ -15,8 +15,8 @@ extension Color {
     static let primaryButtonHover = Color(red: 0.102, green: 0.267, blue: 0.502)   // #1a4480 primary button hover — primary-dark
     static let primaryButtonPressed = Color(red: 0.086, green: 0.180, blue: 0.318)   // #162e51 primary button pressed — primary-darker
     static let primaryTint = Color(red: 0.851, green: 0.910, blue: 0.965)   // #d9e8f6 primary tint — primary-lighter: selected rows and highlighted panels (fill only)
-    static let secondaryBrandColour = Color(red: 0.847, green: 0.224, blue: 0.200)   // #d83933 secondary brand colour — secondary: the red secondary button fill with a white l
-    static let secondaryButtonHover = Color(red: 0.710, green: 0.035, blue: 0.035)   // #b50909 secondary button hover — secondary-dark
+    static let secondaryBrandColour = Color(red: 0.847, green: 0.224, blue: 0.200)   // #d83933 secondary brand colour — secondary: chart series, highlight shapes and the accen
+    static let secondaryHover = Color(red: 0.710, green: 0.035, blue: 0.035)   // #b50909 secondary hover — the accent button, hovered (secondary-dark)
     static let visitedLink = Color(red: 0.329, green: 0.153, blue: 0.561)   // #54278f visited link
     static let focusRing = Color(red: 0.000, green: 0.463, blue: 0.839)   // #0076d6 focus ring — 4px outline, no offset
     static let success = Color(red: 0.129, green: 0.431, blue: 0.122)   // #216e1f success — success-darker: text and icons

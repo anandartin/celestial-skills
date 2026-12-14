@@ -4164,6 +4164,11 @@
       "token": "radius-overlay",
       "value": "28px",
       "reason": "Matches the reference: dialogs and sheets use the extra-large 28px corner"
+    },
+    {
+      "token": "type-label-sm",
+      "value": "11px",
+      "reason": "Material’s label small style is 11px (weight 500, +0.045em) for badges and dense labels only; body text, field labels and controls stay at 12px and above"
     }
   ]
 }

@@ -34,9 +34,9 @@
   --color-brand-400: #91abba;
   --color-brand-500: #6f91a5;
   --color-brand-600: #507992;
-  --color-brand-625: #486d83;
-  --color-brand-650: #974d2a;
-  --color-brand-675: #3e6077;
+  --color-brand-613: #486d83;
+  --color-brand-625: #974d2a;
+  --color-brand-650: #3e6077;
   --color-brand-700: #3f6073;
   --color-brand-725: #3e5d70;
   --color-brand-750: #375469;
@@ -154,9 +154,9 @@
   --color-text-secondary: var(--color-neutral-550);
   --color-text-disabled: var(--color-neutral-250);
   --color-text-inverse: var(--color-white);
-  --color-text-link: var(--color-brand-600);
-  --color-text-link-visited: var(--color-brand-650);
-  --color-text-on-selected: var(--color-brand-625);
+  --color-text-link: var(--color-brand-650);
+  --color-text-link-visited: var(--color-brand-625);
+  --color-text-on-selected: var(--color-brand-613);
   --color-icon-primary: var(--color-neutral-925);
   --color-icon-secondary: var(--color-neutral-550);
   --color-icon-disabled: var(--color-neutral-250);
@@ -167,7 +167,7 @@
   --color-border-selected: var(--color-brand-600);
   --color-border-error: var(--color-error-700);
   --color-action-primary-background: var(--color-brand-600);
-  --color-action-primary-background-hover: var(--color-brand-675);
+  --color-action-primary-background-hover: var(--color-brand-650);
   --color-action-primary-background-pressed: var(--color-brand-750);
   --color-action-primary-text: var(--color-white);
   --color-action-secondary-background: var(--color-secondary-600);
@@ -288,6 +288,7 @@
   --color-primary-button: #507992;
   --color-primary-button-hover: #3e6077;
   --color-accent: #507992;
+  --color-link: #3e6077;
   --color-secondary-brand-colour: #a8562f;
   --color-data-series-3: #6f8fa5;
   --color-data-series-4: #2f4f63;

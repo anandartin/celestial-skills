@@ -15,7 +15,8 @@ extension Color {
     static let primaryButton = Color(red: 0.314, green: 0.475, blue: 0.573)   // #507992 primary button (brand blue-grey)
     static let primaryButtonHover = Color(red: 0.243, green: 0.376, blue: 0.467)   // #3e6077 primary button hover
     static let focusRing = Color(red: 0.314, green: 0.475, blue: 0.573)   // #507992 focus ring
-    static let accent = Color(red: 0.314, green: 0.475, blue: 0.573)   // #507992 accent — data series 1 and links
+    static let accent = Color(red: 0.314, green: 0.475, blue: 0.573)   // #507992 accent — data series 1
+    static let link = Color(red: 0.243, green: 0.376, blue: 0.467)   // #3e6077 link — inline text links (the deep blue-grey, 4.5:1 wherever text sits)
     static let secondaryBrandColour = Color(red: 0.659, green: 0.337, blue: 0.184)   // #a8562f secondary brand colour (terracotta) — data series 2, highlights, secondary badge
     static let dataSeries3 = Color(red: 0.435, green: 0.561, blue: 0.647)   // #6f8fa5 data series 3 (light blue-grey, graphics only)
     static let dataSeries4 = Color(red: 0.184, green: 0.310, blue: 0.388)   // #2f4f63 data series 4 (deep blue-grey, graphics only)

@@ -168,7 +168,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.text.secondary` | `color.neutral.650` | `#735650` | Captions, hints and help text |
 | `color.text.disabled` | `color.neutral.350` | `#beafab` | Disabled text: secondary text at 45% over the canvas. Exempt from contrast; components still draw disabled with opacity |
 | `color.text.inverse` | `color.neutral.25` | `#fbf7f6` | Text on the inverse background |
-| `color.text.link` | `color.brand.650` | `#ae3d0d` | Text links |
+| `color.text.link` | `color.brand.850` | `#741630` | Text links |
 | `color.text.link-visited` | `color.brand.850` | `#741630` | Visited links |
 | `color.text.on-selected` | `color.brand.650` | `#ae3d0d` | Text and icons on the selected surface |
 | `color.icon.primary` | `color.neutral.975` | `#241721` | Icons beside primary text and on their own |
@@ -277,7 +277,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `badge.error.text` | `color.feedback.error.text` | `#a81b28` |
 | `badge.info.background` | `color.feedback.info.subtle` | `#dce1f0` |
 | `badge.info.text` | `color.feedback.info.text` | `#2d5dc6` |
-| `link.text.default` | `color.text.link` | `#ae3d0d` |
+| `link.text.default` | `color.text.link` | `#741630` |
 | `link.text.visited` | `color.text.link-visited` | `#741630` |
 | `nav.item.text` | `color.text.body` | `#451804` |
 | `nav.item.hover.background` | `color.surface.hover` | `#eeeae9` |

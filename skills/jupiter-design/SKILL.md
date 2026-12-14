@@ -4,7 +4,7 @@ description: "Design-system skill for Jupiter Admin Kit. Use whenever creating a
 metadata:
   core: "2.2"
   dials: "{ density: compact, shape: soft, depth: hairline, contrast: standard }"
-  accent-scope: "primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights"
+  accent-scope: "primary blue-grey for actions and data (links in its deeper shade); secondary terracotta for the second series and highlights"
   icons: "lucide"
 ---
 
@@ -14,7 +14,7 @@ Jupiter Admin Kit is an original admin design system with 36 ready templates acr
 
 It suits internal tools and admin products first: overviews, long tables, boards, detail pages, forms and settings. It also covers the help and docs pages that sit beside them, using the same type and blue-grey.
 
-Original brand created for Celestial. Two brand colours balance each other: polar blue-grey #507992 is the primary (buttons, links, focus, the first data series and every neutral, which are shades of it), and its complement terracotta #a8562f is the secondary (the second data series, highlights and secondary badges). Use roughly four parts blue-grey to one part terracotta; never two terracotta buttons. Status colours always come with an icon and text. Values were chosen for this skill, not taken from any template or kit.
+Original brand created for Celestial. Two brand colours balance each other: polar blue-grey #507992 is the primary (buttons, focus, the first data series and every neutral, which are shades of it; inline links take its deeper shade #3e6077 so they read 4.5:1 on every surface), and its complement terracotta #a8562f is the secondary (the second data series, highlights and secondary badges). Use roughly four parts blue-grey to one part terracotta; never two terracotta buttons. Status colours always come with an icon and text. Values were chosen for this skill, not taken from any template or kit.
 
 ---
 
@@ -57,7 +57,8 @@ Sample copy in the brand voice: eyebrow `Operations` · headline "Every admin sc
   --jupiter-primary-button: #507992;   /* primary button (brand blue-grey) */
   --jupiter-primary-button-hover: #3e6077;   /* primary button hover */
   --jupiter-focus-ring: #507992;   /* focus ring */
-  --jupiter-accent: #507992;   /* accent — data series 1 and links */
+  --jupiter-accent: #507992;   /* accent — data series 1 */
+  --jupiter-link: #3e6077;   /* link — inline text links */
   --jupiter-secondary-brand-colour: #a8562f;   /* secondary brand colour (terracotta) — data series 2, highlights, secondary badges */
   --jupiter-data-series-3: #6f8fa5;   /* data series 3 (light blue-grey, graphics only) */
   --jupiter-data-series-4: #2f4f63;   /* data series 4 (deep blue-grey, graphics only) */
@@ -89,7 +90,7 @@ Sample copy in the brand voice: eyebrow `Operations` · headline "Every admin sc
 
 - Page is `#ffffff`; cards and panels sit on `#ffffff`; use `#f3f6f8` for alternating bands and wells. Never drift the neutrals warmer or cooler than these.
 - Text is `#1c2830` for headings, `#34434d` for body and `#586873` for captions and placeholders. Hairlines are `#dbe3e9`.
-- The primary brand colour `#507992` fills the primary action; it appears only in these roles: primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights. One primary action per screen; the secondary `#a8562f` balances it.
+- The primary brand colour `#507992` fills the primary action; it appears only in these roles: primary blue-grey for actions and data (links in its deeper shade); secondary terracotta for the second series and highlights. One primary action per screen; the secondary `#a8562f` balances it.
 - Status colours (`#1e7a3e` success, `#8a5a00` warning, `#b42318` danger) mean state, never decoration.
 - Flat work areas. Cards are white with a 1px #dbe3e9 border; the sidebar sits one blue-grey step (#eef3f6). Menus, popovers and the detail sheet take a soft 0 6px 20px shadow at 8%.
 
@@ -144,7 +145,7 @@ Everything structural follows **Celestial core v2.2** (`references/core.md`): th
 --rule-style:     solid 1px;
 ```
 
-- Accent scope: **primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights** — the accent appears in this role and nowhere else.
+- Accent scope: **primary blue-grey for actions and data (links in its deeper shade); secondary terracotta for the second series and highlights** — the accent appears in this role and nowhere else.
 - 6px controls, 12px cards, 1px blue-grey hairlines; no shadow on cards, a soft shadow on menus and sheets only Max content width 1280px.
 - A 36px blue-grey primary button with 6px corners and white label; a terracotta secondary button for the second action, with outline and quiet variants for lesser ones. Inputs are 36px with a 1px #8796a1 border that turns blue-grey with a 3px soft ring on focus. Tables are 40px rows with a muted header, tabular figures and a filter bar above.
 
@@ -172,7 +173,7 @@ Layout family: **product-led — hero, product frame, section cards**.
 
 **States** (core anatomy, brand values) — hover `#3e6077` (label 6.7:1), active `#375469` + 1px nudge, focus-visible 2px `#507992` ring offset 2px (4.7:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (`#a8562f`) hovers to `#904a28` and presses to `#804124`; outline hovers to `#eef2f4` and presses to `#e0e7eb` with its border in `#44677c`; dark hovers to `#495359`; ghost hovers to `#f1f2f3` and presses to `#e8eaea`. Focus, disabled and loading are the same for every type. Fields: hover border `#34434d`, focus border + 3px soft ring in the focus colour, error `#b42318` border plus icon and written fix, success `#1e7a3e`, disabled on `#f3f6f8`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
 
-**Secondary button** — bg `#a8562f`, text `#ffffff`, same geometry. **Outline** — transparent, 1px `#507992` border, text `#a8562f`; hover bg `#f3f6f8`. **Ghost** — no border, hover bg `#f3f6f8`.
+**Secondary button** — bg `#a8562f`, text `#ffffff`, same geometry. **Outline** — transparent, 1px `#507992` border, text `#44677c`; hover bg `#f3f6f8`. **Ghost** — no border, hover bg `#f3f6f8`.
 
 **Input** — height 36px, bg `#ffffff`, 1px `#8796a1`, radius 6px, placeholder `#586873`; focus border `#507992` + 3px soft ring; error border `#b42318`; helper text 12px `#586873` below, never in a tooltip.
 
@@ -325,7 +326,7 @@ How an AI agent should build anything with Jupiter Admin Kit:
 2. **Actions.** One primary action per view: `#507992` with a `#ffffff` label, 6px corners, 36px tall. Next most important: the secondary button (`#a8562f` fill, `#ffffff` label). Everything else: outline or ghost.
 3. **Type.** Headings in Public Sans at weight 600; body in Public Sans at 16px; labels in Sentence case.
 4. **Surfaces.** Page `#ffffff`, cards `#ffffff` with 12px corners, hairlines `#dbe3e9`, field borders `#8796a1`.
-5. **Brand colour scope.** `#507992` is for primary blue-grey for actions, links and data; secondary terracotta for the second series and highlights; success `#1e7a3e`, warning `#8a5a00` and error `#b42318` mean state only, always with words or an icon; as text use their text colours (`#1d743b`, `#8a5a00`, `#b42318`), which read 4.5:1 on the page, the cards and their own tints.
+5. **Brand colour scope.** `#507992` is for primary blue-grey for actions and data (links in its deeper shade); secondary terracotta for the second series and highlights; success `#1e7a3e`, warning `#8a5a00` and error `#b42318` mean state only, always with words or an icon; as text use their text colours (`#1d743b`, `#8a5a00`, `#b42318`), which read 4.5:1 on the page, the cards and their own tints.
 6. **States.** Hover `#3e6077`, pressed `#375469`, focus a 2px `#507992` ring, disabled at 45%.
 7. **Check before you finish.** Text at 4.5:1, every control reachable and labelled, targets at least 24px (44px on touch), nothing shown by colour alone, and empty, loading and error states drawn.
 
