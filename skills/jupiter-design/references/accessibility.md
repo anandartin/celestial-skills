@@ -58,17 +58,23 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 | Level | Item | Contrast | Focus visibility | Target size | Keyboard behaviour | Accessible names |
 |---|---|---|---|---|---|---|
 | token | Data colours (chart.1–6) (`token:color.chart`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
-| atom | Core components (66) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
+| atom | Core components (66) (`core:*`) | Failed | Automated pass | Automated pass | Manual testing required | Manual testing required |
 | pattern | Metric strip (`pattern:metric-strip`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | pattern | Filter bar (`pattern:filter-bar`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
 | pattern | Detail sheet (`pattern:detail-sheet`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
 | pattern | Empty state with a next step (`pattern:empty-state-with-a-next-step`) | Manual testing required | Manual testing required | Manual testing required | Manual testing required | Automated pass |
-| template | Starter screens and documents (`template:starters`) | Automated pass | Not tested | Not tested | Not tested | Not tested |
+| template | Starter screens and documents (`template:starters`) | Failed | Not tested | Not tested | Not tested | Not tested |
 
+- **Core components (66) — Contrast:** Failed. 1 of 64 below their need: text.link (light, 4.31:1).
+- **Starter screens and documents — Contrast:** Failed. Drawn from the checked colour roles.
 - **Starter screens and documents — Focus visibility:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Target size:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Keyboard behaviour:** Not tested. Generated pages are not checked as pages yet.
 - **Starter screens and documents — Accessible names:** Not tested. Generated pages are not checked as pages yet.
 
 ### Colour roles by use
-Each interface role is checked for its use against the surfaces it sits on, in light and dark: 70 of 70 uses pass.
+Each interface role is checked for its use against the surfaces it sits on, in light and dark: 69 of 70 uses pass; the rest are below (the hardest pair shown). The Foundations tab lists every use.
+
+| Mode | Role | Points at | Use | Against | Ratio | Needs | Status |
+|---|---|---|---|---|---|---|---|
+| light | `color.text.link` | `color.brand.600` | text | `color.background.subtle` | 4.31:1 | 4.5:1 | Failed |
