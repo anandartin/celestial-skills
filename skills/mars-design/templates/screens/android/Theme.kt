@@ -34,7 +34,7 @@ val MarsTypography = Typography(
     headlineMedium = TextStyle(fontFamily = DisplayFamily, fontWeight = FontWeight.W300, fontSize = 28.sp, lineHeight = 32.sp),
     titleMedium = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.Medium, fontSize = 16.sp),
     bodyLarge = TextStyle(fontFamily = BodyFamily, fontSize = 16.sp, lineHeight = 24.sp),
-    labelLarge = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.W500, fontSize = 16.sp),   // buttons
+    labelLarge = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.W400, fontSize = 14.sp),   // buttons
     labelSmall = TextStyle(fontFamily = MonoFamily, fontSize = 11.sp, letterSpacing = 0.8.sp),
 )
 
@@ -46,7 +46,7 @@ val MarsShapes = Shapes(
 
 // Pass these to Button and OutlinedButton: shape = BrandButtonShape, contentPadding = BrandButtonPadding
 val BrandButtonShape = RoundedCornerShape(4.dp)
-val BrandButtonPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp)
+val BrandButtonPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp)
 
 @Composable
 fun MarsTheme(content: @Composable () -> Unit) {

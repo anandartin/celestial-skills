@@ -148,7 +148,7 @@ The size, corner, padding and type of each base component: `button.*`, `input.*`
 
 | Component | Height | Side padding | Corner | Border | Type |
 |---|---|---|---|---|---|
-| Button | 40px | 16px | 4px | 1px | 16px / 500 |
+| Button | 40px | 14px | 4px | 1px | 14px / 400 |
 | Input | 40px | 12px | 4px | 1px | 16px / 400 |
 | Badge | 24px | 10px | full | — | 12px / 500 |
 | Card | — | 24px | 12px | 1px | body 16px / 1.5 |

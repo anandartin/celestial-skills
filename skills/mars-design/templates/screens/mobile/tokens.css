@@ -58,9 +58,9 @@
   --rc: var(--radius-card);
   --shadow: none;
   --control-height: 40px;
-  --button-padding: 16px;
+  --button-padding: 14px;
   --button-radius: 4px;
-  --button-font: 500 16px/1 var(--font-body);
+  --button-font: 400 14px/1 var(--font-body);
   --button-tracking: 0;
   --button-case: none;
   --input-height: 40px;

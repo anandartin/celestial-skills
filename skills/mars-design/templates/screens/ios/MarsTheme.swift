@@ -57,8 +57,8 @@ enum MarsRadius {
 struct BrandButtonLabel: ViewModifier {
     func body(content: Content) -> some View {
         content
-            .font(MarsType.body(16).weight(.medium))
-            .padding(.horizontal, 16)
+            .font(MarsType.body(14).weight(.regular))
+            .padding(.horizontal, 14)
             .frame(maxWidth: .infinity, minHeight: 48)
     }
 }

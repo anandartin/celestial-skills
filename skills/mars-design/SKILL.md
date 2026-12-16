@@ -356,7 +356,7 @@ Original illustrations drawn from this skill's tokens in its line-only drawing s
 ## Agent prompt guide
 How an AI agent should build anything with Mars:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.
-2. **Actions.** One primary action per view: `#c1440e` with a `#ffffff` label, 4px corners, 40px tall, 16px side padding, 16px at weight 500. Next most important: the secondary button (`#741630` fill, `#ffffff` label). Everything else: outline or ghost.
+2. **Actions.** One primary action per view: `#c1440e` with a `#ffffff` label, 4px corners, 40px tall, 14px side padding, 14px at weight 400. Next most important: the secondary button (`#741630` fill, `#ffffff` label). Everything else: outline or ghost.
 3. **Type.** Headings in IBM Plex Serif at weight 300; body in Inter at 16px; labels in UPPERCASE.
 4. **Surfaces.** Page `#fbf7f6`, cards `#f6efee` with 12px corners, hairlines `#dccac7`, field borders `#a07e76`.
 5. **Brand colour scope.** `#c1440e` is for primary rust for the action and stat numbers; secondary wine for the second series and highlights; success `#3a733b`, warning `#8a4f00` and error `#a81b28` mean state only, always with words or an icon; as text use their text colours (`#376d38`, `#8a4f00`, `#a81b28`), which read 4.5:1 on the page, the cards and their own tints.
