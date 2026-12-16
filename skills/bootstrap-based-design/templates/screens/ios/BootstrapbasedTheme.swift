@@ -37,6 +37,9 @@ extension Color {
     static let brandOnAccent   = Color(red: 1.000, green: 1.000, blue: 1.000)
     static let brandButton     = Color(red: 0.051, green: 0.431, blue: 0.992)
     static let brandOnButton   = Color(red: 1.000, green: 1.000, blue: 1.000)
+    static let brandSecondary       = Color(red: 0.424, green: 0.459, blue: 0.490)   // the secondary button: fill, label, border
+    static let brandOnSecondary     = Color(red: 1.000, green: 1.000, blue: 1.000)
+    static let brandSecondaryBorder = Color(red: 0.424, green: 0.459, blue: 0.490)
 }
 
 enum BootstrapbasedType {
@@ -48,16 +51,37 @@ enum BootstrapbasedType {
 
 enum BootstrapbasedRadius {
     static let control: CGFloat = 6
+    static let button: CGFloat = 6
     static let card: CGFloat = 6
+}
+
+// Buttons take the skill's own type, padding and corner; 48pt is the touch height
+struct BrandButtonLabel: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .font(BootstrapbasedType.body(16).weight(.regular))
+            .padding(.horizontal, 12)
+            .frame(maxWidth: .infinity, minHeight: 48)
+    }
 }
 
 struct PrimaryButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(BootstrapbasedType.body(16).weight(.medium))
-            .frame(maxWidth: .infinity, minHeight: 48)
+            .modifier(BrandButtonLabel())
             .background(Color.brandButton.opacity(configuration.isPressed ? 0.85 : 1))
             .foregroundStyle(Color.brandOnButton)
-            .clipShape(RoundedRectangle(cornerRadius: BootstrapbasedRadius.control, style: .continuous))
+            .clipShape(RoundedRectangle(cornerRadius: BootstrapbasedRadius.button, style: .continuous))
+    }
+}
+
+struct SecondaryButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .modifier(BrandButtonLabel())
+            .background(Color.brandSecondary.opacity(configuration.isPressed ? 0.85 : 1))
+            .foregroundStyle(Color.brandOnSecondary)
+            .clipShape(RoundedRectangle(cornerRadius: BootstrapbasedRadius.button, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: BootstrapbasedRadius.button, style: .continuous).stroke(Color.brandSecondaryBorder, lineWidth: 1))
     }
 }

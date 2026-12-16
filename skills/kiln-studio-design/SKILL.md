@@ -96,7 +96,7 @@ Sample copy in the brand voice: eyebrow `001 / STUDIO` · headline "Identities b
 
 | Role | Font | Weight | Notes |
 |---|---|---|---|
-| **Display / H1–H3** | Space Grotesk | 600 | letter-spacing -.02em, line-height 1.05–1.1 |
+| **Display / H1–H3** | Space Grotesk | 600 | letter-spacing -.03em, line-height 1.05–1.1 |
 | **Body / UI / H4–H6** | Inter | 400 (500 for emphasis) | 15–16px, line-height 1.5 |
 | **Labels / eyebrows / code** | IBM Plex Mono | 400–500 | 11–12px, +0.06em tracking, uppercase eyebrows |
 
@@ -112,10 +112,10 @@ Load from Google Fonts: `https://fonts.googleapis.com/css2?family=Space+Grotesk:
 
 | Token | Size | Line-height | Letter-spacing |
 |---|---|---|---|
-| display | 56–72px | 1.02 | -.02em |
-| h1 | 44px | 1.05 | -.02em |
-| h2 | 32–36px | 1.1 | -.02em |
-| h3 | 22–28px | 1.15 | -.02em |
+| display | 56–72px | 1.02 | -.03em |
+| h1 | 44px | 1.05 | -.03em |
+| h2 | 32–36px | 1.1 | -.03em |
+| h3 | 22–28px | 1.15 | -.03em |
 | title | 18–20px | 1.3 | 0 |
 | body | 15–16px | 1.5 | 0 |
 | small | 13–14px | 1.45 | 0 |
@@ -167,19 +167,19 @@ Layout family: **feature landing — hero, feature grid, stats, pricing, FAQ**.
 
 *As the reference shows it — In the brief: the signal orange marks the primary action only; corners are a sharp 2px.*
 
-**Primary button** — bg `#ff4f1f`, text `#111111`, height 44px, padding 0 16px, radius 2px, 14px Inter 500; hover `#df5732`; focus-visible 2px `#bf3b17` ring; disabled at 45% opacity.
+**Primary button** — bg `#ff4f1f`, text `#111111`, height 44px, padding 0 20px, radius 2px, 14px Inter 500; hover `#df5732`; focus-visible 2px `#bf3b17` ring; disabled at 45% opacity.
 
-**States** (core anatomy, brand values) — hover `#df5732` (label 5.0:1), active `#ca5f41` + 1px nudge, focus-visible 2px `#bf3b17` ring offset 2px (5.0:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (`#1f3d2b`) hovers to `#1b3425` and presses to `#182e21`; outline hovers to `#f7e4dc` and presses to `#f8d7cb` with its border in `#a63314`; dark hovers to `#414141`; ghost hovers to `#e8e7e4` and presses to `#dfdedb`. Focus, disabled and loading are the same for every type. Fields: hover border `#515150`, focus border + 3px soft ring in the focus colour, error `#a8152e` border plus icon and written fix, success `#2e6b3a`, disabled on `#ecebe7`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
+**States** (core anatomy, brand values) — hover `#df5732` (label 5.0:1), active `#ca5f41` + 1px nudge, focus-visible 2px `#bf3b17` ring offset 2px (5.0:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (`#1f3d2b`) hovers to `#1b3425` and presses to `#182e21`; outline hovers to `#f7e4dc` and presses to `#f8d7cb` with its border unchanged; dark hovers to `#414141`; ghost hovers to `#e8e7e4` and presses to `#dfdedb`. Focus, disabled and loading are the same for every type. Fields: hover border `#515150`, focus border + 3px soft ring in the focus colour, error `#a8152e` border plus icon and written fix, success `#2e6b3a`, disabled on `#ecebe7`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
 
-**Secondary button** — bg `#1f3d2b`, text `#ffffff`, same geometry. **Outline** — transparent, 1px `#ff4f1f` border, text `#a63314`; hover bg `#ecebe7`. **Ghost** — no border, hover bg `#ecebe7`.
+**Secondary button** — bg `#1f3d2b`, text `#ffffff`, same geometry; hover `#1b3425`. **Outline** — transparent, 1px `#ff4f1f` border, text `#a63314`; hover `#f7e4dc`. **Ghost** — no border, hover bg `#e8e7e4`.
 
-**Input** — height 44px, bg `#ffffff`, 1px `#8c887f`, radius 2px, placeholder `#6b6862`; focus border `#ff4f1f` + 3px soft ring; error border `#a8152e`; helper text 12px `#6b6862` below, never in a tooltip.
+**Input** — height 44px, padding 0 12px, bg `#ffffff`, 1px `#8c887f`, radius 2px, 16px, placeholder `#6b6862`; focus border `#ff4f1f` + 3px soft ring; error border `#a8152e`; helper text 12px `#6b6862` below, never in a tooltip.
 
 **Select / menu** — same shell as input with a trailing chevron; menu on `#ffffff` with 1px corners and the overlay shadow; selected row on `#ecebe7` with a check.
 
 **Checkbox / radio / toggle** — 16px box with 4px corners (radio round), filled `#ff4f1f` when on; toggle 36×20 pill, knob white, on = `#ff4f1f`.
 
-**Chip / badge** — 28px chip and 24px badge, radius 2px, soft tint of the semantic colour with its text colour; a dot before the label for live states.
+**Chip / badge** — 28px chip and 24px badge, padding 0 10px, radius 2px, 12px uppercase 400, soft tint of the semantic colour with its text colour; a dot before the label for live states.
 
 *As the reference shows it — In the brief: 1px hairline rules instead of shadows, sharp 2px corners, imagery carries the colour.*
 
@@ -232,7 +232,7 @@ Design and branding studios that need a portfolio site, case studies and pitch m
 | Every control must show a visible 3:1 focus ring, have a target of at least 24px (44px on touch) and respect reduced motion; text must reach 4.5:1. | Never fill the page with orange blocks or use more than one orange button per screen. |
 | Loading states must use a 1px hairline progress line and empty states one plain sentence with a single action; disabled controls sit at 45% opacity. |  |
 
-**Do** — keep the primary for the one main action and the secondary for balance; set headings in Space Grotesk at weight 600 with -.02em tracking; use 2px controls and 2px panels everywhere; separate surfaces with tone and hairlines; let status colours mean state.
+**Do** — keep the primary for the one main action and the secondary for balance; set headings in Space Grotesk at weight 600 with -.03em tracking; use 2px controls and 2px panels everywhere; separate surfaces with tone and hairlines; let status colours mean state.
 
 **Don't** — introduce a third brand colour or a second display face; mix corner radii; add drop shadows or glows; use colour for decoration; centre what the layout family sets left (or vice versa).
 
@@ -241,24 +241,26 @@ Design and branding studios that need a portfolio site, case studies and pitch m
 ## Quick-start CSS
 
 ```css
-:root{--bg:#f6f5f1;--surface:#ffffff;--band:#ecebe7;--ink:#111111;--ink-2:#515150;--muted:#6b6862;--line:#dcd9d1;--line-strong:#8c887f;--field-border:#8c887f;--accent:#ff4f1f;--on-accent:#111111;--accent-text:#b33716;--accent-soft:#f7ded4;--secondary:#1f3d2b;--on-secondary:#ffffff;--secondary-text:#1f3d2b;--button:#ff4f1f;--on-button:#111111;--button-hover:#df5732;--button-active:#ca5f41;--secondary-bg:#1f3d2b;--secondary-label:#ffffff;--secondary-border:#1f3d2b;--secondary-hover:#1b3425;--focus:#bf3b17;--focus-ink:#bf3b17;--focus-width:2px;--focus-offset:2px;--ok:#2e6b3a;--warn:#8a5a00;--bad:#a8152e;--ok-text:#2e6b3a;--warn-text:#835600;--bad-text:#a8152e;--on-bad:#ffffff;--font-display:'Space Grotesk', system-ui, sans-serif;--font-body:'Inter', system-ui, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, monospace;--display:var(--font-display);--body:var(--font-body);--mono:var(--font-mono);--heading-weight:600;--radius:2px;--r:var(--radius);--radius-card:2px;--rc:var(--radius-card);--shadow:none;--control-height:44px;--input-height:44px;--nav-height:64px;--border-width:1px;--rule-style:solid 1px}
-body { margin:0; background:var(--bg); color:var(--ink); font:400 15px/1.55 var(--font-body); -webkit-font-smoothing:antialiased; }
-h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:-.02em; line-height:1.1; margin:0; }
+:root{--bg:#f6f5f1;--surface:#ffffff;--band:#ecebe7;--ink:#111111;--ink-2:#515150;--muted:#6b6862;--line:#dcd9d1;--line-strong:#8c887f;--field-border:#8c887f;--accent:#ff4f1f;--on-accent:#111111;--accent-text:#b33716;--accent-soft:#f7ded4;--secondary:#1f3d2b;--on-secondary:#ffffff;--secondary-text:#1f3d2b;--button:#ff4f1f;--on-button:#111111;--button-hover:#df5732;--button-active:#ca5f41;--secondary-bg:#1f3d2b;--secondary-label:#ffffff;--secondary-border:#1f3d2b;--secondary-hover:#1b3425;--secondary-active:#182e21;--outline-border:#ff4f1f;--outline-label:#a63314;--outline-hover:#f7e4dc;--outline-active:#f8d7cb;--field-bg:#ffffff;--focus:#bf3b17;--focus-ink:#bf3b17;--focus-width:2px;--focus-offset:2px;--ok:#2e6b3a;--warn:#8a5a00;--bad:#a8152e;--ok-text:#2e6b3a;--warn-text:#835600;--bad-text:#a8152e;--on-bad:#ffffff;--font-display:'Space Grotesk', system-ui, sans-serif;--font-body:'Inter', system-ui, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, monospace;--display:var(--font-display);--body:var(--font-body);--mono:var(--font-mono);--heading-weight:600;--radius:2px;--r:var(--radius);--radius-card:2px;--rc:var(--radius-card);--shadow:none;--control-height:44px;--button-padding:20px;--button-radius:2px;--button-font:500 14px/1 var(--font-body);--button-tracking:0;--button-case:none;--input-height:44px;--input-padding:12px;--input-radius:2px;--input-border-width:1px;--input-font:400 16px/1.55 var(--font-body);--card-padding:24px;--card-border-width:1px;--badge-height:24px;--badge-padding:10px;--badge-radius:2px;--badge-font:400 12px/1 var(--font-body);--badge-case:uppercase;--body-font:400 16px/1.55 var(--font-body);--nav-height:64px;--border-width:1px;--rule-style:solid 1px}
+body { margin:0; background:var(--bg); color:var(--ink); font:var(--body-font); -webkit-font-smoothing:antialiased; }
+h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:-.03em; line-height:1; margin:0; }
 p { color:var(--ink-2); margin:0; }
 /* focus: the skill's own ring, on every interactive element */
 :focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
-.btn { display:inline-flex; align-items:center; height:var(--control-height); padding:0 18px; border-radius:var(--radius); background:var(--button); color:var(--on-button); font:500 14px/1 var(--font-body); border:var(--border-width) solid transparent; cursor:pointer; text-decoration:none; }
+/* components: every size, corner, padding and type value is the component's own token */
+.btn { display:inline-flex; align-items:center; justify-content:center; height:var(--control-height); padding:0 var(--button-padding); border-radius:var(--button-radius); background:var(--button); color:var(--on-button); font:var(--button-font); letter-spacing:var(--button-tracking); text-transform:var(--button-case); border:var(--border-width) solid transparent; cursor:pointer; text-decoration:none; }
 .btn:hover { background:var(--button-hover); } .btn:active { background:var(--button-active); }
 .btn.secondary { background:var(--secondary-bg); color:var(--secondary-label); border-color:var(--secondary-border); }
-.btn.secondary:hover { background:var(--secondary-hover); }
-.card { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-card); padding:20px; box-shadow:var(--shadow); }
-.input { height:var(--input-height); border:var(--border-width) solid var(--field-border); border-radius:var(--radius); background:var(--surface); padding:0 12px; font:inherit; color:var(--ink); }   /* the input border reads 3:1 on the page */
+.btn.secondary:hover { background:var(--secondary-hover); } .btn.secondary:active { background:var(--secondary-active); }
+.btn.outline { background:transparent; color:var(--outline-label); border-color:var(--outline-border); }
+.btn.outline:hover { background:var(--outline-hover); } .btn.outline:active { background:var(--outline-active); }
+.card { background:var(--surface); border:var(--card-border-width) solid var(--line); border-radius:var(--radius-card); padding:var(--card-padding); box-shadow:var(--shadow); }
+.input { height:var(--input-height); border:solid var(--field-border); border-width:var(--input-border-width); border-radius:var(--input-radius); background:var(--field-bg); padding:0 var(--input-padding); font:var(--input-font); color:var(--ink); }   /* the input border reads 3:1 on the page */
 .input::placeholder { color:var(--muted); }
-.input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
 .eyebrow { font:500 12px/1 var(--font-mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
-.badge { display:inline-flex; align-items:center; height:24px; padding:0 10px; border-radius:999px; font-size:12px; font-weight:500; background:var(--accent-soft); color:var(--accent-text); }
+.badge { display:inline-flex; align-items:center; height:var(--badge-height); padding:0 var(--badge-padding); border-radius:var(--badge-radius); font:var(--badge-font); text-transform:var(--badge-case); background:var(--accent-soft); color:var(--accent-text); }
+.input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
 h1{font-size:clamp(56px,10vw,128px)} h2{font-size:clamp(44px,6.88vw,88px)} h3{font-size:clamp(26px,2.81vw,36px)}
-.card{padding:24px}
 .logo{display:inline-flex;align-items:center;gap:8px;font:600 19px/1 var(--display)}
 ```
 
@@ -313,7 +315,7 @@ Original illustrations drawn from this skill's tokens in its flat two-tone shape
 ## Agent prompt guide
 How an AI agent should build anything with Kiln Studio:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.
-2. **Actions.** One primary action per view: `#ff4f1f` with a `#111111` label, 2px corners, 44px tall. Next most important: the secondary button (`#1f3d2b` fill, `#ffffff` label). Everything else: outline or ghost.
+2. **Actions.** One primary action per view: `#ff4f1f` with a `#111111` label, 2px corners, 44px tall, 20px side padding, 14px at weight 500. Next most important: the secondary button (`#1f3d2b` fill, `#ffffff` label). Everything else: outline or ghost.
 3. **Type.** Headings in Space Grotesk at weight 600; body in Inter at 16px; labels in UPPERCASE.
 4. **Surfaces.** Page `#f6f5f1`, cards `#ffffff` with 2px corners, hairlines `#dcd9d1`, field borders `#8c887f`.
 5. **Brand colour scope.** `#ff4f1f` is for links, focus and the primary action; success `#2e6b3a`, warning `#8a5a00` and error `#a8152e` mean state only, always with words or an icon; as text use their text colours (`#2e6b3a`, `#835600`, `#a8152e`), which read 4.5:1 on the page, the cards and their own tints.
@@ -357,7 +359,7 @@ This file holds what every Kiln Studio task needs. The detail is in files beside
 - [`references/patterns.md`](references/patterns.md) — a section or flow: this skill's signature patterns and what each is built from, and the 28 core patterns with their ids (common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications, sign-in and page sections such as hero, feature grid and footer)
 - [`references/templates.md`](references/templates.md) — a whole page, app screen, journey or starter project: the composition to follow and the starter files
 - [`references/outputs.md`](references/outputs.md) — decks, documents, PDFs, emails, social posts, charts and print
-- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, and the colour token layers (semantic roles and component tokens)
+- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, the size, padding and type of the button, input, badge and card, and the colour token layers (semantic roles and component tokens)
 - [`references/accessibility.md`](references/accessibility.md) — checking or writing for accessibility: the WCAG 2.2 AA requirements this skill must meet
 - [`references/tailwind.md`](references/tailwind.md) — working in Tailwind: the theme, how the roles map to utilities, and dark mode
 - [`references/core.md`](references/core.md) — anything structural the sections above do not settle: the shared ladders, grid, breakpoints, motion and token contract

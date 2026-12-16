@@ -14,7 +14,7 @@ module.exports = {
         body: ['Poppins', 'system-ui', 'sans-serif'],
         mono: ['monospace', 'ui-monospace', 'monospace'],
       },
-      borderRadius: { control: '8px', card: '8px' },
+      borderRadius: { control: '7px', card: '8px' },
       boxShadow: { card: 'none' },
     },
   },

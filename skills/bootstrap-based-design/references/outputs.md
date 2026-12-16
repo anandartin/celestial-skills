@@ -22,7 +22,7 @@ Bootstrap-based applies to every output. When asked for a deck, a document, a re
 | Success / warning / error | `#198754 / #664d03 / #dc3545` | Status only, never decoration |
 
 ### Type
-- Headlines: **system-ui**, weight 500, tracking -.01em.
+- Headlines: **system-ui**, weight 500, tracking 0em.
 - Body: **system-ui**. Labels and code: **ui-monospace**.
 - If a face isn't installed, use the closest system font of the same style and say so — never silently swap to a default.
 

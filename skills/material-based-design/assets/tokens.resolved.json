@@ -164,13 +164,50 @@
         "$type": "color",
         "$value": "#efeff1"
       },
+      "150": {
+        "$type": "color",
+        "$value": "#e8def8",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.secondary.background.default",
+              "color.action.secondary.border"
+            ]
+          }
+        }
+      },
       "200": {
         "$type": "color",
         "$value": "#dad8de"
       },
+      "250": {
+        "$type": "color",
+        "$value": "#c8bfd5",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.secondary.background.hover"
+            ]
+          }
+        }
+      },
       "300": {
         "$type": "color",
         "$value": "#c3c0c9"
+      },
+      "350": {
+        "$type": "color",
+        "$value": "#b0a9bc",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.secondary.background.pressed"
+            ]
+          }
+        }
       },
       "400": {
         "$type": "color",
@@ -203,8 +240,7 @@
           "celestial": {
             "base": true,
             "pinned": [
-              "color.action.secondary.background.default",
-              "color.action.secondary.border"
+              "color.action.accent.background.default"
             ]
           }
         }
@@ -216,7 +252,7 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.action.secondary.background.hover"
+              "color.action.accent.background.hover"
             ]
           }
         }
@@ -227,7 +263,7 @@
         "$extensions": {
           "celestial": {
             "pinned": [
-              "color.action.secondary.background.pressed"
+              "color.action.accent.background.pressed"
             ]
           }
         }
@@ -513,6 +549,18 @@
               "color.background.inverse",
               "color.text.primary",
               "color.icon.primary"
+            ]
+          }
+        }
+      },
+      "988": {
+        "$type": "color",
+        "$value": "#1d192b",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.secondary.text"
             ]
           }
         }
@@ -1050,29 +1098,53 @@
         "background": {
           "default": {
             "$type": "color",
-            "$value": "#625b71",
+            "$value": "#e8def8",
             "$description": "The secondary button"
           },
           "hover": {
             "$type": "color",
-            "$value": "#544e61",
+            "$value": "#c8bfd5",
             "$description": "The secondary button, hovered"
           },
           "pressed": {
             "$type": "color",
-            "$value": "#4a4556",
+            "$value": "#b0a9bc",
             "$description": "The secondary button, pressed"
           }
         },
         "text": {
           "$type": "color",
-          "$value": "#ffffff",
+          "$value": "#1d192b",
           "$description": "The label on the secondary button"
         },
         "border": {
           "$type": "color",
-          "$value": "#625b71",
+          "$value": "#e8def8",
           "$description": "The secondary button's edge (its own fill)"
+        }
+      },
+      "accent": {
+        "background": {
+          "default": {
+            "$type": "color",
+            "$value": "#625b71",
+            "$description": "The secondary brand colour as a fill: the Accent button and small highlights"
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "#544e61",
+            "$description": "The Accent button, hovered"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "#4a4556",
+            "$description": "The Accent button, pressed"
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "#ffffff",
+          "$description": "The label on the secondary brand colour"
         }
       },
       "destructive": {
@@ -2997,7 +3069,7 @@
     },
     "tracking-display": {
       "$type": "dimension",
-      "$value": "-.01em"
+      "$value": "0em"
     },
     "case-label": {
       "$type": "string",
@@ -3049,6 +3121,30 @@
       "background": {
         "default": {
           "$type": "color",
+          "$value": "#e8def8"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "#c8bfd5"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "#b0a9bc"
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#1d192b"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#e8def8"
+      }
+    },
+    "accent": {
+      "background": {
+        "default": {
+          "$type": "color",
           "$value": "#625b71"
         },
         "hover": {
@@ -3063,10 +3159,6 @@
       "text": {
         "$type": "color",
         "$value": "#ffffff"
-      },
-      "border": {
-        "$type": "color",
-        "$value": "#625b71"
       }
     },
     "destructive": {
@@ -3124,6 +3216,34 @@
           "$value": "#e8e1e9"
         }
       }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "40px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "9999px"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Roboto"
+        ],
+        "fontSize": "14px",
+        "fontWeight": 500,
+        "lineHeight": 1,
+        "letterSpacing": "0.007em"
+      }
     }
   },
   "input": {
@@ -3161,6 +3281,34 @@
       "error": {
         "$type": "color",
         "$value": "#b3261e"
+      }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "56px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Roboto"
+        ],
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       }
     }
   },
@@ -3271,6 +3419,30 @@
       "text": {
         "$type": "color",
         "$value": "#2d5dc6"
+      }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "10px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Roboto"
+        ],
+        "fontSize": "14px",
+        "fontWeight": 500,
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       }
     }
   },
@@ -3393,6 +3565,10 @@
     "padding": {
       "$type": "dimension",
       "$value": "16px"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "0px"
     },
     "shadow": {
       "$type": "shadow",
@@ -3672,6 +3848,30 @@
               "$type": "color",
               "$value": "#ccc2dc",
               "$description": "The secondary button's edge (its own fill)"
+            }
+          },
+          "accent": {
+            "background": {
+              "default": {
+                "$type": "color",
+                "$value": "#ccc2dc",
+                "$description": "The secondary brand colour as a fill: the Accent button and small highlights"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "#afa7bd",
+                "$description": "The Accent button, hovered"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "#9b93a7",
+                "$description": "The Accent button, pressed"
+              }
+            },
+            "text": {
+              "$type": "color",
+              "$value": "#111111",
+              "$description": "The label on the secondary brand colour"
             }
           },
           "destructive": {

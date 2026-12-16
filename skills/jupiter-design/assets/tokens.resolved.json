@@ -2891,6 +2891,34 @@
           "$value": "#e8eaea"
         }
       }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "36px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "14px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "6px"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Public Sans"
+        ],
+        "fontSize": "14px",
+        "fontWeight": 500,
+        "lineHeight": 1,
+        "letterSpacing": "0em"
+      }
     }
   },
   "input": {
@@ -2928,6 +2956,34 @@
       "error": {
         "$type": "color",
         "$value": "#b42318"
+      }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "36px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "6px"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Public Sans"
+        ],
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       }
     }
   },
@@ -3038,6 +3094,30 @@
       "text": {
         "$type": "color",
         "$value": "#2d5dc6"
+      }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "10px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "6px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Public Sans"
+        ],
+        "fontSize": "12px",
+        "fontWeight": 500,
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       }
     }
   },
@@ -3160,6 +3240,10 @@
     "padding": {
       "$type": "dimension",
       "$value": "16px"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "1px"
     },
     "shadow": {
       "$type": "shadow",

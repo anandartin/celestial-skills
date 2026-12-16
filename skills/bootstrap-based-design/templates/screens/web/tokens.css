@@ -24,10 +24,16 @@
   --on-button: #ffffff;
   --button-hover: #0b5ed7;
   --button-active: #0a58ca;
-  --secondary-bg: transparent;
-  --secondary-label: #212529;
+  --secondary-bg: #6c757d;
+  --secondary-label: #ffffff;
   --secondary-border: #6c757d;
-  --secondary-hover: #f8f9fa;
+  --secondary-hover: #5d656c;
+  --secondary-active: #52595f;
+  --outline-border: #6c757d;
+  --outline-label: #212529;
+  --outline-hover: #f0f1f2;
+  --outline-active: #e5e6e8;
+  --field-bg: #ffffff;
   --focus: #0d6efd;
   --focus-ink: #0d6efd;
   --focus-width: 2px;
@@ -52,7 +58,24 @@
   --rc: var(--radius-card);
   --shadow: none;
   --control-height: 38px;
+  --button-padding: 12px;
+  --button-radius: 6px;
+  --button-font: 400 16px/1 var(--font-body);
+  --button-tracking: 0;
+  --button-case: none;
   --input-height: 38px;
+  --input-padding: 12px;
+  --input-radius: 6px;
+  --input-border-width: 1px;
+  --input-font: 400 16px/1.5 var(--font-body);
+  --card-padding: 16px;
+  --card-border-width: 1px;
+  --badge-height: 24px;
+  --badge-padding: 10px;
+  --badge-radius: 6px;
+  --badge-font: 700 12px/1 var(--font-body);
+  --badge-case: none;
+  --body-font: 400 16px/1.5 var(--font-body);
   --nav-height: 64px;
   --border-width: 1px;
   --rule-style: solid 1px;
@@ -116,9 +139,16 @@
     --secondary-text: #b0b4b9;
     --button-hover: #0b5fda;
     --button-active: #0a54c0;
-    --secondary-label: #dee2e6;
-    --secondary-border: #adb5bd;
-    --secondary-hover: #303438;
+    --secondary-bg: #a7acb1;
+    --secondary-label: #111111;
+    --secondary-border: #a7acb1;
+    --secondary-hover: #909498;
+    --secondary-active: #7f8387;
+    --outline-border: #adb5bd;
+    --outline-label: #dee2e6;
+    --outline-hover: #2f3338;
+    --outline-active: #3a3f44;
+    --field-bg: #2b3035;
     --focus: #6ea8fe;
     --focus-ink: #6ea8fe;
     --ok: #75b798;
@@ -164,9 +194,16 @@
   --secondary-text: #b0b4b9;
   --button-hover: #0b5fda;
   --button-active: #0a54c0;
-  --secondary-label: #dee2e6;
-  --secondary-border: #adb5bd;
-  --secondary-hover: #303438;
+  --secondary-bg: #a7acb1;
+  --secondary-label: #111111;
+  --secondary-border: #a7acb1;
+  --secondary-hover: #909498;
+  --secondary-active: #7f8387;
+  --outline-border: #adb5bd;
+  --outline-label: #dee2e6;
+  --outline-hover: #2f3338;
+  --outline-active: #3a3f44;
+  --field-bg: #2b3035;
   --focus: #6ea8fe;
   --focus-ink: #6ea8fe;
   --ok: #75b798;
@@ -195,18 +232,21 @@
 :root { color-scheme: light; } :root[data-theme="dark"] { color-scheme: dark; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; } }
 *, *::before, *::after { box-sizing:border-box; }   /* widths include padding: a full-width button stays inside a 390px screen */
-body { margin:0; background:var(--bg); color:var(--ink); font:400 15px/1.55 var(--font-body); -webkit-font-smoothing:antialiased; }
-h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:-.01em; line-height:1.1; margin:0; }
+body { margin:0; background:var(--bg); color:var(--ink); font:var(--body-font); -webkit-font-smoothing:antialiased; }
+h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:0em; line-height:1.2; margin:0; }
 p { color:var(--ink-2); margin:0; }
 /* focus: the skill's own ring, on every interactive element */
 :focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
-.btn { display:inline-flex; align-items:center; height:var(--control-height); padding:0 18px; border-radius:var(--radius); background:var(--button); color:var(--on-button); font:500 14px/1 var(--font-body); border:var(--border-width) solid transparent; cursor:pointer; text-decoration:none; }
+/* components: every size, corner, padding and type value is the component's own token */
+.btn { display:inline-flex; align-items:center; justify-content:center; height:var(--control-height); padding:0 var(--button-padding); border-radius:var(--button-radius); background:var(--button); color:var(--on-button); font:var(--button-font); letter-spacing:var(--button-tracking); text-transform:var(--button-case); border:var(--border-width) solid transparent; cursor:pointer; text-decoration:none; }
 .btn:hover { background:var(--button-hover); } .btn:active { background:var(--button-active); }
 .btn.secondary { background:var(--secondary-bg); color:var(--secondary-label); border-color:var(--secondary-border); }
-.btn.secondary:hover { background:var(--secondary-hover); }
-.card { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-card); padding:20px; box-shadow:var(--shadow); }
-.input { height:var(--input-height); border:var(--border-width) solid var(--field-border); border-radius:var(--radius); background:var(--surface); padding:0 12px; font:inherit; color:var(--ink); }   /* the input border reads 3:1 on the page */
+.btn.secondary:hover { background:var(--secondary-hover); } .btn.secondary:active { background:var(--secondary-active); }
+.btn.outline { background:transparent; color:var(--outline-label); border-color:var(--outline-border); }
+.btn.outline:hover { background:var(--outline-hover); } .btn.outline:active { background:var(--outline-active); }
+.card { background:var(--surface); border:var(--card-border-width) solid var(--line); border-radius:var(--radius-card); padding:var(--card-padding); box-shadow:var(--shadow); }
+.input { height:var(--input-height); border:solid var(--field-border); border-width:var(--input-border-width); border-radius:var(--input-radius); background:var(--field-bg); padding:0 var(--input-padding); font:var(--input-font); color:var(--ink); }   /* the input border reads 3:1 on the page */
 .input::placeholder { color:var(--muted); }
-.input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
 .eyebrow { font:500 12px/1 var(--font-mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
-.badge { display:inline-flex; align-items:center; height:24px; padding:0 10px; border-radius:999px; font-size:12px; font-weight:500; background:var(--accent-soft); color:var(--accent-text); }
+.badge { display:inline-flex; align-items:center; height:var(--badge-height); padding:0 var(--badge-padding); border-radius:var(--badge-radius); font:var(--badge-font); text-transform:var(--badge-case); background:var(--accent-soft); color:var(--accent-text); }
+.input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }

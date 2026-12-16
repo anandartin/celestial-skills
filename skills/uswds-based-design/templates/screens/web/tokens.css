@@ -24,10 +24,16 @@
   --on-button: #ffffff;
   --button-hover: #1a4480;
   --button-active: #162e51;
-  --secondary-bg: transparent;
+  --secondary-bg: #ffffff;
   --secondary-label: #005ea2;
   --secondary-border: #005ea2;
   --secondary-hover: #e6eff6;
+  --secondary-active: #d1e2ee;
+  --outline-border: #005ea2;
+  --outline-label: #005ea2;
+  --outline-hover: #e6eff6;
+  --outline-active: #d1e2ee;
+  --field-bg: #ffffff;
   --focus: #0076d6;
   --focus-ink: #0076d6;
   --focus-width: 4px;
@@ -52,7 +58,24 @@
   --rc: var(--radius-card);
   --shadow: none;
   --control-height: 40px;
+  --button-padding: 20px;
+  --button-radius: 4px;
+  --button-font: 700 17px/1 var(--font-body);
+  --button-tracking: 0;
+  --button-case: none;
   --input-height: 40px;
+  --input-padding: 12px;
+  --input-radius: 0px;
+  --input-border-width: 1px;
+  --input-font: 400 17px/1.5 var(--font-body);
+  --card-padding: 24px;
+  --card-border-width: 2px;
+  --badge-height: 24px;
+  --badge-padding: 10px;
+  --badge-radius: 2px;
+  --badge-font: 400 15px/1 var(--font-body);
+  --badge-case: uppercase;
+  --body-font: 400 17px/1.5 var(--font-body);
   --nav-height: 64px;
   --border-width: 1px;
   --rule-style: solid 1px;
@@ -121,9 +144,16 @@
     --on-button: #111111;
     --button-hover: #3f8fc8;
     --button-active: #4b8bb8;
+    --secondary-bg: #121314;
     --secondary-label: #49a6e9;
     --secondary-border: #49a6e9;
     --secondary-hover: #182229;
+    --secondary-active: #1c2d3a;
+    --outline-border: #49a6e9;
+    --outline-label: #49a6e9;
+    --outline-hover: #182229;
+    --outline-active: #1c2d3a;
+    --field-bg: #1c1e1f;
     --focus: #49a1e9;
     --focus-ink: #49a1e9;
     --ok: #63d260;
@@ -170,9 +200,16 @@
   --on-button: #111111;
   --button-hover: #3f8fc8;
   --button-active: #4b8bb8;
+  --secondary-bg: #121314;
   --secondary-label: #49a6e9;
   --secondary-border: #49a6e9;
   --secondary-hover: #182229;
+  --secondary-active: #1c2d3a;
+  --outline-border: #49a6e9;
+  --outline-label: #49a6e9;
+  --outline-hover: #182229;
+  --outline-active: #1c2d3a;
+  --field-bg: #1c1e1f;
   --focus: #49a1e9;
   --focus-ink: #49a1e9;
   --ok: #63d260;
@@ -200,18 +237,21 @@
 :root { color-scheme: light; } :root[data-theme="dark"] { color-scheme: dark; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; } }
 *, *::before, *::after { box-sizing:border-box; }   /* widths include padding: a full-width button stays inside a 390px screen */
-body { margin:0; background:var(--bg); color:var(--ink); font:400 15px/1.55 var(--font-body); -webkit-font-smoothing:antialiased; }
-h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:-.02em; line-height:1.1; margin:0; }
+body { margin:0; background:var(--bg); color:var(--ink); font:var(--body-font); -webkit-font-smoothing:antialiased; }
+h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:0em; line-height:1.2; margin:0; }
 p { color:var(--ink-2); margin:0; }
 /* focus: the skill's own ring, on every interactive element */
 :focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
-.btn { display:inline-flex; align-items:center; height:var(--control-height); padding:0 18px; border-radius:var(--radius); background:var(--button); color:var(--on-button); font:500 14px/1 var(--font-body); border:var(--border-width) solid transparent; cursor:pointer; text-decoration:none; }
+/* components: every size, corner, padding and type value is the component's own token */
+.btn { display:inline-flex; align-items:center; justify-content:center; height:var(--control-height); padding:0 var(--button-padding); border-radius:var(--button-radius); background:var(--button); color:var(--on-button); font:var(--button-font); letter-spacing:var(--button-tracking); text-transform:var(--button-case); border:var(--border-width) solid transparent; cursor:pointer; text-decoration:none; }
 .btn:hover { background:var(--button-hover); } .btn:active { background:var(--button-active); }
 .btn.secondary { background:var(--secondary-bg); color:var(--secondary-label); border-color:var(--secondary-border); }
-.btn.secondary:hover { background:var(--secondary-hover); }
-.card { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-card); padding:20px; box-shadow:var(--shadow); }
-.input { height:var(--input-height); border:var(--border-width) solid var(--field-border); border-radius:var(--radius); background:var(--surface); padding:0 12px; font:inherit; color:var(--ink); }   /* the input border reads 3:1 on the page */
+.btn.secondary:hover { background:var(--secondary-hover); } .btn.secondary:active { background:var(--secondary-active); }
+.btn.outline { background:transparent; color:var(--outline-label); border-color:var(--outline-border); }
+.btn.outline:hover { background:var(--outline-hover); } .btn.outline:active { background:var(--outline-active); }
+.card { background:var(--surface); border:var(--card-border-width) solid var(--line); border-radius:var(--radius-card); padding:var(--card-padding); box-shadow:var(--shadow); }
+.input { height:var(--input-height); border:solid var(--field-border); border-width:var(--input-border-width); border-radius:var(--input-radius); background:var(--field-bg); padding:0 var(--input-padding); font:var(--input-font); color:var(--ink); }   /* the input border reads 3:1 on the page */
 .input::placeholder { color:var(--muted); }
-.input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
 .eyebrow { font:500 12px/1 var(--font-mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
-.badge { display:inline-flex; align-items:center; height:24px; padding:0 10px; border-radius:999px; font-size:12px; font-weight:500; background:var(--accent-soft); color:var(--accent-text); }
+.badge { display:inline-flex; align-items:center; height:var(--badge-height); padding:0 var(--badge-padding); border-radius:var(--badge-radius); font:var(--badge-font); text-transform:var(--badge-case); background:var(--accent-soft); color:var(--accent-text); }
+.input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }

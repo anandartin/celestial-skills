@@ -1,6 +1,6 @@
 # Mars — Foundations in detail
 
-Part of the Mars design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, and the colour token layers (semantic roles and component tokens). Every value here comes from the same tokens as `tokens.json`.
+Part of the Mars design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, the size, padding and type of the button, input, badge and card, and the colour token layers (semantic roles and component tokens). Every value here comes from the same tokens as `tokens.json`.
 
 ## Text roles
 Use text by role, never by raw size: every role below is a token in `tokens.json` (`type.role.*`) and a Tailwind class (`text-<role>`). 13 of 14 roles carry Mars's own values; the rest are derived from its body size and type ratio.
@@ -142,6 +142,16 @@ The tonal ramps behind Mars's colour roles (`color.<ramp>.50–950`; each colour
 | `state.focus` | `#c1440e` | The focus ring |
 | `state.focus-soft` | `#eed0c3` | A soft halo around focused fields |
 | `state.disabled-opacity` | 0.45 | Disabled controls: 45% opacity, never a new grey; disabled text is exempt from contrast |
+
+## Component sizes
+The size, corner, padding and type of each base component: `button.*`, `input.*`, `badge.*` and `card.*` in `tokens.json`, and `--button-padding`, `--button-font`, `--input-radius`, `--card-padding` … in the starter `tokens.css`. Use these, never a typed size.
+
+| Component | Height | Side padding | Corner | Border | Type |
+|---|---|---|---|---|---|
+| Button | 40px | 16px | 4px | 1px | 16px / 500 |
+| Input | 40px | 12px | 4px | 1px | 16px / 400 |
+| Badge | 24px | 10px | full | — | 12px / 500 |
+| Card | — | 24px | 12px | 1px | body 16px / 1.5 |
 
 ## Colour tokens
 Mars's colours come in three layers in `tokens.json` (W3C design-tokens format). Each layer points only at the one below it:

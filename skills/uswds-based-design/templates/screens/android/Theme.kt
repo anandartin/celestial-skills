@@ -1,6 +1,7 @@
 // Theme.kt — Material 3 theme mapped to the USWDS-based tokens
 package com.uswdsbaseddesign.ui.theme
 
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
@@ -29,10 +30,11 @@ val BodyFamily = FontFamily.Default      // Source Sans 3
 val MonoFamily = FontFamily.Monospace    // Roboto Mono
 
 val USWDSbasedTypography = Typography(
-    displayLarge = TextStyle(fontFamily = DisplayFamily, fontWeight = FontWeight.W700, fontSize = 44.sp, lineHeight = 48.sp, letterSpacing = (-0.9).sp),
+    displayLarge = TextStyle(fontFamily = DisplayFamily, fontWeight = FontWeight.W700, fontSize = 44.sp, lineHeight = 48.sp, letterSpacing = (0).sp),
     headlineMedium = TextStyle(fontFamily = DisplayFamily, fontWeight = FontWeight.W700, fontSize = 28.sp, lineHeight = 32.sp),
     titleMedium = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.Medium, fontSize = 16.sp),
     bodyLarge = TextStyle(fontFamily = BodyFamily, fontSize = 16.sp, lineHeight = 24.sp),
+    labelLarge = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.W700, fontSize = 17.sp),   // buttons
     labelSmall = TextStyle(fontFamily = MonoFamily, fontSize = 11.sp, letterSpacing = 0.8.sp),
 )
 
@@ -41,6 +43,10 @@ val USWDSbasedShapes = Shapes(
     medium = RoundedCornerShape(4.dp),
     large = RoundedCornerShape(8.dp),
 )
+
+// Pass these to Button and OutlinedButton: shape = BrandButtonShape, contentPadding = BrandButtonPadding
+val BrandButtonShape = RoundedCornerShape(4.dp)
+val BrandButtonPadding = PaddingValues(horizontal = 20.dp, vertical = 8.dp)
 
 @Composable
 fun USWDSbasedTheme(content: @Composable () -> Unit) {

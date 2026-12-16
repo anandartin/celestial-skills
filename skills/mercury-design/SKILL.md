@@ -245,9 +245,9 @@ p{color:var(--ink-2);margin:0}
 When building for Mercury: start from this CSS, keep every surface on these tokens, and let the primary carry the eye, with the secondary for balance.
 
 ## Brand colours
-Two brand colours balance every Mercury output. **Primary** `#2547d0` — the primary action, outline buttons (border `#2547d0`, label `#2547d0`, which is also the secondary button), the logo and the key figure. **Secondary** `#0e7a83` — accent buttons (`#0e7a83` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#0d6e76` where it is text. Never give the two equal weight side by side.
+Two brand colours balance every Mercury output. **Primary** `#2547d0` — the primary action, outline buttons (border `#2547d0`, label `#2547d0`, which is also the secondary button), the logo and the key figure. **Secondary** `#0e7a83` — never a button fill: secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#0d6e76` where it is text. Never give the two equal weight side by side.
 
-**Button states** — every type has the same six states, each from its own colour: primary `#2547d0` → hover `#1b37a6` → active `#183092`; accent `#0e7a83` → `#0c6971` → `#0b5d64`; outline fill → `#e6e9f8` → `#d4dbf4`; ghost → `#ededef` → `#e4e4e6`. Focus-visible is a 2px `#2547d0` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
+**Button states** — every type has the same six states, each from its own colour: primary `#2547d0` → hover `#1b37a6` → active `#183092`; secondary (the outline) → `#e6e9f8` → `#d4dbf4`; outline fill → `#e6e9f8` → `#d4dbf4`; ghost → `#ededef` → `#e4e4e6`. Focus-visible is a 2px `#2547d0` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 
 ## Dark mode
 Mercury's dark palette was designed for this skill and checked against the same contrast rules as the light one. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `assets/tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
@@ -300,7 +300,7 @@ Original illustrations drawn from this skill's tokens in its isometric line draw
 ## Agent prompt guide
 How an AI agent should build anything with Mercury:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.
-2. **Actions.** One primary action per view: `#2547d0` with a `#ffffff` label, 8px corners, 40px tall. Next most important: an outline button (`#2547d0` border, `#2547d0` label). Everything else: outline or ghost.
+2. **Actions.** One primary action per view: `#2547d0` with a `#ffffff` label, 8px corners, 40px tall, 16px side padding, 14px at weight 600. Next most important: an outline button (`#2547d0` border, `#2547d0` label). Everything else: outline or ghost.
 3. **Type.** Headings in Manrope at weight 700; body in Manrope at 16px; labels in Sentence case.
 4. **Surfaces.** Page `#fbfbfc`, cards `#ffffff` with 16px corners, hairlines `#dcdfe6`, field borders `#868c99`.
 5. **Brand colour scope.** `#2547d0` is for actions, links and agent states; success `#1d7a4c`, warning `#8a5a00` and error `#b42318` mean state only, always with words or an icon; as text use their text colours (`#1a6e44`, `#8a5a00`, `#b42318`), which read 4.5:1 on the page, the cards and their own tints.
@@ -347,7 +347,7 @@ This file holds what every Mercury task needs. The detail is in files beside it 
 - [`references/patterns.md`](references/patterns.md) — a section or flow: this skill's signature patterns and what each is built from, and the 28 core patterns with their ids (common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications, sign-in and page sections such as hero, feature grid and footer)
 - [`references/templates.md`](references/templates.md) — a whole page, app screen, journey or starter project: the composition to follow and the starter files
 - [`references/outputs.md`](references/outputs.md) — decks, documents, PDFs, emails, social posts, charts and print
-- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, and the colour token layers (semantic roles and component tokens)
+- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, the size, padding and type of the button, input, badge and card, and the colour token layers (semantic roles and component tokens)
 - [`references/accessibility.md`](references/accessibility.md) — checking or writing for accessibility: the WCAG 2.2 AA requirements this skill must meet
 - [`references/tailwind.md`](references/tailwind.md) — working in Tailwind: the theme, how the roles map to utilities, and dark mode
 - [`references/core.md`](references/core.md) — anything structural the sections above do not settle: the shared ladders, grid, breakpoints, motion and token contract

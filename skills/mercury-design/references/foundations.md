@@ -1,6 +1,6 @@
 # Mercury — Foundations in detail
 
-Part of the Mercury design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, and the colour token layers (semantic roles and component tokens). Every value here comes from the same tokens as `tokens.json`.
+Part of the Mercury design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, the size, padding and type of the button, input, badge and card, and the colour token layers (semantic roles and component tokens). Every value here comes from the same tokens as `tokens.json`.
 
 ## Text roles
 Use text by role, never by raw size: every role below is a token in `tokens.json` (`type.role.*`) and a Tailwind class (`text-<role>`). 8 of 11 roles carry Mercury's own values; the rest are derived from its body size and type ratio.
@@ -140,6 +140,16 @@ The tonal ramps behind Mercury's colour roles (`color.<ramp>.50–950`; each col
 | `state.focus-soft` | `#ccd3f2` | A soft halo around focused fields |
 | `state.disabled-opacity` | 0.45 | Disabled controls: 45% opacity, never a new grey; disabled text is exempt from contrast |
 
+## Component sizes
+The size, corner, padding and type of each base component: `button.*`, `input.*`, `badge.*` and `card.*` in `tokens.json`, and `--button-padding`, `--button-font`, `--input-radius`, `--card-padding` … in the starter `tokens.css`. Use these, never a typed size.
+
+| Component | Height | Side padding | Corner | Border | Type |
+|---|---|---|---|---|---|
+| Button | 40px | 16px | 8px | 1px | 14px / 600 |
+| Input | 40px | 12px | 8px | 1px | 14px / 400 |
+| Badge | 24px | 10px | 8px | — | 12px / 600 |
+| Card | — | 20px | 16px | 1px | body 16px / 1.5 |
+
 ## Colour tokens
 Mercury's colours come in three layers in `tokens.json` (W3C design-tokens format). Each layer points only at the one below it:
 
@@ -181,11 +191,15 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.action.primary.background.hover` | `color.brand.750` | `#1b37a6` | The primary button, hovered |
 | `color.action.primary.background.pressed` | `color.brand.850` | `#183092` | The primary button, pressed |
 | `color.action.primary.text` | `color.white` | `#ffffff` | The label on the primary button |
-| `color.action.secondary.background.default` | `color.secondary.25` | `#fbfbfc` | The secondary button's fill (outline: the page) |
+| `color.action.secondary.background.default` | `color.secondary.25` | `#fbfbfc` | The secondary button's fill, inside its outline |
 | `color.action.secondary.background.hover` | `color.secondary.150` | `#e6e9f8` | The secondary button, hovered |
 | `color.action.secondary.background.pressed` | `color.secondary.175` | `#d4dbf4` | The secondary button, pressed |
 | `color.action.secondary.text` | `color.neutral.750` | `#2547d0` | The label on the secondary button |
-| `color.action.secondary.border` | `color.secondary.750` | `#2547d0` | The outline secondary button's border |
+| `color.action.accent.background.default` | `color.secondary.600` | `#0e7a83` | The secondary brand colour as a fill: the Accent button and small highlights |
+| `color.action.accent.background.hover` | `color.secondary.650` | `#0c6971` | The Accent button, hovered |
+| `color.action.accent.background.pressed` | `color.secondary.750` | `#0b5d64` | The Accent button, pressed |
+| `color.action.accent.text` | `color.white` | `#ffffff` | The label on the secondary brand colour |
+| `color.action.secondary.border` | `color.secondary.725` | `#2547d0` | The outline secondary button's border |
 | `color.action.destructive.background.default` | `color.error.700` | `#b42318` | A button that deletes or cannot be undone |
 | `color.action.destructive.background.hover` | `color.error.750` | `#9b1e15` | The destructive button, hovered |
 | `color.action.destructive.background.pressed` | `color.error.800` | `#891b12` | The destructive button, pressed |
@@ -232,6 +246,10 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `button.secondary.background.pressed` | `color.action.secondary.background.pressed` | `#d4dbf4` |
 | `button.secondary.text` | `color.action.secondary.text` | `#2547d0` |
 | `button.secondary.border` | `color.action.secondary.border` | `#2547d0` |
+| `button.accent.background.default` | `color.action.accent.background.default` | `#0e7a83` |
+| `button.accent.background.hover` | `color.action.accent.background.hover` | `#0c6971` |
+| `button.accent.background.pressed` | `color.action.accent.background.pressed` | `#0b5d64` |
+| `button.accent.text` | `color.action.accent.text` | `#ffffff` |
 | `button.destructive.background.default` | `color.action.destructive.background.default` | `#b42318` |
 | `button.destructive.background.hover` | `color.action.destructive.background.hover` | `#9b1e15` |
 | `button.destructive.background.pressed` | `color.action.destructive.background.pressed` | `#891b12` |

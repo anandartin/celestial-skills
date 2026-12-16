@@ -104,7 +104,7 @@ Sample copy in the brand voice: eyebrow `Getting started` · headline "Ship the 
 
 | Role | Font | Weight | Notes |
 |---|---|---|---|
-| **Display / H1–H3** | system-ui | 500 | letter-spacing -.01em, line-height 1.05–1.1 |
+| **Display / H1–H3** | system-ui | 500 | letter-spacing 0em, line-height 1.05–1.1 |
 | **Body / UI / H4–H6** | system-ui | 400 (500 for emphasis) | 15–16px, line-height 1.5 |
 | **Labels / eyebrows / code** | ui-monospace | 400–500 | 11–12px, +0.06em tracking, uppercase eyebrows |
 
@@ -118,10 +118,10 @@ Sample copy in the brand voice: eyebrow `Getting started` · headline "Ship the 
 
 | Token | Size | Line-height | Letter-spacing |
 |---|---|---|---|
-| display | 56–72px | 1.02 | -.01em |
-| h1 | 44px | 1.05 | -.01em |
-| h2 | 32–36px | 1.1 | -.01em |
-| h3 | 22–28px | 1.15 | -.01em |
+| display | 56–72px | 1.02 | 0em |
+| h1 | 44px | 1.05 | 0em |
+| h2 | 32–36px | 1.1 | 0em |
+| h3 | 22–28px | 1.15 | 0em |
 | title | 18–20px | 1.3 | 0 |
 | body | 15–16px | 1.5 | 0 |
 | small | 13–14px | 1.45 | 0 |
@@ -178,21 +178,21 @@ Layout family: **feature landing — hero, feature grid, stats, pricing, FAQ**.
 
 *As the reference shows it — In Bootstrap: a 38px button with 6px corners, a 16px regular-weight label and 12px side padding; small and large sizes step to 4px and 8px corners.*
 
-**Primary button** — bg `#0d6efd`, text `#ffffff`, height 38px, padding 0 16px, radius 6px, 14px system-ui 500; hover `#0b5ed7`; focus-visible 2px `#0d6efd` ring; disabled at 45% opacity.
+**Primary button** — bg `#0d6efd`, text `#ffffff`, height 38px, padding 0 12px, radius 6px, 16px system-ui 400; hover `#0b5ed7`; focus-visible 2px `#0d6efd` ring; disabled at 45% opacity.
 
-**States** (core anatomy, brand values) — hover `#0b5ed7` (label 5.8:1), active `#0a58ca` + 1px nudge, focus-visible 2px `#0d6efd` ring offset 2px (4.5:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (`#6c757d`) hovers to `#5d656c` and presses to `#52595f`; outline hovers to `#f0f1f2` and presses to `#e5e6e8` with its border in `#212529`; dark hovers to `#4d5154`; ghost hovers to `#f2f2f2` and presses to `#e9e9ea`. Focus, disabled and loading are the same for every type. Fields: hover border `#212529`, focus border + 3px soft ring in the focus colour, error `#dc3545` border plus icon and written fix, success `#198754`, disabled on `#f8f9fa`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
+**States** (core anatomy, brand values) — hover `#0b5ed7` (label 5.8:1), active `#0a58ca` + 1px nudge, focus-visible 2px `#0d6efd` ring offset 2px (4.5:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (`#6c757d`) hovers to `#5d656c` and presses to `#52595f`; outline hovers to `#f0f1f2` and presses to `#e5e6e8` with its border unchanged; dark hovers to `#4d5154`; ghost hovers to `#f2f2f2` and presses to `#e9e9ea`. Focus, disabled and loading are the same for every type. Fields: hover border `#212529`, focus border + 3px soft ring in the focus colour, error `#dc3545` border plus icon and written fix, success `#198754`, disabled on `#f8f9fa`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
 
-**Secondary button** — bg `#6c757d`, text `#ffffff`, same geometry. **Outline** — transparent, 1px `#6c757d` border, text `#212529`; hover bg `#f8f9fa`. **Ghost** — no border, hover bg `#f8f9fa`.
+**Secondary button** — bg `#6c757d`, text `#ffffff`, same geometry; hover `#5d656c`. **Outline** — transparent, 1px `#6c757d` border, text `#212529`; hover `#f0f1f2`. **Ghost** — no border, hover bg `#f2f2f2`.
 
 *As the reference shows it — In Bootstrap: a white 38px field with 6px corners and 12px side padding; this skill draws its border in gray #6c757d so it reaches 3:1.*
 
-**Input** — height 38px, bg `#ffffff`, 1px `#6c757d`, radius 6px, placeholder `#595c5f`; focus border `#0d6efd` + 3px soft ring; error border `#dc3545`; helper text 12px `#595c5f` below, never in a tooltip.
+**Input** — height 38px, padding 0 12px, bg `#ffffff`, 1px `#6c757d`, radius 6px, 16px, placeholder `#595c5f`; focus border `#0d6efd` + 3px soft ring; error border `#dc3545`; helper text 12px `#595c5f` below, never in a tooltip.
 
 **Select / menu** — same shell as input with a trailing chevron; menu on `#ffffff` with 3px corners and the overlay shadow; selected row on `#f8f9fa` with a check.
 
 **Checkbox / radio / toggle** — 16px box with 4px corners (radio round), filled `#0d6efd` when on; toggle 36×20 pill, knob white, on = `#0d6efd`.
 
-**Chip / badge** — 28px chip and 24px badge, radius 6px, soft tint of the semantic colour with its text colour; a dot before the label for live states.
+**Chip / badge** — 28px chip and 24px badge, padding 0 10px, radius 6px, 12px 700, soft tint of the semantic colour with its text colour; a dot before the label for live states.
 
 *As the reference shows it — In Bootstrap: a white card with a 1px hairline border, 6px corners, 16px padding and no shadow.*
 
@@ -244,7 +244,7 @@ Admin and internal tools, dashboards with tables and forms, documentation sites 
 | Keep corners at 6px, with 4px on small controls and 8px on large ones. | Do not use the Bootstrap logo or name in a product's own branding. |
 | Lift only menus, popovers and dialogs; keep cards flat with a hairline border. |  |
 
-**Do** — keep the primary for the one main action and the secondary for balance; set headings in system-ui at weight 500 with -.01em tracking; use 6px controls and 6px panels everywhere; separate surfaces with tone and hairlines; let status colours mean state.
+**Do** — keep the primary for the one main action and the secondary for balance; set headings in system-ui at weight 500 with 0em tracking; use 6px controls and 6px panels everywhere; separate surfaces with tone and hairlines; let status colours mean state.
 
 **Don't** — introduce a third brand colour or a second display face; mix corner radii; add drop shadows or glows; use colour for decoration; centre what the layout family sets left (or vice versa).
 
@@ -253,24 +253,26 @@ Admin and internal tools, dashboards with tables and forms, documentation sites 
 ## Quick-start CSS
 
 ```css
-:root{--bg:#ffffff;--surface:#ffffff;--band:#f8f9fa;--ink:#212529;--ink-2:#212529;--muted:#595c5f;--line:#dee2e6;--line-strong:#6c757d;--field-border:#6c757d;--accent:#0d6efd;--on-accent:#ffffff;--accent-text:#0b5ed7;--accent-soft:#ddebff;--secondary:#6c757d;--on-secondary:#ffffff;--secondary-text:#5c636a;--button:#0d6efd;--on-button:#ffffff;--button-hover:#0b5ed7;--button-active:#0a58ca;--secondary-bg:transparent;--secondary-label:#212529;--secondary-border:#6c757d;--secondary-hover:#f8f9fa;--focus:#0d6efd;--focus-ink:#0d6efd;--focus-width:2px;--focus-offset:2px;--ok:#198754;--warn:#664d03;--bad:#dc3545;--ok-text:#157347;--warn-text:#664d03;--bad-text:#bb2d3b;--on-bad:#ffffff;--font-display:'system-ui', system-ui, sans-serif;--font-body:'system-ui', system-ui, sans-serif;--font-mono:'ui-monospace', ui-monospace, monospace;--display:var(--font-display);--body:var(--font-body);--mono:var(--font-mono);--heading-weight:500;--radius:6px;--r:var(--radius);--radius-card:6px;--rc:var(--radius-card);--shadow:none;--control-height:38px;--input-height:38px;--nav-height:64px;--border-width:1px;--rule-style:solid 1px}
-body { margin:0; background:var(--bg); color:var(--ink); font:400 15px/1.55 var(--font-body); -webkit-font-smoothing:antialiased; }
-h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:-.01em; line-height:1.1; margin:0; }
+:root{--bg:#ffffff;--surface:#ffffff;--band:#f8f9fa;--ink:#212529;--ink-2:#212529;--muted:#595c5f;--line:#dee2e6;--line-strong:#6c757d;--field-border:#6c757d;--accent:#0d6efd;--on-accent:#ffffff;--accent-text:#0b5ed7;--accent-soft:#ddebff;--secondary:#6c757d;--on-secondary:#ffffff;--secondary-text:#5c636a;--button:#0d6efd;--on-button:#ffffff;--button-hover:#0b5ed7;--button-active:#0a58ca;--secondary-bg:#6c757d;--secondary-label:#ffffff;--secondary-border:#6c757d;--secondary-hover:#5d656c;--secondary-active:#52595f;--outline-border:#6c757d;--outline-label:#212529;--outline-hover:#f0f1f2;--outline-active:#e5e6e8;--field-bg:#ffffff;--focus:#0d6efd;--focus-ink:#0d6efd;--focus-width:2px;--focus-offset:2px;--ok:#198754;--warn:#664d03;--bad:#dc3545;--ok-text:#157347;--warn-text:#664d03;--bad-text:#bb2d3b;--on-bad:#ffffff;--font-display:'system-ui', system-ui, sans-serif;--font-body:'system-ui', system-ui, sans-serif;--font-mono:'ui-monospace', ui-monospace, monospace;--display:var(--font-display);--body:var(--font-body);--mono:var(--font-mono);--heading-weight:500;--radius:6px;--r:var(--radius);--radius-card:6px;--rc:var(--radius-card);--shadow:none;--control-height:38px;--button-padding:12px;--button-radius:6px;--button-font:400 16px/1 var(--font-body);--button-tracking:0;--button-case:none;--input-height:38px;--input-padding:12px;--input-radius:6px;--input-border-width:1px;--input-font:400 16px/1.5 var(--font-body);--card-padding:16px;--card-border-width:1px;--badge-height:24px;--badge-padding:10px;--badge-radius:6px;--badge-font:700 12px/1 var(--font-body);--badge-case:none;--body-font:400 16px/1.5 var(--font-body);--nav-height:64px;--border-width:1px;--rule-style:solid 1px}
+body { margin:0; background:var(--bg); color:var(--ink); font:var(--body-font); -webkit-font-smoothing:antialiased; }
+h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:0em; line-height:1.2; margin:0; }
 p { color:var(--ink-2); margin:0; }
 /* focus: the skill's own ring, on every interactive element */
 :focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
-.btn { display:inline-flex; align-items:center; height:var(--control-height); padding:0 18px; border-radius:var(--radius); background:var(--button); color:var(--on-button); font:500 14px/1 var(--font-body); border:var(--border-width) solid transparent; cursor:pointer; text-decoration:none; }
+/* components: every size, corner, padding and type value is the component's own token */
+.btn { display:inline-flex; align-items:center; justify-content:center; height:var(--control-height); padding:0 var(--button-padding); border-radius:var(--button-radius); background:var(--button); color:var(--on-button); font:var(--button-font); letter-spacing:var(--button-tracking); text-transform:var(--button-case); border:var(--border-width) solid transparent; cursor:pointer; text-decoration:none; }
 .btn:hover { background:var(--button-hover); } .btn:active { background:var(--button-active); }
 .btn.secondary { background:var(--secondary-bg); color:var(--secondary-label); border-color:var(--secondary-border); }
-.btn.secondary:hover { background:var(--secondary-hover); }
-.card { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-card); padding:20px; box-shadow:var(--shadow); }
-.input { height:var(--input-height); border:var(--border-width) solid var(--field-border); border-radius:var(--radius); background:var(--surface); padding:0 12px; font:inherit; color:var(--ink); }   /* the input border reads 3:1 on the page */
+.btn.secondary:hover { background:var(--secondary-hover); } .btn.secondary:active { background:var(--secondary-active); }
+.btn.outline { background:transparent; color:var(--outline-label); border-color:var(--outline-border); }
+.btn.outline:hover { background:var(--outline-hover); } .btn.outline:active { background:var(--outline-active); }
+.card { background:var(--surface); border:var(--card-border-width) solid var(--line); border-radius:var(--radius-card); padding:var(--card-padding); box-shadow:var(--shadow); }
+.input { height:var(--input-height); border:solid var(--field-border); border-width:var(--input-border-width); border-radius:var(--input-radius); background:var(--field-bg); padding:0 var(--input-padding); font:var(--input-font); color:var(--ink); }   /* the input border reads 3:1 on the page */
 .input::placeholder { color:var(--muted); }
-.input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
 .eyebrow { font:500 12px/1 var(--font-mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
-.badge { display:inline-flex; align-items:center; height:24px; padding:0 10px; border-radius:999px; font-size:12px; font-weight:500; background:var(--accent-soft); color:var(--accent-text); }
+.badge { display:inline-flex; align-items:center; height:var(--badge-height); padding:0 var(--badge-padding); border-radius:var(--badge-radius); font:var(--badge-font); text-transform:var(--badge-case); background:var(--accent-soft); color:var(--accent-text); }
+.input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
 h1{font-size:clamp(43px,6.25vw,80px)} h2{font-size:clamp(28px,3.13vw,40px)} h3{font-size:clamp(23px,2.19vw,28px)}
-.card{padding:16px}
 .logo{display:inline-flex;align-items:center;gap:8px;font:700 19px/1 var(--body);letter-spacing:-.03em}
 ```
 
@@ -331,7 +333,7 @@ Original illustrations drawn from this skill's tokens in its flat two-tone shape
 ## Agent prompt guide
 How an AI agent should build anything with Bootstrap-based:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.
-2. **Actions.** One primary action per view: `#0d6efd` with a `#ffffff` label, 6px corners, 38px tall. Next most important: the secondary button (`#6c757d` fill, `#ffffff` label). Everything else: outline or ghost.
+2. **Actions.** One primary action per view: `#0d6efd` with a `#ffffff` label, 6px corners, 38px tall, 12px side padding, 16px at weight 400. Next most important: the secondary button (`#6c757d` fill, `#ffffff` label). Everything else: outline or ghost.
 3. **Type.** Headings in system-ui at weight 500; body in system-ui at 16px; labels in Sentence case.
 4. **Surfaces.** Page `#ffffff`, cards `#ffffff` with 6px corners, hairlines `#dee2e6`, field borders `#6c757d`.
 5. **Brand colour scope.** `#0d6efd` is for primary actions, links, active and selected states; success `#198754`, warning `#664d03` and error `#dc3545` mean state only, always with words or an icon; as text use their text colours (`#157347`, `#664d03`, `#bb2d3b`), which read 4.5:1 on the page, the cards and their own tints.
@@ -374,7 +376,7 @@ This file holds what every Bootstrap-based task needs. The detail is in files be
 - [`references/patterns.md`](references/patterns.md) — a section or flow: this skill's signature patterns and what each is built from, and the 28 core patterns with their ids (common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications, sign-in and page sections such as hero, feature grid and footer)
 - [`references/templates.md`](references/templates.md) — a whole page, app screen, journey or starter project: the composition to follow and the starter files
 - [`references/outputs.md`](references/outputs.md) — decks, documents, PDFs, emails, social posts, charts and print
-- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, and the colour token layers (semantic roles and component tokens)
+- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, the size, padding and type of the button, input, badge and card, and the colour token layers (semantic roles and component tokens)
 - [`references/accessibility.md`](references/accessibility.md) — checking or writing for accessibility: the WCAG 2.2 AA requirements this skill must meet
 - [`references/tailwind.md`](references/tailwind.md) — working in Tailwind: the theme, how the roles map to utilities, and dark mode
 - [`references/core.md`](references/core.md) — anything structural the sections above do not settle: the shared ladders, grid, breakpoints, motion and token contract

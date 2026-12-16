@@ -22,7 +22,7 @@ Kiln Studio applies to every output. When asked for a deck, a document, a report
 | Success / warning / error | `#2e6b3a / #8a5a00 / #a8152e` | Status only, never decoration |
 
 ### Type
-- Headlines: **Space Grotesk**, weight 600, tracking -.02em.
+- Headlines: **Space Grotesk**, weight 600, tracking -.03em.
 - Body: **Inter**. Labels and code: **IBM Plex Mono**.
 - If a face isn't installed, use the closest system font of the same style and say so — never silently swap to a default.
 

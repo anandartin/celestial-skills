@@ -34,6 +34,9 @@ extension Color {
     static let brandOnAccent   = Color(red: 1.000, green: 1.000, blue: 1.000)
     static let brandButton     = Color(red: 0.235, green: 0.306, blue: 0.933)
     static let brandOnButton   = Color(red: 1.000, green: 1.000, blue: 1.000)
+    static let brandSecondary       = Color(red: 0.494, green: 0.890, blue: 1.000)   // the secondary button: fill, label, border
+    static let brandOnSecondary     = Color(red: 0.137, green: 0.173, blue: 0.549)
+    static let brandSecondaryBorder = Color(red: 0.494, green: 0.890, blue: 1.000)
 }
 
 enum NovaType {
@@ -45,16 +48,37 @@ enum NovaType {
 
 enum NovaRadius {
     static let control: CGFloat = 8
+    static let button: CGFloat = 7
     static let card: CGFloat = 8
+}
+
+// Buttons take the skill's own type, padding and corner; 48pt is the touch height
+struct BrandButtonLabel: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .font(NovaType.body(14).weight(.semibold))
+            .padding(.horizontal, 24)
+            .frame(maxWidth: .infinity, minHeight: 48)
+    }
 }
 
 struct PrimaryButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(NovaType.body(16).weight(.medium))
-            .frame(maxWidth: .infinity, minHeight: 48)
+            .modifier(BrandButtonLabel())
             .background(Color.brandButton.opacity(configuration.isPressed ? 0.85 : 1))
             .foregroundStyle(Color.brandOnButton)
-            .clipShape(RoundedRectangle(cornerRadius: NovaRadius.control, style: .continuous))
+            .clipShape(RoundedRectangle(cornerRadius: NovaRadius.button, style: .continuous))
+    }
+}
+
+struct SecondaryButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .modifier(BrandButtonLabel())
+            .background(Color.brandSecondary.opacity(configuration.isPressed ? 0.85 : 1))
+            .foregroundStyle(Color.brandOnSecondary)
+            .clipShape(RoundedRectangle(cornerRadius: NovaRadius.button, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: NovaRadius.button, style: .continuous).stroke(Color.brandSecondaryBorder, lineWidth: 1))
     }
 }

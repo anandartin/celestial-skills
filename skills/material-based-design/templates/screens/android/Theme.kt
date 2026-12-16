@@ -1,6 +1,7 @@
 // Theme.kt — Material 3 theme mapped to the Material-based tokens
 package com.materialbaseddesign.ui.theme
 
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
@@ -15,7 +16,7 @@ import androidx.compose.ui.unit.sp
 
 private val LightColors = lightColorScheme(
     primary = BrandButton, onPrimary = BrandOnButton,
-    secondary = BrandAccent, onSecondary = BrandOnAccent,
+    secondary = BrandSecondary, onSecondary = BrandOnSecondary,
     tertiary = BrandAccent,
     background = BrandBackground, onBackground = BrandInk,
     surface = BrandSurface, onSurface = BrandInk,
@@ -29,10 +30,11 @@ val BodyFamily = FontFamily.Default      // Roboto
 val MonoFamily = FontFamily.Monospace    // Roboto Mono
 
 val MaterialbasedTypography = Typography(
-    displayLarge = TextStyle(fontFamily = DisplayFamily, fontWeight = FontWeight.W400, fontSize = 44.sp, lineHeight = 48.sp, letterSpacing = (-0.4).sp),
+    displayLarge = TextStyle(fontFamily = DisplayFamily, fontWeight = FontWeight.W400, fontSize = 44.sp, lineHeight = 48.sp, letterSpacing = (0).sp),
     headlineMedium = TextStyle(fontFamily = DisplayFamily, fontWeight = FontWeight.W400, fontSize = 28.sp, lineHeight = 32.sp),
     titleMedium = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.Medium, fontSize = 16.sp),
     bodyLarge = TextStyle(fontFamily = BodyFamily, fontSize = 16.sp, lineHeight = 24.sp),
+    labelLarge = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.W500, fontSize = 14.sp),   // buttons
     labelSmall = TextStyle(fontFamily = MonoFamily, fontSize = 11.sp, letterSpacing = 0.8.sp),
 )
 
@@ -41,6 +43,10 @@ val MaterialbasedShapes = Shapes(
     medium = RoundedCornerShape(24.dp),
     large = RoundedCornerShape(12.dp),
 )
+
+// Pass these to Button and OutlinedButton: shape = BrandButtonShape, contentPadding = BrandButtonPadding
+val BrandButtonShape = RoundedCornerShape(50)
+val BrandButtonPadding = PaddingValues(horizontal = 24.dp, vertical = 8.dp)
 
 @Composable
 fun MaterialbasedTheme(content: @Composable () -> Unit) {

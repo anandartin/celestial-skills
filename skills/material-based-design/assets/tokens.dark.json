@@ -180,6 +180,7 @@
             "base": true,
             "pinned": [
               "color.action.secondary.background.default",
+              "color.action.accent.background.default",
               "color.action.secondary.border"
             ]
           }
@@ -192,7 +193,8 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.action.secondary.background.hover"
+              "color.action.secondary.background.hover",
+              "color.action.accent.background.hover"
             ]
           }
         }
@@ -208,7 +210,8 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.action.secondary.background.pressed"
+              "color.action.secondary.background.pressed",
+              "color.action.accent.background.pressed"
             ]
           }
         }
@@ -535,6 +538,7 @@
             "pinned": [
               "color.action.primary.text",
               "color.action.secondary.text",
+              "color.action.accent.text",
               "color.action.destructive.text",
               "color.action.selected.text"
             ]
@@ -1069,6 +1073,30 @@
           "$type": "color",
           "$value": "{color.secondary.300}",
           "$description": "The secondary button's edge (its own fill)"
+        }
+      },
+      "accent": {
+        "background": {
+          "default": {
+            "$type": "color",
+            "$value": "{color.secondary.300}",
+            "$description": "The secondary brand colour as a fill: the Accent button and small highlights"
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "{color.secondary.350}",
+            "$description": "The Accent button, hovered"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "{color.secondary.450}",
+            "$description": "The Accent button, pressed"
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.neutral.988}",
+          "$description": "The label on the secondary brand colour"
         }
       },
       "destructive": {
@@ -2985,7 +3013,7 @@
     },
     "tracking-display": {
       "$type": "dimension",
-      "$value": "-.01em"
+      "$value": "0em"
     },
     "case-label": {
       "$type": "string",
@@ -3057,6 +3085,26 @@
         "$value": "{color.action.secondary.border}"
       }
     },
+    "accent": {
+      "background": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.action.accent.background.default}"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "{color.action.accent.background.hover}"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{color.action.accent.background.pressed}"
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.action.accent.text}"
+      }
+    },
     "destructive": {
       "background": {
         "default": {
@@ -3112,6 +3160,34 @@
           "$value": "{color.action.ghost.background.pressed}"
         }
       }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "40px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.control}"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Roboto"
+        ],
+        "fontSize": "14px",
+        "fontWeight": 500,
+        "lineHeight": 1,
+        "letterSpacing": "0.007em"
+      }
     }
   },
   "input": {
@@ -3149,6 +3225,34 @@
       "error": {
         "$type": "color",
         "$value": "{color.border.error}"
+      }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "56px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.field}"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Roboto"
+        ],
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       }
     }
   },
@@ -3259,6 +3363,30 @@
       "text": {
         "$type": "color",
         "$value": "{color.feedback.info.text}"
+      }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "10px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.badge}"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Roboto"
+        ],
+        "fontSize": "14px",
+        "fontWeight": 500,
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       }
     }
   },
@@ -3381,6 +3509,10 @@
     "padding": {
       "$type": "dimension",
       "$value": "16px"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "0px"
     },
     "shadow": {
       "$type": "shadow",

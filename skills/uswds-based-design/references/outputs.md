@@ -22,7 +22,7 @@ USWDS-based applies to every output. When asked for a deck, a document, a report
 | Success / warning / error | `#216e1f / #936f38 / #b50909` | Status only, never decoration |
 
 ### Type
-- Headlines: **Merriweather**, weight 700, tracking -.02em.
+- Headlines: **Merriweather**, weight 700, tracking 0em.
 - Body: **Source Sans 3**. Labels and code: **Roboto Mono**.
 - If a face isn't installed, use the closest system font of the same style and say so — never silently swap to a default.
 

@@ -3139,7 +3139,7 @@
     },
     "tracking-display": {
       "$type": "dimension",
-      "$value": "-.01em"
+      "$value": "-.02em"
     },
     "case-label": {
       "$type": "string",
@@ -3266,6 +3266,34 @@
           "$value": "#323438"
         }
       }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "44px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "7px"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Poppins"
+        ],
+        "fontSize": "14px",
+        "fontWeight": 600,
+        "lineHeight": 1,
+        "letterSpacing": "0em"
+      }
     }
   },
   "input": {
@@ -3303,6 +3331,34 @@
       "error": {
         "$type": "color",
         "$value": "#f27a5e"
+      }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Poppins"
+        ],
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       }
     }
   },
@@ -3413,6 +3469,30 @@
       "text": {
         "$type": "color",
         "$value": "#7aa7ff"
+      }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "10px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "6px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Poppins"
+        ],
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       }
     }
   },
@@ -3535,6 +3615,10 @@
     "padding": {
       "$type": "dimension",
       "$value": "20px"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "0px"
     },
     "shadow": {
       "$type": "shadow",

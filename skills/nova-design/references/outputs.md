@@ -22,7 +22,7 @@ Nova applies to every output. When asked for a deck, a document, a report, an em
 | Success / warning / error | `#06824c / #a66100 / #cc3c1d` | Status only, never decoration |
 
 ### Type
-- Headlines: **Poppins**, weight 500, tracking -.01em.
+- Headlines: **Poppins**, weight 500, tracking -.02em.
 - Body: **Poppins**. Labels and code: **monospace**.
 - If a face isn't installed, use the closest system font of the same style and say so — never silently swap to a default.
 

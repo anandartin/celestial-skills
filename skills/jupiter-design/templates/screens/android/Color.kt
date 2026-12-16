@@ -37,4 +37,7 @@ val BrandAccent = Color(0xFF507992)
 val BrandOnAccent = Color(0xFFFFFFFF)
 val BrandButton = Color(0xFF507992)
 val BrandOnButton = Color(0xFFFFFFFF)
+val BrandSecondary = Color(0xFFA8562F)   // the secondary button: fill, label, border
+val BrandOnSecondary = Color(0xFFFFFFFF)
+val BrandSecondaryBorder = Color(0xFFA8562F)
 val BrandError = Color(0xFFB42318)

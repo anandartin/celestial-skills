@@ -22,7 +22,7 @@ Mars applies to every output. When asked for a deck, a document, a report, an em
 | Success / warning / error | `#3a733b / #8a4f00 / #a81b28` | Status only, never decoration |
 
 ### Type
-- Headlines: **IBM Plex Serif**, weight 300, tracking -.01em.
+- Headlines: **IBM Plex Serif**, weight 300, tracking -.035em.
 - Body: **Inter**. Labels and code: **Geist Mono**.
 - If a face isn't installed, use the closest system font of the same style and say so — never silently swap to a default.
 

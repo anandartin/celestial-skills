@@ -22,7 +22,7 @@ Material-based applies to every output. When asked for a deck, a document, a rep
 | Success / warning / error | `#1f8a4c / #b86e00 / #b3261e` | Status only, never decoration |
 
 ### Type
-- Headlines: **Roboto**, weight 400, tracking -.01em.
+- Headlines: **Roboto**, weight 400, tracking 0em.
 - Body: **Roboto**. Labels and code: **Roboto Mono**.
 - If a face isn't installed, use the closest system font of the same style and say so — never silently swap to a default.
 

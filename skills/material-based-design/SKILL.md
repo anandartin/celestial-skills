@@ -36,9 +36,9 @@ This skill describes an interface language adapted from Material Design 3 and it
 **Logo:** none. This skill uses a placeholder mark. Replace it with your own product's logo; never use Google or Material logos.
 
 ## Brand colours
-Two brand colours balance every Material-based output. **Primary** `#6750a4` — the primary action, outline buttons (border `#79747e`, label `#6750a4`), the logo and the key figure. **Secondary** `#625b71` — the secondary button (`#625b71` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#625b71` where it is text. Never give the two equal weight side by side.
+Two brand colours balance every Material-based output. **Primary** `#6750a4` — the primary action, outline buttons (border `#79747e`, label `#6750a4`), the logo and the key figure. **Secondary** `#625b71` — accent buttons (`#625b71` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#625b71` where it is text. Never give the two equal weight side by side.
 
-**Button states** — every type has the same six states, each from its own colour: primary `#6750a4` → hover `#59458d` → active `#4e3d7c`; secondary `#625b71` → `#544e61` → `#4a4556`; outline fill → `#f1eaf2` → `#e6dfe8`; ghost → `#f1eaf2` → `#e8e1e9`. Focus-visible is a 2px `#625b71` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
+**Button states** — every type has the same six states, each from its own colour: primary `#6750a4` → hover `#59458d` → active `#4e3d7c`; secondary `#e8def8` → `#c8bfd5` → `#b0a9bc`; accent `#625b71` → `#544e61` → `#4a4556`; outline fill → `#f1eaf2` → `#e6dfe8`; ghost → `#f1eaf2` → `#e8e1e9`. Focus-visible is a 2px `#625b71` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 
 ## Color Tokens
 
@@ -316,7 +316,7 @@ Original illustrations drawn from this skill's tokens in its isometric line draw
 ## Agent prompt guide
 How an AI agent should build anything with Material-based:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.
-2. **Actions.** One primary action per view: `#6750a4` with a `#ffffff` label, full-pill corners, 40px tall. Next most important: the secondary button (`#625b71` fill, `#ffffff` label). Everything else: outline or ghost.
+2. **Actions.** One primary action per view: `#6750a4` with a `#ffffff` label, full-pill corners, 40px tall, 24px side padding, 14px at weight 500. Next most important: the secondary button (`#e8def8` fill, `#1d192b` label). Everything else: outline or ghost.
 3. **Type.** Headings in Roboto at weight 400; body in Roboto at 16px; labels in Sentence case.
 4. **Surfaces.** Page `#fef7ff`, cards `#f7f2fa` with 12px corners, hairlines `#cac4d0`, field borders `#79747e`.
 5. **Brand colour scope.** `#6750a4` is for primary actions, selection, links and the active indicator; success `#1f8a4c`, warning `#b86e00` and error `#b3261e` mean state only, always with words or an icon; as text use their text colours (`#196e3d`, `#8a5300`, `#b3261e`), which read 4.5:1 on the page, the cards and their own tints.
@@ -344,7 +344,7 @@ This file holds what every Material-based task needs. The detail is in files bes
 - [`references/patterns.md`](references/patterns.md) — a section or flow: this skill's signature patterns and what each is built from, and the 28 core patterns with their ids (common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications, sign-in and page sections such as hero, feature grid and footer)
 - [`references/templates.md`](references/templates.md) — a whole page, app screen, journey or starter project: the composition to follow and the starter files
 - [`references/outputs.md`](references/outputs.md) — decks, documents, PDFs, emails, social posts, charts and print
-- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, and the colour token layers (semantic roles and component tokens)
+- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, the size, padding and type of the button, input, badge and card, and the colour token layers (semantic roles and component tokens)
 - [`references/accessibility.md`](references/accessibility.md) — checking or writing for accessibility: the WCAG 2.2 AA requirements this skill must meet
 - [`references/tailwind.md`](references/tailwind.md) — working in Tailwind: the theme, how the roles map to utilities, and dark mode
 - [`references/core.md`](references/core.md) — anything structural the sections above do not settle: the shared ladders, grid, breakpoints, motion and token contract

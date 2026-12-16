@@ -118,4 +118,4 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 - **Starter screens and documents — Accessible names:** Not tested. Generated pages are not checked as pages yet.
 
 ### Colour roles by use
-Each interface role is checked for its use against the surfaces it sits on, in light and dark: 70 of 70 uses pass.
+Each interface role is checked for its use against the surfaces it sits on, in light and dark: 72 of 72 uses pass.

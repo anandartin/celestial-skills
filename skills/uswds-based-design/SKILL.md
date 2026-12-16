@@ -107,7 +107,7 @@ Sample copy in the brand voice: eyebrow `Apply online` · headline "Check if you
 
 | Role | Font | Weight | Notes |
 |---|---|---|---|
-| **Display / H1–H3** | Merriweather | 700 | letter-spacing -.02em, line-height 1.05–1.1 |
+| **Display / H1–H3** | Merriweather | 700 | letter-spacing 0em, line-height 1.05–1.1 |
 | **Body / UI / H4–H6** | Source Sans 3 | 400 (500 for emphasis) | 15–16px, line-height 1.5 |
 | **Labels / eyebrows / code** | Roboto Mono | 400–500 | 11–12px, +0.06em tracking, uppercase eyebrows |
 
@@ -123,10 +123,10 @@ Load from Google Fonts: `https://fonts.googleapis.com/css2?family=Merriweather:w
 
 | Token | Size | Line-height | Letter-spacing |
 |---|---|---|---|
-| display | 56–72px | 1.02 | -.02em |
-| h1 | 44px | 1.05 | -.02em |
-| h2 | 32–36px | 1.1 | -.02em |
-| h3 | 22–28px | 1.15 | -.02em |
+| display | 56–72px | 1.02 | 0em |
+| h1 | 44px | 1.05 | 0em |
+| h2 | 32–36px | 1.1 | 0em |
+| h3 | 22–28px | 1.15 | 0em |
 | title | 18–20px | 1.3 | 0 |
 | body | 15–16px | 1.5 | 0 |
 | small | 13–14px | 1.45 | 0 |
@@ -182,25 +182,25 @@ Layout family: **feature landing — hero, feature grid, stats, pricing, FAQ**.
 
 *As the reference shows it — In USWDS: a 40px blue button with 4px corners, a bold 17px label and 20px side padding; hover and press step to darker blues.*
 
-**Primary button** — bg `#005ea2`, text `#ffffff`, height 40px, padding 0 16px, radius 4px, 14px Source Sans 3 500; hover `#1a4480`; focus-visible 2px `#0076d6` ring; disabled at 45% opacity.
+**Primary button** — bg `#005ea2`, text `#ffffff`, height 40px, padding 0 20px, radius 4px, 17px Source Sans 3 700; hover `#1a4480`; focus-visible 2px `#0076d6` ring; disabled at 45% opacity.
 
-**States** (core anatomy, brand values) — hover `#1a4480` (label 9.6:1), active `#162e51` + 1px nudge, focus-visible 2px `#0076d6` ring offset 2px (4.6:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (`#d83933`) hovers to `#b50909` and presses to `#a42b27`; outline hovers to `#e6eff6` and presses to `#d1e2ee` with its border in `#005ea2`; dark hovers to `#494949`; ghost hovers to `#f1f1f1` and presses to `#e8e8e8`. Focus, disabled and loading are the same for every type. Fields: hover border `#1b1b1b`, focus border + 3px soft ring in the focus colour, error `#b50909` border plus icon and written fix, success `#216e1f`, disabled on `#f0f0f0`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
+**States** (core anatomy, brand values) — hover `#1a4480` (label 9.6:1), active `#162e51` + 1px nudge, focus-visible 2px `#0076d6` ring offset 2px (4.6:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (the outline in `#005ea2`) hovers to `#e6eff6` and presses to `#d1e2ee`; outline hovers to `#e6eff6` and presses to `#d1e2ee` with its border unchanged; dark hovers to `#494949`; ghost hovers to `#f1f1f1` and presses to `#e8e8e8`. Focus, disabled and loading are the same for every type. Fields: hover border `#1b1b1b`, focus border + 3px soft ring in the focus colour, error `#b50909` border plus icon and written fix, success `#216e1f`, disabled on `#f0f0f0`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
 
-**Secondary button** — outline: transparent, 1px `#005ea2` border, text `#005ea2`, same geometry. **Accent button** — bg `#d83933`, text `#ffffff`. **Outline** — transparent, 1px `#005ea2` border, text `#005ea2`; hover bg `#f0f0f0`. **Ghost** — no border, hover bg `#f0f0f0`.
+**Secondary button** — outline: bg `#ffffff`, 1px `#005ea2` border, text `#005ea2`, same geometry; hover `#e6eff6`. **Accent button** — bg `#d83933`, text `#ffffff`. **Outline** — transparent, 1px `#005ea2` border, text `#005ea2`; hover `#e6eff6`. **Ghost** — no border, hover bg `#f1f1f1`.
 
 *As the reference shows it — In USWDS: a square white 40px field with a 1px dark gray border, the label and hint above it; errors add a 4px dark red border.*
 
-**Input** — height 40px, bg `#ffffff`, 1px `#565c65`, radius 4px, placeholder `#565c65`; focus border `#005ea2` + 3px soft ring; error border `#b50909`; helper text 12px `#565c65` below, never in a tooltip.
+**Input** — height 40px, padding 0 12px, bg `#ffffff`, 1px `#565c65`, radius 0px, 17px, placeholder `#565c65`; focus border `#005ea2` + 3px soft ring; error border `#b50909`; helper text 12px `#565c65` below, never in a tooltip.
 
 **Select / menu** — same shell as input with a trailing chevron; menu on `#ffffff` with 4px corners and the overlay shadow; selected row on `#f0f0f0` with a check.
 
 **Checkbox / radio / toggle** — 16px box with 4px corners (radio round), filled `#005ea2` when on; toggle 36×20 pill, knob white, on = `#005ea2`.
 
-**Chip / badge** — 28px chip and 24px badge, radius 4px, soft tint of the semantic colour with its text colour; a dot before the label for live states.
+**Chip / badge** — 28px chip and 24px badge, padding 0 10px, radius 2px, 15px uppercase 400, soft tint of the semantic colour with its text colour; a dot before the label for live states.
 
 *As the reference shows it — In USWDS: a white card with 8px corners, a 2px light gray border and no shadow, with a bold serif heading.*
 
-**Card** — bg `#ffffff`, 1px `#dfe1e2`, radius 8px, padding 24px, shadow `none`; a heading, body copy, and at most one action.
+**Card** — bg `#ffffff`, 2px `#dfe1e2`, radius 8px, padding 24px, shadow `none`; a heading, body copy, and at most one action.
 
 **Table** — header row 12px uppercase mono in `#565c65`, rows separated by `#dfe1e2`, numerals tabular, status as badges, row actions in a trailing ⋯ menu.
 
@@ -248,7 +248,7 @@ Application forms, step-by-step services, eligibility checkers, account areas an
 | Use the red secondary only as a button fill or a shape; set red text in error-dark #b50909. | Do not hide the label inside the field as placeholder text. |
 | Use the status colours' darker shades for text and the brighter accents only for borders and icons. |  |
 
-**Do** — keep the primary for the one main action and the secondary for balance; set headings in Merriweather at weight 700 with -.02em tracking; use 4px controls and 8px panels everywhere; separate surfaces with tone and hairlines; let status colours mean state.
+**Do** — keep the primary for the one main action and the secondary for balance; set headings in Merriweather at weight 700 with 0em tracking; use 4px controls and 8px panels everywhere; separate surfaces with tone and hairlines; let status colours mean state.
 
 **Don't** — introduce a third brand colour or a second display face; mix corner radii; add drop shadows or glows; use colour for decoration; centre what the layout family sets left (or vice versa).
 
@@ -257,24 +257,26 @@ Application forms, step-by-step services, eligibility checkers, account areas an
 ## Quick-start CSS
 
 ```css
-:root{--bg:#ffffff;--surface:#ffffff;--band:#f0f0f0;--ink:#1b1b1b;--ink-2:#1b1b1b;--muted:#565c65;--line:#dfe1e2;--line-strong:#565c65;--field-border:#565c65;--accent:#005ea2;--on-accent:#ffffff;--accent-text:#005ea2;--accent-soft:#dbe8f2;--secondary:#d83933;--on-secondary:#ffffff;--secondary-text:#b8302b;--button:#005ea2;--on-button:#ffffff;--button-hover:#1a4480;--button-active:#162e51;--secondary-bg:transparent;--secondary-label:#005ea2;--secondary-border:#005ea2;--secondary-hover:#e6eff6;--focus:#0076d6;--focus-ink:#0076d6;--focus-width:4px;--focus-offset:0px;--ok:#216e1f;--warn:#936f38;--bad:#b50909;--ok-text:#216e1f;--warn-text:#7d5e30;--bad-text:#b50909;--on-bad:#ffffff;--font-display:'Merriweather', system-ui, sans-serif;--font-body:'Source Sans 3', system-ui, sans-serif;--font-mono:'Roboto Mono', ui-monospace, monospace;--display:var(--font-display);--body:var(--font-body);--mono:var(--font-mono);--heading-weight:700;--radius:4px;--r:var(--radius);--radius-card:8px;--rc:var(--radius-card);--shadow:none;--control-height:40px;--input-height:40px;--nav-height:64px;--border-width:1px;--rule-style:solid 1px}
-body { margin:0; background:var(--bg); color:var(--ink); font:400 15px/1.55 var(--font-body); -webkit-font-smoothing:antialiased; }
-h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:-.02em; line-height:1.1; margin:0; }
+:root{--bg:#ffffff;--surface:#ffffff;--band:#f0f0f0;--ink:#1b1b1b;--ink-2:#1b1b1b;--muted:#565c65;--line:#dfe1e2;--line-strong:#565c65;--field-border:#565c65;--accent:#005ea2;--on-accent:#ffffff;--accent-text:#005ea2;--accent-soft:#dbe8f2;--secondary:#d83933;--on-secondary:#ffffff;--secondary-text:#b8302b;--button:#005ea2;--on-button:#ffffff;--button-hover:#1a4480;--button-active:#162e51;--secondary-bg:#ffffff;--secondary-label:#005ea2;--secondary-border:#005ea2;--secondary-hover:#e6eff6;--secondary-active:#d1e2ee;--outline-border:#005ea2;--outline-label:#005ea2;--outline-hover:#e6eff6;--outline-active:#d1e2ee;--field-bg:#ffffff;--focus:#0076d6;--focus-ink:#0076d6;--focus-width:4px;--focus-offset:0px;--ok:#216e1f;--warn:#936f38;--bad:#b50909;--ok-text:#216e1f;--warn-text:#7d5e30;--bad-text:#b50909;--on-bad:#ffffff;--font-display:'Merriweather', system-ui, sans-serif;--font-body:'Source Sans 3', system-ui, sans-serif;--font-mono:'Roboto Mono', ui-monospace, monospace;--display:var(--font-display);--body:var(--font-body);--mono:var(--font-mono);--heading-weight:700;--radius:4px;--r:var(--radius);--radius-card:8px;--rc:var(--radius-card);--shadow:none;--control-height:40px;--button-padding:20px;--button-radius:4px;--button-font:700 17px/1 var(--font-body);--button-tracking:0;--button-case:none;--input-height:40px;--input-padding:12px;--input-radius:0px;--input-border-width:1px;--input-font:400 17px/1.5 var(--font-body);--card-padding:24px;--card-border-width:2px;--badge-height:24px;--badge-padding:10px;--badge-radius:2px;--badge-font:400 15px/1 var(--font-body);--badge-case:uppercase;--body-font:400 17px/1.5 var(--font-body);--nav-height:64px;--border-width:1px;--rule-style:solid 1px}
+body { margin:0; background:var(--bg); color:var(--ink); font:var(--body-font); -webkit-font-smoothing:antialiased; }
+h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:0em; line-height:1.2; margin:0; }
 p { color:var(--ink-2); margin:0; }
 /* focus: the skill's own ring, on every interactive element */
 :focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
-.btn { display:inline-flex; align-items:center; height:var(--control-height); padding:0 18px; border-radius:var(--radius); background:var(--button); color:var(--on-button); font:500 14px/1 var(--font-body); border:var(--border-width) solid transparent; cursor:pointer; text-decoration:none; }
+/* components: every size, corner, padding and type value is the component's own token */
+.btn { display:inline-flex; align-items:center; justify-content:center; height:var(--control-height); padding:0 var(--button-padding); border-radius:var(--button-radius); background:var(--button); color:var(--on-button); font:var(--button-font); letter-spacing:var(--button-tracking); text-transform:var(--button-case); border:var(--border-width) solid transparent; cursor:pointer; text-decoration:none; }
 .btn:hover { background:var(--button-hover); } .btn:active { background:var(--button-active); }
 .btn.secondary { background:var(--secondary-bg); color:var(--secondary-label); border-color:var(--secondary-border); }
-.btn.secondary:hover { background:var(--secondary-hover); }
-.card { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-card); padding:20px; box-shadow:var(--shadow); }
-.input { height:var(--input-height); border:var(--border-width) solid var(--field-border); border-radius:var(--radius); background:var(--surface); padding:0 12px; font:inherit; color:var(--ink); }   /* the input border reads 3:1 on the page */
+.btn.secondary:hover { background:var(--secondary-hover); } .btn.secondary:active { background:var(--secondary-active); }
+.btn.outline { background:transparent; color:var(--outline-label); border-color:var(--outline-border); }
+.btn.outline:hover { background:var(--outline-hover); } .btn.outline:active { background:var(--outline-active); }
+.card { background:var(--surface); border:var(--card-border-width) solid var(--line); border-radius:var(--radius-card); padding:var(--card-padding); box-shadow:var(--shadow); }
+.input { height:var(--input-height); border:solid var(--field-border); border-width:var(--input-border-width); border-radius:var(--input-radius); background:var(--field-bg); padding:0 var(--input-padding); font:var(--input-font); color:var(--ink); }   /* the input border reads 3:1 on the page */
 .input::placeholder { color:var(--muted); }
-.input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
 .eyebrow { font:500 12px/1 var(--font-mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
-.badge { display:inline-flex; align-items:center; height:24px; padding:0 10px; border-radius:999px; font-size:12px; font-weight:500; background:var(--accent-soft); color:var(--accent-text); }
+.badge { display:inline-flex; align-items:center; height:var(--badge-height); padding:0 var(--badge-padding); border-radius:var(--badge-radius); font:var(--badge-font); text-transform:var(--badge-case); background:var(--accent-soft); color:var(--accent-text); }
+.input:focus-visible { outline:var(--focus-width) solid var(--focus); outline-offset:var(--focus-offset); }
 h1{font-size:39px} h2{font-size:39px} h3{font-size:21px}
-.card{padding:24px}
 .logo{display:inline-flex;align-items:center;gap:8px;font:700 19px/1 var(--display)}
 ```
 
@@ -283,7 +285,7 @@ When building for USWDS-based: start from this CSS, keep every surface on these 
 ## Brand colours
 Two brand colours balance every USWDS-based output. **Primary** `#005ea2` — the primary action, outline buttons (border `#005ea2`, label `#005ea2`, which is also the secondary button), the logo and the key figure. **Secondary** `#d83933` — accent buttons (`#d83933` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#b8302b` where it is text. Never give the two equal weight side by side.
 
-**Button states** — every type has the same six states, each from its own colour: primary `#005ea2` → hover `#1a4480` → active `#162e51`; accent `#d83933` → `#b50909` → `#a42b27`; outline fill → `#e6eff6` → `#d1e2ee`; ghost → `#f1f1f1` → `#e8e8e8`. Focus-visible is a 2px `#0076d6` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
+**Button states** — every type has the same six states, each from its own colour: primary `#005ea2` → hover `#1a4480` → active `#162e51`; secondary (the outline) → `#e6eff6` → `#d1e2ee`; accent `#d83933` → `#b50909` → `#a42b27`; outline fill → `#e6eff6` → `#d1e2ee`; ghost → `#f1f1f1` → `#e8e8e8`. Focus-visible is a 2px `#0076d6` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 
 ## Dark mode
 USWDS-based's dark palette is built from its light colours to dark-mode practice: a dark grey page in the brand's neutral (never pure black), lighter surfaces for depth, off-white text, and brand and status colours at a lighter, slightly less saturated tone that reaches the contrast minimums. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `assets/tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
@@ -335,7 +337,7 @@ Original illustrations drawn from this skill's tokens in its flat two-tone shape
 ## Agent prompt guide
 How an AI agent should build anything with USWDS-based:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.
-2. **Actions.** One primary action per view: `#005ea2` with a `#ffffff` label, 4px corners, 40px tall. Next most important: an outline button (`#005ea2` border, `#005ea2` label). Everything else: outline or ghost.
+2. **Actions.** One primary action per view: `#005ea2` with a `#ffffff` label, 4px corners, 40px tall, 20px side padding, 17px at weight 700. Next most important: an outline button (`#005ea2` border, `#005ea2` label). Everything else: outline or ghost.
 3. **Type.** Headings in Merriweather at weight 700; body in Source Sans 3 at 17px; labels in Sentence case.
 4. **Surfaces.** Page `#ffffff`, cards `#ffffff` with 8px corners, hairlines `#dfe1e2`, field borders `#565c65`.
 5. **Brand colour scope.** `#005ea2` is for primary actions, links and selected states; success `#216e1f`, warning `#936f38` and error `#b50909` mean state only, always with words or an icon; as text use their text colours (`#216e1f`, `#7d5e30`, `#b50909`), which read 4.5:1 on the page, the cards and their own tints.
@@ -379,7 +381,7 @@ This file holds what every USWDS-based task needs. The detail is in files beside
 - [`references/patterns.md`](references/patterns.md) — a section or flow: this skill's signature patterns and what each is built from, and the 28 core patterns with their ids (common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications, sign-in and page sections such as hero, feature grid and footer)
 - [`references/templates.md`](references/templates.md) — a whole page, app screen, journey or starter project: the composition to follow and the starter files
 - [`references/outputs.md`](references/outputs.md) — decks, documents, PDFs, emails, social posts, charts and print
-- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, and the colour token layers (semantic roles and component tokens)
+- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, the size, padding and type of the button, input, badge and card, and the colour token layers (semantic roles and component tokens)
 - [`references/accessibility.md`](references/accessibility.md) — checking or writing for accessibility: the WCAG 2.2 AA requirements this skill must meet
 - [`references/tailwind.md`](references/tailwind.md) — working in Tailwind: the theme, how the roles map to utilities, and dark mode
 - [`references/core.md`](references/core.md) — anything structural the sections above do not settle: the shared ladders, grid, breakpoints, motion and token contract

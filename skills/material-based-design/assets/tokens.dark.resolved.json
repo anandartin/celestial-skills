@@ -181,6 +181,7 @@
             "base": true,
             "pinned": [
               "color.action.secondary.background.default",
+              "color.action.accent.background.default",
               "color.action.secondary.border"
             ]
           }
@@ -193,7 +194,8 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.action.secondary.background.hover"
+              "color.action.secondary.background.hover",
+              "color.action.accent.background.hover"
             ]
           }
         }
@@ -209,7 +211,8 @@
           "celestial": {
             "between": true,
             "pinned": [
-              "color.action.secondary.background.pressed"
+              "color.action.secondary.background.pressed",
+              "color.action.accent.background.pressed"
             ]
           }
         }
@@ -536,6 +539,7 @@
             "pinned": [
               "color.action.primary.text",
               "color.action.secondary.text",
+              "color.action.accent.text",
               "color.action.destructive.text",
               "color.action.selected.text"
             ]
@@ -1070,6 +1074,30 @@
           "$type": "color",
           "$value": "#ccc2dc",
           "$description": "The secondary button's edge (its own fill)"
+        }
+      },
+      "accent": {
+        "background": {
+          "default": {
+            "$type": "color",
+            "$value": "#ccc2dc",
+            "$description": "The secondary brand colour as a fill: the Accent button and small highlights"
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "#afa7bd",
+            "$description": "The Accent button, hovered"
+          },
+          "pressed": {
+            "$type": "color",
+            "$value": "#9b93a7",
+            "$description": "The Accent button, pressed"
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "#111111",
+          "$description": "The label on the secondary brand colour"
         }
       },
       "destructive": {
@@ -2986,7 +3014,7 @@
     },
     "tracking-display": {
       "$type": "dimension",
-      "$value": "-.01em"
+      "$value": "0em"
     },
     "case-label": {
       "$type": "string",
@@ -3058,6 +3086,26 @@
         "$value": "#ccc2dc"
       }
     },
+    "accent": {
+      "background": {
+        "default": {
+          "$type": "color",
+          "$value": "#ccc2dc"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "#afa7bd"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "#9b93a7"
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#111111"
+      }
+    },
     "destructive": {
       "background": {
         "default": {
@@ -3113,6 +3161,34 @@
           "$value": "#363339"
         }
       }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "40px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "9999px"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Roboto"
+        ],
+        "fontSize": "14px",
+        "fontWeight": 500,
+        "lineHeight": 1,
+        "letterSpacing": "0.007em"
+      }
     }
   },
   "input": {
@@ -3150,6 +3226,34 @@
       "error": {
         "$type": "color",
         "$value": "#f2b8b5"
+      }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "56px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Roboto"
+        ],
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       }
     }
   },
@@ -3260,6 +3364,30 @@
       "text": {
         "$type": "color",
         "$value": "#7aa7ff"
+      }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "10px"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": [
+          "Roboto"
+        ],
+        "fontSize": "14px",
+        "fontWeight": 500,
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       }
     }
   },
@@ -3382,6 +3510,10 @@
     "padding": {
       "$type": "dimension",
       "$value": "16px"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "0px"
     },
     "shadow": {
       "$type": "shadow",

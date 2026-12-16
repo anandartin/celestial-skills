@@ -35,6 +35,9 @@ extension Color {
     static let brandOnAccent   = Color(red: 1.000, green: 1.000, blue: 1.000)
     static let brandButton     = Color(red: 0.757, green: 0.267, blue: 0.055)
     static let brandOnButton   = Color(red: 1.000, green: 1.000, blue: 1.000)
+    static let brandSecondary       = Color(red: 0.455, green: 0.086, blue: 0.188)   // the secondary button: fill, label, border
+    static let brandOnSecondary     = Color(red: 1.000, green: 1.000, blue: 1.000)
+    static let brandSecondaryBorder = Color(red: 0.455, green: 0.086, blue: 0.188)
 }
 
 enum MarsType {
@@ -46,16 +49,37 @@ enum MarsType {
 
 enum MarsRadius {
     static let control: CGFloat = 4
+    static let button: CGFloat = 4
     static let card: CGFloat = 12
+}
+
+// Buttons take the skill's own type, padding and corner; 48pt is the touch height
+struct BrandButtonLabel: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .font(MarsType.body(16).weight(.medium))
+            .padding(.horizontal, 16)
+            .frame(maxWidth: .infinity, minHeight: 48)
+    }
 }
 
 struct PrimaryButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(MarsType.body(16).weight(.medium))
-            .frame(maxWidth: .infinity, minHeight: 48)
+            .modifier(BrandButtonLabel())
             .background(Color.brandButton.opacity(configuration.isPressed ? 0.85 : 1))
             .foregroundStyle(Color.brandOnButton)
-            .clipShape(RoundedRectangle(cornerRadius: MarsRadius.control, style: .continuous))
+            .clipShape(RoundedRectangle(cornerRadius: MarsRadius.button, style: .continuous))
+    }
+}
+
+struct SecondaryButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .modifier(BrandButtonLabel())
+            .background(Color.brandSecondary.opacity(configuration.isPressed ? 0.85 : 1))
+            .foregroundStyle(Color.brandOnSecondary)
+            .clipShape(RoundedRectangle(cornerRadius: MarsRadius.button, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: MarsRadius.button, style: .continuous).stroke(Color.brandSecondaryBorder, lineWidth: 1))
     }
 }

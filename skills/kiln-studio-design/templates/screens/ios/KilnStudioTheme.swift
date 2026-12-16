@@ -30,6 +30,9 @@ extension Color {
     static let brandOnAccent   = Color(red: 0.067, green: 0.067, blue: 0.067)
     static let brandButton     = Color(red: 1.000, green: 0.310, blue: 0.122)
     static let brandOnButton   = Color(red: 0.067, green: 0.067, blue: 0.067)
+    static let brandSecondary       = Color(red: 0.122, green: 0.239, blue: 0.169)   // the secondary button: fill, label, border
+    static let brandOnSecondary     = Color(red: 1.000, green: 1.000, blue: 1.000)
+    static let brandSecondaryBorder = Color(red: 0.122, green: 0.239, blue: 0.169)
 }
 
 enum KilnStudioType {
@@ -41,16 +44,37 @@ enum KilnStudioType {
 
 enum KilnStudioRadius {
     static let control: CGFloat = 2
+    static let button: CGFloat = 2
     static let card: CGFloat = 2
+}
+
+// Buttons take the skill's own type, padding and corner; 48pt is the touch height
+struct BrandButtonLabel: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .font(KilnStudioType.body(14).weight(.medium))
+            .padding(.horizontal, 20)
+            .frame(maxWidth: .infinity, minHeight: 48)
+    }
 }
 
 struct PrimaryButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(KilnStudioType.body(16).weight(.medium))
-            .frame(maxWidth: .infinity, minHeight: 48)
+            .modifier(BrandButtonLabel())
             .background(Color.brandButton.opacity(configuration.isPressed ? 0.85 : 1))
             .foregroundStyle(Color.brandOnButton)
-            .clipShape(RoundedRectangle(cornerRadius: KilnStudioRadius.control, style: .continuous))
+            .clipShape(RoundedRectangle(cornerRadius: KilnStudioRadius.button, style: .continuous))
+    }
+}
+
+struct SecondaryButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .modifier(BrandButtonLabel())
+            .background(Color.brandSecondary.opacity(configuration.isPressed ? 0.85 : 1))
+            .foregroundStyle(Color.brandOnSecondary)
+            .clipShape(RoundedRectangle(cornerRadius: KilnStudioRadius.button, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: KilnStudioRadius.button, style: .continuous).stroke(Color.brandSecondaryBorder, lineWidth: 1))
     }
 }

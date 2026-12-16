@@ -1,6 +1,7 @@
 // Theme.kt — Material 3 theme mapped to the Jupiter Admin Kit tokens
 package com.jupiterdesign.ui.theme
 
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
@@ -15,7 +16,7 @@ import androidx.compose.ui.unit.sp
 
 private val LightColors = lightColorScheme(
     primary = BrandButton, onPrimary = BrandOnButton,
-    secondary = BrandAccent, onSecondary = BrandOnAccent,
+    secondary = BrandSecondary, onSecondary = BrandOnSecondary,
     tertiary = BrandAccent,
     background = BrandBackground, onBackground = BrandInk,
     surface = BrandSurface, onSurface = BrandInk,
@@ -33,6 +34,7 @@ val JupiterAdminKitTypography = Typography(
     headlineMedium = TextStyle(fontFamily = DisplayFamily, fontWeight = FontWeight.W600, fontSize = 28.sp, lineHeight = 32.sp),
     titleMedium = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.Medium, fontSize = 16.sp),
     bodyLarge = TextStyle(fontFamily = BodyFamily, fontSize = 16.sp, lineHeight = 24.sp),
+    labelLarge = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.W500, fontSize = 14.sp),   // buttons
     labelSmall = TextStyle(fontFamily = MonoFamily, fontSize = 11.sp, letterSpacing = 0.8.sp),
 )
 
@@ -41,6 +43,10 @@ val JupiterAdminKitShapes = Shapes(
     medium = RoundedCornerShape(6.dp),
     large = RoundedCornerShape(12.dp),
 )
+
+// Pass these to Button and OutlinedButton: shape = BrandButtonShape, contentPadding = BrandButtonPadding
+val BrandButtonShape = RoundedCornerShape(6.dp)
+val BrandButtonPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp)
 
 @Composable
 fun JupiterAdminKitTheme(content: @Composable () -> Unit) {

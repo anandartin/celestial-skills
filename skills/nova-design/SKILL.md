@@ -303,7 +303,7 @@ Original illustrations drawn from this skill's tokens in its isometric line draw
 ## Agent prompt guide
 How an AI agent should build anything with Nova:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.
-2. **Actions.** One primary action per view: `#3c4eee` with a `#ffffff` label, 7px corners, 44px tall. Next most important: the secondary button (`#7ee3ff` fill, `#232c8c` label). Everything else: outline or ghost.
+2. **Actions.** One primary action per view: `#3c4eee` with a `#ffffff` label, 7px corners, 44px tall, 24px side padding, 14px at weight 600. Next most important: the secondary button (`#7ee3ff` fill, `#232c8c` label). Everything else: outline or ghost.
 3. **Type.** Headings in Poppins at weight 500; body in Poppins at 16px; labels in Sentence case.
 4. **Surfaces.** Page `#fafcfe`, cards `#ffffff` with 8px corners, hairlines `#e6e6e9`, field borders `#181d21`.
 5. **Brand colour scope.** `#3c4eee` is for primary actions, links and selected states; success `#06824c`, warning `#a66100` and error `#cc3c1d` mean state only, always with words or an icon; as text use their text colours (`#056f41`, `#955700`, `#ad3319`), which read 4.5:1 on the page, the cards and their own tints.
@@ -361,7 +361,7 @@ This file holds what every Nova task needs. The detail is in files beside it —
 - [`references/patterns.md`](references/patterns.md) — a section or flow: this skill's signature patterns and what each is built from, and the 28 core patterns with their ids (common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications, sign-in and page sections such as hero, feature grid and footer)
 - [`references/templates.md`](references/templates.md) — a whole page, app screen, journey or starter project: the composition to follow and the starter files
 - [`references/outputs.md`](references/outputs.md) — decks, documents, PDFs, emails, social posts, charts and print
-- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, and the colour token layers (semantic roles and component tokens)
+- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, the size, padding and type of the button, input, badge and card, and the colour token layers (semantic roles and component tokens)
 - [`references/accessibility.md`](references/accessibility.md) — checking or writing for accessibility: the WCAG 2.2 AA requirements this skill must meet
 - [`references/tailwind.md`](references/tailwind.md) — working in Tailwind: the theme, how the roles map to utilities, and dark mode
 - [`references/core.md`](references/core.md) — anything structural the sections above do not settle: the shared ladders, grid, breakpoints, motion and token contract

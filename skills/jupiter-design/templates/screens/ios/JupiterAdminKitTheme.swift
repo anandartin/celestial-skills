@@ -37,6 +37,9 @@ extension Color {
     static let brandOnAccent   = Color(red: 1.000, green: 1.000, blue: 1.000)
     static let brandButton     = Color(red: 0.314, green: 0.475, blue: 0.573)
     static let brandOnButton   = Color(red: 1.000, green: 1.000, blue: 1.000)
+    static let brandSecondary       = Color(red: 0.659, green: 0.337, blue: 0.184)   // the secondary button: fill, label, border
+    static let brandOnSecondary     = Color(red: 1.000, green: 1.000, blue: 1.000)
+    static let brandSecondaryBorder = Color(red: 0.659, green: 0.337, blue: 0.184)
 }
 
 enum JupiterAdminKitType {
@@ -48,16 +51,37 @@ enum JupiterAdminKitType {
 
 enum JupiterAdminKitRadius {
     static let control: CGFloat = 6
+    static let button: CGFloat = 6
     static let card: CGFloat = 12
+}
+
+// Buttons take the skill's own type, padding and corner; 48pt is the touch height
+struct BrandButtonLabel: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .font(JupiterAdminKitType.body(14).weight(.medium))
+            .padding(.horizontal, 14)
+            .frame(maxWidth: .infinity, minHeight: 48)
+    }
 }
 
 struct PrimaryButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(JupiterAdminKitType.body(16).weight(.medium))
-            .frame(maxWidth: .infinity, minHeight: 48)
+            .modifier(BrandButtonLabel())
             .background(Color.brandButton.opacity(configuration.isPressed ? 0.85 : 1))
             .foregroundStyle(Color.brandOnButton)
-            .clipShape(RoundedRectangle(cornerRadius: JupiterAdminKitRadius.control, style: .continuous))
+            .clipShape(RoundedRectangle(cornerRadius: JupiterAdminKitRadius.button, style: .continuous))
+    }
+}
+
+struct SecondaryButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .modifier(BrandButtonLabel())
+            .background(Color.brandSecondary.opacity(configuration.isPressed ? 0.85 : 1))
+            .foregroundStyle(Color.brandOnSecondary)
+            .clipShape(RoundedRectangle(cornerRadius: JupiterAdminKitRadius.button, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: JupiterAdminKitRadius.button, style: .continuous).stroke(Color.brandSecondaryBorder, lineWidth: 1))
     }
 }

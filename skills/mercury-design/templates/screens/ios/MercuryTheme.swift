@@ -33,6 +33,9 @@ extension Color {
     static let brandOnAccent   = Color(red: 1.000, green: 1.000, blue: 1.000)
     static let brandButton     = Color(red: 0.145, green: 0.278, blue: 0.816)
     static let brandOnButton   = Color(red: 1.000, green: 1.000, blue: 1.000)
+    static let brandSecondary       = Color(red: 0.984, green: 0.984, blue: 0.988)   // the secondary button: fill, label, border
+    static let brandOnSecondary     = Color(red: 0.145, green: 0.278, blue: 0.816)
+    static let brandSecondaryBorder = Color(red: 0.145, green: 0.278, blue: 0.816)
 }
 
 enum MercuryType {
@@ -44,16 +47,37 @@ enum MercuryType {
 
 enum MercuryRadius {
     static let control: CGFloat = 8
+    static let button: CGFloat = 8
     static let card: CGFloat = 16
+}
+
+// Buttons take the skill's own type, padding and corner; 48pt is the touch height
+struct BrandButtonLabel: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .font(MercuryType.body(14).weight(.semibold))
+            .padding(.horizontal, 16)
+            .frame(maxWidth: .infinity, minHeight: 48)
+    }
 }
 
 struct PrimaryButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(MercuryType.body(16).weight(.medium))
-            .frame(maxWidth: .infinity, minHeight: 48)
+            .modifier(BrandButtonLabel())
             .background(Color.brandButton.opacity(configuration.isPressed ? 0.85 : 1))
             .foregroundStyle(Color.brandOnButton)
-            .clipShape(RoundedRectangle(cornerRadius: MercuryRadius.control, style: .continuous))
+            .clipShape(RoundedRectangle(cornerRadius: MercuryRadius.button, style: .continuous))
+    }
+}
+
+struct SecondaryButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .modifier(BrandButtonLabel())
+            .background(Color.brandSecondary.opacity(configuration.isPressed ? 0.85 : 1))
+            .foregroundStyle(Color.brandOnSecondary)
+            .clipShape(RoundedRectangle(cornerRadius: MercuryRadius.button, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: MercuryRadius.button, style: .continuous).stroke(Color.brandSecondaryBorder, lineWidth: 1))
     }
 }

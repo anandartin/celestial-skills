@@ -1,6 +1,7 @@
 // Theme.kt — Material 3 theme mapped to the Mercury tokens
 package com.mercurydesign.ui.theme
 
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
@@ -33,6 +34,7 @@ val MercuryTypography = Typography(
     headlineMedium = TextStyle(fontFamily = DisplayFamily, fontWeight = FontWeight.W700, fontSize = 28.sp, lineHeight = 32.sp),
     titleMedium = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.Medium, fontSize = 16.sp),
     bodyLarge = TextStyle(fontFamily = BodyFamily, fontSize = 16.sp, lineHeight = 24.sp),
+    labelLarge = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.W600, fontSize = 14.sp),   // buttons
     labelSmall = TextStyle(fontFamily = MonoFamily, fontSize = 11.sp, letterSpacing = 0.8.sp),
 )
 
@@ -41,6 +43,10 @@ val MercuryShapes = Shapes(
     medium = RoundedCornerShape(8.dp),
     large = RoundedCornerShape(16.dp),
 )
+
+// Pass these to Button and OutlinedButton: shape = BrandButtonShape, contentPadding = BrandButtonPadding
+val BrandButtonShape = RoundedCornerShape(8.dp)
+val BrandButtonPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp)
 
 @Composable
 fun MercuryTheme(content: @Composable () -> Unit) {

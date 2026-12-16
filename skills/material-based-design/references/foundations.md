@@ -1,6 +1,6 @@
 # Material-based — Foundations in detail
 
-Part of the Material-based design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, and the colour token layers (semantic roles and component tokens). Every value here comes from the same tokens as `tokens.json`.
+Part of the Material-based design skill. `SKILL.md` holds the brand's colours, type, components and rules; open this file for exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, the size, padding and type of the button, input, badge and card, and the colour token layers (semantic roles and component tokens). Every value here comes from the same tokens as `tokens.json`.
 
 ## Text roles
 Use text by role, never by raw size: every role below is a token in `tokens.json` (`type.role.*`) and a Tailwind class (`text-<role>`). 15 of 16 roles carry Material-based's own values; the rest are derived from its body size and type ratio.
@@ -146,6 +146,16 @@ The tonal ramps behind Material-based's colour roles (`color.<ramp>.50–950`; e
 | `state.focus-soft` | `#dcd5e0` | A soft halo around focused fields |
 | `state.disabled-opacity` | 0.45 | Disabled controls: 45% opacity, never a new grey; disabled text is exempt from contrast |
 
+## Component sizes
+The size, corner, padding and type of each base component: `button.*`, `input.*`, `badge.*` and `card.*` in `tokens.json`, and `--button-padding`, `--button-font`, `--input-radius`, `--card-padding` … in the starter `tokens.css`. Use these, never a typed size.
+
+| Component | Height | Side padding | Corner | Border | Type |
+|---|---|---|---|---|---|
+| Button | 40px | 24px | full | 1px | 14px / 500 / 0.007em |
+| Input | 56px | 12px | 4px | 1px | 16px / 400 |
+| Badge | 24px | 10px | 8px | — | 14px / 500 |
+| Card | — | 16px | 12px | 0px | body 16px / 1.5 |
+
 ## Colour tokens
 Material-based's colours come in three layers in `tokens.json` (W3C design-tokens format). Each layer points only at the one below it:
 
@@ -187,11 +197,15 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.action.primary.background.hover` | `color.brand.775` | `#59458d` | The primary button, hovered |
 | `color.action.primary.background.pressed` | `color.brand.800` | `#4e3d7c` | The primary button, pressed |
 | `color.action.primary.text` | `color.white` | `#ffffff` | The label on the primary button |
-| `color.action.secondary.background.default` | `color.secondary.700` | `#625b71` | The secondary button |
-| `color.action.secondary.background.hover` | `color.secondary.750` | `#544e61` | The secondary button, hovered |
-| `color.action.secondary.background.pressed` | `color.secondary.800` | `#4a4556` | The secondary button, pressed |
-| `color.action.secondary.text` | `color.white` | `#ffffff` | The label on the secondary button |
-| `color.action.secondary.border` | `color.secondary.700` | `#625b71` | The secondary button's edge (its own fill) |
+| `color.action.secondary.background.default` | `color.secondary.150` | `#e8def8` | The secondary button |
+| `color.action.secondary.background.hover` | `color.secondary.250` | `#c8bfd5` | The secondary button, hovered |
+| `color.action.secondary.background.pressed` | `color.secondary.350` | `#b0a9bc` | The secondary button, pressed |
+| `color.action.secondary.text` | `color.neutral.988` | `#1d192b` | The label on the secondary button |
+| `color.action.accent.background.default` | `color.secondary.700` | `#625b71` | The secondary brand colour as a fill: the Accent button and small highlights |
+| `color.action.accent.background.hover` | `color.secondary.750` | `#544e61` | The Accent button, hovered |
+| `color.action.accent.background.pressed` | `color.secondary.800` | `#4a4556` | The Accent button, pressed |
+| `color.action.accent.text` | `color.white` | `#ffffff` | The label on the secondary brand colour |
+| `color.action.secondary.border` | `color.secondary.150` | `#e8def8` | The secondary button's edge (its own fill) |
 | `color.action.destructive.background.default` | `color.error.700` | `#b3261e` | A button that deletes or cannot be undone |
 | `color.action.destructive.background.hover` | `color.error.750` | `#9a211a` | The destructive button, hovered |
 | `color.action.destructive.background.pressed` | `color.error.800` | `#881d17` | The destructive button, pressed |
@@ -233,11 +247,15 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `button.primary.background.hover` | `color.action.primary.background.hover` | `#59458d` |
 | `button.primary.background.pressed` | `color.action.primary.background.pressed` | `#4e3d7c` |
 | `button.primary.text` | `color.action.primary.text` | `#ffffff` |
-| `button.secondary.background.default` | `color.action.secondary.background.default` | `#625b71` |
-| `button.secondary.background.hover` | `color.action.secondary.background.hover` | `#544e61` |
-| `button.secondary.background.pressed` | `color.action.secondary.background.pressed` | `#4a4556` |
-| `button.secondary.text` | `color.action.secondary.text` | `#ffffff` |
-| `button.secondary.border` | `color.action.secondary.border` | `#625b71` |
+| `button.secondary.background.default` | `color.action.secondary.background.default` | `#e8def8` |
+| `button.secondary.background.hover` | `color.action.secondary.background.hover` | `#c8bfd5` |
+| `button.secondary.background.pressed` | `color.action.secondary.background.pressed` | `#b0a9bc` |
+| `button.secondary.text` | `color.action.secondary.text` | `#1d192b` |
+| `button.secondary.border` | `color.action.secondary.border` | `#e8def8` |
+| `button.accent.background.default` | `color.action.accent.background.default` | `#625b71` |
+| `button.accent.background.hover` | `color.action.accent.background.hover` | `#544e61` |
+| `button.accent.background.pressed` | `color.action.accent.background.pressed` | `#4a4556` |
+| `button.accent.text` | `color.action.accent.text` | `#ffffff` |
 | `button.destructive.background.default` | `color.action.destructive.background.default` | `#b3261e` |
 | `button.destructive.background.hover` | `color.action.destructive.background.hover` | `#9a211a` |
 | `button.destructive.background.pressed` | `color.action.destructive.background.pressed` | `#881d17` |

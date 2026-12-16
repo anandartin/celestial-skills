@@ -40,6 +40,9 @@ extension Color {
     static let brandOnAccent   = Color(red: 1.000, green: 1.000, blue: 1.000)
     static let brandButton     = Color(red: 0.000, green: 0.369, blue: 0.635)
     static let brandOnButton   = Color(red: 1.000, green: 1.000, blue: 1.000)
+    static let brandSecondary       = Color(red: 1.000, green: 1.000, blue: 1.000)   // the secondary button: fill, label, border
+    static let brandOnSecondary     = Color(red: 0.000, green: 0.369, blue: 0.635)
+    static let brandSecondaryBorder = Color(red: 0.000, green: 0.369, blue: 0.635)
 }
 
 enum USWDSbasedType {
@@ -51,16 +54,37 @@ enum USWDSbasedType {
 
 enum USWDSbasedRadius {
     static let control: CGFloat = 4
+    static let button: CGFloat = 4
     static let card: CGFloat = 8
+}
+
+// Buttons take the skill's own type, padding and corner; 48pt is the touch height
+struct BrandButtonLabel: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .font(USWDSbasedType.body(17).weight(.bold))
+            .padding(.horizontal, 20)
+            .frame(maxWidth: .infinity, minHeight: 48)
+    }
 }
 
 struct PrimaryButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(USWDSbasedType.body(16).weight(.medium))
-            .frame(maxWidth: .infinity, minHeight: 48)
+            .modifier(BrandButtonLabel())
             .background(Color.brandButton.opacity(configuration.isPressed ? 0.85 : 1))
             .foregroundStyle(Color.brandOnButton)
-            .clipShape(RoundedRectangle(cornerRadius: USWDSbasedRadius.control, style: .continuous))
+            .clipShape(RoundedRectangle(cornerRadius: USWDSbasedRadius.button, style: .continuous))
+    }
+}
+
+struct SecondaryButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .modifier(BrandButtonLabel())
+            .background(Color.brandSecondary.opacity(configuration.isPressed ? 0.85 : 1))
+            .foregroundStyle(Color.brandOnSecondary)
+            .clipShape(RoundedRectangle(cornerRadius: USWDSbasedRadius.button, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: USWDSbasedRadius.button, style: .continuous).stroke(Color.brandSecondaryBorder, lineWidth: 1))
     }
 }

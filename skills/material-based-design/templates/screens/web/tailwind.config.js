@@ -14,7 +14,7 @@ module.exports = {
         body: ['Roboto', 'system-ui', 'sans-serif'],
         mono: ['Roboto Mono', 'ui-monospace', 'monospace'],
       },
-      borderRadius: { control: '999px', card: '12px' },
+      borderRadius: { control: '9999px', card: '12px' },
       boxShadow: { card: '0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06)' },
     },
   },

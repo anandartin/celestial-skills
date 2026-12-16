@@ -323,7 +323,7 @@ Original illustrations drawn from this skill's tokens in its isometric line draw
 ## Agent prompt guide
 How an AI agent should build anything with Jupiter Admin Kit:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.
-2. **Actions.** One primary action per view: `#507992` with a `#ffffff` label, 6px corners, 36px tall. Next most important: the secondary button (`#a8562f` fill, `#ffffff` label). Everything else: outline or ghost.
+2. **Actions.** One primary action per view: `#507992` with a `#ffffff` label, 6px corners, 36px tall, 14px side padding, 14px at weight 500. Next most important: the secondary button (`#a8562f` fill, `#ffffff` label). Everything else: outline or ghost.
 3. **Type.** Headings in Public Sans at weight 600; body in Public Sans at 16px; labels in Sentence case.
 4. **Surfaces.** Page `#ffffff`, cards `#ffffff` with 12px corners, hairlines `#dbe3e9`, field borders `#8796a1`.
 5. **Brand colour scope.** `#507992` is for primary blue-grey for actions and data (links in its deeper shade); secondary terracotta for the second series and highlights; success `#1e7a3e`, warning `#8a5a00` and error `#b42318` mean state only, always with words or an icon; as text use their text colours (`#1d743b`, `#8a5a00`, `#b42318`), which read 4.5:1 on the page, the cards and their own tints.
@@ -370,7 +370,7 @@ This file holds what every Jupiter Admin Kit task needs. The detail is in files 
 - [`references/patterns.md`](references/patterns.md) — a section or flow: this skill's signature patterns and what each is built from, and the 28 core patterns with their ids (common actions, dialogs, forms, empty and loading states, filtering, navigation, notifications, sign-in and page sections such as hero, feature grid and footer)
 - [`references/templates.md`](references/templates.md) — a whole page, app screen, journey or starter project: the composition to follow and the starter files
 - [`references/outputs.md`](references/outputs.md) — decks, documents, PDFs, emails, social posts, charts and print
-- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, and the colour token layers (semantic roles and component tokens)
+- [`references/foundations.md`](references/foundations.md) — exact text, spacing, radius, border, elevation, motion and layout roles, tonal ramps and state colours, the size, padding and type of the button, input, badge and card, and the colour token layers (semantic roles and component tokens)
 - [`references/accessibility.md`](references/accessibility.md) — checking or writing for accessibility: the WCAG 2.2 AA requirements this skill must meet
 - [`references/tailwind.md`](references/tailwind.md) — working in Tailwind: the theme, how the roles map to utilities, and dark mode
 - [`references/core.md`](references/core.md) — anything structural the sections above do not settle: the shared ladders, grid, breakpoints, motion and token contract
