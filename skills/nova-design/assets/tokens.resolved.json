@@ -321,7 +321,7 @@
       },
       "188": {
         "$type": "color",
-        "$value": "#d8ddfb",
+        "$value": "#dce0fb",
         "$extensions": {
           "celestial": {
             "between": true,
@@ -1238,7 +1238,7 @@
           },
           "pressed": {
             "$type": "color",
-            "$value": "#d8ddfb",
+            "$value": "#dce0fb",
             "$description": "The outline button, pressed"
           }
         }
@@ -3202,7 +3202,7 @@
         },
         "pressed": {
           "$type": "color",
-          "$value": "#d8ddfb"
+          "$value": "#dce0fb"
         }
       }
     },
@@ -4893,7 +4893,7 @@
         },
         "out-active": {
           "$type": "color",
-          "$value": "#d8ddfb"
+          "$value": "#dce0fb"
         },
         "out-color": {
           "$type": "color",

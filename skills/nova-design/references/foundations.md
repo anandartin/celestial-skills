@@ -207,7 +207,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `color.action.outline.border` | `color.neutral.675` | `#3c4eee` | The outline button's border |
 | `color.action.outline.text` | `color.neutral.850` | `#232c8c` | The outline button's label |
 | `color.action.outline.background.hover` | `color.neutral.157` | `#e7ebfc` | The outline button, hovered |
-| `color.action.outline.background.pressed` | `color.neutral.188` | `#d8ddfb` | The outline button, pressed |
+| `color.action.outline.background.pressed` | `color.neutral.188` | `#dce0fb` | The outline button, pressed |
 | `color.action.ghost.background.hover` | `color.neutral.150` | `#ecedef` | A ghost button or icon button, hovered |
 | `color.action.ghost.background.pressed` | `color.neutral.175` | `#e2e4e5` | A ghost button or icon button, pressed |
 | `color.action.selected.background` | `color.brand.600` | `#3c4eee` | A checked checkbox, radio, switch or other selected control |
@@ -253,7 +253,7 @@ Use component tokens inside components, semantic roles in layouts and anything w
 | `button.outline.border` | `color.action.outline.border` | `#3c4eee` |
 | `button.outline.text` | `color.action.outline.text` | `#232c8c` |
 | `button.outline.background.hover` | `color.action.outline.background.hover` | `#e7ebfc` |
-| `button.outline.background.pressed` | `color.action.outline.background.pressed` | `#d8ddfb` |
+| `button.outline.background.pressed` | `color.action.outline.background.pressed` | `#dce0fb` |
 | `button.ghost.text` | `color.text.primary` | `#0a0908` |
 | `button.ghost.background.hover` | `color.action.ghost.background.hover` | `#ecedef` |
 | `button.ghost.background.pressed` | `color.action.ghost.background.pressed` | `#e2e4e5` |
