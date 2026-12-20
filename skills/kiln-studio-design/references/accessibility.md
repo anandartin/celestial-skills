@@ -35,9 +35,9 @@ Every WCAG 2.2 Level A and AA success criterion (55 of 55; 4.1.1 Parsing is obso
 | ink text | `#111111` on `#f6f5f1` | 17.31:1 | 4.5:1 | Pass |
 | ink text | `#111111` on `#ffffff` | 18.88:1 | 4.5:1 | Pass |
 | ink text | `#111111` on `#ecebe7` | 15.83:1 | 4.5:1 | Pass |
-| muted text | `#6b6862` on `#f6f5f1` | 5.09:1 | 4.5:1 | Pass |
-| muted text | `#6b6862` on `#ffffff` | 5.55:1 | 4.5:1 | Pass |
-| muted text | `#6b6862` on `#ecebe7` | 4.66:1 | 4.5:1 | Pass |
+| muted text | `#686560` on `#f6f5f1` | 5.32:1 | 4.5:1 | Pass |
+| muted text | `#686560` on `#ffffff` | 5.80:1 | 4.5:1 | Pass |
+| muted text | `#686560` on `#ecebe7` | 4.86:1 | 4.5:1 | Pass |
 | input border · field border | `#8c887f` on `#f6f5f1` | 3.24:1 | 3:1 | Pass |
 | success · as an icon | `#2e6b3a` on `#f6f5f1` | 5.87:1 | 3:1 | Pass |
 | success · as text | `#2e6b3a` on `#f6f5f1` | 5.87:1 | 4.5:1 | Pass |
@@ -45,11 +45,11 @@ Every WCAG 2.2 Level A and AA success criterion (55 of 55; 4.1.1 Parsing is obso
 | warning · as text | `#8a5a00` on `#f6f5f1` | 5.43:1 | 4.5:1 | Pass |
 | error · as an icon | `#a8152e` on `#f6f5f1` | 6.85:1 | 3:1 | Pass |
 | error · as text | `#a8152e` on `#f6f5f1` | 6.85:1 | 4.5:1 | Pass |
-| Primary button label | `#111111` on `#ff4f1f` | 5.75:1 | 4.5:1 | Pass |
-| Primary button label · hover | `#111111` on `#df5732` | 4.99:1 | 4.5:1 | Pass |
+| Primary button label | `#ffffff` on `#d63d10` | 4.63:1 | 4.5:1 | Pass |
+| Primary button label · hover | `#ffffff` on `#b8340e` | 5.94:1 | 4.5:1 | Pass |
 | Focus ring | `#bf3b17` on `#f6f5f1` | 5.00:1 | 3:1 | Pass |
-| Name on the accent lockup (large text) | `#111111` on `#ff4f1f` | 5.75:1 | 3:1 | Pass |
-| Muted text | `#6b6862` on `#f6f5f1` | 5.09:1 | 4.5:1 | Pass |
+| Name on the accent lockup (large text) | `#ffffff` on `#d63d10` | 4.63:1 | 3:1 | Pass |
+| Muted text | `#686560` on `#f6f5f1` | 5.32:1 | 4.5:1 | Pass |
 | Control height | 44px | — | ≥ 24px (WCAG 2.5.8); hit area padded to 44px on touch (core) | Pass — Pad the hit area to 44 × 44px on touch screens. |
 | Smallest component text | 12px | — | ≥ 12px | Pass |
 
@@ -58,7 +58,7 @@ Five checks at every level, each reported as *Automated pass*, *Manual testing r
 
 | Level | Item | Contrast | Focus visibility | Target size | Keyboard behaviour | Accessible names |
 |---|---|---|---|---|---|---|
-| token | Data colours (chart.1–6) (`token:color.chart`) | Automated pass | Not applicable | Not applicable | Not applicable | Not applicable |
+| token | Data colours (chart.1–6) (`token:color.chart`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | atom | Core components (66) (`core:*`) | Automated pass | Automated pass | Automated pass | Manual testing required | Manual testing required |
 | molecule | Project figure (`component:project-figure`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |
 | organism | Quote band (`component:quote-band`) | Manual testing required | Not applicable | Not applicable | Not applicable | Not applicable |

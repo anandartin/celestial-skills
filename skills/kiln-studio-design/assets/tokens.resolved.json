@@ -14,15 +14,15 @@
     "brand": {
       "50": {
         "$type": "color",
-        "$value": "#fff4f2"
+        "$value": "#fdf5f3"
       },
       "100": {
         "$type": "color",
-        "$value": "#ffeae5"
+        "$value": "#fbebe7"
       },
       "150": {
         "$type": "color",
-        "$value": "#f7ded4",
+        "$value": "#f2dbd2",
         "$extensions": {
           "celestial": {
             "between": true,
@@ -34,7 +34,7 @@
       },
       "200": {
         "$type": "color",
-        "$value": "#ffd0c3"
+        "$value": "#f6d3c8"
       },
       "250": {
         "$type": "color",
@@ -50,15 +50,19 @@
       },
       "300": {
         "$type": "color",
-        "$value": "#ffb19b"
+        "$value": "#efb5a4"
       },
       "400": {
         "$type": "color",
-        "$value": "#ff8666"
+        "$value": "#e89177"
       },
       "500": {
         "$type": "color",
-        "$value": "#ff4f1f",
+        "$value": "#df6947"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#d63d10",
         "$extensions": {
           "celestial": {
             "base": true,
@@ -70,34 +74,6 @@
             ]
           }
         }
-      },
-      "550": {
-        "$type": "color",
-        "$value": "#df5732",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.action.primary.background.hover"
-            ]
-          }
-        }
-      },
-      "575": {
-        "$type": "color",
-        "$value": "#ca5f41",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.action.primary.background.pressed"
-            ]
-          }
-        }
-      },
-      "600": {
-        "$type": "color",
-        "$value": "#ce4019"
       },
       "650": {
         "$type": "color",
@@ -114,23 +90,54 @@
       },
       "675": {
         "$type": "color",
-        "$value": "#b33716",
+        "$value": "#b8340e",
         "$extensions": {
           "celestial": {
             "between": true,
             "pinned": [
-              "color.text.on-selected"
+              "color.action.primary.background.hover"
             ]
           }
         }
       },
       "700": {
         "$type": "color",
-        "$value": "#a53314"
+        "$value": "#ab310d",
+        "$extensions": {
+          "celestial": {
+            "pinned": [
+              "color.text.on-selected"
+            ]
+          }
+        }
+      },
+      "750": {
+        "$type": "color",
+        "$value": "#a22e0c",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.primary.background.pressed"
+            ]
+          }
+        }
+      },
+      "775": {
+        "$type": "color",
+        "$value": "#912e10",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.chart.3"
+            ]
+          }
+        }
       },
       "800": {
         "$type": "color",
-        "$value": "#7c260f"
+        "$value": "#81250a"
       },
       "850": {
         "$type": "color",
@@ -147,16 +154,16 @@
       },
       "900": {
         "$type": "color",
-        "$value": "#5a1c0b"
+        "$value": "#5d1a07"
       },
       "950": {
         "$type": "color",
-        "$value": "#3e1307"
+        "$value": "#3f1205"
       },
       "base": {
         "$type": "color",
-        "$value": "#ff4f1f",
-        "$description": "The brand colour as approved, at the step its lightness belongs to (500)."
+        "$value": "#d63d10",
+        "$description": "The brand colour as approved, at the step its lightness belongs to (600)."
       }
     },
     "secondary": {
@@ -272,18 +279,6 @@
           }
         }
       },
-      "163": {
-        "$type": "color",
-        "$value": "#f7e4dc",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.action.outline.background.hover"
-            ]
-          }
-        }
-      },
       "175": {
         "$type": "color",
         "$value": "#e8e7e4",
@@ -293,6 +288,18 @@
             "pinned": [
               "color.surface.hover",
               "color.action.ghost.background.hover"
+            ]
+          }
+        }
+      },
+      "182": {
+        "$type": "color",
+        "$value": "#f3e3db",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.outline.background.hover"
             ]
           }
         }
@@ -312,7 +319,7 @@
       },
       "191": {
         "$type": "color",
-        "$value": "#f8d7cb",
+        "$value": "#f0d4c9",
         "$extensions": {
           "celestial": {
             "between": true,
@@ -345,7 +352,7 @@
       },
       "350": {
         "$type": "color",
-        "$value": "#b7b6b1",
+        "$value": "#b6b4b0",
         "$extensions": {
           "celestial": {
             "between": true,
@@ -362,12 +369,12 @@
       },
       "425": {
         "$type": "color",
-        "$value": "#ff4f1f",
+        "$value": "#a1877e",
         "$extensions": {
           "celestial": {
             "between": true,
             "pinned": [
-              "color.action.outline.border"
+              "color.chart.6"
             ]
           }
         }
@@ -384,18 +391,6 @@
           }
         }
       },
-      "475": {
-        "$type": "color",
-        "$value": "#9c8178",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.6"
-            ]
-          }
-        }
-      },
       "500": {
         "$type": "color",
         "$value": "#848381",
@@ -405,13 +400,25 @@
           }
         }
       },
+      "550": {
+        "$type": "color",
+        "$value": "#d63d10",
+        "$extensions": {
+          "celestial": {
+            "between": true,
+            "pinned": [
+              "color.action.outline.border"
+            ]
+          }
+        }
+      },
       "600": {
         "$type": "color",
         "$value": "#6a6a68"
       },
       "650": {
         "$type": "color",
-        "$value": "#6b6862",
+        "$value": "#686560",
         "$extensions": {
           "celestial": {
             "between": true,
@@ -423,21 +430,9 @@
           }
         }
       },
-      "663": {
-        "$type": "color",
-        "$value": "#ac391a",
-        "$extensions": {
-          "celestial": {
-            "between": true,
-            "pinned": [
-              "color.chart.3"
-            ]
-          }
-        }
-      },
       "675": {
         "$type": "color",
-        "$value": "#a63314",
+        "$value": "#ab310d",
         "$extensions": {
           "celestial": {
             "between": true,
@@ -486,9 +481,7 @@
             "pinned": [
               "color.background.inverse",
               "color.text.primary",
-              "color.icon.primary",
-              "color.action.primary.text",
-              "color.action.selected.text"
+              "color.icon.primary"
             ]
           }
         }
@@ -881,7 +874,7 @@
       },
       "selected": {
         "$type": "color",
-        "$value": "#f7ded4",
+        "$value": "#f2dbd2",
         "$description": "The selected row, tab, chip or tile"
       },
       "hover": {
@@ -908,12 +901,12 @@
       },
       "secondary": {
         "$type": "color",
-        "$value": "#6b6862",
+        "$value": "#686560",
         "$description": "Captions, hints and help text"
       },
       "disabled": {
         "$type": "color",
-        "$value": "#b7b6b1",
+        "$value": "#b6b4b0",
         "$description": "Disabled text: secondary text at 45% over the canvas. Exempt from contrast; components still draw disabled with opacity"
       },
       "inverse": {
@@ -933,7 +926,7 @@
       },
       "on-selected": {
         "$type": "color",
-        "$value": "#b33716",
+        "$value": "#ab310d",
         "$description": "Text and icons on the selected surface"
       }
     },
@@ -945,12 +938,12 @@
       },
       "secondary": {
         "$type": "color",
-        "$value": "#6b6862",
+        "$value": "#686560",
         "$description": "Icons beside secondary text"
       },
       "disabled": {
         "$type": "color",
-        "$value": "#b7b6b1",
+        "$value": "#b6b4b0",
         "$description": "Disabled icons. Exempt from contrast"
       }
     },
@@ -977,7 +970,7 @@
       },
       "selected": {
         "$type": "color",
-        "$value": "#ff4f1f",
+        "$value": "#d63d10",
         "$description": "The selected item, tab or tile"
       },
       "error": {
@@ -991,23 +984,23 @@
         "background": {
           "default": {
             "$type": "color",
-            "$value": "#ff4f1f",
+            "$value": "#d63d10",
             "$description": "The primary button"
           },
           "hover": {
             "$type": "color",
-            "$value": "#df5732",
+            "$value": "#b8340e",
             "$description": "The primary button, hovered"
           },
           "pressed": {
             "$type": "color",
-            "$value": "#ca5f41",
+            "$value": "#a22e0c",
             "$description": "The primary button, pressed"
           }
         },
         "text": {
           "$type": "color",
-          "$value": "#111111",
+          "$value": "#ffffff",
           "$description": "The label on the primary button"
         }
       },
@@ -1067,23 +1060,23 @@
       "outline": {
         "border": {
           "$type": "color",
-          "$value": "#ff4f1f",
+          "$value": "#d63d10",
           "$description": "The outline button's border"
         },
         "text": {
           "$type": "color",
-          "$value": "#a63314",
+          "$value": "#ab310d",
           "$description": "The outline button's label"
         },
         "background": {
           "hover": {
             "$type": "color",
-            "$value": "#f7e4dc",
+            "$value": "#f3e3db",
             "$description": "The outline button, hovered"
           },
           "pressed": {
             "$type": "color",
-            "$value": "#f8d7cb",
+            "$value": "#f0d4c9",
             "$description": "The outline button, pressed"
           }
         }
@@ -1105,12 +1098,12 @@
       "selected": {
         "background": {
           "$type": "color",
-          "$value": "#ff4f1f",
+          "$value": "#d63d10",
           "$description": "A checked checkbox, radio, switch or other selected control"
         },
         "text": {
           "$type": "color",
-          "$value": "#111111",
+          "$value": "#ffffff",
           "$description": "The tick, dot or label on a selected control"
         }
       }
@@ -1207,7 +1200,7 @@
     "chart": {
       "1": {
         "$type": "color",
-        "$value": "#ff4f1f",
+        "$value": "#d63d10",
         "$description": "Data series 1, in order"
       },
       "2": {
@@ -1217,7 +1210,7 @@
       },
       "3": {
         "$type": "color",
-        "$value": "#ac391a",
+        "$value": "#912e10",
         "$description": "Data series 3, in order"
       },
       "4": {
@@ -1227,12 +1220,12 @@
       },
       "5": {
         "$type": "color",
-        "$value": "#6b6862",
+        "$value": "#686560",
         "$description": "Data series 5, in order"
       },
       "6": {
         "$type": "color",
-        "$value": "#9c8178",
+        "$value": "#a1877e",
         "$description": "Data series 6, in order"
       }
     }
@@ -2519,7 +2512,7 @@
       "$type": "border",
       "$description": "Functional: the selected item, tab or tile",
       "$value": {
-        "color": "#ff4f1f",
+        "color": "#d63d10",
         "width": "2px",
         "style": "solid"
       },
@@ -2912,20 +2905,20 @@
       "background": {
         "default": {
           "$type": "color",
-          "$value": "#ff4f1f"
+          "$value": "#d63d10"
         },
         "hover": {
           "$type": "color",
-          "$value": "#df5732"
+          "$value": "#b8340e"
         },
         "pressed": {
           "$type": "color",
-          "$value": "#ca5f41"
+          "$value": "#a22e0c"
         }
       },
       "text": {
         "$type": "color",
-        "$value": "#111111"
+        "$value": "#ffffff"
       }
     },
     "secondary": {
@@ -2975,20 +2968,20 @@
     "outline": {
       "border": {
         "$type": "color",
-        "$value": "#ff4f1f"
+        "$value": "#d63d10"
       },
       "text": {
         "$type": "color",
-        "$value": "#a63314"
+        "$value": "#ab310d"
       },
       "background": {
         "hover": {
           "$type": "color",
-          "$value": "#f7e4dc"
+          "$value": "#f3e3db"
         },
         "pressed": {
           "$type": "color",
-          "$value": "#f8d7cb"
+          "$value": "#f0d4c9"
         }
       }
     },
@@ -3031,7 +3024,7 @@
           "Inter"
         ],
         "fontSize": "14px",
-        "fontWeight": 500,
+        "fontWeight": 600,
         "lineHeight": 1,
         "letterSpacing": "0em"
       }
@@ -3054,7 +3047,7 @@
     },
     "placeholder": {
       "$type": "color",
-      "$value": "#6b6862"
+      "$value": "#686560"
     },
     "border": {
       "default": {
@@ -3107,7 +3100,7 @@
     "background": {
       "checked": {
         "$type": "color",
-        "$value": "#ff4f1f"
+        "$value": "#d63d10"
       }
     },
     "border": {
@@ -3116,7 +3109,7 @@
     },
     "mark": {
       "$type": "color",
-      "$value": "#111111"
+      "$value": "#ffffff"
     }
   },
   "radio": {
@@ -3127,12 +3120,12 @@
       },
       "checked": {
         "$type": "color",
-        "$value": "#ff4f1f"
+        "$value": "#d63d10"
       }
     },
     "dot": {
       "$type": "color",
-      "$value": "#ff4f1f"
+      "$value": "#d63d10"
     }
   },
   "switch": {
@@ -3143,7 +3136,7 @@
       },
       "on": {
         "$type": "color",
-        "$value": "#ff4f1f"
+        "$value": "#d63d10"
       }
     },
     "thumb": {
@@ -3165,11 +3158,11 @@
     "brand": {
       "background": {
         "$type": "color",
-        "$value": "#f7ded4"
+        "$value": "#f2dbd2"
       },
       "text": {
         "$type": "color",
-        "$value": "#b33716"
+        "$value": "#ab310d"
       }
     },
     "success": {
@@ -3449,7 +3442,7 @@
       "$description": "Dark mode: the semantic roles (color.<role>) resolved. The dark palette, semantic roles and component tokens as references are in assets/tokens.dark.json.",
       "source": {
         "$type": "string",
-        "$value": "derived"
+        "$value": "drafted"
       },
       "color": {
         "background": {
@@ -3482,7 +3475,7 @@
           },
           "selected": {
             "$type": "color",
-            "$value": "#502b21",
+            "$value": "#4a1e11",
             "$description": "The selected row, tab, chip or tile"
           },
           "hover": {
@@ -3524,7 +3517,7 @@
           },
           "link": {
             "$type": "color",
-            "$value": "#e96c49",
+            "$value": "#e27758",
             "$description": "Text links"
           },
           "link-visited": {
@@ -3534,7 +3527,7 @@
           },
           "on-selected": {
             "$type": "color",
-            "$value": "#ec8264",
+            "$value": "#e27758",
             "$description": "Text and icons on the selected surface"
           }
         },
@@ -3568,7 +3561,7 @@
           },
           "strong": {
             "$type": "color",
-            "$value": "#796f6d",
+            "$value": "#79706d",
             "$description": "Inputs, checkboxes and radios: 3:1 against the page"
           },
           "hover": {
@@ -3578,7 +3571,7 @@
           },
           "selected": {
             "$type": "color",
-            "$value": "#e96c49",
+            "$value": "#d63d10",
             "$description": "The selected item, tab or tile"
           },
           "error": {
@@ -3592,23 +3585,23 @@
             "background": {
               "default": {
                 "$type": "color",
-                "$value": "#e96c49",
+                "$value": "#d63d10",
                 "$description": "The primary button"
               },
               "hover": {
                 "$type": "color",
-                "$value": "#c85d3f",
+                "$value": "#b8340e",
                 "$description": "The primary button, hovered"
               },
               "pressed": {
                 "$type": "color",
-                "$value": "#bf735d",
+                "$value": "#a22e0c",
                 "$description": "The primary button, pressed"
               }
             },
             "text": {
               "$type": "color",
-              "$value": "#111111",
+              "$value": "#ffffff",
               "$description": "The label on the primary button"
             }
           },
@@ -3668,23 +3661,23 @@
           "outline": {
             "border": {
               "$type": "color",
-              "$value": "#e96c49",
+              "$value": "#d63d10",
               "$description": "The outline button's border"
             },
             "text": {
               "$type": "color",
-              "$value": "#e96c49",
+              "$value": "#e06e4c",
               "$description": "The outline button's label"
             },
             "background": {
               "hover": {
                 "$type": "color",
-                "$value": "#291b18",
+                "$value": "#271612",
                 "$description": "The outline button, hovered"
               },
               "pressed": {
                 "$type": "color",
-                "$value": "#3a221c",
+                "$value": "#371a12",
                 "$description": "The outline button, pressed"
               }
             }
@@ -3706,12 +3699,12 @@
           "selected": {
             "background": {
               "$type": "color",
-              "$value": "#e96c49",
+              "$value": "#d63d10",
               "$description": "A checked checkbox, radio, switch or other selected control"
             },
             "text": {
               "$type": "color",
-              "$value": "#111111",
+              "$value": "#ffffff",
               "$description": "The tick, dot or label on a selected control"
             }
           }
@@ -3808,7 +3801,7 @@
         "chart": {
           "1": {
             "$type": "color",
-            "$value": "#e96c49",
+            "$value": "#d63d10",
             "$description": "Data series 1, in order"
           },
           "2": {
@@ -3818,7 +3811,7 @@
           },
           "3": {
             "$type": "color",
-            "$value": "#ea9881",
+            "$value": "#dd795c",
             "$description": "Data series 3, in order"
           },
           "4": {
@@ -3833,14 +3826,14 @@
           },
           "6": {
             "$type": "color",
-            "$value": "#806963",
+            "$value": "#7d6159",
             "$description": "Data series 6, in order"
           }
         },
         "brand": {
           "base": {
             "$type": "color",
-            "$value": "#e96c49"
+            "$value": "#d63d10"
           }
         },
         "secondary": {
@@ -3888,13 +3881,13 @@
         },
         "input-border": {
           "$type": "color",
-          "$value": "#796f6d",
+          "$value": "#79706d",
           "$description": "input border — fields, checkboxes and radios (3:1)"
         },
         "brand-accent": {
           "$type": "color",
-          "$value": "#e96c49",
-          "$description": "brand accent — links, selected states and the logo"
+          "$value": "#d63d10",
+          "$description": "brand accent — selected controls and active markers"
         },
         "secondary-brand-colour": {
           "$type": "color",
@@ -3947,7 +3940,7 @@
       },
       "text-secondary": {
         "$type": "color",
-        "$value": "#6b6862",
+        "$value": "#686560",
         "$description": "Project figure: secondary text"
       }
     },
@@ -3969,7 +3962,7 @@
       },
       "text-secondary": {
         "$type": "color",
-        "$value": "#6b6862",
+        "$value": "#686560",
         "$description": "Quote band: secondary text"
       },
       "border": {
@@ -3991,7 +3984,7 @@
       },
       "text-secondary": {
         "$type": "color",
-        "$value": "#6b6862",
+        "$value": "#686560",
         "$description": "Next-project link: secondary text"
       },
       "border": {
@@ -4001,12 +3994,12 @@
       },
       "accent": {
         "$type": "color",
-        "$value": "#ff4f1f",
+        "$value": "#d63d10",
         "$description": "Next-project link: the selected or active fill"
       },
       "on-selected": {
         "$type": "color",
-        "$value": "#b33716",
+        "$value": "#ab310d",
         "$description": "Next-project link: content on the selected tint"
       },
       "focus": {
@@ -4024,13 +4017,13 @@
   "palette": {
     "brand-accent-primary": {
       "$type": "color",
-      "$value": "#ff4f1f",
-      "$description": "brand accent primary — the signal orange for graphics, the active marker and the primary action fill"
+      "$value": "#d63d10",
+      "$description": "brand accent primary — the signal orange for graphics, the active marker, selected controls and the primary action fill"
     },
     "primary-button": {
       "$type": "color",
-      "$value": "#ff4f1f",
-      "$description": "primary button — signal orange fill with an ink #111111 label"
+      "$value": "#d63d10",
+      "$description": "primary button — signal orange fill with a white #ffffff label"
     },
     "link": {
       "$type": "color",
@@ -4064,7 +4057,7 @@
     },
     "muted-text": {
       "$type": "color",
-      "$value": "#6b6862",
+      "$value": "#686560",
       "$description": "muted text — captions, credits, project metadata (warm grey)"
     },
     "border": {
@@ -4123,7 +4116,7 @@
         },
         "muted": {
           "$type": "color",
-          "$value": "#6b6862"
+          "$value": "#686560"
         },
         "line": {
           "$type": "color",
@@ -4135,23 +4128,23 @@
         },
         "accent": {
           "$type": "color",
-          "$value": "#ff4f1f"
+          "$value": "#d63d10"
         },
         "on-accent": {
           "$type": "color",
-          "$value": "#111111"
+          "$value": "#ffffff"
         },
         "accent-text": {
           "$type": "color",
-          "$value": "#b33716"
+          "$value": "#ab310d"
         },
         "btn": {
           "$type": "color",
-          "$value": "#ff4f1f"
+          "$value": "#d63d10"
         },
         "on-btn": {
           "$type": "color",
-          "$value": "#111111"
+          "$value": "#ffffff"
         },
         "on-bad": {
           "$type": "color",
@@ -4159,7 +4152,7 @@
         },
         "accent-soft": {
           "$type": "color",
-          "$value": "#f7ded4"
+          "$value": "#f2dbd2"
         },
         "on-ink": {
           "$type": "color",
@@ -4191,19 +4184,19 @@
         },
         "brand": {
           "$type": "color",
-          "$value": "#ff4f1f"
+          "$value": "#d63d10"
         },
         "sec-hex": {
           "$type": "color",
-          "$value": "#ff4f1f"
+          "$value": "#d63d10"
         },
         "btn-hover": {
           "$type": "color",
-          "$value": "#df5732"
+          "$value": "#b8340e"
         },
         "btn-active": {
           "$type": "color",
-          "$value": "#ca5f41"
+          "$value": "#a22e0c"
         },
         "focus": {
           "$type": "color",
@@ -4247,19 +4240,19 @@
         },
         "out-hover": {
           "$type": "color",
-          "$value": "#f7e4dc"
+          "$value": "#f3e3db"
         },
         "out-active": {
           "$type": "color",
-          "$value": "#f8d7cb"
+          "$value": "#f0d4c9"
         },
         "out-color": {
           "$type": "color",
-          "$value": "#ff4f1f"
+          "$value": "#d63d10"
         },
         "out-text": {
           "$type": "color",
-          "$value": "#a63314"
+          "$value": "#ab310d"
         }
       }
     }

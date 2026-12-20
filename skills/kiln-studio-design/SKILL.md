@@ -15,7 +15,7 @@ Kiln Studio is a paper-and-ink system for an independent brand and digital desig
 
 It is built for marketing surfaces first — the studio site with its project index, case studies, capabilities and journal — and carries over cleanly to new-business decks and written proposals. The same tokens also hold a light client portal or brief form without changing character.
 
-Voice is confident and plain: short sentences, first-person plural, no hype, no exclamation marks. Layout keeps to a strict 12-column grid with wide margins, generous whitespace, hairline-divided sections and full-bleed project imagery; the closing contact band is the only large colour field. The primary button keeps the brief's #ff4f1f with an ink #111111 label (5.7:1); text links and focus use #bf3b17, which reads 4.5:1 on paper. Deep green #1f3d2b, paper #f6f5f1 and ink #111111 are fixed by the brief; the warm greys, status colours, type scale and 44px control height are plausible placeholders to replace with the studio's own values. No logo was supplied, so the skill shows a placeholder initial tile with the name set in Space Grotesk 600 until the studio adds its own mark; never draw a symbol.
+Voice is confident and plain: short sentences, first-person plural, no hype, no exclamation marks. Layout keeps to a strict 12-column grid with wide margins, generous whitespace, hairline-divided sections and full-bleed project imagery; the closing contact band is the only large colour field. The primary button and selected controls use signal orange #d63d10, a deeper shade of the brief's orange, with a white #ffffff label (4.6:1); text links and focus use #bf3b17, which reads 4.5:1 on paper. Deep green #1f3d2b, paper #f6f5f1 and ink #111111 are fixed by the brief; the warm greys, status colours, type scale and 44px control height are plausible placeholders to replace with the studio's own values. No logo was supplied, so the skill shows a placeholder initial tile with the name set in Space Grotesk 600 until the studio adds its own mark; never draw a symbol.
 
 ---
 
@@ -37,7 +37,7 @@ Voice is confident and plain: short sentences, first-person plural, no hype, no 
 
 Tone of voice: Confident and plain: short declarative sentences, few words, no adjectives the work cannot prove and no exclamation marks.
 
-**Logo** — a placeholder — an initial tile on the accent (`#ff4f1f`) — until the brand's own logo is added followed by the wordmark **Kiln Studio** set in the display face (Space Grotesk). Keep clear space equal to the mark's width; never stretch, outline or recolour the mark.
+**Logo** — a placeholder — an initial tile on the accent (`#d63d10`) — until the brand's own logo is added followed by the wordmark **Kiln Studio** set in the display face (Space Grotesk). Keep clear space equal to the mark's width; never stretch, outline or recolour the mark.
 
 Sample copy in the brand voice: eyebrow `001 / STUDIO` · headline "Identities built to be used." · body "We design brands, websites and digital products for companies that would rather be clear than loud." · CTA "Start a project" · stat "140+ identities shipped since 2014".
 
@@ -48,15 +48,15 @@ Sample copy in the brand voice: eyebrow `001 / STUDIO` · headline "Identities b
 ```css
 :root {
   /* Palette */
-  --kiln-brand-accent-primary: #ff4f1f;   /* brand accent primary — the signal orange for graphics, the active marker and the primary action fill */
-  --kiln-primary-button: #ff4f1f;   /* primary button — signal orange fill with an ink #111111 label */
+  --kiln-brand-accent-primary: #d63d10;   /* brand accent primary — the signal orange for graphics, the active marker, selected controls and the primary action fill */
+  --kiln-primary-button: #d63d10;   /* primary button — signal orange fill with a white #ffffff label */
   --kiln-link: #bf3b17;   /* link — orange-red for inline links (4.5:1) */
   --kiln-focus-ring: #bf3b17;   /* focus ring — 2px with a 2px offset */
   --kiln-secondary-brand-colour: #1f3d2b;   /* secondary brand colour — second data series and secondary highlights */
   --kiln-ink-text: #111111;   /* ink text */
   --kiln-page-background: #f6f5f1;   /* page background */
   --kiln-card-surface: #ffffff;   /* card surface — cards, inputs, menus */
-  --kiln-muted-text: #6b6862;   /* muted text — captions, credits, project metadata (warm grey) */
+  --kiln-muted-text: #686560;   /* muted text — captions, credits, project metadata (warm grey) */
   --kiln-border: #dcd9d1;   /* border — decorative hairline rules and dividers */
   --kiln-input-border: #8c887f;   /* input border — fields, checkboxes and radios (3:1) */
   --kiln-success: #2e6b3a;   /* success — text and icons */
@@ -69,13 +69,13 @@ Sample copy in the brand voice: eyebrow `001 / STUDIO` · headline "Identities b
   --kiln-band:      #ecebe7;
   --kiln-ink:       #111111;
   --kiln-ink-2:     #515150;
-  --kiln-muted:     #6b6862;
+  --kiln-muted:     #686560;
   --kiln-line:      #dcd9d1;
-  --kiln-accent:    #ff4f1f;
-  --kiln-on-accent: #111111;
+  --kiln-accent:    #d63d10;
+  --kiln-on-accent: #ffffff;
   --kiln-secondary: #1f3d2b;
-  --kiln-button:    #ff4f1f;
-  --kiln-on-button: #111111;
+  --kiln-button:    #d63d10;
+  --kiln-on-button: #ffffff;
   --kiln-ok:        #2e6b3a;
   --kiln-warn:      #8a5a00;
   --kiln-bad:       #a8152e;
@@ -85,8 +85,8 @@ Sample copy in the brand voice: eyebrow `001 / STUDIO` · headline "Identities b
 **Palette rules**
 
 - Page is `#f6f5f1`; cards and panels sit on `#ffffff`; use `#ecebe7` for alternating bands and wells. Never drift the neutrals warmer or cooler than these.
-- Text is `#111111` for headings, `#515150` for body and `#6b6862` for captions and placeholders. Hairlines are `#dcd9d1`.
-- The primary brand colour `#ff4f1f` fills the primary action; it appears only in these roles: links, focus and the primary action. One primary action per screen; the secondary `#1f3d2b` balances it.
+- Text is `#111111` for headings, `#515150` for body and `#686560` for captions and placeholders. Hairlines are `#dcd9d1`.
+- The primary brand colour `#d63d10` fills the primary action; it appears only in these roles: links, focus and the primary action. One primary action per screen; the secondary `#1f3d2b` balances it.
 - Status colours (`#2e6b3a` success, `#8a5a00` warning, `#a8152e` danger) mean state, never decoration.
 - Flat: depth comes from 1px hairline rules and the step between paper page and card surface, never from shadows, glows or gradients. Full-bleed photography supplies all the texture.
 
@@ -143,7 +143,7 @@ Everything structural follows **Celestial core v2.2** (`references/core.md`): th
 
 - Accent scope: **links, focus and the primary action** — the accent appears in this role and nowhere else.
 - Sharp 2px corners on controls and cards, solid 1px hairline rules for structure, no shadows anywhere Max content width 1440px.
-- Primary action: a signal orange #ff4f1f button with an ink #111111 label, 2px corners, 44px tall, one step deeper on hover. Secondary actions are outlined on paper; links are underlined in the accent. Cards are white panels with a hairline border and no shadow, an image above a title and a mono credit line. Heroes are one oversized display line, mono metadata and a full-bleed image.
+- Primary action: a signal orange #d63d10 button with a white #ffffff label, 2px corners, 44px tall, one step deeper on hover. Secondary actions are outlined on paper; links are underlined in the accent. Cards are white panels with a hairline border and no shadow, an image above a title and a mono credit line. Heroes are one oversized display line, mono metadata and a full-bleed image.
 
 **Overrides** (off-ladder values, each with a reason):
 - `radius-card` = 2px — Matches the reference — the brief sets sharp 2px corners on every surface, below the 8px card step
@@ -165,19 +165,19 @@ Layout family: **feature landing — hero, feature grid, stats, pricing, FAQ**.
 
 ## Components
 
-*As the reference shows it — In the brief: the signal orange marks the primary action only; corners are a sharp 2px.*
+*As the reference shows it — The signal orange marks the primary action only, with a white label at weight 600; corners are a sharp 2px.*
 
-**Primary button** — bg `#ff4f1f`, text `#111111`, height 44px, padding 0 20px, radius 2px, 14px Inter 500; hover `#df5732`; focus-visible 2px `#bf3b17` ring; disabled at 45% opacity.
+**Primary button** — bg `#d63d10`, text `#ffffff`, height 44px, padding 0 20px, radius 2px, 14px Inter 600; hover `#b8340e`; focus-visible 2px `#bf3b17` ring; disabled at 45% opacity.
 
-**States** (core anatomy, brand values) — hover `#df5732` (label 5.0:1), active `#ca5f41` + 1px nudge, focus-visible 2px `#bf3b17` ring offset 2px (5.0:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (`#1f3d2b`) hovers to `#1b3425` and presses to `#182e21`; outline hovers to `#f7e4dc` and presses to `#f8d7cb` with its border unchanged; dark hovers to `#414141`; ghost hovers to `#e8e7e4` and presses to `#dfdedb`. Focus, disabled and loading are the same for every type. Fields: hover border `#515150`, focus border + 3px soft ring in the focus colour, error `#a8152e` border plus icon and written fix, success `#2e6b3a`, disabled on `#ecebe7`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
+**States** (core anatomy, brand values) — hover `#b8340e` (label 5.9:1), active `#a22e0c` + 1px nudge, focus-visible 2px `#bf3b17` ring offset 2px (5.0:1 on the page, never removed), disabled at 45% opacity with `aria-disabled`, loading keeps the label with `aria-busy`. Secondary (`#1f3d2b`) hovers to `#1b3425` and presses to `#182e21`; outline hovers to `#f3e3db` and presses to `#f0d4c9` with its border unchanged; dark hovers to `#414141`; ghost hovers to `#e8e7e4` and presses to `#dfdedb`. Focus, disabled and loading are the same for every type. Fields: hover border `#515150`, focus border + 3px soft ring in the focus colour, error `#a8152e` border plus icon and written fix, success `#2e6b3a`, disabled on `#ecebe7`. Transitions 120ms; none under prefers-reduced-motion; 44px touch targets on mobile.
 
-**Secondary button** — bg `#1f3d2b`, text `#ffffff`, same geometry; hover `#1b3425`. **Outline** — transparent, 1px `#ff4f1f` border, text `#a63314`; hover `#f7e4dc`. **Ghost** — no border, hover bg `#e8e7e4`.
+**Secondary button** — bg `#1f3d2b`, text `#ffffff`, same geometry; hover `#1b3425`. **Outline** — transparent, 1px `#d63d10` border, text `#ab310d`; hover `#f3e3db`. **Ghost** — no border, hover bg `#e8e7e4`.
 
-**Input** — height 44px, padding 0 12px, bg `#ffffff`, 1px `#8c887f`, radius 2px, 16px, placeholder `#6b6862`; focus border `#ff4f1f` + 3px soft ring; error border `#a8152e`; helper text 12px `#6b6862` below, never in a tooltip.
+**Input** — height 44px, padding 0 12px, bg `#ffffff`, 1px `#8c887f`, radius 2px, 16px, placeholder `#686560`; focus border `#d63d10` + 3px soft ring; error border `#a8152e`; helper text 12px `#686560` below, never in a tooltip.
 
 **Select / menu** — same shell as input with a trailing chevron; menu on `#ffffff` with 1px corners and the overlay shadow; selected row on `#ecebe7` with a check.
 
-**Checkbox / radio / toggle** — 16px box with 4px corners (radio round), filled `#ff4f1f` when on; toggle 36×20 pill, knob white, on = `#ff4f1f`.
+**Checkbox / radio / toggle** — 16px box with 4px corners (radio round), filled `#d63d10` when on; toggle 36×20 pill, knob white, on = `#d63d10`.
 
 **Chip / badge** — 28px chip and 24px badge, padding 0 10px, radius 2px, 12px uppercase 400, soft tint of the semantic colour with its text colour; a dot before the label for live states.
 
@@ -185,15 +185,15 @@ Layout family: **feature landing — hero, feature grid, stats, pricing, FAQ**.
 
 **Card** — bg `#ffffff`, 1px `#dcd9d1`, radius 2px, padding 24px, shadow `none`; a heading, body copy, and at most one action.
 
-**Table** — header row 12px uppercase mono in `#6b6862`, rows separated by `#dcd9d1`, numerals tabular, status as badges, row actions in a trailing ⋯ menu.
+**Table** — header row 12px uppercase mono in `#686560`, rows separated by `#dcd9d1`, numerals tabular, status as badges, row actions in a trailing ⋯ menu.
 
 **Alert** — 1px border and soft tint of its semantic colour, 18px icon, bold first sentence, dismiss × at the end; lives in the flow, unlike a toast (dark `#111111` pill, bottom-centre, one undo action).
 
 **Modal / drawer** — `#ffffff`, radius 2px, overlay shadow, 24px padding; destructive confirm uses a `#a8152e` filled button; both close on Escape or a click outside.
 
-**Navigation** — breadcrumbs with chevron separators and the current page in `#111111`; tabs with a 2px `#ff4f1f` underline; pagination as 30px square buttons with the current page filled `#111111`.
+**Navigation** — breadcrumbs with chevron separators and the current page in `#111111`; tabs with a 2px `#d63d10` underline; pagination as 30px square buttons with the current page filled `#111111`.
 
-**App shell** — 52px top bar on `#ffffff` with a pill search, primary action and avatar; a 40px icon rail and a 200px sidebar with 12.5px items, the active item tinted `#f7ded4`; the body scrolls beneath a sticky chrome.
+**App shell** — 52px top bar on `#ffffff` with a pill search, primary action and avatar; a 40px icon rail and a 200px sidebar with 12.5px items, the active item tinted `#f2dbd2`; the body scrolls beneath a sticky chrome.
 
 ---
 
@@ -223,8 +223,8 @@ Design and branding studios that need a portfolio site, case studies and pitch m
 
 | Do | Don't |
 |---|---|
-| The primary action must be the signal orange #ff4f1f button with an ink #111111 label (5.7:1), 2px corners and 44px height, one step deeper on hover — one per screen. | Never set text or links in the raw brief orange #ff4f1f; it reaches only about 3:1 on the paper page. |
-| The orange must be reserved for the primary action fill, the active marker and graphics; links and the focus ring use the darker #bf3b17, and links stay underlined. | Never use shadows, glows or gradients; structure comes from hairlines and the page-to-card step. |
+| The primary action must be the signal orange #d63d10 button with a white #ffffff label (4.6:1), 2px corners and 44px height, one step deeper on hover — one per screen. | Never set text or links in the fill orange #d63d10; use the darker link orange #bf3b17, which reads 4.5:1 on paper, card and band. |
+| The orange must be reserved for the primary action fill, selected controls, the active marker and graphics; links and the focus ring use the darker #bf3b17, and links stay underlined. | Never use shadows, glows or gradients; structure comes from hairlines and the page-to-card step. |
 | Display headlines must be Space Grotesk 600 with negative tracking, set in sentence case and never in capitals. | Never round corners beyond 2px or use pill buttons. |
 | Captions, credits and project metadata must be IBM Plex Mono, uppercase for eyebrows and tracked at +0.06em. | Never use the deep green #1f3d2b or the success green #2e6b3a interchangeably — green brand panels are not status messages. |
 | Sections must be separated by solid 1px hairlines in #dcd9d1 and aligned to the 12-column grid. | Never tint project photography with the accent or place body text over images. |
@@ -241,7 +241,7 @@ Design and branding studios that need a portfolio site, case studies and pitch m
 ## Quick-start CSS
 
 ```css
-:root{--bg:#f6f5f1;--surface:#ffffff;--band:#ecebe7;--ink:#111111;--ink-2:#515150;--muted:#6b6862;--line:#dcd9d1;--line-strong:#8c887f;--field-border:#8c887f;--accent:#ff4f1f;--on-accent:#111111;--accent-text:#b33716;--accent-soft:#f7ded4;--secondary:#1f3d2b;--on-secondary:#ffffff;--secondary-text:#1f3d2b;--button:#ff4f1f;--on-button:#111111;--button-hover:#df5732;--button-active:#ca5f41;--secondary-bg:#1f3d2b;--secondary-label:#ffffff;--secondary-border:#1f3d2b;--secondary-hover:#1b3425;--secondary-active:#182e21;--outline-border:#ff4f1f;--outline-label:#a63314;--outline-hover:#f7e4dc;--outline-active:#f8d7cb;--field-bg:#ffffff;--focus:#bf3b17;--focus-ink:#bf3b17;--focus-width:2px;--focus-offset:2px;--ok:#2e6b3a;--warn:#8a5a00;--bad:#a8152e;--ok-text:#2e6b3a;--warn-text:#835600;--bad-text:#a8152e;--on-bad:#ffffff;--font-display:'Space Grotesk', system-ui, sans-serif;--font-body:'Inter', system-ui, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, monospace;--display:var(--font-display);--body:var(--font-body);--mono:var(--font-mono);--heading-weight:600;--radius:2px;--r:var(--radius);--radius-card:2px;--rc:var(--radius-card);--shadow:none;--control-height:44px;--button-padding:20px;--button-radius:2px;--button-font:500 14px/1 var(--font-body);--button-tracking:0;--button-case:none;--input-height:44px;--input-padding:12px;--input-radius:2px;--input-border-width:1px;--input-font:400 16px/1.55 var(--font-body);--card-padding:24px;--card-border-width:1px;--badge-height:24px;--badge-padding:10px;--badge-radius:2px;--badge-font:400 12px/1 var(--font-body);--badge-case:uppercase;--body-font:400 16px/1.55 var(--font-body);--nav-height:64px;--border-width:1px;--rule-style:solid 1px}
+:root{--bg:#f6f5f1;--surface:#ffffff;--band:#ecebe7;--ink:#111111;--ink-2:#515150;--muted:#686560;--line:#dcd9d1;--line-strong:#8c887f;--field-border:#8c887f;--accent:#d63d10;--on-accent:#ffffff;--accent-text:#ab310d;--accent-soft:#f2dbd2;--secondary:#1f3d2b;--on-secondary:#ffffff;--secondary-text:#1f3d2b;--button:#d63d10;--on-button:#ffffff;--button-hover:#b8340e;--button-active:#a22e0c;--secondary-bg:#1f3d2b;--secondary-label:#ffffff;--secondary-border:#1f3d2b;--secondary-hover:#1b3425;--secondary-active:#182e21;--outline-border:#d63d10;--outline-label:#ab310d;--outline-hover:#f3e3db;--outline-active:#f0d4c9;--field-bg:#ffffff;--focus:#bf3b17;--focus-ink:#bf3b17;--focus-width:2px;--focus-offset:2px;--ok:#2e6b3a;--warn:#8a5a00;--bad:#a8152e;--ok-text:#2e6b3a;--warn-text:#835600;--bad-text:#a8152e;--on-bad:#ffffff;--font-display:'Space Grotesk', system-ui, sans-serif;--font-body:'Inter', system-ui, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, monospace;--display:var(--font-display);--body:var(--font-body);--mono:var(--font-mono);--heading-weight:600;--radius:2px;--r:var(--radius);--radius-card:2px;--rc:var(--radius-card);--shadow:none;--control-height:44px;--button-padding:20px;--button-radius:2px;--button-font:600 14px/1 var(--font-body);--button-tracking:0;--button-case:none;--input-height:44px;--input-padding:12px;--input-radius:2px;--input-border-width:1px;--input-font:400 16px/1.55 var(--font-body);--card-padding:24px;--card-border-width:1px;--badge-height:24px;--badge-padding:10px;--badge-radius:2px;--badge-font:400 12px/1 var(--font-body);--badge-case:uppercase;--body-font:400 16px/1.55 var(--font-body);--nav-height:64px;--border-width:1px;--rule-style:solid 1px}
 body { margin:0; background:var(--bg); color:var(--ink); font:var(--body-font); -webkit-font-smoothing:antialiased; }
 h1,h2,h3 { font-family:var(--font-display); font-weight:var(--heading-weight); letter-spacing:-.03em; line-height:1; margin:0; }
 p { color:var(--ink-2); margin:0; }
@@ -267,12 +267,12 @@ h1{font-size:clamp(56px,10vw,128px)} h2{font-size:clamp(44px,6.88vw,88px)} h3{fo
 When building for Kiln Studio: start from this CSS, keep every surface on these tokens, and let the primary carry the eye, with the secondary for balance.
 
 ## Brand colours
-Two brand colours balance every Kiln Studio output. **Primary** `#ff4f1f` — the primary action, outline buttons (border `#ff4f1f`, label `#a63314`), the logo and the key figure. **Secondary** `#1f3d2b` — the secondary button (`#1f3d2b` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#1f3d2b` where it is text. Never give the two equal weight side by side.
+Two brand colours balance every Kiln Studio output. **Primary** `#d63d10` — the primary action, outline buttons (border `#d63d10`, label `#ab310d`), the logo and the key figure. **Secondary** `#1f3d2b` — the secondary button (`#1f3d2b` fill, `#ffffff` label), secondary badges, the second data series and secondary highlights, about one part to four of the primary; use `#1f3d2b` where it is text. Never give the two equal weight side by side.
 
-**Button states** — every type has the same six states, each from its own colour: primary `#ff4f1f` → hover `#df5732` → active `#ca5f41`; secondary `#1f3d2b` → `#1b3425` → `#182e21`; outline fill → `#f7e4dc` → `#f8d7cb`; ghost → `#e8e7e4` → `#dfdedb`. Focus-visible is a 2px `#bf3b17` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
+**Button states** — every type has the same six states, each from its own colour: primary `#d63d10` → hover `#b8340e` → active `#a22e0c`; secondary `#1f3d2b` → `#1b3425` → `#182e21`; outline fill → `#f3e3db` → `#f0d4c9`; ghost → `#e8e7e4` → `#dfdedb`. Focus-visible is a 2px `#bf3b17` ring offset 2px on every type; disabled is 45% opacity with `aria-disabled`; loading keeps the label with `aria-busy`. Labels stay at 4.5:1 in every state.
 
 ## Dark mode
-Kiln Studio's dark palette is built from its light colours to dark-mode practice: a dark grey page in the brand's neutral (never pure black), lighter surfaces for depth, off-white text, and brand and status colours at a lighter, slightly less saturated tone that reaches the contrast minimums. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `assets/tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
+Kiln Studio's dark palette was designed for this skill and checked against the same contrast rules as the light one. The roles are the same in both modes; only these values change (`modes.dark` in `tokens.json`, the whole file as `assets/tokens.dark.json`, and the `.dark` block in the Tailwind theme). Type, spacing, radius and motion are shared.
 
 | Role | Light | Dark |
 |---|---|---|
@@ -281,12 +281,12 @@ Kiln Studio's dark palette is built from its light colours to dark-mode practice
 | Section band | `#ecebe7` | `#292524` |
 | Ink | `#111111` | `#ebe9e8` |
 | Body text | `#515150` | `#d9d5d4` |
-| Muted text | `#6b6862` | `#aea5a3` |
+| Muted text | `#686560` | `#aea5a3` |
 | Border | `#dcd9d1` | `#363130` |
-| Field border | `#8c887f` | `#796f6d` |
-| Brand | `#ff4f1f` | `#e96c49` |
-| Primary button | `#ff4f1f` | `#e96c49` |
-| Button label | `#111111` | `#111111` |
+| Field border | `#8c887f` | `#79706d` |
+| Brand | `#d63d10` | `#d63d10` |
+| Primary button | `#d63d10` | `#d63d10` |
+| Button label | `#ffffff` | `#ffffff` |
 | Secondary | `#1f3d2b` | `#78ba92` |
 | Focus | `#bf3b17` | `#e96c49` |
 | Success (fills and icons) | `#2e6b3a` | `#70c280` |
@@ -315,11 +315,11 @@ Original illustrations drawn from this skill's tokens in its flat two-tone shape
 ## Agent prompt guide
 How an AI agent should build anything with Kiln Studio:
 1. **Start from the tokens.** Use `tokens.json`, the Tailwind theme or the Quick-start CSS; never type a colour, font or radius that isn't in them. Inside a component use its component tokens (`button.primary.background.default`, `input.border.focus`); elsewhere use semantic roles (`color.text.primary`, `color.background.canvas`); never a palette step such as `color.brand.600`.
-2. **Actions.** One primary action per view: `#ff4f1f` with a `#111111` label, 2px corners, 44px tall, 20px side padding, 14px at weight 500. Next most important: the secondary button (`#1f3d2b` fill, `#ffffff` label). Everything else: outline or ghost.
+2. **Actions.** One primary action per view: `#d63d10` with a `#ffffff` label, 2px corners, 44px tall, 20px side padding, 14px at weight 600. Next most important: the secondary button (`#1f3d2b` fill, `#ffffff` label). Everything else: outline or ghost.
 3. **Type.** Headings in Space Grotesk at weight 600; body in Inter at 16px; labels in UPPERCASE.
 4. **Surfaces.** Page `#f6f5f1`, cards `#ffffff` with 2px corners, hairlines `#dcd9d1`, field borders `#8c887f`.
-5. **Brand colour scope.** `#ff4f1f` is for links, focus and the primary action; success `#2e6b3a`, warning `#8a5a00` and error `#a8152e` mean state only, always with words or an icon; as text use their text colours (`#2e6b3a`, `#835600`, `#a8152e`), which read 4.5:1 on the page, the cards and their own tints.
-6. **States.** Hover `#df5732`, pressed `#ca5f41`, focus a 2px `#bf3b17` ring, disabled at 45%.
+5. **Brand colour scope.** `#d63d10` is for links, focus and the primary action; success `#2e6b3a`, warning `#8a5a00` and error `#a8152e` mean state only, always with words or an icon; as text use their text colours (`#2e6b3a`, `#835600`, `#a8152e`), which read 4.5:1 on the page, the cards and their own tints.
+6. **States.** Hover `#b8340e`, pressed `#a22e0c`, focus a 2px `#bf3b17` ring, disabled at 45%.
 7. **Check before you finish.** Text at 4.5:1, every control reachable and labelled, targets at least 24px (44px on touch), nothing shown by colour alone, and empty, loading and error states drawn.
 
 **Example prompts**

@@ -3,15 +3,15 @@ import SwiftUI
 
 extension Color {
     // Palette
-    static let brandAccentPrimary = Color(red: 1.000, green: 0.310, blue: 0.122)   // #ff4f1f brand accent primary — the signal orange for graphics, the active marker and the
-    static let primaryButton = Color(red: 1.000, green: 0.310, blue: 0.122)   // #ff4f1f primary button — signal orange fill with an ink #111111 label
+    static let brandAccentPrimary = Color(red: 0.839, green: 0.239, blue: 0.063)   // #d63d10 brand accent primary — the signal orange for graphics, the active marker, select
+    static let primaryButton = Color(red: 0.839, green: 0.239, blue: 0.063)   // #d63d10 primary button — signal orange fill with a white #ffffff label
     static let link = Color(red: 0.749, green: 0.231, blue: 0.090)   // #bf3b17 link — orange-red for inline links (4.5:1)
     static let focusRing = Color(red: 0.749, green: 0.231, blue: 0.090)   // #bf3b17 focus ring — 2px with a 2px offset
     static let secondaryBrandColour = Color(red: 0.122, green: 0.239, blue: 0.169)   // #1f3d2b secondary brand colour — second data series and secondary highlights
     static let inkText = Color(red: 0.067, green: 0.067, blue: 0.067)   // #111111 ink text
     static let pageBackground = Color(red: 0.965, green: 0.961, blue: 0.945)   // #f6f5f1 page background
     static let cardSurface = Color(red: 1.000, green: 1.000, blue: 1.000)   // #ffffff card surface — cards, inputs, menus
-    static let mutedText = Color(red: 0.420, green: 0.408, blue: 0.384)   // #6b6862 muted text — captions, credits, project metadata (warm grey)
+    static let mutedText = Color(red: 0.408, green: 0.396, blue: 0.376)   // #686560 muted text — captions, credits, project metadata (warm grey)
     static let border = Color(red: 0.863, green: 0.851, blue: 0.820)   // #dcd9d1 border — decorative hairline rules and dividers
     static let inputBorder = Color(red: 0.549, green: 0.533, blue: 0.498)   // #8c887f input border — fields, checkboxes and radios (3:1)
     static let success = Color(red: 0.180, green: 0.420, blue: 0.227)   // #2e6b3a success — text and icons
@@ -24,12 +24,12 @@ extension Color {
     static let brandBand       = Color(red: 0.925, green: 0.922, blue: 0.906)
     static let brandInk        = Color(red: 0.067, green: 0.067, blue: 0.067)
     static let brandInk2       = Color(red: 0.318, green: 0.318, blue: 0.314)
-    static let brandMuted      = Color(red: 0.420, green: 0.408, blue: 0.384)
+    static let brandMuted      = Color(red: 0.408, green: 0.396, blue: 0.376)
     static let brandLine       = Color(red: 0.863, green: 0.851, blue: 0.820)
-    static let brandAccent     = Color(red: 1.000, green: 0.310, blue: 0.122)
-    static let brandOnAccent   = Color(red: 0.067, green: 0.067, blue: 0.067)
-    static let brandButton     = Color(red: 1.000, green: 0.310, blue: 0.122)
-    static let brandOnButton   = Color(red: 0.067, green: 0.067, blue: 0.067)
+    static let brandAccent     = Color(red: 0.839, green: 0.239, blue: 0.063)
+    static let brandOnAccent   = Color(red: 1.000, green: 1.000, blue: 1.000)
+    static let brandButton     = Color(red: 0.839, green: 0.239, blue: 0.063)
+    static let brandOnButton   = Color(red: 1.000, green: 1.000, blue: 1.000)
     static let brandSecondary       = Color(red: 0.122, green: 0.239, blue: 0.169)   // the secondary button: fill, label, border
     static let brandOnSecondary     = Color(red: 1.000, green: 1.000, blue: 1.000)
     static let brandSecondaryBorder = Color(red: 0.122, green: 0.239, blue: 0.169)
@@ -52,7 +52,7 @@ enum KilnStudioRadius {
 struct BrandButtonLabel: ViewModifier {
     func body(content: Content) -> some View {
         content
-            .font(KilnStudioType.body(14).weight(.medium))
+            .font(KilnStudioType.body(14).weight(.semibold))
             .padding(.horizontal, 20)
             .frame(maxWidth: .infinity, minHeight: 48)
     }

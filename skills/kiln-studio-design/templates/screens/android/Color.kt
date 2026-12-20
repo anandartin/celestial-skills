@@ -3,15 +3,15 @@ package com.kilnstudiodesign.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val BrandAccentPrimary = Color(0xFFFF4F1F)   // brand accent primary — the signal orange for graphics, the active marker and the
-val PrimaryButton = Color(0xFFFF4F1F)   // primary button — signal orange fill with an ink #111111 label
+val BrandAccentPrimary = Color(0xFFD63D10)   // brand accent primary — the signal orange for graphics, the active marker, select
+val PrimaryButton = Color(0xFFD63D10)   // primary button — signal orange fill with a white #ffffff label
 val Link = Color(0xFFBF3B17)   // link — orange-red for inline links (4.5:1)
 val FocusRing = Color(0xFFBF3B17)   // focus ring — 2px with a 2px offset
 val SecondaryBrandColour = Color(0xFF1F3D2B)   // secondary brand colour — second data series and secondary highlights
 val InkText = Color(0xFF111111)   // ink text
 val PageBackground = Color(0xFFF6F5F1)   // page background
 val CardSurface = Color(0xFFFFFFFF)   // card surface — cards, inputs, menus
-val MutedText = Color(0xFF6B6862)   // muted text — captions, credits, project metadata (warm grey)
+val MutedText = Color(0xFF686560)   // muted text — captions, credits, project metadata (warm grey)
 val Border = Color(0xFFDCD9D1)   // border — decorative hairline rules and dividers
 val InputBorder = Color(0xFF8C887F)   // input border — fields, checkboxes and radios (3:1)
 val Success = Color(0xFF2E6B3A)   // success — text and icons
@@ -24,12 +24,12 @@ val BrandSurface = Color(0xFFFFFFFF)
 val BrandBand = Color(0xFFECEBE7)
 val BrandInk = Color(0xFF111111)
 val BrandInk2 = Color(0xFF515150)
-val BrandMuted = Color(0xFF6B6862)
+val BrandMuted = Color(0xFF686560)
 val BrandLine = Color(0xFFDCD9D1)
-val BrandAccent = Color(0xFFFF4F1F)
-val BrandOnAccent = Color(0xFF111111)
-val BrandButton = Color(0xFFFF4F1F)
-val BrandOnButton = Color(0xFF111111)
+val BrandAccent = Color(0xFFD63D10)
+val BrandOnAccent = Color(0xFFFFFFFF)
+val BrandButton = Color(0xFFD63D10)
+val BrandOnButton = Color(0xFFFFFFFF)
 val BrandSecondary = Color(0xFF1F3D2B)   // the secondary button: fill, label, border
 val BrandOnSecondary = Color(0xFFFFFFFF)
 val BrandSecondaryBorder = Color(0xFF1F3D2B)

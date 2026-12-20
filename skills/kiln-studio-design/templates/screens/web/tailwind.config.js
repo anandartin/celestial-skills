@@ -4,9 +4,9 @@ module.exports = {
     extend: {
       colors: {
         bg: '#f6f5f1', surface: '#ffffff', band: '#ecebe7',
-        ink: { DEFAULT: '#111111', 2: '#515150', muted: '#6b6862' },
+        ink: { DEFAULT: '#111111', 2: '#515150', muted: '#686560' },
         line: '#dcd9d1',
-        accent: { DEFAULT: '#ff4f1f', text: '#b33716', on: '#111111' },
+        accent: { DEFAULT: '#d63d10', text: '#ab310d', on: '#ffffff' },
         ok: '#2e6b3a', warn: '#8a5a00', bad: '#a8152e',
       },
       fontFamily: {

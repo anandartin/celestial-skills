@@ -34,7 +34,7 @@ val KilnStudioTypography = Typography(
     headlineMedium = TextStyle(fontFamily = DisplayFamily, fontWeight = FontWeight.W600, fontSize = 28.sp, lineHeight = 32.sp),
     titleMedium = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.Medium, fontSize = 16.sp),
     bodyLarge = TextStyle(fontFamily = BodyFamily, fontSize = 16.sp, lineHeight = 24.sp),
-    labelLarge = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.W500, fontSize = 14.sp),   // buttons
+    labelLarge = TextStyle(fontFamily = BodyFamily, fontWeight = FontWeight.W600, fontSize = 14.sp),   // buttons
     labelSmall = TextStyle(fontFamily = MonoFamily, fontSize = 11.sp, letterSpacing = 0.8.sp),
 )
 
